@@ -1,2843 +1,3021 @@
 {
-  "chapter": 46,
-  "words": {
-    "e04688": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "በ",
-          "lemma": null,
-          "prefix": "b",
-          "morph": null
-        },
-        {
-          "t": "ህየ",
-          "lemma": "Ld9c2ec598c0241bb990a569a1a6d1010",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "наречие",
-      "alts": [],
-      "note": ""
-    },
-    "e04689": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ርኢኩ",
-          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ርእየ n=2239"
-    },
-    "e04690": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዘ",
-          "lemma": null,
-          "prefix": "s",
-          "morph": null
-        },
-        {
-          "t": "ሎቱ",
-          "lemma": "Le4d650c370464996939e7bfb43dd6444",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04691": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ርእሰ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L6bca1c78a8164f8885998cedb47eec21",
-        "L5bc9c13e2ade4ff4b36198a957d94102"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ርእሰ | ርእሰ; кандидаты: ርእሰ n=2227, ርእስ n=2230"
-    },
-    "e04692": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መዋዕል",
-          "lemma": "Ld6b825418be3449294c090c4c475a0cc",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04693": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ርእሱ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L5bc9c13e2ade4ff4b36198a957d94102",
-        "L6bca1c78a8164f8885998cedb47eec21"
-      ],
-      "note": "несколько статей; кандидаты: ርእስ n=2230, ርእሰ n=2227"
-    },
-    "e04694": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ከመ",
-          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04695": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ፀምር",
-          "lemma": "Ld753a05763cc46ef92004e87058b89d0",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04696": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ጸዐዳ",
-          "lemma": "Lfa4ac84ec36f4d8795c8536b91356580",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L9b838ab976c5498fb2d375f39c70e09e"
-      ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ጻዕደወ n=9519"
-    },
-    "e04697": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ምስሌ",
-          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
-          "prefix": null,
-          "morph": null
-        },
-        {
-          "t": "ሁ",
-          "lemma": null,
-          "prefix": null,
-          "morph": "S3ms"
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04698": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ካልእ",
-          "lemma": "L129e367ac7db407e9c0faddd0284f402",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04699": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዘ",
-          "lemma": null,
-          "prefix": "s",
-          "morph": null
-        },
-        {
-          "t": "ገጹ",
-          "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04700": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ከመ",
-          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04701": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ርእየተ",
-          "lemma": "Lde7636db2cb740d2a6511765eb9b200d",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04702": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሰብእ",
-          "lemma": "L5ddf72830e2c4c86884379045eb1271e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04703": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ምሉእ",
-          "lemma": "L6256c85377f04170a67ee265a6522965",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "причастие",
-      "alts": [],
-      "note": ""
-    },
-    "e04704": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ጸጋ",
-          "lemma": "Lf330c3585b754723b617420bcce9ac14",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "Дильман ссылается на этот стих"
-    },
-    "e04705": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ገጹ",
-          "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04706": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ከመ",
-          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04707": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "፩እመላእክት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04708": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ቅዱሳን",
-          "lemma": "Lc3a34881860047b1938fb94f0b0d52db",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04709": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ተስእልክዎ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04710": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "፩እመላእክት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04711": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዘ",
-          "lemma": null,
-          "prefix": "s",
-          "morph": null
-        },
-        {
-          "t": "የሐውር",
-          "lemma": "Lfc7d33ab995244039dd3ea2c9007dbf6",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": ""
-    },
-    "e04712": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ምስሌየ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Ld520264a013b43b99cdba4d6f567060d"
-      ],
-      "note": "несколько нарезок; ኒ или የ не отделяю уверенно: на глаголе ኒ — n=4755, энклитика тоже возможна; нарезки: ምስሌየ | ምስሌ+የ; кандидаты: ምስለ n=1270"
-    },
-    "e04713": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኲሎ",
-          "lemma": "L34d5574842584f8f81d2803036df50fd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
-    },
-    "e04714": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኅቡኣተ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L0074461bfdae464a9a8c6dceca6525b6"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ኅብአት n=4567"
-    },
-    "e04715": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዘአርአየኒ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lab0020d8203b4ca0962d618370722fb4",
-        "Lcfd35136b6a74caca99c1cdc04705c30"
-      ],
-      "note": "несколько нарезок; несколько статей; ኒ или የ не отделяю уверенно: на глаголе ኒ — n=4755, энклитика тоже возможна; ኒ на имени — энклитика n=4756, не местоимение; нарезки: ዘ+አርአየ+ኒ | ዘ+አርአየ+ኒ; кандидаты: አርአያ n=2248, አርአየ n=2240"
-    },
-    "e04716": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "በእንተ",
-          "lemma": "L28238a9be00149149a590a1213abc558",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04717": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዝኩ",
-          "lemma": "L27d7bb8e163a49cf8abe4cdc92930d30",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04718": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወልደ",
-          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04719": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሰብእ",
-          "lemma": "L5ddf72830e2c4c86884379045eb1271e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04720": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መኑ",
-          "lemma": "L099ad808658341719a353e69ffb9e048",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04721": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውእቱ",
-          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04722": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "እም",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "አይቴ",
-          "lemma": "L604205dce75b4df0a155e3f63705c186",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "наречие",
-      "alts": [],
-      "note": ""
-    },
-    "e04723": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ይከውን",
-          "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04724": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውእቱ",
-          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04725": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "በእንተ",
-          "lemma": "L28238a9be00149149a590a1213abc558",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04726": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ምንት",
-          "lemma": "L660a659b475f4812ac9d03170290e99a",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04727": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ምስለ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Ld520264a013b43b99cdba4d6f567060d",
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ምስለ | ምስለ; кандидаты: ምስለ n=1270, ምስል n=1268"
-    },
-    "e04728": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ርእሰ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L6bca1c78a8164f8885998cedb47eec21",
-        "L5bc9c13e2ade4ff4b36198a957d94102"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ርእሰ | ርእሰ; кандидаты: ርእሰ n=2227, ርእስ n=2230"
-    },
-    "e04729": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መዋዕል",
-          "lemma": "Ld6b825418be3449294c090c4c475a0cc",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04730": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "የሐውር",
-          "lemma": "Lfc7d33ab995244039dd3ea2c9007dbf6",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": ""
-    },
-    "e04731": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "አውሥአ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        },
-        {
-          "t": "ኒ",
-          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
-          "prefix": null,
-          "morph": "S1cs"
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L88796bf47d3940dfa7e9c362775f5211"
-      ],
-      "note": "окончание двусмысленно; ኒ или የ не отделяю уверенно: на глаголе ኒ — n=4755, энклитика тоже возможна; кандидаты: አውሥአ n=6509"
-    },
-    "e04732": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይቤለኒ",
-          "lemma": "L3b4d830677ef46c0beaf9f1c172d2d24",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ብህለ n=3743"
-    },
-    "e04733": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዝንቱ",
-          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04734": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውእቱ",
-          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04735": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወልደ",
-          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04736": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሰብእ",
-          "lemma": "L5ddf72830e2c4c86884379045eb1271e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04737": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዘ",
-          "lemma": null,
-          "prefix": "s",
-          "morph": null
-        },
-        {
-          "t": "ሎቱ",
-          "lemma": "Le4d650c370464996939e7bfb43dd6444",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04738": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኮነ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lceb06f9b6a874cda8fa7066cc3148a07",
-        "Lcc1cfaa02d234cfb94d1bc0a6acc4fd7"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ኮነ | ኮነ; кандидаты: ኮነ n=6290, ኮን n=6291"
-    },
-    "e04739": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ጽድቅ",
-          "lemma": "Le59e94aeda8344c2845587f8159b70e8",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04740": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ጽድቅ",
-          "lemma": "Le59e94aeda8344c2845587f8159b70e8",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04741": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ምስሌ",
-          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
-          "prefix": null,
-          "morph": null
-        },
-        {
-          "t": "ሁ",
-          "lemma": null,
-          "prefix": null,
-          "morph": "S3ms"
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04742": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኃደረ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L3a8bdba38a9b4767a78329e0365ce09e",
-        "L489c335dc9224268b966aaef6e81ad2f",
-        "L5070b7a5d51a42148ad58bc96d3c8245",
-        "L7b8d28ac9c1341acbde6461d044eb04b",
-        "Lbf7ad802f2a747fbb195cb66f8cf119f"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ኅዱር n=4661, ኀደረ n=4656, ኅዳር n=4666, ህዳር n=105, ኀዳሪ n=4663"
-    },
-    "e04743": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኲሎ",
-          "lemma": "L34d5574842584f8f81d2803036df50fd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
-    },
-    "e04744": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መዛግብተ",
-          "lemma": "L9341ae0110174dcda5aba1b77008fc13",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04745": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዘኅቡእ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L5b2c8c178e8f423a9b4540cf523a0b0f"
-      ],
-      "note": "несколько нарезок; нарезки: ዘ+ኅቡእ | ዘኅቡእ; кандидаты: ኅቡእ n=4566"
-    },
-    "e04746": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውእቱ",
-          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04747": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይከሥት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lf732da2504af4565891247f1828a7351"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; Дильман ссылается на этот стих; кандидаты: ከሠተ n=6060"
-    },
-    "e04748": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እስመ",
-          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04749": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እግዚአ",
-          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04750": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መናፍስት",
-          "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04751": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ኪያ",
-          "lemma": "L86969135974947b98d6a86922a925109",
-          "prefix": null,
-          "morph": null
-        },
-        {
-          "t": "ሁ",
-          "lemma": null,
-          "prefix": null,
-          "morph": "S3ms"
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04752": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኀረየ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L24916a4f33f74029a3b14ed35b5467ce",
-        "Lcf7f79356ecf474bbfc46921d23f14c2"
-      ],
-      "note": "несколько статей; кандидаты: ኀርየ n=4509, ኄረ n=4636"
-    },
-    "e04753": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ዘ",
-          "lemma": null,
-          "prefix": "s",
-          "morph": null
-        },
-        {
-          "t": "ክፍሉ",
-          "lemma": "L2d09e7f32b424ad9a9cafdcad1dc9d51",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04754": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኲሎ",
-          "lemma": "L34d5574842584f8f81d2803036df50fd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
-    },
-    "e04755": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሞአ",
-          "lemma": "Lfa532771cd8349b6807ed06e10592993",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": ""
-    },
-    "e04756": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "በቅድመ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L1f55e8fbfcbd4b85ba6009202a855086",
-        "L758167f4415344c9bd45d15b61d8392a"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: በቅድመ | በ+ቅድመ | በ+ቅድመ; кандидаты: ቅድመ n=3615, ቅድም n=3614"
-    },
-    "e04757": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እግዚአ",
-          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04758": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መናፍስት",
-          "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04759": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "በርትዕ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L54642d85b3604b98853bd6a22eddbfd4"
-      ],
-      "note": "несколько нарезок; нарезки: በ+ርትዕ | በርትዕ; кандидаты: ርትዕ n=2203"
-    },
-    "e04760": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ለዓለም",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Ld51df0545aa047a4ae12b379c92f0265"
-      ],
-      "note": "несколько нарезок; нарезки: ለ+ዓለም | ለዓለም; кандидаты: ዓለም n=6918"
-    },
-    "e04761": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ዝንቱ",
-          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04762": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወልደ",
-          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04763": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሰብእ",
-          "lemma": "L5ddf72830e2c4c86884379045eb1271e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04764": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዘርኢከ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L264252cd3dd8422bbc2ba0526217d3c7"
-      ],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; несколько нарезок; нарезки: ዘ+ርኢከ | ዘ+ርኢ+ከ; кандидаты: ርእየ n=2239"
-    },
-    "e04765": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ያነሥኦሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "La718a0dd33d74b178dbc2460c9b96598",
-        "Lb2edca4a37d942dda98e865eb9c10869"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ዮናስ n=11081, ያኖስ n=11760"
-    },
-    "e04766": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ለነገሥት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lfe9b7dc9f9a34d47a42d268bba6127e9",
-        "L3e10ed7431fd49089984bb8566030b61"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ለ+ነገሥት | ለ+ነገሥት; кандидаты: ንጉሥ n=5189, ነጋሢ n=5192"
-    },
-    "e04767": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወለኀያላን",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L2bc8a52fb41542338699de2ae18556aa",
-        "L9e37ff708e2e492aa2e8c29a37762dcf"
-      ],
-      "note": "несколько нарезок; несколько статей; Дильман ссылается на этот стих; нарезки: ወ+ለ+ኀያላን | ወ+ለ+ኀያላን; кандидаты: ኀያል n=4629, ኀይል n=4628"
-    },
-    "e04768": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እም",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "ስካባቲሆሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "La7e1f1a3255a428a90e6d93c8ee4487c",
-        "L61b2f02bb0b34af5b161c3621987aeef"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; Дильман ссылается на этот стих; кандидаты: ምስካብ n=2901, ስክበት n=2899"
-    },
-    "e04769": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "ጽኑዓን",
-          "lemma": "Lb1372e6307854597a28c1ded23cfe551",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04770": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እመ",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "ናብርቲሆሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lacc54b44714e49fd91abfd109c68c669"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ንብረት n=4926"
-    },
-    "e04771": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይፈትሕ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L64940664ab294eb0b1ebbe5f97d053fc",
-        "L323c0ea28a45408ba1e231caea9bcf30"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; Дильман ссылается на этот стих; кандидаты: ፈትሐ n=9970, ይፍታሔ n=11091"
-    },
-    "e04772": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ልጓማተ",
-          "lemma": "Ld6666e9bca704e3f836dead439e11b35",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04773": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ጽኑዓን",
-          "lemma": "Lb1372e6307854597a28c1ded23cfe551",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04774": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ያደቅቅ",
-          "lemma": "L7a79cc616d0e4d77a9ebc1924e92ee65",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": "приставка ያ: статья II основы"
-    },
-    "e04775": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "አስናነ",
-          "lemma": "L3f09b585552d4b2683226aa40d8fed9b",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04776": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ኃጥኣን",
-          "lemma": "Ldbf4db65aff4434f8804d18fc6bbcde3",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04777": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይገፈትዖሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L05d6a6123efb41c39dff39d41327b8e0"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; Дильман ссылается на этот стих; кандидаты: ገፍትአ n=8736"
-    },
-    "e04778": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ለነገሥት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lfe9b7dc9f9a34d47a42d268bba6127e9",
-        "L3e10ed7431fd49089984bb8566030b61"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ለ+ነገሥት | ለ+ነገሥት; кандидаты: ንጉሥ n=5189, ነጋሢ n=5192"
-    },
-    "e04779": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እመ",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "ናብርቲሆሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lacc54b44714e49fd91abfd109c68c669"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ንብረት n=4926"
-    },
-    "e04780": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "እመ",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "ንግሥቶሙ",
-          "lemma": "Ld0af192f973a40a1b73b6628a6bb7fc0",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04781": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እስመ",
-          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04782": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እያሌዕልዎ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04783": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኢይሴብሕዎ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04784": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኢ",
-          "lemma": null,
-          "prefix": "i",
-          "morph": null
-        },
-        {
-          "t": "ይገንዩ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Le0a478c790de4a518c93f2dcedad4a0c"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ገነየ n=8506"
-    },
-    "e04785": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እምአይቴ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L604205dce75b4df0a155e3f63705c186"
-      ],
-      "note": "несколько нарезок; Дильман ссылается на этот стих; нарезки: እም+አይቴ | እምአይቴ; кандидаты: አይቴ n=5859"
-    },
-    "e04786": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ተውህበት",
-          "lemma": "Lee14cf97267c492c95354ef7a3fc255c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04787": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሎሙ",
-          "lemma": "Le4d650c370464996939e7bfb43dd6444",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "местоимение",
-      "alts": [],
-      "note": ""
-    },
-    "e04788": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "መንግሥት",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lbdac1a43440f45af94de46be5561a32f",
-        "Lce6ea021cf544beca5cc60c2f297d1ad"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: መንግሥት | መንግሥት; кандидаты: መንግሥት n=5194, መንግሥ n=12665"
-    },
-    "e04789": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ገጸ",
-          "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04790": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ጽኑዓን",
-          "lemma": "Lb1372e6307854597a28c1ded23cfe551",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04791": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይገፈትዕ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04792": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይመልኦሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04793": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ኀፍረት",
-          "lemma": "Lc32385b042354181a5f2de86ff94da3a",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04794": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ጽልመት",
-          "lemma": "L04ad649fe0ec4a9ea84c5633797e814c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04795": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይከውኖሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04796": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ማኅደሪሆሙ",
-          "lemma": "L75c8b48a3e2b45e9baa1d1ef9b7f142e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04797": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ዕፄያት",
-          "lemma": "L0420b06d669944149eecf477c6225580",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04798": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይከውኖሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04799": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ምስካቦሙ",
-          "lemma": "La7e1f1a3255a428a90e6d93c8ee4487c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04800": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኢይሴፈዉ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "нет в словаре Дильмана"
-    },
-    "e04801": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ከመ",
-          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04802": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይትነሥኡ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L16e03588a0ef457c91ec30ffbc32e418",
-        "Lb84126f42a594a9a9077e15eb2c814aa",
-        "Ld3334006fb0249e8b249b7a1afb7b69e",
-        "Lef586f13bae1420590cf815b1248732d"
-      ],
-      "note": "приставка ይት: несколько статей III основы"
-    },
-    "e04803": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እም",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "ስካባቲሆሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L61b2f02bb0b34af5b161c3621987aeef"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ስክበት n=2899"
-    },
-    "e04804": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እስመ",
-          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04805": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ኢ",
-          "lemma": null,
-          "prefix": "i",
-          "morph": null
-        },
-        {
-          "t": "ያሌዕሉ",
-          "lemma": "L00cd75bfe27c415383c67dcd15525938",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": "приставка ያ: статья II основы"
-    },
-    "e04806": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ስሞ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L111elyv827trnzlkjguhh3o8r5h365y4",
-        "L243ee3d27a9f4b1dbf648087aea8d6de",
-        "L4074445d6f61400cae851b0271a5b96b",
-        "L68abba5e6dab4744adb6c44ef8010a27",
-        "L86648bb5742148fcb87d80beee66dc48",
-        "L91fc80e263f5447e9cabde58cdc56310",
-        "L9ad0e25e4767494686ee0bb77e9571e5"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ሤመ n=13540, ስም n=2562, ሳሚ n=11838, ሴም n=10364, ሶም n=2932, ሤመ n=1951, ስም n=2517"
-    },
-    "e04807": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "እግዚአ",
-          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04808": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መናፍስት",
-          "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04809": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "እሙንቱ",
-          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lc162b97441554a01b8d7f69294ab9347"
-      ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ውእቱ n=6672"
-    },
-    "e04810": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኮኑ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lcc1cfaa02d234cfb94d1bc0a6acc4fd7",
-        "Lceb06f9b6a874cda8fa7066cc3148a07"
-      ],
-      "note": "несколько статей; кандидаты: ኮን n=6291, ኮነ n=6290"
-    },
-    "e04811": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እለ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L9fa031f31b5e47599137f54201b3068f",
-        "L9361340426b043f5a9264104cbf3c5c6"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
-    },
-    "e04812": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ይኴንኑ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L33c68ef3caa64957a3b188b0acdce604"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ኰነነ n=6244"
-    },
-    "e04813": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ከዋክብተ",
-          "lemma": "La55b06a5a7a74990b94a628afcc20f3e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04814": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ሰማይ",
-          "lemma": "La9bb24a0fe584281803afce3dc50409e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04815": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ያሌዕሉ",
-          "lemma": "L00cd75bfe27c415383c67dcd15525938",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": "приставка ያ: статья II основы"
-    },
-    "e04816": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እደዊሆሙ",
-          "lemma": "Le027c5f99be3466fb7470ebc87d90734",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04817": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውስተ",
-          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "предлог",
-      "alts": [],
-      "note": ""
-    },
-    "e04818": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ልዑል",
-          "lemma": "L69fe14ebfb0b48d398b9885329be90c9",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04819": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይከይዱ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L3dd9e8683a3c47479f69df6245192a43"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; Дильман ссылается на этот стих; кандидаты: ኬደ n=6341"
-    },
-    "e04820": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዲበ",
-          "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "предлог",
-      "alts": [],
-      "note": ""
-    },
-    "e04821": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "የብስ",
-          "lemma": "L237cca168fad4e74a6bc92fe3847b990",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04822": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "የኀድሩ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L489c335dc9224268b966aaef6e81ad2f"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ኀደረ n=4656"
-    },
-    "e04823": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ውስቴታ",
-          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "предлог",
-      "alts": [],
-      "note": ""
-    },
-    "e04824": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኲሉ",
-          "lemma": "L34d5574842584f8f81d2803036df50fd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
-    },
-    "e04825": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ተግባሮሙ",
-          "lemma": "Lb10b54b3272c4c4faeab2f6604f3621c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04826": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዐመፃ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "La6d58d3f0fdb438a9edc96ff314c64d2",
-        "Lf02a9a62631b405487402922c090378e"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ዐመፃ | ዐመፃ; кандидаты: ዐመፃ n=6962, ዐመፀ n=6955"
-    },
-    "e04827": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ያርእዩ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lbabe3e6d90a14c47aecbc72dea154b9f",
-        "Lcfd35136b6a74caca99c1cdc04705c30"
-      ],
-      "note": "приставка ያ: несколько статей II основы"
-    },
-    "e04828": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ተግባሮሙ",
-          "lemma": "Lb10b54b3272c4c4faeab2f6604f3621c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04829": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዐመፃ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "La6d58d3f0fdb438a9edc96ff314c64d2",
-        "Lf02a9a62631b405487402922c090378e"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ዐመፃ | ዐመፃ; кандидаты: ዐመፃ n=6962, ዐመፀ n=6955"
-    },
-    "e04830": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ኀይሎሙ",
-          "lemma": "L9e37ff708e2e492aa2e8c29a37762dcf",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04831": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ዲበ",
-          "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "предлог",
-      "alts": [],
-      "note": ""
-    },
-    "e04832": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ብዕሎሙ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L79007c5bac7646698a103e23144361d2",
-        "Lc2a9163fe5b747b4b34dc679f2797f36"
-      ],
-      "note": "несколько статей; кандидаты: ብዕለ n=4068, ብዕል n=4073"
-    },
-    "e04833": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ሃይማኖቶሙ",
-          "lemma": "Lb93bec42ac2a460fb2dfd2468ba54c59",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04834": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ኮነ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lceb06f9b6a874cda8fa7066cc3148a07",
-        "Lcc1cfaa02d234cfb94d1bc0a6acc4fd7"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ኮነ | ኮነ; кандидаты: ኮነ n=6290, ኮን n=6291"
-    },
-    "e04835": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "አማልክት",
-          "lemma": "L7c99f92ff886464e8afcbb4dac3d243a",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": ""
-    },
-    "e04836": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እለ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L9fa031f31b5e47599137f54201b3068f",
-        "L9361340426b043f5a9264104cbf3c5c6"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
-    },
-    "e04837": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ገብሩ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L0eb8ac47c3fe4e9db66fdff97a061550",
-        "La1dde44e977e4102ad0073db0a0588c4"
-      ],
-      "note": "несколько статей; кандидаты: ገብረ n=8420, ገብር n=8428"
-    },
-    "e04838": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "በ",
-          "lemma": null,
-          "prefix": "b",
-          "morph": null
-        },
-        {
-          "t": "እደዊሆሙ",
-          "lemma": "Le027c5f99be3466fb7470ebc87d90734",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04839": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ክሕድዎ",
-          "lemma": "L6bf8805898234c7faca38b4b4ea794e4",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "глагол",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04840": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "ስሙ",
-          "lemma": "L243ee3d27a9f4b1dbf648087aea8d6de",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04841": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "እግዚአ",
-          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04842": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መናፍስት",
-          "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
-    },
-    "e04843": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ይሰደዱ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L7d29989f2b2a432892304c6a47602736"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሰደደ n=3044"
-    },
-    "e04844": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "እም",
-          "lemma": null,
-          "prefix": "m",
-          "morph": null
-        },
-        {
-          "t": "አብያተ",
-          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04845": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ምስትጉቡአ",
-          "lemma": "L8338b189c1ba48dda970db523b63766a",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04846": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ዚአሁ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lcad91b1f6ef4456c98ed437aed2baef5",
-        "L6d2f800ae7f04a77815a6dacb546cb54",
-        "L7f88f9d1fb5c42e7ad39ba621daafec1"
-      ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидаты: ዘ n=7439, ዘ n=7441, ዘ n=7442"
-    },
-    "e04847": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ወ",
-          "lemma": null,
-          "prefix": "c",
-          "morph": null
-        },
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "መሃይምናን",
-          "lemma": "L20a0f80b472f42ff9b2d850cf086871c",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "причастие",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04848": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "እለ",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "L9fa031f31b5e47599137f54201b3068f",
-        "L9361340426b043f5a9264104cbf3c5c6"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
-    },
-    "e04849": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ስቁላን",
-          "lemma": "L7176e42e92af4f83b92bbb8ed5863d72",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "причастие",
-      "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
-    },
-    "e04850": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "በ",
-          "lemma": null,
-          "prefix": "b",
-          "morph": null
-        },
-        {
-          "t": "ስሙ",
-          "lemma": "L243ee3d27a9f4b1dbf648087aea8d6de",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04851": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "ለ",
-          "lemma": null,
-          "prefix": "l",
-          "morph": null
-        },
-        {
-          "t": "እግዚአ",
-          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "e04852": {
-      "status": "auto",
-      "segs": [
-        {
-          "t": "መናፍስት",
-          "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя",
-      "alts": [],
-      "note": ""
+ "chapter": 46,
+ "words": {
+  "e04688": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "በ",
+     "lemma": null,
+     "prefix": "b",
+     "morph": null
+    },
+    {
+     "t": "ህየ",
+     "lemma": "Ld9c2ec598c0241bb990a569a1a6d1010",
+     "prefix": null,
+     "morph": null
     }
+   ],
+   "gram": "наречие",
+   "alts": [],
+   "note": ""
+  },
+  "e04689": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ርኢኩ",
+     "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ርእየ n=2239"
+  },
+  "e04690": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ሎቱ",
+     "lemma": "Le4d650c370464996939e7bfb43dd6444",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04691": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ርእሰ",
+     "lemma": "L5bc9c13e2ade4ff4b36198a957d94102",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L5bc9c13e2ade4ff4b36198a957d94102"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ርእሰ — ርእስ n=2230 (конструкт); значение «rees» (Р3 Opus): п.1 caput, п.3.b princeps, п.5 principium; в ርእሰ መዋዕል Дильман называет Hen. 46,1 только у መዋዕል (n=6716 п.b)"
+  },
+  "e04692": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "መዋዕል",
+     "lemma": "Ld6b825418be3449294c090c4c475a0cc",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [
+    "Ld6b825418be3449294c090c4c475a0cc"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): п.b печатает ርእሰ መዋዕል Hen. 46,1 (Р2 Opus)"
+  },
+  "e04693": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ርእሱ",
+     "lemma": "L5bc9c13e2ade4ff4b36198a957d94102",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L5bc9c13e2ade4ff4b36198a957d94102"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ርእሱ — ርእስ n=2230 (печатается ርእሱ, ለርእሱ); «голова его» (Р3 Opus): п.1 caput"
+  },
+  "e04694": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ከመ",
+     "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04695": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ፀምር",
+     "lemma": "Ld753a05763cc46ef92004e87058b89d0",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04696": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ጸዐዳ",
+     "lemma": "Lfa4ac84ec36f4d8795c8536b91356580",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L9b838ab976c5498fb2d375f39c70e09e"
+   ],
+   "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ጻዕደወ n=9519"
+  },
+  "e04697": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ምስሌ",
+     "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሁ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04698": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ካልእ",
+     "lemma": "L129e367ac7db407e9c0faddd0284f402",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04699": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ገጹ",
+     "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04700": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ከመ",
+     "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04701": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ርእየተ",
+     "lemma": "Lde7636db2cb740d2a6511765eb9b200d",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих; Правка 20.11.2026 (разметка 46–50, Р1 Opus): Дильман называет Hen. 46,1 в статье n=2246 — checked (было auto)"
+  },
+  "e04702": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሰብእ",
+     "lemma": "L5ddf72830e2c4c86884379045eb1271e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04703": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ምሉእ",
+     "lemma": "L6256c85377f04170a67ee265a6522965",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "причастие",
+   "alts": [],
+   "note": ""
+  },
+  "e04704": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ጸጋ",
+     "lemma": "Lf330c3585b754723b617420bcce9ac14",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "Дильман ссылается на этот стих; Правка 20.11.2026 (разметка 46–50, Р1 Opus): Дильман называет Hen. 46,1 в статье n=9592 — checked (было auto)"
+  },
+  "e04705": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ገጹ",
+     "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04706": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ከመ",
+     "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04707": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "፩",
+     "lemma": "L661547738f7f43a6b87311769315cae2",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "እመ",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ላእክት",
+     "lemma": "L7f7ffeec8f4f44d983ddc4264d4312be",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L661547738f7f43a6b87311769315cae2",
+    "L7f7ffeec8f4f44d983ddc4264d4312be"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ፩ — знак числа, አሐዱ n=5433; እም + መልአክ n=352 (мн. መላእክት печатается; n=353 መልእክት «послание» не подходит) — Р2 Opus"
+  },
+  "e04708": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ቅዱሳን",
+     "lemma": "Lc3a34881860047b1938fb94f0b0d52db",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04709": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ተስእልክ",
+     "lemma": "L41ff39fcf32c42999568821823503266",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ዎ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L41ff39fcf32c42999568821823503266"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ተስእለ n=2860: статья печатает ተስእልክዎሙ (Jes. 41,28); как в 40:?: ተስእልክ + ዎ"
+  },
+  "e04710": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "፩",
+     "lemma": "L661547738f7f43a6b87311769315cae2",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "እመ",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ላእክት",
+     "lemma": "L7f7ffeec8f4f44d983ddc4264d4312be",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L661547738f7f43a6b87311769315cae2",
+    "L7f7ffeec8f4f44d983ddc4264d4312be"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04707: ፩ + እም + መላእክት n=352 (Р2 Opus)"
+  },
+  "e04711": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "የሐውር",
+     "lemma": "Lfc7d33ab995244039dd3ea2c9007dbf6",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": ""
+  },
+  "e04712": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ምስሌ",
+     "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "የ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S1cs"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Ld520264a013b43b99cdba4d6f567060d"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ምስሌየ — ምስለ n=1270, статья печатает ምስሌየ; የ — суффикс «мне»"
+  },
+  "e04713": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኲሎ",
+     "lemma": "L34d5574842584f8f81d2803036df50fd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+  },
+  "e04714": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኅቡኣተ",
+     "lemma": "L5b2c8c178e8f423a9b4540cf523a0b0f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L5b2c8c178e8f423a9b4540cf523a0b0f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኅቡእ n=4566 (мн. ኅቡኣት, как 41:?, 49:4); n=4567 ኅብአት «occultatio» — nomen actionis, не подходит к «скрытые [вещи]»"
+  },
+  "e04715": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "አርአየ",
+     "lemma": "Lcfd35136b6a74caca99c1cdc04705c30",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ኒ",
+     "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L44754ec812f24c949a8a81c3cd6b2a21",
+    "Lcfd35136b6a74caca99c1cdc04705c30"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አርአየ n=2240 (II,1); ኒ — суффикс 1 ед. (как в አውሥአኒ)"
+  },
+  "e04716": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "በእንተ",
+     "lemma": "L28238a9be00149149a590a1213abc558",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04717": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዝኩ",
+     "lemma": "L27d7bb8e163a49cf8abe4cdc92930d30",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04718": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወልደ",
+     "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04719": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሰብእ",
+     "lemma": "L5ddf72830e2c4c86884379045eb1271e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04720": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መኑ",
+     "lemma": "L099ad808658341719a353e69ffb9e048",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04721": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውእቱ",
+     "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04722": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "እም",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "አይቴ",
+     "lemma": "L604205dce75b4df0a155e3f63705c186",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "наречие",
+   "alts": [],
+   "note": ""
+  },
+  "e04723": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ይከውን",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04724": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውእቱ",
+     "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04725": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "በእንተ",
+     "lemma": "L28238a9be00149149a590a1213abc558",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04726": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ምንት",
+     "lemma": "L660a659b475f4812ac9d03170290e99a",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04727": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ምስለ",
+     "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Ld520264a013b43b99cdba4d6f567060d"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): предлог «с»: у глагола የሐውር есть дополнение (ርእሰ መዋዕል) — не случай 43:4/44:1 (Р2 Opus)"
+  },
+  "e04728": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ርእሰ",
+     "lemma": "L5bc9c13e2ade4ff4b36198a957d94102",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L5bc9c13e2ade4ff4b36198a957d94102"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04691: ርእስ n=2230, «rees» (Р3 Opus)"
+  },
+  "e04729": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መዋዕል",
+     "lemma": "Ld6b825418be3449294c090c4c475a0cc",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04730": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "የሐውር",
+     "lemma": "Lfc7d33ab995244039dd3ea2c9007dbf6",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": ""
+  },
+  "e04731": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "አውሥአ",
+     "lemma": "L88796bf47d3940dfa7e9c362775f5211",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ኒ",
+     "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L44754ec812f24c949a8a81c3cd6b2a21",
+    "L88796bf47d3940dfa7e9c362775f5211"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አውሥአ n=6509 II,1 п.2 «respondere»; статья печатает አውሥአኒ እንዘ ይብል (n=5756 п.a, Hen. 25) — как в 22–24"
+  },
+  "e04732": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይቤለኒ",
+     "lemma": "L3b4d830677ef46c0beaf9f1c172d2d24",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ብህለ n=3743"
+  },
+  "e04733": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዝንቱ",
+     "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04734": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውእቱ",
+     "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04735": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወልደ",
+     "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04736": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሰብእ",
+     "lemma": "L5ddf72830e2c4c86884379045eb1271e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04737": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ሎቱ",
+     "lemma": "Le4d650c370464996939e7bfb43dd6444",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04738": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኮነ",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lceb06f9b6a874cda8fa7066cc3148a07"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኮነ n=6290"
+  },
+  "e04739": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ጽድቅ",
+     "lemma": "Le59e94aeda8344c2845587f8159b70e8",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04740": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ጽድቅ",
+     "lemma": "Le59e94aeda8344c2845587f8159b70e8",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04741": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ምስሌ",
+     "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሁ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04742": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኃደረ",
+     "lemma": "L489c335dc9224268b966aaef6e81ad2f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L489c335dc9224268b966aaef6e81ad2f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኀደረ n=4656; ኃ/ኀ — графическая пара (Р3)"
+  },
+  "e04743": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኲሎ",
+     "lemma": "L34d5574842584f8f81d2803036df50fd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+  },
+  "e04744": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መዛግብተ",
+     "lemma": "L9341ae0110174dcda5aba1b77008fc13",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04745": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ኅቡእ",
+     "lemma": "L5b2c8c178e8f423a9b4540cf523a0b0f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L5b2c8c178e8f423a9b4540cf523a0b0f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): печатается ዘኅቡእ (2 Cor. 4,2) в n=4566"
+  },
+  "e04746": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውእቱ",
+     "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04747": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ይከሥት",
+     "lemma": "Lf732da2504af4565891247f1828a7351",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lf732da2504af4565891247f1828a7351"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ከሠተ n=6060: Дильман называет Hen. 46,3 (и печатает ይከሥት Job 12,22 в n=6945)"
+  },
+  "e04748": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እስመ",
+     "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04749": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እግዚአ",
+     "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04750": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መናፍስት",
+     "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04751": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ኪያ",
+     "lemma": "L86969135974947b98d6a86922a925109",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሁ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04752": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኀረየ",
+     "lemma": "L24916a4f33f74029a3b14ed35b5467ce",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L24916a4f33f74029a3b14ed35b5467ce"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኀርየ n=4509: заголовок «et ኀረየ» I,1; ኪያሁ ኀረየ Sir. 45,4 (n=6329); n=4636 ኄረ «rad. inus.» — не то"
+  },
+  "e04753": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ክፍሉ",
+     "lemma": "L2d09e7f32b424ad9a9cafdcad1dc9d51",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04754": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኲሎ",
+     "lemma": "L34d5574842584f8f81d2803036df50fd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+  },
+  "e04755": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሞአ",
+     "lemma": "Lfa532771cd8349b6807ed06e10592993",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": ""
+  },
+  "e04756": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "በቅድመ",
+     "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L1f55e8fbfcbd4b85ba6009202a855086"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ቅድመ n=3615: статья печатает በቅድመ целиком (п.3)"
+  },
+  "e04757": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እግዚአ",
+     "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04758": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መናፍስት",
+     "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04759": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "በርትዕ",
+     "lemma": "L54642d85b3604b98853bd6a22eddbfd4",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L54642d85b3604b98853bd6a22eddbfd4"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ርትዕ n=2203 п.b: печатает በርትዕ целиком"
+  },
+  "e04760": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ዓለም",
+     "lemma": "Ld51df0545aa047a4ae12b379c92f0265",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Ld51df0545aa047a4ae12b379c92f0265"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ዓለም n=6918"
+  },
+  "e04761": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ዝንቱ",
+     "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04762": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወልደ",
+     "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04763": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሰብእ",
+     "lemma": "L5ddf72830e2c4c86884379045eb1271e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04764": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዘ",
+     "lemma": null,
+     "prefix": "s",
+     "morph": null
+    },
+    {
+     "t": "ርኢከ",
+     "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L264252cd3dd8422bbc2ba0526217d3c7"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ርእየ n=2239 п.1: печатает ዘርኢከ (Sir. 6,34); ዘ — относительное"
+  },
+  "e04765": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ያነሥኦሙ",
+     "lemma": "L41b690c5f3f84b48a2eabd9939f88795",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L41b690c5f3f84b48a2eabd9939f88795"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አንሥአ n=4803 п.2 (II,1 «поднять»; ያ- — имперфект II,1); Дильман пишет «Hen. 46,9», в ed1 главы 46 восемь стихов; эта форма — 46:4 (Р2 Opus); ያነሥኦሙ ለምውታን Macc. f. 5 (в n=3714)"
+  },
+  "e04766": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ነገሥት",
+     "lemma": "Lfe9b7dc9f9a34d47a42d268bba6127e9",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lfe9b7dc9f9a34d47a42d268bba6127e9"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ንጉሥ n=5189 (мн. ነገሥት)"
+  },
+  "e04767": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ኀያላን",
+     "lemma": "L2bc8a52fb41542338699de2ae18556aa",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L2bc8a52fb41542338699de2ae18556aa"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኀያል n=4629 (мн. ኀያላን) [Дильман называет Hen. 46,4 в n=4629]"
+  },
+  "e04768": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እም",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ስካባቲ",
+     "lemma": "La7e1f1a3255a428a90e6d93c8ee4487c",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "La7e1f1a3255a428a90e6d93c8ee4487c"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ምስካብ n=2901: п.a печатает ምስካባት при Hen. 46,4; ም после እም выпало (двойная ም не пишется, как 41:5); ሆሙ — «их»; n=2899 ስክበት (nomen actionis) — сосед [Дильман называет Hen. 46,4 в n=2901]"
+  },
+  "e04769": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ጽኑዓን",
+     "lemma": "Lb1372e6307854597a28c1ded23cfe551",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04770": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እመ",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ናብርቲ",
+     "lemma": "L2eb44be1902841cf811d7d34be77afc3",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L2eb44be1902841cf811d7d34be77afc3"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): መንበር n=4931 (мн. መናብርት); እመ- = እም + ም выпала перед መ (Дильман пишет так же в n=4803 п.2: እመናብርቲሆሙ); ሆሙ — «их»"
+  },
+  "e04771": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይፈትሕ",
+     "lemma": "L64940664ab294eb0b1ebbe5f97d053fc",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L64940664ab294eb0b1ebbe5f97d053fc"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ፈትሐ n=9970: Дильман называет Hen. 46,4; печатает ይፈትሕ እደወ ሰብእ (Jer. 45,4)"
+  },
+  "e04772": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ልጓማተ",
+     "lemma": "Ld6666e9bca704e3f836dead439e11b35",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих; Правка 20.11.2026 (разметка 46–50, Р1 Opus): Дильман называет Hen. 46,4 в статье n=447 — checked (было auto)"
+  },
+  "e04773": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ጽኑዓን",
+     "lemma": "Lb1372e6307854597a28c1ded23cfe551",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04774": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ያደቅቅ",
+     "lemma": "L7a79cc616d0e4d77a9ebc1924e92ee65",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [
+    "L7a79cc616d0e4d77a9ebc1924e92ee65"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አድቀቀ n=7955 (II,1): Дильман называет Hen. 46,4"
+  },
+  "e04775": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "አስናነ",
+     "lemma": "L3f09b585552d4b2683226aa40d8fed9b",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04776": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ኃጥኣን",
+     "lemma": "Ldbf4db65aff4434f8804d18fc6bbcde3",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04777": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይገፈትዖሙ",
+     "lemma": "L05d6a6123efb41c39dff39d41327b8e0",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L05d6a6123efb41c39dff39d41327b8e0"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ገፍትአ n=8736 п.4.a «subvertere et dejicere aliquem a sede, Hen. 46,5»"
+  },
+  "e04778": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ነገሥት",
+     "lemma": "Lfe9b7dc9f9a34d47a42d268bba6127e9",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lfe9b7dc9f9a34d47a42d268bba6127e9"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ንጉሥ n=5189 (мн. ነገሥት)"
+  },
+  "e04779": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እመ",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ናብርቲ",
+     "lemma": "L2eb44be1902841cf811d7d34be77afc3",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L2eb44be1902841cf811d7d34be77afc3"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04770"
+  },
+  "e04780": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "እመ",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ንግሥቶ",
+     "lemma": "Lbdac1a43440f45af94de46be5561a32f",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": "имя",
+   "alts": [
+    "Lbdac1a43440f45af94de46be5561a32f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ПОПРАВКА леммы: было ንግሥት n=5190 (fem. «regina»); слово — መንግሥት n=5194 «regnum» с እም (ም выпало перед መ, как እመናብርቲሆሙ) + ሙ «их»; 5190 ንግሥት — «королева», к форме መንግሥቶ не подходит"
+  },
+  "e04781": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እስመ",
+     "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04782": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እ",
+     "lemma": null,
+     "prefix": "i",
+     "morph": null
+    },
+    {
+     "t": "ያሌዕል",
+     "lemma": "L00cd75bfe27c415383c67dcd15525938",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ዎ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L00cd75bfe27c415383c67dcd15525938"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ሌዐለ II,1 n=410 (как ኢያሌዕሉ e04805); እ — ኢ (порядок гласной, как እሰማየ 45:2); ዎ «его»"
+  },
+  "e04783": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኢ",
+     "lemma": null,
+     "prefix": "i",
+     "morph": null
+    },
+    {
+     "t": "ይሴብሕ",
+     "lemma": "La4ac98548891472bbf53978964fb60d4",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ዎ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "La4ac98548891472bbf53978964fb60d4"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ሰብሐ n=2690; ይሴብሑ печатается; ኢ — отрицание; ዎ «его»"
+  },
+  "e04784": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኢ",
+     "lemma": null,
+     "prefix": "i",
+     "morph": null
+    },
+    {
+     "t": "ይገንዩ",
+     "lemma": "Le0a478c790de4a518c93f2dcedad4a0c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Le0a478c790de4a518c93f2dcedad4a0c"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ገነየ n=8506 п.2: печатает ይገንዩ (Judith 16,14)"
+  },
+  "e04785": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "እምአይቴ",
+     "lemma": "L604205dce75b4df0a155e3f63705c186",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L604205dce75b4df0a155e3f63705c186"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አይቴ n=5859 п.c: Дильман называет Hen. 46,5; печатает እምአይቴ целиком (Job 1,7; 28,12)"
+  },
+  "e04786": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ተውህበት",
+     "lemma": "Lee14cf97267c492c95354ef7a3fc255c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04787": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሎሙ",
+     "lemma": "Le4d650c370464996939e7bfb43dd6444",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "местоимение",
+   "alts": [],
+   "note": ""
+  },
+  "e04788": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "መንግሥት",
+     "lemma": "Lbdac1a43440f45af94de46be5561a32f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lbdac1a43440f45af94de46be5561a32f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): መንግሥት n=5194 (п.a–d широкий); три пробы — в переводе"
+  },
+  "e04789": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ገጸ",
+     "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04790": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ጽኑዓን",
+     "lemma": "Lb1372e6307854597a28c1ded23cfe551",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04791": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ይገፈትዕ",
+     "lemma": "L05d6a6123efb41c39dff39d41327b8e0",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L05d6a6123efb41c39dff39d41327b8e0"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ገፍትአ n=8736 (п.4.a называет 46,5; здесь 46:6 — стих не назван)"
+  },
+  "e04792": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይመልኦ",
+     "lemma": "L340972bdc1394754bdc683cd53df69ea",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L340972bdc1394754bdc683cd53df69ea"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): መልአ n=1086; ይመልኦሙ печатается (ይመልኦሙ በኮራቲሆሙ ማየ, n=6284); ሙ «их»"
+  },
+  "e04793": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ኀፍረት",
+     "lemma": "Lc32385b042354181a5f2de86ff94da3a",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04794": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ጽልመት",
+     "lemma": "L04ad649fe0ec4a9ea84c5633797e814c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04795": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ይከውኖ",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lceb06f9b6a874cda8fa7066cc3148a07"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኮነ n=6290: ይከውኖሙ печатается (Jes. 19,24, n=1693); ሙ «им»"
+  },
+  "e04796": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ማኅደሪሆሙ",
+     "lemma": "L75c8b48a3e2b45e9baa1d1ef9b7f142e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04797": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ዕፄያት",
+     "lemma": "L0420b06d669944149eecf477c6225580",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих; Правка 20.11.2026 (разметка 46–50, Р1 Opus): Дильман называет Hen. 46,6 в статье n=7428 — checked (было auto)"
+  },
+  "e04798": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ይከውኖ",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lceb06f9b6a874cda8fa7066cc3148a07"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04795"
+  },
+  "e04799": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ምስካቦሙ",
+     "lemma": "La7e1f1a3255a428a90e6d93c8ee4487c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04800": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኢይሴፈዉ",
+     "lemma": "L75700e47c2b24dc79c072c8319657401",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L75700e47c2b24dc79c072c8319657401"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ተሰፈወ n=3149: печатает ኢይሴፈዉ (Tob. 10,7) и называет Hen. 46,6"
+  },
+  "e04801": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ከመ",
+     "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04802": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ይትነሥኡ",
+     "lemma": "L16e03588a0ef457c91ec30ffbc32e418",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L16e03588a0ef457c91ec30ffbc32e418"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ተንሥአ n=4805 (III,1, ይትነሥኡ печатается); 46:6 в статье не назван (назван 48:10)"
+  },
+  "e04803": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እም",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "ስካባቲ",
+     "lemma": "La7e1f1a3255a428a90e6d93c8ee4487c",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "La7e1f1a3255a428a90e6d93c8ee4487c"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04768; Дильман называет Hen. 46,4, не 46,6"
+  },
+  "e04804": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እስመ",
+     "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04805": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ኢ",
+     "lemma": null,
+     "prefix": "i",
+     "morph": null
+    },
+    {
+     "t": "ያሌዕሉ",
+     "lemma": "L00cd75bfe27c415383c67dcd15525938",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": "приставка ያ: статья II основы"
+  },
+  "e04806": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ስሞ",
+     "lemma": "L243ee3d27a9f4b1dbf648087aea8d6de",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L243ee3d27a9f4b1dbf648087aea8d6de"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ስም n=2562 + суффикс 3 м. ед. (ሞ — вариант ሙ)"
+  },
+  "e04807": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "እግዚአ",
+     "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04808": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መናፍስት",
+     "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04809": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "እሙንቱ",
+     "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lc162b97441554a01b8d7f69294ab9347"
+   ],
+   "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ውእቱ n=6672"
+  },
+  "e04810": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኮኑ",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lceb06f9b6a874cda8fa7066cc3148a07"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኮነ n=6290 (3 мн.)"
+  },
+  "e04811": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እለ",
+     "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L6d2f800ae7f04a77815a6dacb546cb54"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): እለ — мн. относительного ዘ n=7441 (как в 20–45)"
+  },
+  "e04812": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ይኴንኑ",
+     "lemma": "L33c68ef3caa64957a3b188b0acdce604",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L33c68ef3caa64957a3b188b0acdce604"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኰነነ n=6244 I,1: ይኴንኑ печатается (Ruth 1,1)"
+  },
+  "e04813": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ከዋክብተ",
+     "lemma": "La55b06a5a7a74990b94a628afcc20f3e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04814": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ሰማይ",
+     "lemma": "La9bb24a0fe584281803afce3dc50409e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04815": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ያሌዕሉ",
+     "lemma": "L00cd75bfe27c415383c67dcd15525938",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "глагол",
+   "alts": [],
+   "note": "приставка ያ: статья II основы"
+  },
+  "e04816": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እደዊ",
+     "lemma": "Le027c5f99be3466fb7470ebc87d90734",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": "имя",
+   "alts": [
+    "Le027c5f99be3466fb7470ebc87d90734"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): እድ n=5872 (мн. እደው, እደዊ); ሆሙ «их»"
+  },
+  "e04817": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውስተ",
+     "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "предлог",
+   "alts": [],
+   "note": ""
+  },
+  "e04818": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ልዑል",
+     "lemma": "L69fe14ebfb0b48d398b9885329be90c9",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04819": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይከይዱ",
+     "lemma": "L3dd9e8683a3c47479f69df6245192a43",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L3dd9e8683a3c47479f69df6245192a43"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኬደ n=6341 п.a: Дильман называет Hen. 46,7 (c. ዲበ); n=6342 ያከይዱ — каузатив, не подходит"
+  },
+  "e04820": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዲበ",
+     "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "предлог",
+   "alts": [],
+   "note": ""
+  },
+  "e04821": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "የብስ",
+     "lemma": "L237cca168fad4e74a6bc92fe3847b990",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04822": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "የኀድሩ",
+     "lemma": "L489c335dc9224268b966aaef6e81ad2f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L489c335dc9224268b966aaef6e81ad2f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኀደረ n=4656; የኀድሩ ዲበ የብስ — Hen. 37,5; 54,9 (в n=7759, n=7980)"
+  },
+  "e04823": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ውስቴታ",
+     "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "предлог",
+   "alts": [],
+   "note": ""
+  },
+  "e04824": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኲሉ",
+     "lemma": "L34d5574842584f8f81d2803036df50fd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+  },
+  "e04825": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ተግባሮሙ",
+     "lemma": "Lb10b54b3272c4c4faeab2f6604f3621c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04826": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዐመፃ",
+     "lemma": "La6d58d3f0fdb438a9edc96ff314c64d2",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "La6d58d3f0fdb438a9edc96ff314c64d2"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ዐመፃ n=6962; перевод — по карточке, как 42:3 (Р2 Opus; решение 13.11 открыто)"
+  },
+  "e04827": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ያርእዩ",
+     "lemma": "Lcfd35136b6a74caca99c1cdc04705c30",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lcfd35136b6a74caca99c1cdc04705c30"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): አርአየ n=2240 II,1: ያርእዩነ (Mich. 4,2)"
+  },
+  "e04828": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ተግባሮሙ",
+     "lemma": "Lb10b54b3272c4c4faeab2f6604f3621c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04829": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዐመፃ",
+     "lemma": "La6d58d3f0fdb438a9edc96ff314c64d2",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "La6d58d3f0fdb438a9edc96ff314c64d2"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04826"
+  },
+  "e04830": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ኀይሎሙ",
+     "lemma": "L9e37ff708e2e492aa2e8c29a37762dcf",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04831": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ዲበ",
+     "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "предлог",
+   "alts": [],
+   "note": ""
+  },
+  "e04832": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ብዕሎሙ",
+     "lemma": "Lc2a9163fe5b747b4b34dc679f2797f36",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lc2a9163fe5b747b4b34dc679f2797f36"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ብዕል n=4073 «divitiae»: ብዕሎሙ печатается (Jes. 30,6; Ps. 48,6)"
+  },
+  "e04833": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ሃይማኖቶሙ",
+     "lemma": "Lb93bec42ac2a460fb2dfd2468ba54c59",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04834": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ኮነ",
+     "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lceb06f9b6a874cda8fa7066cc3148a07"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ኮነ n=6290"
+  },
+  "e04835": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "አማልክት",
+     "lemma": "L7c99f92ff886464e8afcbb4dac3d243a",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": ""
+  },
+  "e04836": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እለ",
+     "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L6d2f800ae7f04a77815a6dacb546cb54"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): እለ — мн. ዘ n=7441"
+  },
+  "e04837": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ገብሩ",
+     "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L0eb8ac47c3fe4e9db66fdff97a061550"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ገብረ n=8420: ገብሩ печатается (Kuf. 10)"
+  },
+  "e04838": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "በ",
+     "lemma": null,
+     "prefix": "b",
+     "morph": null
+    },
+    {
+     "t": "እደዊ",
+     "lemma": "Le027c5f99be3466fb7470ebc87d90734",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ሆሙ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3mp"
+    }
+   ],
+   "gram": "имя",
+   "alts": [
+    "Le027c5f99be3466fb7470ebc87d90734"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): как e04816"
+  },
+  "e04839": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ክሕድ",
+     "lemma": "L6bf8805898234c7faca38b4b4ea794e4",
+     "prefix": null,
+     "morph": null
+    },
+    {
+     "t": "ዎ",
+     "lemma": null,
+     "prefix": null,
+     "morph": "S3ms"
+    }
+   ],
+   "gram": "глагол",
+   "alts": [
+    "L6bf8805898234c7faca38b4b4ea794e4"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ክሕደ n=6035 + ዎ «его» (суффикс отделён: латиница keheda, решение 13.11.2026)"
+  },
+  "e04840": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "ስሙ",
+     "lemma": "L243ee3d27a9f4b1dbf648087aea8d6de",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04841": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "እግዚአ",
+     "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04842": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መናፍስት",
+     "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
+  },
+  "e04843": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ይሰደዱ",
+     "lemma": "L061ce3a10d6c4f28a0c580f628377905",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L061ce3a10d6c4f28a0c580f628377905"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ተሰደ n=3045 п.1: печатает ይሰደዱ (Prov. 2,22) и называет Hen. 46,8 (Р2 Opus)"
+  },
+  "e04844": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "እም",
+     "lemma": null,
+     "prefix": "m",
+     "morph": null
+    },
+    {
+     "t": "አብያተ",
+     "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04845": {
+   "status": "checked",
+   "segs": [
+    {
+     "t": "ምስትጉቡአ",
+     "lemma": "L8338b189c1ba48dda970db523b63766a",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [],
+   "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих; Правка 20.11.2026 (разметка 46–50, Р1 Opus): Дильман называет Hen. 46,8 в статье n=8470 — checked (было auto)"
+  },
+  "e04846": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ዚአሁ",
+     "lemma": "Lc2c02ac17163425fb7af090af0ea8d8f",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "Lc2c02ac17163425fb7af090af0ea8d8f"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ዚአ n=7443 (ዚአየ): ዚአሁ; n=7642 — отсылка «vid. sub ዘ» (Р2 Opus: лемма 7443); 46:8 в n=7443 не назван (назван 47:3)"
+  },
+  "e04847": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ወ",
+     "lemma": null,
+     "prefix": "c",
+     "morph": null
+    },
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "መሃይምናን",
+     "lemma": "L20a0f80b472f42ff9b2d850cf086871c",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "причастие",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04848": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "እለ",
+     "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": null,
+   "alts": [
+    "L6d2f800ae7f04a77815a6dacb546cb54"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): እለ — мн. ዘ"
+  },
+  "e04849": {
+   "status": "unsure",
+   "segs": [
+    {
+     "t": "ስቁላን",
+     "lemma": "L7176e42e92af4f83b92bbb8ed5863d72",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "причастие",
+   "alts": [
+    "L7176e42e92af4f83b92bbb8ed5863d72"
+   ],
+   "note": "Правка 20.11.2026 (разметка 46–50, Р1–Р2 Opus; сверено по Дильману): ስቁል n=2643 п.2: называет Hen. 46,8 (и 38,2; 40,5); мн. ስቁላን — порядок гласной печати ስቁላነ (Р2 Opus: unsure)"
+  },
+  "e04850": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "በ",
+     "lemma": null,
+     "prefix": "b",
+     "morph": null
+    },
+    {
+     "t": "ስሙ",
+     "lemma": "L243ee3d27a9f4b1dbf648087aea8d6de",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04851": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "ለ",
+     "lemma": null,
+     "prefix": "l",
+     "morph": null
+    },
+    {
+     "t": "እግዚአ",
+     "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": "форма построена от заголовка статьи"
+  },
+  "e04852": {
+   "status": "auto",
+   "segs": [
+    {
+     "t": "መናፍስት",
+     "lemma": "Lc372a0c42e3f4448a888fc8becc52f04",
+     "prefix": null,
+     "morph": null
+    }
+   ],
+   "gram": "имя",
+   "alts": [],
+   "note": ""
   }
+ }
 }

@@ -14,12 +14,13 @@
       "gloss": "действие",
       "evidence": [
         "1En.2.2",
-        "1En.5.2"
+        "1En.5.2",
+        "1En.33.4"
       ]
     }
   ],
   "status": "draft",
-  "notes": "Отдельное слово от gebr «дело»: Дильман 1 actio, agendi ratio, facta, opera quae quis facere solet (πράξεις, ποιήματα, ἔργα). «Деяние» занято peullah (6468), «дело» — maaseh (4639) и gebr, поэтому «действие».",
+  "notes": "Отдельное слово от gebr «дело»: Дильман 1 actio, agendi ratio, facta, opera quae quis facere solet (πράξεις, ποιήματα, ἔργα). «Деяние» занято peullah (6468), «дело» — maaseh (4639) и gebr, поэтому «действие». 16.11.2026 (33–36): 33:4 ወምግባራቲሆሙ — статья стих не называет; «действия их» (как 2:2, 5:2).",
   "history": [
     {
       "date": "2026-11-03",
@@ -30,6 +31,11 @@
       "date": "2026-11-03",
       "by": "claude",
       "change": "значение «действие» вместо «деяние» и «создание», по рецензии Opus"
+    },
+    {
+      "date": "2026-11-16",
+      "by": "claude",
+      "change": "evidence 1En.33.4 у action"
     }
   ]
 }

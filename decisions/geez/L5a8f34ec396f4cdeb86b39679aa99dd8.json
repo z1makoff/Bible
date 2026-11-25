@@ -14,7 +14,8 @@
       ],
       "gloss": "болезнь, недуг (Дильман 1: aegritudo, morbus)",
       "evidence": [
-        "Dillmann: Sir. 34,2"
+        "Dillmann: Sir. 34,2",
+        "1En.40.9"
       ]
     },
     {
@@ -50,7 +51,6 @@
       ],
       "gloss": "бедствие, скорбь, напасть (Дильман 4: afflictio, aerumna, miseria; θλίψις)",
       "evidence": [
-        "1En.25.6",
         "Dillmann: Dan. 12,1"
       ]
     }
@@ -72,6 +72,16 @@
       "date": "2026-11-15",
       "by": "claude",
       "change": "25:6: латиница hemam"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "evidence illness + 40.9"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
     }
   ]
 }

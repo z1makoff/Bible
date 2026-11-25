@@ -17,6 +17,18 @@
       "evidence": [
         "1En.13.8"
       ]
+    },
+    {
+      "id": "fall-out",
+      "ru": "выпасть",
+      "stems": [
+        "выпа",
+        "выпад"
+      ],
+      "gloss": "выпасть (Дильман 6755 п.c: excidere, elabi, de abortu — Hen. 69,12)",
+      "evidence": [
+        "1En.69.12"
+      ]
     }
   ],
   "status": "draft",
@@ -26,6 +38,11 @@
       "date": "2026-11-09",
       "by": "grok",
       "change": "черновик по главам 13–16"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "69:12: п.c «excidere, elabi: de abortu Hen. 69,12» называет стих — новое значение fall-out «выпасть»; fall «пасть» не тронуто"
     }
   ]
 }

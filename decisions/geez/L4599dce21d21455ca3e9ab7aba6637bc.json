@@ -1,0 +1,46 @@
+{
+ "key": "L4599dce21d21455ca3e9ab7aba6637bc",
+ "n": "3745",
+ "head": "ተብህለ",
+ "kind": "word",
+ "display": "tabehela",
+ "senses": [
+  {
+   "id": "be-commanded",
+   "ru": "быть велено",
+   "stems": [
+    "велен",
+    "велит"
+   ],
+   "gloss": "быть велено (Дильман 3745 III,1 п.c: mandari, juberi, ተብህለ ለቀደምት Matth. 5,21; seq. ከመ c. Subj. Hen. 58,5)",
+   "evidence": [
+    "1En.58.5"
+   ]
+  },
+  {
+   "id": "be-said",
+   "ru": "говориться",
+   "stems": [
+    "говор"
+   ],
+   "gloss": "говориться (Дильман 3745 III,1: dici, pronuntiari, narrari — Hen. 62,3)",
+   "evidence": [
+    "1En.62.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3745 ተብህለ п.c «mandari, juberi … seq. ከመ፡ c. Subj. Hen. 58,5» — стих названо именно для конструкции ይትበሀል ለ… ከመ ይኅሥሡ. п. «dici, pronuntiari» (общий) и п.a nominari, appellari, п.b annuntiari — другие значения, в ○.",
+ "history": [
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "создано по главам 56–60 (Р2 Opus 22.11.2026; значение — из пункта статьи Дильмана, где назван стих, иначе три пробы)"
+  },
+  {
+   "date": "2026-11-24",
+   "by": "claude",
+   "change": "новое значение be-said «говориться» (62:3 ይትበሀል: Дильман III,1 «dici (pronuntiari, narrari vel referri) … Hen. 62,3» названо); значение be-commanded (п.c) не тронуто"
+  }
+ ]
+}

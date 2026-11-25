@@ -1,0 +1,45 @@
+{
+  "key": "Ldda70c478ae744219b9b100b89d3b824",
+  "n": "2570",
+  "head": "ስራሕ",
+  "kind": "keep",
+  "display": "serah",
+  "senses": [
+    {
+      "id": "labor",
+      "ru": "труд",
+      "stems": [
+        "труд"
+      ],
+      "gloss": "труд, работа, утомление (Дильман 2570: labor, fatigatio, μόχθος, κόπος)",
+      "evidence": [
+        "Dillmann: Jer. 20,18"
+      ]
+    },
+    {
+      "id": "affliction",
+      "ru": "скорбь",
+      "stems": [
+        "скорб"
+      ],
+      "gloss": "скорбь, тягота (Дильман 2570: afflictio, vexatio, aerumna, molestia)",
+      "evidence": [
+        "Dillmann: Jer. 20,18"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 2570: «labor, molestia, fatigatio, afflictio, vexatio, aerumna, sollicitudo» — ስራሕ፡ ወሕማም፡ κόποι καὶ πόνοι (Jer. 20,18), ዕለተ፡ ስራሕ፡ ወምንዳቤ፡ Hen. 45,2 (дословно). Пункта по значениям нет, глоссы — и «труд» (labor, μόχθος), и «скорбь, тягота» (afflictio, aerumna); 45:2 «день ስራሕ и теснота» (ምንዳቤ n=5146 «теснота» — рядом): выбрать один русский вариант по данным нельзя (проба 3) → латиница serah.",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (главы 41–45)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+    }
+  ]
+}

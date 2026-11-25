@@ -15,15 +15,31 @@
       "evidence": [
         "1En.8.3"
       ]
+    },
+    {
+      "id": "month",
+      "ru": "месяц",
+      "stems": [
+        "месяц"
+      ],
+      "gloss": "месяц (Дильман 2.b: menses astrorum Hen. 33,3; Hen. 72,1; 2: mensis)",
+      "evidence": [
+        "1En.33.3"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "Как yareach (3394) «луна».",
+  "notes": "Как yareach (3394) «луна». 16.11.2026 (33–36): 33:3 ወአውራኂሆሙ — Дильман 2.b «menses astrorum Hen. 33,3; Hen. 72,1» называет стих: «месяцы» (пункт 2 mensis, не 1 luna). Значение moon «луна» (8:3) не менялось.",
   "history": [
     {
       "date": "2026-11-08",
       "by": "claude",
       "change": "создано по главам 6–11"
+    },
+    {
+      "date": "2026-11-16",
+      "by": "claude",
+      "change": "добавлено month «месяц» (пункт 2.b называет Hen. 33,3), evidence 1En.33.3; moon не менялось"
     }
   ]
 }

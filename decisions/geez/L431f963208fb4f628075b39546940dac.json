@@ -1,29 +1,52 @@
 {
-  "key": "L431f963208fb4f628075b39546940dac",
-  "n": "5281",
-  "head": "ነጸረ",
-  "kind": "word",
-  "display": "natsara",
-  "senses": [
-    {
-      "id": "gaze",
-      "ru": "взирать",
-      "stems": [
-        "взира"
-      ],
-      "gloss": "взирать (Дильман 1: spectare, intueri; называет Hen. 14,25)",
-      "evidence": [
-        "1En.14.18"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не reeya «видеть».",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L431f963208fb4f628075b39546940dac",
+ "n": "5281",
+ "head": "ነጸረ",
+ "kind": "word",
+ "display": "natsara",
+ "senses": [
+  {
+   "id": "gaze",
+   "ru": "взирать",
+   "stems": [
+    "взира",
+    "взгляну",
+    "взглян"
+   ],
+   "gloss": "взирать (Дильман 1: spectare, intueri; называет Hen. 14,25)",
+   "evidence": [
+    "1En.14.18"
+   ]
+  },
+  {
+   "id": "face_opposite",
+   "ru": "противостоять",
+   "stems": [
+    "противост"
+   ],
+   "gloss": "противостоять, быть напротив (Дильман 5281.ν: ex adverso esse alicui, c. ለ፡ Hen. 41,7)",
+   "evidence": [
+    "1En.41.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не reeya «видеть».",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "новое значение face_opposite «противостоять» (41:7): Дильман 5281.ν «ex adverso esse alicui, c. ለ፡ Hen. 41,7» называет стих и конструкцию; gaze не менялось"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "основа взгляну- для перфекта «взглянул» (54:1)"
+  }
+ ]
 }

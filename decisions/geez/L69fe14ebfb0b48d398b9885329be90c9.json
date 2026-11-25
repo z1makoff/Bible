@@ -13,7 +13,19 @@
       ],
       "gloss": "вышний, высокий (Дильман: excelsus, altus). «Высокий» занято nawah",
       "evidence": [
-        "1En.12.4"
+        "1En.12.4",
+        "1En.39.1"
+      ]
+    },
+    {
+      "id": "exalted",
+      "ru": "возвышенный",
+      "stems": [
+        "возвышен"
+      ],
+      "gloss": "возвышенный (Дильман 414: excelsus, sublimis, editus; de praepotentibus et dominis terrae — Koh. 5,7; Hen. 38,4; 62,1; 62,7)",
+      "evidence": [
+        "1En.38.4"
       ]
     }
   ],
@@ -34,6 +46,11 @@
       "date": "2026-11-14",
       "by": "claude",
       "change": "запись о 21:2: прилагательное ልዑል при ሰማየ — латиница Leul до решения В1 (12–16)"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "новое значение exalted «возвышенный» (38:4, Дильман 414: de praepotentibus et dominis terrae Koh. 5,7; Hen. 38,4); evidence lofty + 39.1"
     }
   ]
 }

@@ -1,29 +1,34 @@
 {
-  "key": "Le0fafadd12284af3a03d09bbe82ec8a9",
-  "n": "117",
-  "head": "አህጐለ",
-  "kind": "word",
-  "display": "ahegwala",
-  "senses": [
-    {
-      "id": "destroy",
-      "ru": "погубить",
-      "stems": [
-        "погуб"
-      ],
-      "gloss": "погубить, переходный",
-      "evidence": [
-        "1En.1.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Le0fafadd12284af3a03d09bbe82ec8a9",
+ "n": "117",
+ "head": "አህጐለ",
+ "kind": "word",
+ "display": "ahegwala",
+ "senses": [
+  {
+   "id": "destroy",
+   "ru": "погубить",
+   "stems": [
+    "погуб"
+   ],
+   "gloss": "погубить, переходный",
+   "evidence": [
+    "1En.1.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Русское слово то же, что у ሀጕለ n=116 (I,1 transit. «perdere»; 56:8 ሐጒሎሙ): значения не различаются, разница в породе.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "записана причина совпадения «погубить» с карточкой n=116 (по главам 56–60)"
+  }
+ ]
 }

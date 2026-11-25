@@ -13,7 +13,7 @@
       ],
       "gloss": "глубь, низ (Дильман: profundum, imum tam maris et fluviorum quam terrae)",
       "evidence": [
-        "1En.17.7"
+        "Dillmann: Jes. 7,11"
       ]
     },
     {
@@ -24,7 +24,7 @@
       ],
       "gloss": "бездна (Дильман: abyssus, vorago, barathrum; ἄβυσσος)",
       "evidence": [
-        "1En.17.7"
+        "Dillmann: Jes. 7,11"
       ]
     }
   ],
@@ -40,6 +40,11 @@
       "date": "2026-11-14",
       "by": "claude",
       "change": "запись о 21:7: латиница qalay (ቀላይ ፍጹም)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
     }
   ]
 }

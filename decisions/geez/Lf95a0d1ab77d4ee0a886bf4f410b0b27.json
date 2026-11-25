@@ -2,7 +2,7 @@
   "key": "Lf95a0d1ab77d4ee0a886bf4f410b0b27",
   "n": "7808",
   "head": "ድልው",
-  "kind": "keep",
+  "kind": "word",
   "display": "delew",
   "senses": [
     {
@@ -36,17 +36,33 @@
       "gloss": "готовый, приготовленный (Дильман 3: paratus, praeparatus, instructus, promtus; ἕτοιμος)",
       "evidence": [
         "Dillmann: Ps. 92,3",
-        "Dillmann: Matth. 22,4"
+        "Dillmann: Matth. 22,4",
+        "1En.66.1"
       ]
     }
   ],
   "status": "draft",
-  "notes": "Дильман 7808 (part., fem. ድሉት፡): пункт 1 ponderatus, libratus; 1.a dignus (c. ለ rei vel pers.; «fortasse etiam Hen. 21,2» — стих назван с оговоркой); 1.b decens, conveniens; 3 paratus, praeparatus, instructus, promtus (ድልው መንበርከ Ps. 92,3; «c. ከመ seq. Subj.: Hen. 66,1»); 4 bene paratus. n=7809 — сомнительное существительное, к месту не подходит. 21:2 «ዘድልው» (e02438): греч. ἀκατασκεύαστον «неприготовленное» (отрицание, которого в ed1 нет; пункт 3 paratus — «готовый»), EOTC то же ዘድልው, Смирнов «пустое (пустынное) место». Свидетели расходятся: ed1 без отрицания читается «достойный» (1.a, fortasse) или «готовый» (3), греческое отрицает; значение места не установлено. Решение Opus О7 (15.11.2026): слово остаётся без догадки — в переводе не передаётся (omit с причиной), серых вставок нет.",
+  "notes": "Дильман 7808 (part., fem. ድሉት፡): пункт 1 ponderatus, libratus; 1.a dignus (c. ለ rei vel pers.; «fortasse etiam Hen. 21,2» — стих назван с оговоркой); 1.b decens, conveniens; 3 paratus, praeparatus, instructus, promtus (ድልው መንበርከ Ps. 92,3; «c. ከመ seq. Subj.: Hen. 66,1»); 4 bene paratus. n=7809 — сомнительное существительное, к месту не подходит. 21:2 «ዘድልው» (e02438): греч. ἀκατασκεύαστον «неприготовленное» (отрицание, которого в ed1 нет; пункт 3 paratus — «готовый»), EOTC то же ዘድልው, Смирнов «пустое (пустынное) место». Свидетели расходятся: ed1 без отрицания читается «достойный» (1.a, fortasse) или «готовый» (3), греческое отрицает; значение места не установлено. Решение Opus О7 (15.11.2026): слово остаётся без догадки — в переводе не передаётся (omit с причиной), серых вставок нет. 25.11.2026 (66:1): ድልዋን — п.3 paratus называет Hen. 66,1 (c. ከመ seq. Subj.): «готовы» (ready), ○ — п.1 weighed, п.1.a worthy, п.1.b decens. kind keep → word.",
   "history": [
     {
       "date": "2026-11-15",
       "by": "claude",
       "change": "создано (О18, 15.11.2026): слово ዘድልው (21:2) получило лемму при правке разметки; значение не выбрано, в тексте не передаётся (О7)"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "66:1: п.3 paratus … c. ከመ seq. Subj. Hen. 66,1 называет стих — слово получает значение ready; kind keep → word (21:2 остаётся omit по О7; 60:24 латиница delew: стих не назван)"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "66:1: Дильман 7808 п.3 «paratus, praeparatus, instructus, promtus … c. ከመ፡ seq. Subj.: Hen. 66,1» — evidence на стих"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "66:1: kind keep → word (ready «готовый» на 66:1)"
     }
   ]
 }

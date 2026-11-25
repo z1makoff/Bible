@@ -1,0 +1,45 @@
+{
+ "key": "Lee3c80fa31f84f12aca5e669cb7bf24d",
+ "n": "4043",
+ "head": "በክ",
+ "kind": "word",
+ "display": "bak",
+ "senses": [
+  {
+   "id": "empty",
+   "ru": "пустой",
+   "stems": [
+    "пуст"
+   ],
+   "gloss": "пустой (Дильман 4043 п.1: vacuitas, inanitas; vacuus, inanis, vanus … ነገረ በክ Hen. 49,4)",
+   "evidence": [
+    "1En.49.4"
+   ]
+  },
+  {
+   "id": "in-vain",
+   "ru": "напрасно",
+   "stems": [
+    "напрасн"
+   ],
+   "gloss": "напрасно (Дильман 4043 п.2.a: adv. vane, inaniter, frustra — Hen. 55,1; Hen. 60,24; Koh. 2,15; Jes. 49,4 በከ ጻመውኩ)",
+   "evidence": [
+    "1En.55.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "п.1 называет Hen. 49,4: ነገረ፡ በክ፡ — «слово пустое». п.a orbitas, solitudo (осиротевший, одинокий) — другое, в ○. п.2 «crebrius adv. በከ»: a vane, inaniter, frustra (Hen. 55,1; 60,24), b temere, fortuito («случайно»), c solum, tantummodo («только»); п.1 vacuitas, inanitas, vanitas / vacuus, inanis, vanus («пустота; пустой», 49:4), п.1.a orbitas («сиротство»), п.1.b merus, nudus — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "новое значение in-vain «напрасно» (55:1: በከ — наречие; Дильман 4043 п.2.a, стих назван); значение empty «пустой» (п.1, 49:4) не тронуто"
+  }
+ ]
+}

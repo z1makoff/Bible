@@ -1,0 +1,29 @@
+{
+  "key": "Ld8baeef4a1804a509a786f44ae4181e2",
+  "n": "1000",
+  "head": "ሕጸጽ",
+  "kind": "word",
+  "display": "hetsats",
+  "senses": [
+    {
+      "id": "difference",
+      "ru": "разность",
+      "stems": [
+        "разност"
+      ],
+      "gloss": "разность (Дильман 1000 ሕጸጽ п.3: ubi in arithm. duo numeri inter se comparantur, differentia, reliquum Hen. 74,16)",
+      "evidence": [
+        "1En.74.16"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 1000 ሕጸጽ п.3 называет Hen. 74,16 («ሕጸጽ est differentia, reliquum»). п.1 deminutio («убывание»), п.2 defectus, exiguitas («недостаток») — другие значения, в ○.",
+  "history": [
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+    }
+  ]
+}

@@ -300,6 +300,7 @@ function renderRussian(v, tv) {
     const space = prevNoSpace || (k === "p" && NO_SPACE_BEFORE.has(sp.t)) ? "" : " ";
     prevNoSpace = k === "p" && NO_SPACE_AFTER.has(sp.t);
     let mark = sp.g ? `<sup class="gmark" title="Грамматический выбор">◇</sup>` : "";
+    if (sp.v) mark += `<sup class="vmark" title="У слова есть другие значения">○</sup>`;
     if (k !== "p" && ids.some((wid) => kq.has(wid))) mark += `<sup class="ketiv" title="Кетив и кере: написано одно, масореты велят читать другое (подробности — в карточке)">к</sup>`;
     const attrs = ids.length ? ` data-w="${esc(ids.join(" "))}" tabindex="0"` : "";
     parts.push(`${space}<span class="${cls}"${attrs}>${esc(text)}${mark}</span>`);
@@ -483,6 +484,7 @@ function placeExplanation(v, w, lex) {
     html += `<p>Отдельным русским словом не передаётся: ${esc(tv.omit[w.id] === "et" ? "это метка прямого дополнения" : tv.omit[w.id])}.</p>`;
   } else if (main && main.k === "lat") {
     html += `<p><b>Не переведено</b> — оставлено как <i>${esc(main.t)}</i>.</p>`;
+    if (main.x) html += `<p><b>Исключение:</b> ${esc(main.x)}</p>`;
   } else if (main) {
     const sid = typeof main.s === "object" ? main.s?.[w.id] : main.s;
     const sense = lex?.decision?.senses?.find((s) => s.id === sid);
@@ -490,6 +492,7 @@ function placeExplanation(v, w, lex) {
     if (main.x) html += `<p><b>Исключение из словаря решений:</b> ${esc(main.x)}</p>`;
   }
   if (main?.g) html += `<p><span class="gmark">◇</span> <b>Грамматический выбор:</b> ${esc(main.g)}</p>`;
+  if (main?.v) html += `<p><span class="vmark">○</span> <b>Другие значения слова:</b> ${esc(main.v)}</p>`;
   if (place) {
     if (place.fits?.length) {
       const names = place.fits.map((f) => lex?.decision?.senses?.find((s) => s.id === f)?.ru || f);

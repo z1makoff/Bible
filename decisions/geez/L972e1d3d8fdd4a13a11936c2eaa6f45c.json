@@ -1,0 +1,51 @@
+{
+  "key": "L972e1d3d8fdd4a13a11936c2eaa6f45c",
+  "n": "5440",
+  "head": "እምሔው",
+  "kind": "word",
+  "display": "emehew",
+  "senses": [
+    {
+      "id": "grandfather",
+      "ru": "дед",
+      "stems": [
+        "дед"
+      ],
+      "gloss": "дед (Дильман 5440 п.1.a: avus, avia; п.1.b proavus; Hen. 60,8)",
+      "evidence": [
+        "Dillmann: Hen. 60,8"
+      ]
+    },
+    {
+      "id": "progenitor",
+      "ru": "предок",
+      "stems": [
+        "предок",
+        "предк"
+      ],
+      "gloss": "предок (Дильман 5440 п.1.b: proavus, progenitor, propator — እምሔውየ Hen. 60,8)",
+      "evidence": [
+        "1En.60.8"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 5440 እምሔው п.1.a avus, avia («дед, бабка»), п.1.b proavus, progenitor; п.2 altor, tutor. В 60:8 (እምሔውየ) форма напечатана; «дед» сужает avia/proavus: род и степень — в ○.",
+  "history": [
+    {
+      "date": "2026-11-22",
+      "by": "claude",
+      "change": "создано по главам 56–60 (Р2 Opus 22.11.2026; значение — из пункта статьи Дильмана, где назван стих, иначе три пробы)"
+    },
+    {
+      "date": "2026-11-23",
+      "by": "opus",
+      "change": "раунд 1 Opus 56–60: «предок мой» — стих назван в п.1.b; grandfather не тронуто"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+    }
+  ]
+}

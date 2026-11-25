@@ -1,0 +1,83 @@
+{
+  "key": "L5e41e709981a464cb61961fa944b1690",
+  "n": "9393",
+  "head": "አጽንዐ",
+  "kind": "word",
+  "display": "atsnea",
+  "senses": [
+    {
+      "id": "assign",
+      "ru": "назначить",
+      "stems": [
+        "назнач"
+      ],
+      "gloss": "назначить (Дильман 9393.3.a: destinare aliquem rei, alicui aliquid, c. Acc. pers. et በ፡ rei — Hen. 39,9; Hen. 65,12)",
+      "evidence": [
+        "1En.39.9"
+      ]
+    },
+    {
+      "id": "strengthen",
+      "ru": "укрепить",
+      "stems": [
+        "укреп"
+      ],
+      "gloss": "укрепить, сделать сильным (Дильман 9393.3: firmare, confirmare, confortare, corroborare, validum reddere aliquem — Hen. 41,8)",
+      "evidence": [
+        "1En.41.8"
+      ]
+    },
+    {
+      "id": "seize",
+      "ru": "схватить",
+      "stems": [
+        "схват"
+      ],
+      "gloss": "схватить (Дильман 9393 п.4: firmiter prehendere, comprehendere, apprehendere, tenere — Hen. 54,6)",
+      "evidence": [
+        "1En.54.6"
+      ]
+    },
+    {
+      "id": "confirm",
+      "ru": "утвердить",
+      "stems": [
+        "утверд"
+      ],
+      "gloss": "утвердить (Дильман 9393 п.3.b: ratum facere — Hen. 61,4; Hen. 69,10)",
+      "evidence": [
+        "1En.61.4",
+        "1En.69.10"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Другие пункты (закалить, укрепить, крепко держать, удерживать) — другие значения. п.4 «firmiter prehendere, comprehendere, apprehendere, tenere (κρατεῖν), c. Acc. pers. et በ፡ manus: Gen. 21,18; ኣጽናዕኩከ በየማንከ Jes. 41,13; አጽናዕከኒ Jer. 20,7; Hen. 54,6»; п.3.a destinare («назначить», 39:9), п.3 firmare («укрепить», 41:8) — другие значения; «взять» занято ተመጠወ n=1642 п.2.b.",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (глава 37–40)"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "новое значение strengthen «укрепить» (41:8): Дильман 9393.3 называет Hen. 41,8; assign не менялось"
+    },
+    {
+      "date": "2026-11-21",
+      "by": "claude",
+      "change": "новое значение seize «схватить» (54:6: ያጸንዕዎሙ; Дильман 9393 п.4 firmiter prehendere, κρατεῖν c. Acc. pers., стих назван); значения assign, strengthen не тронуты"
+    },
+    {
+      "date": "2026-11-24",
+      "by": "claude",
+      "change": "новое значение confirm «утвердить» (61:4 п.3.b ratum facere Hen. 61,4); прежние значения assign, strengthen, seize не тронуты"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "69:10: Дильман 9393 п.3.b «ratum facere Hen. 61,4; Hen. 69,10» называет стих — evidence на существующее значение confirm"
+    }
+  ]
+}

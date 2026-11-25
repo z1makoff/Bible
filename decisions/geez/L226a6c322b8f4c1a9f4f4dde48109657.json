@@ -1,45 +1,104 @@
 {
-  "key": "L226a6c322b8f4c1a9f4f4dde48109657",
-  "n": "5693",
-  "head": "አኀዘ",
-  "kind": "word",
-  "display": "akhaza",
-  "senses": [
-    {
-      "id": "seize",
-      "ru": "схватить",
-      "stems": [
-        "схвати"
-      ],
-      "gloss": "схватить (Дильман 1: prehendere; 2: страх хватает)",
-      "evidence": [
-        "1En.14.13"
-      ]
-    },
-    {
-      "id": "receive",
-      "ru": "принимать",
-      "stems": [
-        "приним"
-      ],
-      "gloss": "принимать (Дильман 4: recipere, accipere; Hen. 17,4)",
-      "evidence": [
-        "1En.17.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не nasea «взять». 17:4 — Дильман 4: recipere, accipere, Hen. 17,4 назван. Значение `seize` «схватить» (1: prehendere) не подходит. Греч. παρέχον «доставляющий» — другое слово.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "добавлено значение `receive` «принимать» (главы 17–19)"
-    }
-  ]
+ "key": "L226a6c322b8f4c1a9f4f4dde48109657",
+ "n": "5693",
+ "head": "አኀዘ",
+ "kind": "word",
+ "display": "akhaza",
+ "senses": [
+  {
+   "id": "seize",
+   "ru": "схватить",
+   "stems": [
+    "схвати",
+    "схватыв"
+   ],
+   "gloss": "схватить (Дильман 1: prehendere; 2: страх хватает)",
+   "evidence": [
+    "1En.14.13"
+   ]
+  },
+  {
+   "id": "receive",
+   "ru": "принимать",
+   "stems": [
+    "приним"
+   ],
+   "gloss": "принимать (Дильман 4: recipere, accipere; Hen. 17,4)",
+   "evidence": [
+    "1En.17.4"
+   ]
+  },
+  {
+   "id": "possess",
+   "ru": "владеть",
+   "stems": [
+    "владе"
+   ],
+   "gloss": "владеть (Дильман 5693.2.c: occupare, potiri, possidere, dominari, obtinere — እለ፡ ይእኅዝዋ፡ ለምድር፡ Hen. 38,4)",
+   "evidence": [
+    "1En.38.4"
+   ]
+  },
+  {
+   "id": "hold",
+   "ru": "держать",
+   "stems": [
+    "держ"
+   ],
+   "gloss": "держать (Дильман 5693.2: prehensum tenere, tenere … እኂዝ Koh. 2,3; Hen. 56,2)",
+   "evidence": [
+    "1En.56.2"
+   ]
+  },
+  {
+   "id": "begin",
+   "ru": "начать",
+   "stems": [
+    "нач"
+   ],
+   "gloss": "начать (Дильман 5693.3: incipere, coepisse; plerumque seq. Subj. verbi: አኀዘ ይግበር Gen. 2,3 … Hen. 58,1)",
+   "evidence": [
+    "1En.58.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не nasea «взять». 17:4 — Дильман 4: recipere, accipere, Hen. 17,4 назван. Значение `seize` «схватить» (1: prehendere) не подходит. Греч. παρέχον «доставляющий» — другое слово. Русское «владеть» — и у malaka (መለከ, «царствовать, владеть»): разные слова геэза; አኀዘ — «держать, схватить», в 38:4 п.2.c «possidere, dominari». 56:2 ይእኅዙ — п.2 «prehensum tenere, tenere» (Hen. 56,2 назван); п.1 prehendere, comprehendere («схватить») — другое значение; основа «схватыв» (добавлена по ошибке раннего чтения 56:2) осталась в seize, её использования в тексте нет. 58:1 ወአኀዝኩ እብል — «[я] начал говорить»: п.3 incipere seq. Subj. verbi (асиндетон); стих не назван.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "добавлено значение `receive` «принимать» (главы 17–19)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "новое значение possess «владеть» (38:4, Дильман 5693.2.c: occupare, potiri, possidere, dominari, obtinere — እለ፡ ይእኅዝዋ፡ ለምድር፡ Hen. 38,4; 48,8; 62,3)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "notes: «владеть» — то же русское слово, что у malaka (መለከ); разные слова геэза"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "основа «схватыв» (56:2 ይእኅዙ — 3 мн. наст.: «схватывают», п.1 prehendere abs.): русская форма не покрывалась основами"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "новое значение hold «держать» (56:2; Дильман п.2 называет Hen. 56,2: prehensum tenere); значение seize не тронуто"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "новое значение begin «начать» (58:1; Дильман п.3 incipere, coepisse c. Subj.: አኀዘ ይግበር); прежние значения не тронуты"
+  }
+ ]
 }

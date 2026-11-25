@@ -1,0 +1,51 @@
+{
+  "key": "Ldaa54ac322b7401d91bd1b82f2ef0d17",
+  "n": "7107",
+  "head": "ተዐቀበ",
+  "kind": "word",
+  "display": "taaqaba",
+  "senses": [
+    {
+      "id": "reserved",
+      "ru": "приберегаться",
+      "stems": [
+        "приберега"
+      ],
+      "gloss": "приберегаться, откладываться (Дильман 7107.I.b: servari, asservari, reservari — Hen. 45,2; Prov. 16,4)",
+      "evidence": [
+        "1En.45.2",
+        "1En.69.23"
+      ]
+    },
+    {
+      "id": "be-preserved",
+      "ru": "сохраняться",
+      "stems": [
+        "сохран"
+      ],
+      "gloss": "сохраняться (Дильман 7107 п.c: conservari — Hen. 69,25; Matth. 9,17)",
+      "evidence": [
+        "1En.69.25"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 7107, III,1: I Pass. a) custodiri, b) servari, asservari, reservari «ይትዐቀብ፡ ረሲዕ፡ ለዕለት፡ እኪት፡ Prov. 16,4; Hen. 45,2; Hen. 69,23», c) conservari; II Reflex. se custodire — другие значения. 45:2 ይትዐቀብ ለዕለተ ሥራኅ ወምንዳቤ — п.b названо. ed1 ይትዐቀብ (ед.) при እለ (мн.): EOTC ይትዐቀቡ.",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (главы 41–45)"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "69:25: п.c «conservari Hen. 69,25; Matth. 9,17» называет стих — новое значение be-preserved «сохраняться»; reserved (п.b, Hen. 69,23) не тронуто"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "69:23: Дильман 7107 п.b «ይትዐቀብ ረሲዕ ለዕለት እኪት Prov. 16,4; Hen. 45,2; Hen. 69,23» называет стих — evidence на существующее значение reserved"
+    }
+  ]
+}

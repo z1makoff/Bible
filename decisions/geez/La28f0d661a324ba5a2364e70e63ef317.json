@@ -1,30 +1,46 @@
 {
-  "key": "La28f0d661a324ba5a2364e70e63ef317",
-  "n": "4474",
-  "head": "ኀሠሠ",
-  "kind": "word",
-  "display": "hasasa",
-  "senses": [
-    {
-      "id": "seek",
-      "ru": "искать",
-      "stems": [
-        "ищ",
-        "иск"
-      ],
-      "gloss": "искать",
-      "evidence": [
-        "1En.4.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "La28f0d661a324ba5a2364e70e63ef317",
+ "n": "4474",
+ "head": "ኀሠሠ",
+ "kind": "word",
+ "display": "hasasa",
+ "senses": [
+  {
+   "id": "seek",
+   "ru": "искать",
+   "stems": [
+    "ищ",
+    "иск"
+   ],
+   "gloss": "искать",
+   "evidence": [
+    "1En.4.1"
+   ]
+  },
+  {
+   "id": "investigate",
+   "ru": "исследовать",
+   "stems": [
+    "исследов"
+   ],
+   "gloss": "исследовать (Дильман 4474 п.3: anquirere, investigare, explorare, scrutari — ኀሠሡ ወሐተቱ Jud. 6,29)",
+   "evidence": [
+    "1En.65.10"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-24",
+   "by": "claude",
+   "change": "новое значение investigate «исследовать» (65:10 አውራኅ ዘኀሠሡ: п.3 anquirere, investigare, explorare; прежнее значение seek «искать» не тронуто)"
+  }
+ ]
 }

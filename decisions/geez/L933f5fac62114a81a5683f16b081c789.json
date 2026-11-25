@@ -1,0 +1,34 @@
+{
+  "key": "L933f5fac62114a81a5683f16b081c789",
+  "n": "4199",
+  "head": "ምብጻሕ",
+  "kind": "word",
+  "display": "mebtsah",
+  "senses": [
+    {
+      "id": "remainder",
+      "ru": "остаток",
+      "stems": [
+        "остат"
+      ],
+      "gloss": "остаток (Дильман 4199 п.2: in arithmetica id quod efficitur, etiam residuum vel reliquum, Hen. 74,11)",
+      "evidence": [
+        "1En.74.11"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 4199 ምብጻሕ: п.1 (accessus, aditus), п.2 «in arithmetica: id quod efficitur, etiam residuum vel reliquum (detracto numero minore a majore) Hen. 74,11» — стих назван. «Итог» (id quod efficitur) и «остаток» (residuum) — два русских слова: выбрать нельзя → латиница mebtsah. 25.11.2026 (раунд 2 Opus): п.2 — один пункт, etiam поясняет тот же результат вычитания (из большего меньшее) → «остаток» (Grok №25); прежняя запись «итог/остаток — два слова» снята.",
+  "history": [
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "opus",
+      "change": "раунд 2 Opus 71–75 (25.11 вечер): новое значение remainder «остаток» (74:11), kind keep → word"
+    }
+  ]
+}

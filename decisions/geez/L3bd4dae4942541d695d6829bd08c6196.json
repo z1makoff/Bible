@@ -1,0 +1,40 @@
+{
+  "key": "L3bd4dae4942541d695d6829bd08c6196",
+  "n": "7645",
+  "head": "ዘከረ",
+  "kind": "keep",
+  "display": "zakara",
+  "senses": [
+    {
+      "id": "remember",
+      "ru": "помнить",
+      "stems": [
+        "помн"
+      ],
+      "gloss": "помнить (Дильман 7645.1: meminisse, recordari, c. Acc.)",
+      "evidence": [
+        "Dillmann: Ps. 8,5"
+      ]
+    },
+    {
+      "id": "mention",
+      "ru": "упомянуть",
+      "stems": [
+        "упомян"
+      ],
+      "gloss": "упомянуть (Дильман 7645.2 и 7646.2: memorare, mentionem facere)",
+      "evidence": [
+        "Dillmann: Sir. 23,9"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Не переводится: форма ዘከርኩ (перфект 1 л.) допускает две статьи — n=7645 (I,1: 1 meminisse, recordari, c. Acc.; 2 memorare, mentionem facere) и n=7646 (I,2: 1 memorem facere aliquem; 2 memorare, mentionem facere); стих 27:5 ни в одной не назван (Р1: unsure). Греч. ὕμνησα «воспел» — ни одному пункту прямо не соответствует; Флемминг считает ዘከርኩ (zakarkû) искажением ዘመርኩ (zamarkû) = ὕμνησα (его конъектура, не рукопись). Подходят «помнить», «упомянуть» и «воспеть» (чтение Флемминга) — выбрать нельзя, латиница zakara (ФУНДАМЕНТ, опора 1, проба «не выбирает»). 27:5 ወነገርኩ ሎቱ ወዘከርኩ በከመ ይደሉ ለዕበዩ.",
+  "history": [
+    {
+      "date": "2026-11-15",
+      "by": "claude",
+      "change": "создано (27–32): слово ወዘከርኩ (27:5) получило лемму ዘከረ n=7645, unsure; латиница zakara"
+    }
+  ]
+}

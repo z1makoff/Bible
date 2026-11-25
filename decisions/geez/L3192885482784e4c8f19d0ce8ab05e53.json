@@ -1,35 +1,51 @@
 {
-  "key": "L3192885482784e4c8f19d0ce8ab05e53",
-  "n": "9250",
-  "head": "ጻማ",
-  "kind": "word",
-  "display": "tsama",
-  "senses": [
-    {
-      "id": "toil",
-      "ru": "труд",
-      "stems": [
-        "труд"
-      ],
-      "gloss": "труд, плод труда (Дильман a: labore partum; Hen. 7,3; греч. κόποι)",
-      "evidence": [
-        "1En.7.3",
-        "1En.25.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман a называет Hen. 7,3 (labore partum). Как yegia (3018) «труд». Греч. κόπους.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "25:6 ወጻማ: «труд»; пункт b «molestia, aerumna» тоже читается («тягость») — «труд» покрывает a и b"
-    }
-  ]
+ "key": "L3192885482784e4c8f19d0ce8ab05e53",
+ "n": "9250",
+ "head": "ጻማ",
+ "kind": "word",
+ "display": "tsama",
+ "senses": [
+  {
+   "id": "toil",
+   "ru": "труд",
+   "stems": [
+    "труд"
+   ],
+   "gloss": "труд, плод труда (Дильман a: labore partum; Hen. 7,3; греч. κόποι)",
+   "evidence": [
+    "1En.7.3",
+    "1En.25.6"
+   ]
+  },
+  {
+   "id": "vexation",
+   "ru": "притеснение",
+   "stems": [
+    "притесн"
+   ],
+   "gloss": "притеснение (Дильман 9250 п.β: vexatio vel miseria eorum, qui injuriam patiuntur — ያዐርፉ ጻድቃን እምጻማ ኃጥኣን Hen. 53,7; Ps. 9,29)",
+   "evidence": [
+    "1En.53.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман a называет Hen. 7,3 (labore partum). Как yegia (3018) «труд». Греч. κόπους. п.β «vexatio vel miseria eorum, qui injuriam patiuntur: ያዐርፉ ጻድቃን እምጻማ ኃጥኣን Hen. 53,7; Ps. 9,29; Ps. 9,37» называет стих; основное «labor, in specie gravis, molestus» («тяжкий труд»), п.a labore partum (7:3), п.b molestia, aerumna, sollicitudo, п.c «с трудом» — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "25:6 ወጻማ: «труд»; пункт b «molestia, aerumna» тоже читается («тягость») — «труд» покрывает a и b"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "новое значение vexation «притеснение» (53:7; Дильман 9250 п.β, стих и форма названы); значение toil «труд» (п.a labore partum) не тронуто"
+  }
+ ]
 }

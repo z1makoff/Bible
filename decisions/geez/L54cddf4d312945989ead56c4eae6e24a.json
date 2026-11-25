@@ -1,0 +1,45 @@
+{
+  "key": "L54cddf4d312945989ead56c4eae6e24a",
+  "n": "6254",
+  "head": "መኰንን",
+  "kind": "keep",
+  "display": "makwanen",
+  "senses": [
+    {
+      "id": "judge",
+      "ru": "судья",
+      "stems": [
+        "судь"
+      ],
+      "gloss": "судья (Дильман 6254.1: judex — Ex. 2,14; Deut. 17,9)",
+      "evidence": [
+        "Dillmann: Ex. 2,14"
+      ]
+    },
+    {
+      "id": "ruler",
+      "ru": "правитель",
+      "stems": [
+        "правител"
+      ],
+      "gloss": "правитель, начальник (Дильман 6254.2: princeps, dominator, praefectus, dux, praeses; Hen. 69,3)",
+      "evidence": [
+        "Dillmann: Hen. 69,3"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 6254, part. (от ኰነነ n=6244): п.1 judex, п.2 princeps, dominator, praefectus, dux, praeses, magistratus. В 41:9 እስመ መኰንን ለኲሎሙ ይሬኢ ወእሎንተ ኲሎሙ በቅድሜሁ ውእቱ ይኴንን — «видит всех» и «ይኴንን их» — подходят оба (судья: взвешивание дел 41:1, 43:2; правитель: ኰነነ п.2 dominari); стих Дильман не называет. Глагол ኰነነ n=6244 имеет оба значения (1 judicare, 2 principatum gerere) → то же решение (латиница kwanana) → латиница makwanen (проба 3).",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (главы 41–45)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+    }
+  ]
+}

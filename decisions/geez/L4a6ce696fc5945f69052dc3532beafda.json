@@ -15,6 +15,17 @@
       "evidence": [
         "1En.1.6"
       ]
+    },
+    {
+      "id": "be-terrified",
+      "ru": "ужаснуться",
+      "stems": [
+        "ужас"
+      ],
+      "gloss": "ужаснуться (Дильман 8084 п.3: terrore vel pavore percelli, perterreri, consternari, expavescere — Hen. 62,5)",
+      "evidence": [
+        "1En.62.5"
+      ]
     }
   ],
   "status": "draft",
@@ -24,6 +35,11 @@
       "date": "2026-11-03",
       "by": "grok",
       "change": "черновик по главам 1–5"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "opus",
+      "change": "раунд 1 Opus 61–65: новое значение be-terrified «ужаснуться» для 62:5 (п.3 называет стих; корень ድንጋፄ n=8087 «ужас»); shake 1:6 не тронуто"
     }
   ]
 }

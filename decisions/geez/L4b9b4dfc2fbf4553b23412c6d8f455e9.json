@@ -15,6 +15,17 @@
       "evidence": [
         "1En.1.1"
       ]
+    },
+    {
+      "id": "praising",
+      "ru": "славление",
+      "stems": [
+        "славлен"
+      ],
+      "gloss": "славление (Дильман 3907 п.1: laudatio, celebratio … ባረከ п.1 laudare Deum; Hen. 71,12)",
+      "evidence": [
+        "1En.71.12"
+      ]
     }
   ],
   "status": "draft",
@@ -24,6 +35,11 @@
       "date": "2026-11-03",
       "by": "grok",
       "change": "черновик по главам 1–5"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "новое значение praising «славление» (71:12; Дильман п.1 laudatio, celebratio называет стих); blessing (п.2–3, 1:1) не тронуто; родственно ባረከ praise «славить» (n=3901)"
     }
   ]
 }

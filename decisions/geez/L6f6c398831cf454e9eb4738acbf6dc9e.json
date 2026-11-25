@@ -1,0 +1,30 @@
+{
+  "key": "L6f6c398831cf454e9eb4738acbf6dc9e",
+  "n": "2527",
+  "head": "ሰማኒ",
+  "kind": "word",
+  "display": "samani",
+  "senses": [
+    {
+      "id": "eight",
+      "ru": "восемь",
+      "stems": [
+        "восем",
+        "восьм"
+      ],
+      "gloss": "восемь (nom. numerale, octo; ejus character ፰ (Дильман 2527))",
+      "evidence": [
+        "1En.69.2"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). nom. numerale, octo; ejus character ፰ (Дильман 2527).",
+  "history": [
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "создано 25.11.2026 (66–70): числительное — «восемь»"
+    }
+  ]
+}

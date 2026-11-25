@@ -1,0 +1,76 @@
+{
+  "key": "L6fb063c4248b4d78aabdfa34bd7ddf5d",
+  "n": "9391",
+  "head": "ጸንዐ",
+  "kind": "word",
+  "display": "tsanea",
+  "senses": [
+    {
+      "id": "decreed",
+      "ru": "быть определённым",
+      "stems": [
+        "определ"
+      ],
+      "gloss": "быть определённым (Дильман 9391.2.d: definitum, decretum esse — Hen. 39,8)",
+      "evidence": [
+        "1En.39.8"
+      ]
+    },
+    {
+      "id": "remain",
+      "ru": "оставаться",
+      "stems": [
+        "остае",
+        "остаё",
+        "остав",
+        "остал"
+      ],
+      "gloss": "оставаться, сохраняться (Дильман 9391.2.a: stabilem esse, durare, perstare, manere — Hen. 41,6; Hen. 58,6)",
+      "evidence": [
+        "1En.41.6"
+      ]
+    },
+    {
+      "id": "grow_strong",
+      "ru": "крепнуть",
+      "stems": [
+        "крепн",
+        "крепк"
+      ],
+      "gloss": "крепнуть, набираться сил (Дильман 9391.3: viribus firmari, corroborari, valentiorem fieri — መንፈሶሙ፡ ትጸንዕ፡ Hen. 45,3)",
+      "evidence": [
+        "1En.45.3"
+      ]
+    },
+    {
+      "id": "be-valid",
+      "ru": "иметь_силу",
+      "stems": [
+        "сил"
+      ],
+      "gloss": "иметь силу (Дильман 9391 п.b: ratum esse, valere — ኢይጸንዕ ቃሉ F.N. 41,4; Hen. 69,29)",
+      "evidence": [
+        "1En.69.29"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Остальные пункты (твёрдый, укрепиться, мощный, преобладать) — другие значения.",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (глава 37–40)"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "новые значения remain «оставаться» (41:6, п.2.a называет Hen. 41,6) и grow_strong «крепнуть» (45:3, п.3 называет Hen. 45,3, «መንፈሶሙ፡ ትጸንዕ፡»); decreed не менялось"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "69:29: п.b «ratum esse, valere … Hen. 69,29» называет стих — новое значение be-valid «иметь силу»; decreed/remain/grow_strong не тронуты"
+    }
+  ]
+}

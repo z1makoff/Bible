@@ -15,15 +15,36 @@
       "evidence": [
         "1En.1.8"
       ]
+    },
+    {
+      "id": "accomplish",
+      "ru": "совершать",
+      "stems": [
+        "соверш"
+      ],
+      "gloss": "совершать, исполнять (Дильман 8420.2.k: perficere, peragere, perpetrare — ፍኖተ፡ Hen. 41,6)",
+      "evidence": [
+        "1En.41.6"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "",
+  "notes": " 18.11.2026 (41:6): значение accomplish «совершать» (п.2.k perficere, peragere) — о пути; то же русское «совершать» стоит у ረሰየ n=2129 (rasaya, commit: делать, совершать — Hen. 1,9, о деяниях); два слова геэза, русское слово общее, потому что оба глагола у Дильмана — perficere/peragere/facere; различаются по дополнению (ፍኖተ «путь» и деяния).",
   "history": [
     {
       "date": "2026-11-03",
       "by": "grok",
       "change": "черновик по главам 1–5"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "новое значение accomplish «совершать» (41:6): Дильман 8420.2.k «perficere, peragere, perpetrare … ፍኖተ፡ Hen. 41,6» называет стих; do не менялось"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "notes: «совершать» и у rasaya (общее русское слово записано)"
     }
   ]
 }

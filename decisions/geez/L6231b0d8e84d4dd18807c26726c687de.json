@@ -18,7 +18,8 @@
       "gloss": "веять, дуть, о ветре (Дильман I,1: flare, spirare, de vento)",
       "evidence": [
         "1En.34.3",
-        "Dillmann: Sir. 43,16"
+        "Dillmann: Sir. 43,16",
+        "1En.34.2"
       ]
     },
     {
@@ -58,10 +59,22 @@
       "evidence": [
         "Dillmann: Clem. f. 234"
       ]
+    },
+    {
+      "id": "drive",
+      "ru": "гнать",
+      "stems": [
+        "гна",
+        "гон"
+      ],
+      "gloss": "гнать (Дильман 5347 ነፍኀ п.d: flando movere vel agere; ነፋስ ይነፍሕ Hen. 72,5)",
+      "evidence": [
+        "1En.72.5"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "Дильман 5347, I,1: flare, spirare, de vento «дуть, веять»: ይነፍኅ ነፋስ ጽባሓዊ Sir. 43,16; Joh. 3,8; Hen. 34,2; a) spirando emittere (Ps. 147,7), b) flando excitare, sufflare «раздувать»: እመ ነፋኅካሃ ለፍሕም ትነድድ Sir. 28,12; c) flando dispergere «развеивать»: ነፋኅክዎ Hagg. 1,9; d) flando movere (Hen. 72,5); e) afflare, insufflare c. Acc.: ነፍኆሙ ነፋስ Jes. 40,24; f) inflare, afflare, inspirare «вдыхать»: Gen. 2,7; Hen. 82,7; ነፍኀ ላዕሌሆሙ መንፈሰ ቅዱሰ Clem. f. 234; g) inhalare; h) perflare «продувать»: Cant. 4,16. 34.3 ወእምአሐቲ ኆኅት በሠናይ ይነፍኅ — «из одних врат дует благо (хороший ветер)»; ወሶበ በ፪ሆሙ ኀዋኅው ይነፍኁ በኀይል — «когда из двух врат дуют с силой» (о ветрах): 'blow'; прочие значения (раздувать огонь, развеивать, вдыхать) к ветру из врат не подходят. 82.7 (ወነፍሐ) unsure. Пункт d (72.5, flando movere) — по сути 'blow'.",
+  "notes": "Дильман 5347, I,1: flare, spirare, de vento «дуть, веять»: ይነፍኅ ነፋስ ጽባሓዊ Sir. 43,16; Joh. 3,8; Hen. 34,2; a) spirando emittere (Ps. 147,7), b) flando excitare, sufflare «раздувать»: እመ ነፋኅካሃ ለፍሕም ትነድድ Sir. 28,12; c) flando dispergere «развеивать»: ነፋኅክዎ Hagg. 1,9; d) flando movere (Hen. 72,5); e) afflare, insufflare c. Acc.: ነፍኆሙ ነፋስ Jes. 40,24; f) inflare, afflare, inspirare «вдыхать»: Gen. 2,7; Hen. 82,7; ነፍኀ ላዕሌሆሙ መንፈሰ ቅዱሰ Clem. f. 234; g) inhalare; h) perflare «продувать»: Cant. 4,16. 34.3 ወእምአሐቲ ኆኅት በሠናይ ይነፍኅ — «из одних врат дует благо (хороший ветер)»; ወሶበ በ፪ሆሙ ኀዋኅው ይነፍኁ በኀይል — «когда из двух врат дуют с силой» (о ветрах): 'blow'; прочие значения (раздувать огонь, развеивать, вдыхать) к ветру из врат не подходят. 82.7 (ወነፍሐ) unsure. Пункт d (72.5, flando movere) — по сути 'blow'. 16.11.2026: в разметке 33–36 за этой статьёй стоят ይነፍሕ (34:2, e03609), ይነፍኅ (34:3, e03619) и оба ይነፍኁ (34:3, e03623, e03630): Дильман называет Hen. 34,2 и Hen. 34,3 в вводной части I,1 «flare, spirare, de vento». ኅ/ኁ/ሕ — графические варианты (Р2); ይነፍኁ — 3 мн. (ይነፍኅ + -u). Значение blow «веять» то же; evidence 34.2 добавлено.",
   "history": [
     {
       "date": "2026-11-14",
@@ -72,6 +85,16 @@
       "date": "2026-11-14",
       "by": "claude",
       "change": "рецензия: смыслов 1→4, ru уточнено, notes написаны; добавлены kindle, scatter, breathe_in (пункты b, c, f Дильмана); stems расширены"
+    },
+    {
+      "date": "2026-11-16",
+      "by": "claude",
+      "change": "evidence 1En.34.2 добавлено; уточнено: 34:2 ይነፍሕ и 34:3 ይነፍኁ (×2) отнесены сюда (разметка 33–36, Р3)"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "новое значение drive «гнать» (72:5; п.d называет стих); blow «веять» не тронуто"
     }
   ]
 }

@@ -13,7 +13,7 @@
       ],
       "gloss": "быть, существовать, не связка",
       "evidence": [
-        "1En.1.1"
+        "Dillmann: Hen. 10,2"
       ]
     },
     {
@@ -28,10 +28,21 @@
         "1En.1.1",
         "1En.10.2"
       ]
+    },
+    {
+      "id": "be-pred",
+      "ru": "находиться",
+      "stems": [
+        "наход"
+      ],
+      "gloss": "находиться (Дильман 15 п.c: ሀለወ связкой с именным сказуемым — ለዘ ሀለወ ድልወ 1 Petr. 4,5; Hen. 63,1)",
+      "evidence": [
+        "1En.63.1"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "Дильман 15.1.d: ሀለወ с имперфектом другого глагола — praesens instans: ይመጽእ ሀሎ venturus est Hen. 10,2; 15.2: instare, futurum esse, c. Subj. (ዘሀለወ ይኩን Apoc. 1,19). В этих местах (1:1, 10:2 e00825) — impend «предстоять»; прочие места — exist.",
+  "notes": "Дильман 15.1.d: ሀለወ с имперфектом другого глагола — praesens instans: ይመጽእ ሀሎ venturus est Hen. 10,2; 15.2: instare, futurum esse, c. Subj. (ዘሀለወ ይኩን Apoc. 1,19). В этих местах (1:1, 10:2 e00825) — impend «предстоять»; прочие места — exist. Дильман 15 п.c: «nonnunquam ope verbi ሀለወ praedicatum subjecto copulatur; quod si fit, praedicatum in Acc. ponere licet: ለዘ ሀለወ ድልወ Hen. 63,1»; «находиться» — состояние при сказуемом («находятся выданными»). (24.11.2026, партия 61–65.)",
   "history": [
     {
       "date": "2026-11-03",
@@ -42,6 +53,16 @@
       "date": "2026-11-09",
       "by": "claude",
       "change": "П28: добавлено impend «предстоять» (Дильман 15.1.d, 15.2)"
+    },
+    {
+      "date": "2026-11-24",
+      "by": "claude",
+      "change": "новое значение be-pred «находиться» (63:1 በኀበ ሀለዉ ምጥዋነ: п.c «praedicatum subjecto copulatur … Hen. 63,1» названо); значения exist и impend не тронуты"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
     }
   ]
 }

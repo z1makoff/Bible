@@ -14,7 +14,6 @@
       ],
       "gloss": "поместить, поставить кого-то куда-то (Дильман 2.a: ponere, collocare aliquem)",
       "evidence": [
-        "1En.22.4",
         "1En.39.3",
         "Dillmann: Luc. 19,21"
       ]
@@ -28,7 +27,6 @@
       ],
       "gloss": "усадить, посадить (Дильман 1: sedere facere)",
       "evidence": [
-        "1En.22.4",
         "Dillmann: Job 12,18"
       ]
     },
@@ -66,7 +64,7 @@
       ],
       "gloss": "поселять, давать жилище (Дильман 4: habitare facere Ps. 112,8; Hen. 22,4; Hen. 45,5)",
       "evidence": [
-        "1En.22.4"
+        "Dillmann: Ps. 112,8"
       ]
     }
   ],
@@ -87,6 +85,16 @@
       "date": "2026-11-15",
       "by": "claude",
       "change": "новый смысл dwell «поселять» (Дильман 4923.4 habitare facere: Hen. 22,4; Hen. 45,5); 22:4 — латиница anebara"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "evidence place + 39.3 (Дильман 4923.a: ponere, collocare aliquem Hen. 39,3)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
     }
   ]
 }

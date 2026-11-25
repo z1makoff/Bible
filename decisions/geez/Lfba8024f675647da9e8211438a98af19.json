@@ -13,7 +13,6 @@
       ],
       "gloss": "место, где что-то положено (Дильман 1.a: locus in quo quid positum est; τόπος)",
       "evidence": [
-        "1En.33.3",
         "Dillmann: Job 14,18"
       ]
     },
@@ -25,7 +24,6 @@
       ],
       "gloss": "жилище, местопребывание (Дильман 1.c: sedes, mansio, habitatio, domicilium)",
       "evidence": [
-        "1En.33.3",
         "Dillmann: Hez. 16,31"
       ]
     },
@@ -64,6 +62,11 @@
       "date": "2026-11-14",
       "by": "claude",
       "change": "рецензия: смыслов 1→4, ru уточнено, notes написаны; добавлены dwelling, storehouse, seat (пункты 1.c, 1.b, 3 Дильмана); evidence 33.3 у place_noun и dwelling"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+ "key": "La777c1a216234bf9960ce28d074190c4",
+ "n": "4416",
+ "head": "ተኈለቈ",
+ "kind": "word",
+ "display": "takhwalaqwa",
+ "senses": [
+  {
+   "id": "be-counted",
+   "ru": "исчисляться",
+   "stems": [
+    "исчисл"
+   ],
+   "gloss": "исчисляться (Дильман 4416 п.1: numerari, enumerari … Hen. 48,1)",
+   "evidence": [
+    "1En.48.1"
+   ]
+  },
+  {
+   "id": "be-reckoned",
+   "ru": "считаться",
+   "stems": [
+    "счит"
+   ],
+   "gloss": "считаться (Дильман 4416 п.5: aestimari, existimari — Hen. 52,8; dubium an Hen. 56,4)",
+   "evidence": [
+    "1En.52.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "п.1 называет Hen. 48,1; п.2 annumerari («причисляться»), п.3 imputari («вменяться»), п.4 recenseri — другое, в ○. п.5 «aestimari, existimari Hen. 52,8; (dubium an Hen. 56,4)» называет стих; п.1 numerari, enumerari (48:1) и п.2 annumerari, п.3 imputari — другие значения. Сомнение статьи («dubium an Hen. 56,4») записано; на главу 56 не переносится.",
+ "history": [
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "новое значение be-reckoned «считаться» (52:8: ወኢይትኌለቊ; Дильман 4416 п.5 aestimari, existimari, стих назван); значение be-counted «исчисляться» (п.1) не тронуто"
+  }
+ ]
+}

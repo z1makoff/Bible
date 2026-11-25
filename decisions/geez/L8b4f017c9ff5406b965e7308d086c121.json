@@ -1,0 +1,53 @@
+{
+ "key": "L8b4f017c9ff5406b965e7308d086c121",
+ "n": "8456",
+ "head": "አግብአ",
+ "kind": "word",
+ "display": "agebea",
+ "senses": [
+  {
+   "id": "return",
+   "ru": "возвратить",
+   "stems": [
+    "возврат",
+    "возвращ",
+    "возвратит"
+   ],
+   "gloss": "возвратить (Дильман 8456 п.2.e: reddere, c. Acc. rei et ለ pers. … Hen. 51,1)",
+   "evidence": [
+    "1En.51.1"
+   ]
+  },
+  {
+   "id": "draw-back",
+   "ru": "оттянуть",
+   "stems": [
+    "оттяг",
+    "оттян"
+   ],
+   "gloss": "оттянуть (Дильман 8456 п.1.e: retrahere Hen. 60,16)",
+   "evidence": [
+    "1En.60.16"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8456 አግብአ II,1: п.1 revertere (avertere, convertere), п.2 redire facere — a reducere aliquem, b reportare, d restituere, e reddere, γ retribuere, δ reddere rationem, ε reddere sententiam; п.3 tradere. п.2.e «reddere, c. Acc. rei et ለ pers., ut rem vi vel furto ablatam … Apoc. 20,13; Hen. 51,1» называет стих. Три пробы: не добавляет («возвратить» о вещах: «возвратить долг, вещь»); не теряет (п.2.a, d, e, Ex. 22,25 pignus; п.γ retribuere «воздать» и п.δ «дать отчёт» — другие, в ○); не выбирает (в 51:1 три подлежащих — земля, siol, hagwel — возвращают вверенное, переходный глагол). Разметка: II,1 (ታገብእ, ያገብእ), не III,1 n=8457 «in unum redire» (непереходный) — вопрос Opus. 60:16 ያገብኣ — п.1.e retrahere (Hen. 60,16 назван): «оттягивать» назад (узда); п.1.a–d revertere (avertere, deflectere, retro vertere, rejicere), п.2 redire facere (reddere и др.), п.3 tradere — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "создано по главам 51–55 (Р3 Opus 21.11.2026; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "основы возвращ-/возвратит- для настоящего времени («возвращает»)"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "новое значение draw-back «оттянуть» (60:16; Дильман п.1.e «retrahere Hen. 60,16»); значение return (п.2.e reddere) не тронуто"
+  }
+ ]
+}

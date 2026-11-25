@@ -1,0 +1,46 @@
+{
+ "key": "Lbd75e107630b49cf865e5c70fee9be84",
+ "n": "9952",
+ "head": "ተፈቅደ",
+ "kind": "word",
+ "display": "tafaqeda",
+ "senses": [
+  {
+   "id": "be-required",
+   "ru": "взыскаться",
+   "stems": [
+    "взыска",
+    "взыщ"
+   ],
+   "gloss": "взыскаться (Дильман 9952 п.4: requiri i.e. vindicari, Hen. 47,4)",
+   "evidence": [
+    "1En.47.4"
+   ]
+  },
+  {
+   "id": "be-valued",
+   "ru": "цениться",
+   "stems": [
+    "цен"
+   ],
+   "gloss": "цениться (Дильман 9952 п.1: aestimari, reputari — Hen. 52,8)",
+   "evidence": [
+    "1En.52.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "п.4 называет Hen. 47,4 («requiri i.e. vindicari»). «Взыскаться» (о крови: «кровь взыщется») — требоваться к ответу; п.1 aestimari, п.2 recenseri, п.3 inspici — другое, в ○. п.1 «aestimari, reputari, Hen. 52,8» называет стих без примера. «Цениться» (aestimari — быть оценённым) — другое слово, чем «считаться» (ተኈለቈ n=4416 п.5 existimari); п.2 recenseri, numerari, п.3 inspici — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "новое значение be-valued «цениться» (52:8: እይትፈቀድ; Дильман 9952 п.1 aestimari, reputari — Hen. 52,8); значение be-required «взыскаться» (п.4, 47:4) не тронуто"
+  }
+ ]
+}

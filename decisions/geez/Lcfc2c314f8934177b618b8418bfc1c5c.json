@@ -1,29 +1,45 @@
 {
-  "key": "Lcfc2c314f8934177b618b8418bfc1c5c",
-  "n": "6350",
-  "head": "ምክያድ",
-  "kind": "word",
-  "display": "mekeyad",
-  "senses": [
-    {
-      "id": "press",
-      "ru": "давильня",
-      "stems": [
-        "давил"
-      ],
-      "gloss": "давильня, место, где топчут (Дильман 1: locus pedibus calcatus; ληνός, ὑπολήνιον)",
-      "evidence": [
-        "1En.10.19"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1. Греч. 10:19 βάτους «бат» (мера жидкости): в геэзе слово иное.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Lcfc2c314f8934177b618b8418bfc1c5c",
+ "n": "6350",
+ "head": "ምክያድ",
+ "kind": "word",
+ "display": "mekeyad",
+ "senses": [
+  {
+   "id": "press",
+   "ru": "давильня",
+   "stems": [
+    "давил"
+   ],
+   "gloss": "давильня, место, где топчут (Дильман 1: locus pedibus calcatus; ληνός, ὑπολήνιον)",
+   "evidence": [
+    "1En.10.19"
+   ]
+  },
+  {
+   "id": "trampled",
+   "ru": "попрание",
+   "stems": [
+    "попран"
+   ],
+   "gloss": "попрание (Дильман 6350 п.1: locus pedibus calcatus, res conculcata … ወይከውን ምክያደ Jes. 5,5 var.; Hen. 56,6)",
+   "evidence": [
+    "1En.56.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1. Греч. 10:19 βάτους «бат» (мера жидкости): в геэзе слово иное. 56:6: п.1 locus pedibus calcatus, res conculcata (Hen. 56,6 назван); Смирнов «гумно» и Флемминг «Dreschtenne» берут п.2 (area, trituratur frumentum), в котором стих не назван — в n главы. Русское «попрание» — LXX/русский перевод Ис. 5:5 εἰς καταπάτημα, не церковное.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "новое значение trampled «попрание» (56:6; п.1 называет Hen. 56,6); значение press «давильня» (п.2) не тронуто"
+  }
+ ]
 }

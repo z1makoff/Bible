@@ -15,6 +15,17 @@
       "evidence": [
         "1En.10.21"
       ]
+    },
+    {
+      "id": "class",
+      "ru": "разряд",
+      "stems": [
+        "разряд"
+      ],
+      "gloss": "разряд, род (Дильман 911 ሕዝብ п.3: etiam ad gentes i.e. genera rerum inanimatarum haec vox transfertur, ut astrorum Hen. 72,1)",
+      "evidence": [
+        "1En.72.1"
+      ]
     }
   ],
   "status": "draft",
@@ -24,6 +35,11 @@
       "date": "2026-11-08",
       "by": "claude",
       "change": "создано по главам 6–11"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "новое значение class «разряд» (72:1; п.3 называет стих); people «народ» не тронуто"
     }
   ]
 }

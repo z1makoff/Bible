@@ -196,6 +196,7 @@ body.on-desk .desk-head h1 { color: var(--ink); }
 .sp-ins { color: var(--muted); }
 .sp.user { color: var(--user); border-bottom: 1px solid var(--user); }
 .gmark { color: var(--accent); font-size: 11px; margin-left: 1px; }
+.vmark { color: var(--accent); font-size: 10px; margin-left: 1px; }
 .he { font-family: var(--hebrew); font-size: 24px; line-height: 1.7; text-align: right; color: var(--ink); opacity: .9; }
 .gez, #card .word.gez, #card [lang="gez"] {
   font-family: "Noto Sans Ethiopic", Nyala, Ebrima, "Segoe UI", sans-serif;

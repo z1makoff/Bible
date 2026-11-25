@@ -1,0 +1,34 @@
+{
+ "key": "La5270cbf178e4e8b81a56ebceeac7a09",
+ "n": "7506",
+ "head": "ዘመረ",
+ "kind": "word",
+ "display": "zamara",
+ "senses": [
+  {
+   "id": "sing",
+   "ru": "петь",
+   "stems": [
+    "пет",
+    "пел",
+    "пою",
+    "пое",
+    "поют",
+    "пой"
+   ],
+   "gloss": "петь (Дильман 7506 п.a: psallere, psalmos cantare … Hen. 48,5)",
+   "evidence": [
+    "1En.48.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман называет Hen. 48,5 в п.a (ψάλλειν). п.1 cantare, ad modos instrumenti musici — «петь» тоже; п.b cantando laudare — в ○. «Воспевать» занято (ሰብሐ n=2690 sing_praise).",
+ "history": [
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  }
+ ]
+}

@@ -1,34 +1,52 @@
 {
-  "key": "L7f241c53e2c544d48e7fffec434a49fe",
-  "n": "7352",
-  "head": "ተዐገሠ",
-  "kind": "word",
-  "display": "taagasa",
-  "senses": [
-    {
-      "id": "persevere",
-      "ru": "быть стойким",
-      "stems": [
-        "стойк"
-      ],
-      "gloss": "быть стойким",
-      "evidence": [
-        "1En.5.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2 perdurare, perseverare, constantem esse (Sir 2,2 καρτέρησον; Job 22,23 διάμενε) прямо называет Hen. 5,4. Значение 1 «воздерживаться» (se continere, 1 Кор 7,9) здесь не стоит: речь о стойкости, а не о воздержании.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "«удерживаться» заменено на «быть стойким»: Дильман ставит Hen. 5,4 в perseverare, а не в abstinere (найдено при проверке русского текста)"
-    }
-  ]
+ "key": "L7f241c53e2c544d48e7fffec434a49fe",
+ "n": "7352",
+ "head": "ተዐገሠ",
+ "kind": "word",
+ "display": "taagasa",
+ "senses": [
+  {
+   "id": "persevere",
+   "ru": "быть стойким",
+   "stems": [
+    "стойк"
+   ],
+   "gloss": "быть стойким",
+   "evidence": [
+    "1En.5.4"
+   ]
+  },
+  {
+   "id": "bear",
+   "ru": "вынести",
+   "stems": [
+    "вынес",
+    "вынос",
+    "вынест"
+   ],
+   "gloss": "вынести (Дильман 7352 [4].a: sustinere rem molestam: 1 Thess. 3,1; Hen. 60,4; c. Acc. rei)",
+   "evidence": [
+    "1En.60.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2 perdurare, perseverare, constantem esse (Sir 2,2 καρτέρησον; Job 22,23 διάμενε) прямо называет Hen. 5,4. Значение 1 «воздерживаться» (se continere, 1 Кор 7,9) здесь не стоит: речь о стойкости, а не о воздержании. 60:4 ኢክህልኩ ተዐግሦ — «[я] не смог вынести» (Дильман [4].a: sustinere rem molestam, c. Acc. rei; Hen. 60,4 назван); п.1 se continere, abstinere («воздерживаться»), п.2 perdurare («быть стойким», 5:4), п.3 manere patienter («ждать») — другие значения, в ○.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "«удерживаться» заменено на «быть стойким»: Дильман ставит Hen. 5,4 в perseverare, а не в abstinere (найдено при проверке русского текста)"
+  },
+  {
+   "date": "2026-11-22",
+   "by": "claude",
+   "change": "новое значение bear «вынести» (60:4; Дильман [4].a sustinere rem molestam называет Hen. 60,4); прежнее значение persevere не тронуто"
+  }
+ ]
 }

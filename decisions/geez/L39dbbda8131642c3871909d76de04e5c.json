@@ -1,0 +1,45 @@
+{
+ "key": "L39dbbda8131642c3871909d76de04e5c",
+ "n": "1578",
+ "head": "ሚጠት",
+ "kind": "word",
+ "display": "mitat",
+ "senses": [
+  {
+   "id": "turn_round",
+   "ru": "оборот",
+   "stems": [
+    "оборот"
+   ],
+   "gloss": "оборот, обращение (Дильман 1578.1: conversio; a astrorum Hen. 43,2; Hen. 72,1)",
+   "evidence": [
+    "1En.43.2"
+   ]
+  },
+  {
+   "id": "change",
+   "ru": "перемена",
+   "stems": [
+    "перемен"
+   ],
+   "gloss": "перемена (Дильман 1578 п.4: conversio, mutatio, immutatio Hen. 50,1; τροπή, ἀλλοίωσις)",
+   "evidence": [
+    "1En.50.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1578, п.1.a «conversio astrorum Hen. 43,2; Hen. 72,1» — стих назван; п.4 conversio, mutatio, immutatio (Hen. 50,1), п.2 aversio, п.3 reversio — другие значения. «Оборот» (поворот вокруг) — conversio в пункте о светилах; ምያጤ n=1580 (meyate, «поворот») — отдельное слово с той же глоссой conversio, разведено по-русски. п.1.a astrorum «обороты» (43:2), п.2 aversio, п.3 reversio — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "новое значение change «перемена» (50:1: Дильман п.4 «conversio, mutatio, immutatio Hen. 50,1»); turn_round «оборот» (п.1.a astrorum, 43:2) не тронуто"
+  }
+ ]
+}

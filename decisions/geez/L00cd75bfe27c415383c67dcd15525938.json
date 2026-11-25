@@ -1,0 +1,49 @@
+{
+ "key": "L00cd75bfe27c415383c67dcd15525938",
+ "n": "410",
+ "head": "አልዐለ",
+ "kind": "word",
+ "display": "aleala",
+ "senses": [
+  {
+   "id": "extol",
+   "ru": "превозносить",
+   "stems": [
+    "превозн"
+   ],
+   "gloss": "превозносить (Дильман 410.2: laudibus efferre, extollere — Hen. 39,9; 39,12; 61,11; 61,12)",
+   "evidence": [
+    "1En.39.9",
+    "1En.39.12"
+   ]
+  },
+  {
+   "id": "raise",
+   "ru": "воздевать",
+   "stems": [
+    "воздева",
+    "воздел",
+    "воздет",
+    "воздень"
+   ],
+   "gloss": "воздевать, поднимать вверх (Дильман 410 п.1: exaltare, elevare, attollere, in altum tollere manum — Gen. 14,21; 1 Reg. 22,17)",
+   "evidence": [
+    "1En.46.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "П.1 exaltare, elevare, attollere (поднимать) — другое значение. «Поднять» занято (አንሥአ n=4803); «воздевать руки» — в п.1 при manum.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "новое значение raise «воздевать» (46:7: ያሌዕሉ እደዊሆሙ, Дильман п.1 «in altum tollere manum»); extol (п.2) не тронуто"
+  }
+ ]
+}

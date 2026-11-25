@@ -1,0 +1,45 @@
+{
+  "key": "L24b63abae49742ecbea2fb6c3254de52",
+  "n": "4072",
+  "head": "ብዑል",
+  "kind": "keep",
+  "display": "beul",
+  "senses": [
+    {
+      "id": "rich",
+      "ru": "богатый",
+      "stems": [
+        "богат"
+      ],
+      "gloss": "богатый (Дильман 4072.1: dives, locuples, opulentus — ዕደው፡ ብዑላን፡ Sir. 44,6)",
+      "evidence": [
+        "Dillmann: Sir. 44,6"
+      ]
+    },
+    {
+      "id": "festal",
+      "ru": "великолепный",
+      "stems": [
+        "великолеп"
+      ],
+      "gloss": "великолепный, пышный (Дильман 4072.2: ut videtur festus, magnificus Hen. 41,5)",
+      "evidence": [
+        "Dillmann: Ps. 9,30"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 4072, part.: п.1 «dives, locuples, opulentus» (основное), п.2 «ut videtur: festus, magnificus Hen. 41,5» — стих назван, но с оговоркой «ut videtur» и другими глоссами («праздничный», «пышный»): точного русского слова нет; «великолепный» к тому же занято ስቡሕ n=2692 п.2 (splendid). Для 41:5 ወምኋሮሙ ብዑል — оба пункта живы → латиница beul (проба 3).",
+  "history": [
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "создано (главы 41–45)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+    }
+  ]
+}

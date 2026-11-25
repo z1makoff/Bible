@@ -43,6 +43,18 @@
       "evidence": [
         "Dillmann: Jer. 6,12"
       ]
+    },
+    {
+      "id": "alter",
+      "ru": "измениться",
+      "stems": [
+        "измен"
+      ],
+      "gloss": "измениться (Дильман 6452 III,2: mutari, commutari, permutari, immutari — ተወለጠ፡ ርእየተ፡ ገጹ፡ Dan. 3,19; Hen. 39,14; ተወለጠ፡ ገጾሙ፡ Jer. 37,6)",
+      "evidence": [
+        "1En.39.14",
+        "1En.67.11"
+      ]
     }
   ],
   "status": "draft",
@@ -57,6 +69,16 @@
       "date": "2026-11-14",
       "by": "claude",
       "change": "рецензия: смыслов 1→3, ru уточнено, notes написаны; добавлены differ (пункт d) и pass_to (пункт b); evidence 24.2, 33.1 перенесено с change на differ; ru «измениться»→«превращаться»"
+    },
+    {
+      "date": "2026-11-18",
+      "by": "claude",
+      "change": "новое значение alter «измениться» (39:14, Дильман 6452 III,2: mutari, commutari, permutari, immutari — ተወለጠ፡ ርእየተ፡ ገጹ፡ Dan. 3,19; Hen. 39,14); change «превращаться», differ, pass_to не менялись"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "67:11: Дильман 6452 п.1 (mutari, de colore faciei) называет Hen. 67,11 — evidence на уже существующее значение alter «измениться»"
     }
   ]
 }

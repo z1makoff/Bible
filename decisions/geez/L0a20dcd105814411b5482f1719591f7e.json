@@ -18,6 +18,17 @@
       "evidence": [
         "1En.7.1"
       ]
+    },
+    {
+      "id": "undergo",
+      "ru": "подвергнуться",
+      "stems": [
+        "подверг"
+      ],
+      "gloss": "подвергнуться (Дильман 4054 п.h: subire aliquid — Hen. 67,2)",
+      "evidence": [
+        "1En.67.2"
+      ]
     }
   ],
   "status": "draft",
@@ -27,6 +38,11 @@
       "date": "2026-11-08",
       "by": "claude",
       "change": "создано по главам 6–11"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "67:2: п.h «subire aliquid Hen. 67,2» — новое значение undergo «подвергнуться» (c. Acc.); enter «войти» (п.1 intrare) не тронуто"
     }
   ]
 }

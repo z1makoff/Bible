@@ -15,6 +15,17 @@
       "evidence": [
         "1En.13.7"
       ]
+    },
+    {
+      "id": "right-hand",
+      "ru": "правая рука",
+      "stems": [
+        "прав"
+      ],
+      "gloss": "правая рука (Дильман 7749 п.1: plerumque manus dextra)",
+      "evidence": [
+        "1En.56.7"
+      ]
     }
   ],
   "status": "draft",
@@ -24,6 +35,11 @@
       "date": "2026-11-09",
       "by": "grok",
       "change": "черновик по главам 13–16"
+    },
+    {
+      "date": "2026-11-23",
+      "by": "opus",
+      "change": "раунд 1 Opus 56–60: новое значение right-hand «правая рука» для 56:7 (п.1 manus dextra; подлежащее ጸንዐ «de manibus»); right-side 13:7 не тронуто"
     }
   ]
 }

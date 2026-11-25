@@ -1,0 +1,50 @@
+{
+  "key": "L05d6a6123efb41c39dff39d41327b8e0",
+  "n": "8736",
+  "head": "ገፍትአ",
+  "kind": "word",
+  "display": "gafetea",
+  "senses": [
+    {
+      "id": "overthrow",
+      "ru": "свергнуть",
+      "stems": [
+        "сверг"
+      ],
+      "gloss": "свергнуть (Дильман 8736 п.4.a: subvertere et dejicere aliquem a sede, Hen. 46,5)",
+      "evidence": [
+        "1En.46.5"
+      ]
+    },
+    {
+      "id": "avert",
+      "ru": "отвратить",
+      "stems": [
+        "отврат"
+      ],
+      "gloss": "отвратить (Дильман 2: avertere; ገፍትኡ አዕይንቲሆሙ Dan. apocr. 1,9)",
+      "evidence": [
+        "Dillmann: Dan. apocr. 1,9"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "п.4.a называет Hen. 46,5 (subvertere et dejicere aliquem a sede). В 46:6 («ገጸ ጽኑዓን ይገፈትዕ», с «лицами» при глаголе) п.1 vertere, invertere, п.2 avertere (ገፍትኡ አዕይንቲሆሙ Dan. apocr. 1,9) и п.4 evertere живы все → там латиница *gafetea* (display).",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "by": "claude",
+      "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "значение avert «отвратить» (Дильман 2); п.1 vertere без геэзского примера не добавлен; 46:6 остаётся латиницей"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ Spec format (one verse per block):
   @ 7
   Разве/01bmL:fn не/01bmL:fn :  если/01DK9:fn будешь_поступать_хорошо/017vQ:do-well — поднятие/01JoL:lifting ?
   g 01JoL текст грамматического выбора (на первый не-служебный фрагмент с этим словом)
+  v 01JoL:part текст — значок ○ на фрагмент со значением part (если у слова несколько значимых фрагментов)
   x 01JoL причина исключения
   o 01JoL причина пропуска
   p 01JoL fit1,fit2 | почему
@@ -59,9 +60,9 @@ def compile_chapter(book, chap, spec_path, status="draft", root=None):
             continue
         if cur is None:
             sys.exit("перед строкой нужна глава стиха: @ 1")
-        m = re.match(r"^([gxopn]) (\w+) (.*)$", line)
+        m = re.match(r"^([gvxopn]) (\w+)(?::([\w-]+))? (.*)$", line)
         if m and not re.match(r"^\S+/", line):
-            kind, wid, rest = m.groups()
+            kind, wid, pick, rest = m.groups()
             if kind == "n":
                 cands = [s for s in cur["spans"] if wid in s.get("w", [])]
                 content = next((s for s in cands if s.get("k") is None and "s" in s), None)
@@ -78,13 +79,19 @@ def compile_chapter(book, chap, spec_path, status="draft", root=None):
                 cands = [s for s in cur["spans"] if wid in s.get("w", [])]
                 if not cands:
                     sys.exit(f"{cur['n']}: {kind} для {wid}, но фрагмента нет")
-                if kind == "g":
-                    target = next((s for s in cands if s.get("k") != "fn"), cands[0])
-                    target["g"] = rest
+                if kind in ("g", "v"):
+                    # «v e00001:part …» — значок на фрагмент с этим значением (составной токен «число + слово»)
+                    sense_of = lambda s: s["s"].get(wid) if isinstance(s.get("s"), dict) else s.get("s")
+                    picked = [s for s in cands if pick and sense_of(s) == pick]
+                    if pick and not picked:
+                        sys.exit(f"{cur['n']}: {kind} {wid}:{pick}, но фрагмента с этим значением нет")
+                    target = picked[0] if picked else next((s for s in cands if s.get("k") != "fn"), cands[0])
+                    target[kind] = rest
                 else:
-                    for s in cands:
-                        if s.get("k") not in ("fn", "lat"):
-                            s["x"] = rest
+                    main = [s for s in cands if s.get("k") not in ("fn", "lat")]
+                    # нет обычного фрагмента — пометка на латинский или служебный, иначе она терялась
+                    for s in (main or [next((c for c in cands if c.get("k") == "lat"), cands[-1])]):
+                        s["x"] = rest
             continue
         for tok in line.split():
             if tok.startswith("[") and tok.endswith("]"):

@@ -15,6 +15,17 @@
    "evidence": [
     "1En.12.4"
    ]
+  },
+  {
+   "id": "allow",
+   "ru": "позволять",
+   "stems": [
+    "позвол"
+   ],
+   "gloss": "позволять (Дильман 4667.6: sinere, permittere (lassen), c. Acc. pers. seq. Subj. verbi — ኢየኀድጎ፡ ይኑም፡ Koh. 5,11; Hen. 40,7)",
+   "evidence": [
+    "1En.40.7"
+   ]
   }
  ],
  "status": "draft",
@@ -24,6 +35,11 @@
    "date": "2026-11-08",
    "by": "grok",
    "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "новое значение allow «позволять» (40:7, Дильман 4667.6: sinere, permittere — ኢየኀድጎ፡ ይኑም፡ Koh. 5,11; Hen. 40,7); leave «оставить» не менялось"
   }
  ]
 }

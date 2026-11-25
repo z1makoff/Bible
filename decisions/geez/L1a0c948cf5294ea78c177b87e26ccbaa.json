@@ -15,6 +15,17 @@
       "evidence": [
         "1En.3.1"
       ]
+    },
+    {
+      "id": "timber",
+      "ru": "древесина",
+      "stems": [
+        "древес"
+      ],
+      "gloss": "древесина (Дильман 7419 п.b: ዕፀው caesa ad urendum vel ad aedificandum — Hen. 67,2)",
+      "evidence": [
+        "1En.67.2"
+      ]
     }
   ],
   "status": "draft",
@@ -24,6 +35,11 @@
       "date": "2026-11-03",
       "by": "grok",
       "change": "черновик по главам 1–5"
+    },
+    {
+      "date": "2026-11-25",
+      "by": "claude",
+      "change": "67:2: п.b «… vel ad aedificandum Hen. 67,2» — новое значение timber «древесина»; tree (п.1) не тронуто"
     }
   ]
 }
