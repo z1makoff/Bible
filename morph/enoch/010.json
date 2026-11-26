@@ -325,7 +325,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ዘይመጽእ",
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ይመጽእ",
           "lemma": "Lf2a4e68eb1f9494d8c4beae1396707d5",
           "prefix": null,
           "morph": null
@@ -333,7 +339,7 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Разбор Opus: лемма прочитана, значение не выбрано."
+      "note": "Разбор Opus: лемма прочитана, значение не выбрано. | 2026-11-26 Grok по 2-й проверке Gemini: ዘይመጽእ → ዘ(s) + ይመጽእ; приставка не входит в заголовок መጽአ n=1653 (Дильман)"
     },
     "e00818": {
       "status": "checked",
@@ -922,14 +928,14 @@
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L5724e47151364d91bd5e63d589c0ffd9",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እንተ n=5740."
+      "note": "Разбор Opus: እንተ n=5740. | 2026-11-26 Grok по 2-й проверке Gemini: እንተ n=5740 → እንተ n=7441; Дильман 5740: «pron. rel. fem. sing. quae, et nota Genitivi vid. sub ዘ»"
     },
     "e00854": {
       "status": "checked",
@@ -1296,14 +1302,14 @@
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L5724e47151364d91bd5e63d589c0ffd9",
+          "lemma": "L7f88f9d1fb5c42e7ad39ba621daafec1",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እንተ n=5740."
+      "note": "Разбор Opus: እንተ n=5740. | 2026-11-26 Grok по 2-й проверке Gemini: እንተ n=5740 → እንተ n=7442; Дильман 5740: «pron. rel. fem. sing. quae, et nota Genitivi vid. sub ዘ»"
     },
     "e00876": {
       "status": "checked",
@@ -1420,14 +1426,14 @@
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L5724e47151364d91bd5e63d589c0ffd9",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እንተ n=5740."
+      "note": "Разбор Opus: እንተ n=5740. | 2026-11-26 Grok по 2-й проверке Gemini: እንተ n=5740 → እንተ n=7441; Дильман 5740: «pron. rel. fem. sing. quae, et nota Genitivi vid. sub ዘ»"
     },
     "e00884": {
       "status": "checked",
@@ -2525,7 +2531,19 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ዘለዓለም",
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዓለም",
           "lemma": "Ld51df0545aa047a4ae12b379c92f0265",
           "prefix": null,
           "morph": null
@@ -2533,7 +2551,7 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Разбор Opus: лемма прочитана, значение не выбрано."
+      "note": "Разбор Opus: лемма прочитана, значение не выбрано. | 2026-11-26 Grok по 2-й проверке Gemini: ዘለዓለም → ዘ(s) + ለ(l) + ዓለም; приставка не входит в заголовок ዓለም n=6918 (Дильман)"
     },
     "e00948": {
       "status": "checked",
@@ -2593,7 +2611,19 @@
       "status": "checked",
       "segs": [
         {
-          "t": "፭፻ክራማተ",
+          "t": "፭",
+          "lemma": "L1d85d680d6ba43e1a73a74940232ef58",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "፻",
+          "lemma": "L3c56a0b06ebc436ab7ba07568938b9cb",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ክራማተ",
           "lemma": "Lbb15d2f5a25a48859ce54e6275ceef58",
           "prefix": null,
           "morph": null
@@ -2601,7 +2631,7 @@
       ],
       "gram": "имя, множественное",
       "alts": [],
-      "note": "Разбор Opus: ክረምት n=6077."
+      "note": "Разбор Opus: ክረምት n=6077. | 2026-11-26 Grok по 2-й проверке Gemini: ፭፻ отделены от ክራማተ: ኀምስ n=4452 + ምእት n=1418"
     },
     "e00952": {
       "status": "checked",
@@ -2728,14 +2758,14 @@
       "segs": [
         {
           "t": "እለ",
-          "lemma": "Ldbcd9df387794613b6e6ba62a0c8e2dc",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እለ n=5381."
+      "note": "Разбор Opus: እለ n=5381. | 2026-11-26 Grok по 2-й проверке Gemini: እለ n=5381 → እለ n=7441; Дильман 5381: «pron. rel. Pl. vid. sub ዘ»"
     },
     "e00959": {
       "status": "checked",
@@ -2756,14 +2786,14 @@
       "segs": [
         {
           "t": "እለ",
-          "lemma": "Ldbcd9df387794613b6e6ba62a0c8e2dc",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እለ n=5381."
+      "note": "Разбор Opus: እለ n=5381. | 2026-11-26 Grok по 2-й проверке Gemini: እለ n=5381 → እለ n=7441; Дильман 5381: «pron. rel. Pl. vid. sub ዘ»"
     },
     "e00961": {
       "status": "checked",
@@ -2859,7 +2889,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "በኲሉ",
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ኲሉ",
           "lemma": "L34d5574842584f8f81d2803036df50fd",
           "prefix": null,
           "morph": null
@@ -2867,7 +2903,7 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: ኵሉ n=5982."
+      "note": "Разбор Opus: ኵሉ n=5982. | 2026-11-26 Grok по 2-й проверке Gemini: በኲሉ → በ(b) + ኲሉ; приставка не входит в заголовок ኵሉ n=5982 (Дильман)"
     },
     "e00968": {
       "status": "checked",
@@ -2888,14 +2924,14 @@
       "segs": [
         {
           "t": "ዚአሆን",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lc2c02ac17163425fb7af090af0ea8d8f",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение с «их»",
       "alts": [],
-      "note": "Разбор Opus: ዘ n=7441."
+      "note": "Разбор Opus: ዘ n=7441. | 2026-11-26 Grok по 2-й проверке Gemini: ዚአሆን n=7441 → ዚአሆን n=7443; Дильман 7443 ዚአየ: ዚአከ, ዚአሁ — притяжательные формы, не голый ዘ"
     },
     "e00970": {
       "status": "checked",
@@ -3047,7 +3083,13 @@
           "morph": null
         },
         {
-          "t": "፸ትውልድ",
+          "t": "፸",
+          "lemma": "Lf7c94ba1063249ef944d3adcdbad0ad6",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ትውልድ",
           "lemma": "L4ad9c3b64d2b4963b19a7d9f477e561a",
           "prefix": null,
           "morph": null
@@ -3055,13 +3097,19 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Разбор Opus: ትውልድ n=6448."
+      "note": "Разбор Opus: ትውልድ n=6448. | 2026-11-26 Grok по 2-й проверке Gemini: ፸ отделено от ትውልድ: ሰብዓ n=2742"
     },
     "e00980": {
       "status": "checked",
       "segs": [
         {
-          "t": "በመትሕተ",
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "መትሕተ",
           "lemma": "L2683b2c5711a48908ce33e7683b0468e",
           "prefix": null,
           "morph": null
@@ -3069,7 +3117,7 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "Дильман ссылается на этот стих"
+      "note": "Дильман ссылается на этот стих | 2026-11-26 Grok по 2-й проверке Gemini: በመትሕተ → በ(b) + መትሕተ; приставка не входит в заголовок መትሕት n=4245 (Дильман)"
     },
     "e00981": {
       "status": "checked",
@@ -3219,7 +3267,13 @@
           "morph": null
         },
         {
-          "t": "ለዓለመ",
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዓለመ",
           "lemma": "Ld51df0545aa047a4ae12b379c92f0265",
           "prefix": null,
           "morph": null
@@ -3227,7 +3281,7 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "Разбор Opus: ዓለም n=6918."
+      "note": "Разбор Opus: ዓለም n=6918. | 2026-11-26 Grok по 2-й проверке Gemini: ዘ(s) + ለዓለመ → ዘ(s) + ለ(l) + ዓለመ; приставка не входит в заголовок ዓለም n=6918 (Дильман)"
     },
     "e00991": {
       "status": "checked",
@@ -3343,7 +3397,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "በፃዕር",
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ፃዕር",
           "lemma": "Ld9bc2fc102234071b6fec600c5dfee43",
           "prefix": null,
           "morph": null
@@ -3351,7 +3411,7 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Разбор Opus: ጻዕር n=9495."
+      "note": "Разбор Opus: ጻዕር n=9495. | 2026-11-26 Grok по 2-й проверке Gemini: በፃዕር → በ(b) + ፃዕር; приставка не входит в заголовок ጻዕር n=9495 (Дильман)"
     },
     "e00999": {
       "status": "checked",
@@ -3625,7 +3685,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ለኲሎሙ",
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ኲሎሙ",
           "lemma": "L34d5574842584f8f81d2803036df50fd",
           "prefix": null,
           "morph": null
@@ -3633,7 +3699,7 @@
       ],
       "gram": "местоимение с «их»",
       "alts": [],
-      "note": "Разбор Opus: ኵሉ n=5982."
+      "note": "Разбор Opus: ኵሉ n=5982. | 2026-11-26 Grok по 2-й проверке Gemini: ለኲሎሙ → ለ(l) + ኲሎሙ; приставка не входит в заголовок ኵሉ n=5982 (Дильман)"
     },
     "e01017": {
       "status": "checked",
@@ -3803,7 +3869,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "እምገጸ",
+          "t": "እም",
+          "lemma": null,
+          "prefix": "m",
+          "morph": null
+        },
+        {
+          "t": "ገጸ",
           "lemma": "Le23f119b061b4deb83e87e5c2b4c31e7",
           "prefix": null,
           "morph": null
@@ -3811,7 +3883,7 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Разбор Opus: лемма прочитана, значение не выбрано."
+      "note": "Разбор Opus: лемма прочитана, значение не выбрано. | 2026-11-26 Grok по 2-й проверке Gemini: እምገጸ → እም(m) + ገጸ; приставка не входит в заголовок ገጽ n=8728 (Дильман)"
     },
     "e01028": {
       "status": "checked",
@@ -4233,15 +4305,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "፲፻",
-          "lemma": null,
+          "t": "፲",
+          "lemma": "L5c1bf9fbb8344d6ca7d125b9bf8ba33b",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "፻",
+          "lemma": "L3c56a0b06ebc436ab7ba07568938b9cb",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "числительное",
       "alts": [],
-      "note": "Разбор Opus: число, лемма не нужна. эфиопское число; нет в словаре Дильмана"
+      "note": "Разбор Opus: число, лемма не нужна. эфиопское число; нет в словаре Дильмана | 2026-11-26 Grok по 2-й проверке Gemini: ፲፻: ዐሥሩ n=6973 + ምእት n=1418 (не ዐሠርቱ n=6974)"
     },
     "e01054": {
       "status": "checked",
@@ -4316,14 +4394,14 @@
       "segs": [
         {
           "t": "ዚአሆሙ",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lc2c02ac17163425fb7af090af0ea8d8f",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение с «их»",
       "alts": [],
-      "note": "Разбор Opus: ዘ n=7441."
+      "note": "Разбор Opus: ዘ n=7441. | 2026-11-26 Grok по 2-й проверке Gemini: ዚአሆሙ n=7441 → ዚአሆሙ n=7443; Дильман 7443 ዚአየ: ዚአከ, ዚአሁ — притяжательные формы, не голый ዘ"
     },
     "e01059": {
       "status": "checked",
@@ -4838,14 +4916,16 @@
         },
         {
           "t": "ይዘራእ",
-          "lemma": "Ld0535cfbd176436d822a2ba4c498d528",
+          "lemma": "Ld1487be4acaf4f9cb876fc985f0e89e0",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, он",
-      "alts": [],
-      "note": "Разбор Opus: ዘርአ n=7547."
+      "alts": [
+        "Ld1487be4acaf4f9cb876fc985f0e89e0"
+      ],
+      "note": "Разбор Opus: ዘርአ n=7547. | 2026-11-26 ተዘርአ n=7548 III,1 п.1 seri: ዘ + ይዘራእ — «которое будет посеяно» (как 62:8); было ዘርአ n=7547 (2-я проверка Gemini)"
     },
     "e01089": {
       "status": "checked",
@@ -4989,7 +5069,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "፲ምክያዳተ",
+          "t": "፲",
+          "lemma": "L5c1bf9fbb8344d6ca7d125b9bf8ba33b",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ምክያዳተ",
           "lemma": "Lcfc2c314f8934177b618b8418bfc1c5c",
           "prefix": null,
           "morph": null
@@ -4997,7 +5083,7 @@
       ],
       "gram": "имя, множественное",
       "alts": [],
-      "note": "Разбор Opus: ምክያድ n=6350."
+      "note": "Разбор Opus: ምክያድ n=6350. | 2026-11-26 Grok по 2-й проверке Gemini: ፲ отделено от ምክያዳተ: ዐሥሩ n=6973 (не ዐሠርቱ n=6974)"
     },
     "e01099": {
       "status": "checked",
@@ -5333,7 +5419,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "እምዲበ",
+          "t": "እም",
+          "lemma": null,
+          "prefix": "m",
+          "morph": null
+        },
+        {
+          "t": "ዲበ",
           "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
           "prefix": null,
           "morph": null
@@ -5341,7 +5433,7 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "Разбор Opus: ዲበ n=7980."
+      "note": "Разбор Opus: ዲበ n=7980. | 2026-11-26 Grok по 2-й проверке Gemini: እምዲበ → እም(m) + ዲበ; приставка не входит в заголовок ዲበ n=7980 (Дильман)"
     },
     "e01118": {
       "status": "checked",

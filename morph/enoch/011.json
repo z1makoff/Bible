@@ -88,14 +88,14 @@
       "segs": [
         {
           "t": "እለ",
-          "lemma": "Ldbcd9df387794613b6e6ba62a0c8e2dc",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: እለ n=5381."
+      "note": "Разбор Opus: እለ n=5381. | 2026-11-26 Grok по 2-й проверке Gemini: እለ n=5381 → እለ n=7441; Дильман 5381: «pron. rel. Pl. vid. sub ዘ»"
     },
     "e01158": {
       "status": "checked",
@@ -341,7 +341,13 @@
       "status": "checked",
       "segs": [
         {
-          "t": "በኲሉ",
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ኲሉ",
           "lemma": "L34d5574842584f8f81d2803036df50fd",
           "prefix": null,
           "morph": null
@@ -349,7 +355,7 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: ኵሉ n=5982."
+      "note": "Разбор Opus: ኵሉ n=5982. | 2026-11-26 Grok по 2-й проверке Gemini: በኲሉ → በ(b) + ኲሉ; приставка не входит в заголовок ኵሉ n=5982 (Дильман)"
     },
     "e01174": {
       "status": "checked",

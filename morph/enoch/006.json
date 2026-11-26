@@ -716,14 +716,14 @@
         },
         {
           "t": "ዛቲ",
-          "lemma": "Ld36101a659764cc7b1a76a889f8b2e6e",
+          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609."
+      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609. | 2026-11-26 Grok по 2-й проверке Gemini: ዛቲ n=7609 — отсылка «fem. sing. pronominis ዝንቱ, q.v.» → ዝንቱ n=7625"
     },
     "e00430": {
       "status": "checked",
@@ -942,14 +942,14 @@
         },
         {
           "t": "ዛቲ",
-          "lemma": "Ld36101a659764cc7b1a76a889f8b2e6e",
+          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609."
+      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609. | 2026-11-26 Grok по 2-й проверке Gemini: ዛቲ n=7609 — отсылка «fem. sing. pronominis ዝንቱ, q.v.» → ዝንቱ n=7625"
     },
     "e00444": {
       "status": "checked",
@@ -996,14 +996,14 @@
         },
         {
           "t": "ዛቲ",
-          "lemma": "Ld36101a659764cc7b1a76a889f8b2e6e",
+          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609."
+      "note": "Написание совпало с одной статьёй Дильмана: ዛቲ n=7609. | 2026-11-26 Grok по 2-й проверке Gemini: ዛቲ n=7609 — отсылка «fem. sing. pronominis ዝንቱ, q.v.» → ዝንቱ n=7625"
     },
     "e00447": {
       "status": "checked",
@@ -1024,14 +1024,16 @@
       "segs": [
         {
           "t": "ግብረ",
-          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "lemma": "L9f89a626df3640bea98e416571edcf62",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол",
-      "alts": [],
-      "note": "Дильман ссылается на этот стих"
+      "alts": [
+        "L9f89a626df3640bea98e416571edcf62"
+      ],
+      "note": "Дильман ссылается на этот стих | 2026-11-26 ግብር n=8427 subst. «factum, oppos. verbo et consilio: ከመ፡ ንግበራ፡ ለዛቲ፡ ምክር፡ ግብረ፡ Hen. 6,4» — стих назван: «делом»; было ገብረ n=8420 (2-я проверка Gemini)"
     },
     "e00449": {
       "status": "checked",
@@ -1189,15 +1191,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "፪፻",
-          "lemma": null,
+          "t": "፪",
+          "lemma": "L864058eb7bdd4571996801755e48749f",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "፻",
+          "lemma": "L3c56a0b06ebc436ab7ba07568938b9cb",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "числительное",
       "alts": [],
-      "note": "Разбор Opus: число, лемма не нужна. эфиопское число; нет в словаре Дильмана"
+      "note": "Разбор Opus: число, лемма не нужна. эфиопское число; нет в словаре Дильмана | 2026-11-26 Grok по 2-й проверке Gemini: ፪፻: ክልኤ n=6015 + ምእት n=1418; у цифр есть статьи, как в гл. 72–75"
     },
     "e00460": {
       "status": "checked",
@@ -1251,15 +1259,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ዝውእቱ",
+          "t": "ዝ",
           "lemma": "L9361340426b043f5a9264104cbf3c5c6",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ውእቱ",
+          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "Разбор Opus: ዝ n=7440."
+      "note": "Разбор Opus: ዝ n=7440. | 2026-11-26 Grok по 2-й проверке Gemini: ዝውእቱ = ዝ n=7440 + ውእቱ n=6672; второе слово было без леммы"
     },
     "e00464": {
       "status": "checked",
@@ -1831,7 +1845,19 @@
           "morph": null
         },
         {
-          "t": "፪፻መላእክት",
+          "t": "፪",
+          "lemma": "L864058eb7bdd4571996801755e48749f",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "፻",
+          "lemma": "L3c56a0b06ebc436ab7ba07568938b9cb",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "መላእክት",
           "lemma": "L7f7ffeec8f4f44d983ddc4264d4312be",
           "prefix": null,
           "morph": null
@@ -1839,7 +1865,7 @@
       ],
       "gram": "имя, множественное",
       "alts": [],
-      "note": "Разбор Opus: መልአክ n=352."
+      "note": "Разбор Opus: መልአክ n=352. | 2026-11-26 Grok по 2-й проверке Gemini: ፪፻ отделены от መላእክት: ክልኤ n=6015 + ምእት n=1418"
     },
     "e00502": {
       "status": "checked",
