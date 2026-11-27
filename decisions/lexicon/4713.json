@@ -4,7 +4,7 @@
   "display": "Mitsri",
   "senses": [],
   "status": "draft",
-  "notes": "Имя: не переводится.",
+  "notes": "Имя: не переводится. Решение пользователя 26.11: форма по написанию WLC, не по лемме OSHB. -ayim (патах или камац перед йод) читается Mitsrayim; מִצְרִי и מִצְרִים без -ayim остаются как написано (Mitsri, Mitsrit, Mitsriyyot).",
   "history": [
     {
       "date": "2026-10-17",
@@ -25,6 +25,11 @@
       "date": "2026-10-21",
       "by": "claude",
       "change": "форма Mitsrayim — Исх 32:12"
+    },
+    {
+      "date": "2026-11-26",
+      "by": "grok",
+      "change": "Mitsrayim по написанию -ayim, даже если лемма 4713"
     }
   ],
   "displayForms": [

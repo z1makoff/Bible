@@ -1,0 +1,57 @@
+{
+ "id": "biglino-1en-6-6-jared",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "1En.6.6"
+ ],
+ "claim": "В «Gods of the Bible» он передаёт Синкелла: чтение «they descended to Ardis» неверно, читать надо «They descended in the time of Jared». Дальше пишет, что можем таким образом положительно утверждать («we can thus positively affirm»): имя Jared указывает на «великое нисхождение», как описано в Book of the Watchers, и в это время двести «ангелов», которых Библия называет сынами Elohim, сошли и взяли женщин. «Positively affirm» не смягчаю. Основание ed1 в 6:6 — «сошли в Ardis», не «во дни Иарета».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-gods-of-the-bible",
+  "section": "Book of the Watchers, строка 1332",
+  "quote": "They descended in the time of Jared.",
+  "quoteRu": "Они сошли во время Иарета.",
+  "checked": "2026-11-27"
+ },
+ "support": [
+  {
+   "claim": "Синкелл считает чтение «в Ардис» неверным и ставит «во время Иарета».",
+   "grade": "plausible",
+   "for": [],
+   "against": [],
+   "note": "Его пересказ Синкелла, строка 1332. Это сообщение о другом авторе, не стих ed1."
+  },
+  {
+   "claim": "В ed1 они сошли в Ardis, то есть на вершину горы Armon.",
+   "grade": "entailed",
+   "for": [
+    "1En.6.6"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Ed1 говорит «во дни Иарета».",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "1En.6.6"
+   ],
+   "note": "ПРАВИЛА §8: основание Дильмана — «в Ардис»; Синкелл и 4Q201 читают «в дни Иареда». Его «positively affirm» (строка 1334) — вывод об имени, не текст ed1."
+  },
+  {
+   "claim": "Имя Jared указывает на великое нисхождение.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "«We can thus positively affirm that our intuition was correct», строка 1334. Вывод из имени и из чтения Синкелла."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-11-27",
+   "by": "grok",
+   "change": "перенесено из черновика: источник прямо называет книгу Еноха, отрывок найден в файле книги"
+  }
+ ]
+}

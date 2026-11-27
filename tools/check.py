@@ -580,9 +580,13 @@ def check_interpretations(rep):
         check_source(src, where, rep)
         if src.get("kind") == "book" and books.book(src.get("book", "")):
             used_books.add(src["book"])
+        about_enoch = any(str(p).startswith("1En.") for p in it.get("places") or [])
         for c in it.get("lemmas", []):
-            if c not in lexemes():
-                rep.error(where, f"слова {c} нет в корпусе")
+            if c in lexemes():
+                continue
+            if about_enoch and c in geez_lexemes():
+                continue
+            rep.error(where, f"слова {c} нет в корпусе")
         for ref in it.get("places", []):
             if not ref_exists(ref):
                 rep.error(where, f"места {ref} нет в корпусе")

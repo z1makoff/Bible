@@ -189,6 +189,27 @@ class CheckGen11(unittest.TestCase):
     def test_letters_ignore_hyphenation_and_quotes(self):
         self.assertEqual(check.books.letters("dell’ac-\nqua «là-acque»"), check.books.letters("dell'acqua \"là acque\""))
 
+    def test_enoch_place_and_geez_lemma(self):
+        self.assertTrue(check.ref_exists("1En.1.1"))
+        self.assertFalse(check.ref_exists("1En.999.1"))
+        lemma = next(iter(check.geez_lexemes()))
+        self.assertTrue(str(lemma).startswith("L"))
+        self.assertNotIn(lemma, check.lexemes())
+        self.with_book(found=True)
+        it = self.interpretation(**self.book_source())
+        it["places"] = ["1En.1.1"]
+        it["lemmas"] = [lemma]
+        it["support"] = [{"claim": "часть", "grade": "compatible", "for": ["1En.1.1"], "against": []}]
+        self.assertEqual(self.run_check(interpretation=it).errors, [])
+        it_ot = self.interpretation(**self.book_source())
+        it_ot["lemmas"] = [lemma]
+        self.assertError(self.run_check(interpretation=it_ot), "нет в корпусе")
+        it_bad = self.interpretation(**self.book_source())
+        it_bad["places"] = ["1En.1.1"]
+        it_bad["lemmas"] = ["Lno-such-lemma"]
+        it_bad["support"] = [{"claim": "часть", "grade": "compatible", "for": ["1En.1.1"], "against": []}]
+        self.assertError(self.run_check(interpretation=it_bad), "нет в корпусе")
+
 
 class StemMatch(unittest.TestCase):
     def test_long_stem_inside_word(self):
