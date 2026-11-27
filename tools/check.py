@@ -508,6 +508,12 @@ def check_chapter(path, lex, rep, version):
         rep.warn(where0, f"подготовлена по правилам {tr.get('rules')}, действуют {version}")
     if tr.get("status") not in CHAPTER_STATUSES:
         rep.error(where0, f"неизвестный статус «{tr.get('status')}»")
+    if book == "1En" and tr.get("status") in ("ready", "reviewed"):
+        # ФУНДАМЕНТ §6, 25.11.2026: готово — только после двух пословных проверок разметки
+        unchecked = sorted(wid for wid, w in enoch_morph(chapter).items() if w.get("status") != "checked")
+        if unchecked:
+            rep.error(where0, f"глава отмечена готовой, но разметка {len(unchecked)} слов не проверена "
+                              f"дважды (первые: {', '.join(unchecked[:5])})")
     src_verses = {v["n"]: v for v in src["verses"]}
     done = {v.get("n") for v in tr.get("verses", [])}
     if done != set(src_verses):
