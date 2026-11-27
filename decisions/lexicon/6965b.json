@@ -2,6 +2,9 @@
   "key": "6965b",
   "kind": "word",
   "display": "qum",
+  "displayForms": [
+    "yeqimennu"
+  ],
   "senses": [
     {
       "id": "arise",
@@ -61,6 +64,11 @@
       "date": "2026-10-31",
       "by": "claude",
       "change": "основа «воздвиж» — Чис 9:15"
+    },
+    {
+      "date": "2026-11-27",
+      "by": "sonnet",
+      "change": "форма yeqimennu (Чис 24:9, латиница: hiphil «поднять» — значение не вводится, «поднять» занято nasa) — решение Opus, Чис 22–25, находка 25"
     }
   ]
 }

@@ -105,6 +105,27 @@ class CheckGen11(unittest.TestCase):
         rep = self.run_check(self.edited(2, t="Elohiym"))
         self.assertError(rep, "латинская форма должна быть «Elohim»")
 
+    def test_latin_form_capital_first_letter(self):
+        # Заглавная в начале прямой речи (Чис 22:34 Chata, 24:20 Reshit) — без исключения x
+        v = self.edited(0, t="Reshit", k="lat")
+        del v["spans"][0]["s"]
+        rep = self.run_check(v)
+        self.assertFalse(any("латинская форма" in e for e in rep.errors), rep.errors)
+        for wrong in ("RESHIT", "ReShit", "Reshiyt"):
+            v["spans"][0]["t"] = wrong
+            rep = self.run_check(v)
+            self.assertError(rep, "латинская форма должна быть «reshit»")
+
+    def test_function_span_on_content_lemma_needs_exception(self):
+        # Ошибка леммы OSHB (Чис 24:20 adei под 5703): служебный фрагмент на значимом слове — только с x
+        v = self.edited(5, k="fn")
+        del v["spans"][5]["s"]
+        rep = self.run_check(v)
+        self.assertError(rep, "передано только служебной частью")
+        v["spans"][5]["x"] = "OSHB: лемма ошибочна, по форме служебное слово"
+        rep = self.run_check(v)
+        self.assertEqual(rep.errors, [])
+
     def test_word_without_decision(self):
         (check.LEXICON / "776.json").unlink()
         rep = self.run_check()

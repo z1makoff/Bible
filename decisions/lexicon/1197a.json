@@ -2,6 +2,9 @@
   "key": "1197a",
   "kind": "word",
   "display": "baar",
+  "displayForms": [
+    "le-va'er"
+  ],
   "senses": [
     {
       "id": "burn",
@@ -34,6 +37,11 @@
       "date": "2026-10-21",
       "by": "claude",
       "change": "основа «жёг» — Исх 22:5"
+    },
+    {
+      "date": "2026-11-27",
+      "by": "sonnet",
+      "change": "форма le-va'er (Чис 24:22, латиница: piel «сжечь / вычистить» — живы оба) — решение Opus, Чис 22–25, находка 18"
     }
   ]
 }

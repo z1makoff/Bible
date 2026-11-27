@@ -349,6 +349,12 @@ def load_geez_lexicon(rep):
     return entries
 
 
+def lat_form_ok(t, allowed):
+    """Латинская форма из словаря; заглавная первая буква (начало фразы или прямой речи:
+    Chata, Reshit) разрешена без исключения x (решение Opus по Чис 22–25, находка 25)."""
+    return any(t == a or (a and t == a[0].upper() + a[1:]) for a in allowed)
+
+
 def stem_at_word_start(stem, text):
     """Основа ищется внутри слова (при-ходить, две-сти), но короткая (1–2 буквы) — только
     в начале слова или после приставки (по-шли, на-поил): иначе «дн» находится в «сегодня»."""
@@ -387,7 +393,7 @@ def check_geez_content(sp, w, keys, lex, rep, here, wid):
         if not known:
             return
         allowed = [form for entry in known for form in [entry["display"], *entry.get("displayForms", [])]]
-        if sp["t"] not in allowed and not sp.get("x"):
+        if not lat_form_ok(sp["t"], allowed) and not sp.get("x"):
             rep.error(here, f"латинская форма должна быть «{'» или «'.join(allowed)}» (словарь решений)")
         return
     if not known:
@@ -560,6 +566,12 @@ def check_chapter(path, lex, rep, version):
                 w = all_words[wid]
                 keys = content_lemmas(w)
                 if k == "fn":
+                    if book != "1En" and sp.get("x") and keys and not any(
+                            lex.get(c, {}).get("kind") == "function" for c in keys):
+                        # Ошибка леммы OSHB: служебное слово размечено значимой леммой
+                        # (Чис 24:20, 24 adei — 5703 вместо 5704). Причина — в x.
+                        rendered.add(alt_of.get(wid, wid))
+                        continue
                     if not has_prefix(w) and not any(lex.get(c, {}).get("kind") == "function" for c in keys):
                         rep.error(here, f"{w['tr']}: служебным может быть только приставка, окончание или служебное слово")
                     if book == "1En":
@@ -584,7 +596,7 @@ def check_chapter(path, lex, rep, version):
                         continue
                     if k == "lat":
                         allowed = [e["display"]] + e.get("displayForms", [])
-                        if sp["t"] not in allowed and not sp.get("x"):
+                        if not lat_form_ok(sp["t"], allowed) and not sp.get("x"):
                             rep.error(here, f"латинская форма должна быть «{'» или «'.join(allowed)}» (словарь решений)")
                     else:
                         if e["kind"] in ("name", "divine"):
