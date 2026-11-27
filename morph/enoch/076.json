@@ -3382,18 +3382,20 @@
       "note": ""
     },
     "e10185": {
-      "status": "auto",
+      "status": "unsure",
       "segs": [
         {
-          "t": "እንት",
-          "lemma": "Lcddc0aae60324baa9922c63b7c27b716",
+          "t": "እንተ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": null,
-      "alts": [],
-      "note": ""
+      "alts": [
+        "Lcddc0aae60324baa9922c63b7c27b716"
+      ],
+      "note": "27.11.2026: текст по скану ed1 1851 (Menda typographica: legas እንተ pro እንት; sources/enoch-bm/ed1-scan-corrections.json); እንተ — относительное ж. р. при ኆኅት («которая»), ዘ n=7441, как e00853; было እንተ n=5741 по форме እንት"
     },
     "e10186": {
       "status": "auto",

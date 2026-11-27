@@ -557,15 +557,21 @@
           "morph": null
         },
         {
-          "t": "እእዜኒ",
+          "t": "ይእዜ",
           "lemma": "L21f1b623e6144131bafc8ffa33894e89",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L10203922dece4615bc001a6aa0e3f53a",
+          "prefix": null,
+          "morph": "Enc-ni"
         }
       ],
-      "gram": "наречие",
+      "gram": "наречие, частица",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "нет в словаре Дильмана | 27.11.2026: текст по скану ed1 1851 (Menda typographica: legas ወይእዜኒ pro ወእእዜኒ; sources/enoch-bm/ed1-scan-corrections.json); ወ + ይእዜ n=7767 + ኒ n=4756, как e00657"
     },
     "e01978": {
       "status": "checked",

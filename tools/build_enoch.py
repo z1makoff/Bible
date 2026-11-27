@@ -1,6 +1,6 @@
 """Собирает данные 1 Еноха. Перевода нет.
 
-Вход (только чтение): sources/enoch-bm, sources/dillmann-lexicon (zip),
+Вход (только чтение): sources/enoch-bm (TEI и ed1-scan-corrections.json), sources/dillmann-lexicon (zip),
 sources/first1k-enoch, sources/smirnov-enoch, morph/enoch, corpus-input/enoch-verses.json.
 Существующий enoch-verses.json не перезаписывается: его карта стихов важнее автоматики.
 
@@ -26,6 +26,7 @@ MORPH = ROOT / "morph" / "enoch"
 VERSES_PATH = ROOT / "corpus-input" / "enoch-verses.json"
 VARIANTS_PATH = ROOT / "corpus-input" / "enoch-variants.json"
 EXTRA_PATH = ROOT / "corpus-input" / "enoch-extra.json"
+SCAN_CORRECTIONS_PATH = SOURCES / "enoch-bm" / "ed1-scan-corrections.json"
 ZIP_NAME = "DillmannData-4b1cf257e7a51e72f509d8cb2d61d7d823e4ed3e.zip"
 
 NS_ID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -153,6 +154,8 @@ def load_editions(path):
             "n": int(n), "words": words, "stops": stops, "other": other,
             "brackets": brackets, "raw": raw,
         })
+    apply_scan_corrections(ed1)
+    scan_joins(ed1)
     eotc = []
     for div in chapters_of(editions["EOTCed"]):
         n = int(div.attrib.get("n"))
@@ -163,6 +166,85 @@ def load_editions(path):
             verses.append({"n": line.attrib.get("n"), "text": raw, "words": w})
         eotc.append({"n": n, "verses": verses})
     return ed1, eotc
+
+
+def apply_scan_corrections(ed1, path=None):
+    """Ошибки набора TEI и Menda typographica Дильмана, сверенные со сканом издания 1851.
+
+    Запись с apply=true заменяет текст слова id (номер по порядку в ed1) на scan; текст
+    в TEI должен совпадать с tei, иначе сборка останавливается. Число слов не меняется:
+    разрывы слов и вставка нового слова (apply=false) только записаны в файле.
+    """
+    path = SCAN_CORRECTIONS_PATH if path is None else path
+    if not path.exists():
+        return []
+    items = json.loads(path.read_text(encoding="utf-8"))
+    wanted = {}
+    for item in items:
+        if not item.get("apply"):
+            continue
+        if item["id"] in wanted:
+            raise SystemExit(f"{path.name}: {item['id']} повторяется")
+        wanted[item["id"]] = item
+    done = []
+    total = 0
+    for chapter in ed1:
+        for i, text in enumerate(chapter["words"]):
+            total += 1
+            item = wanted.pop(word_id(total), None)
+            if item is None:
+                continue
+            if text != item["tei"]:
+                raise SystemExit(
+                    f"{path.name}: {item['id']} в TEI «{text}», в файле исправлений «{item['tei']}»"
+                )
+            scan = item["scan"]
+            if not scan or any(ch.isspace() or ch in "፡።" for ch in scan):
+                raise SystemExit(f"{path.name}: {item['id']}: исправление должно быть одним словом")
+            chapter["words"][i] = scan
+            done.append(item["id"])
+    if wanted:
+        raise SystemExit(f"{path.name}: нет слов {sorted(wanted)}")
+    return done
+
+
+def scan_joins(ed1, path=None):
+    """Разрывы слов: в скане 1851 одно слово, в TEI два токена подряд.
+
+    Запись файла исправлений с apply=false, у которой в tei два токена через пробел,
+    даёт обоим словам пометку joined «eA+eB» (chapter["joined"]: индекс слова → пометка).
+    Токены не склеиваются, номера слов не меняются. Тексты токенов должны совпасть с tei.
+    """
+    path = SCAN_CORRECTIONS_PATH if path is None else path
+    if not path.exists():
+        return {}
+    items = json.loads(path.read_text(encoding="utf-8"))
+    wanted = {}
+    for item in items:
+        parts = item.get("tei", "").split()
+        if item.get("apply") or len(parts) != 2:
+            continue
+        first = item["id"]
+        second = word_id(int(first[1:]) + 1)
+        label = f"{first}+{second}"
+        wanted[first] = (parts[0], label)
+        wanted[second] = (parts[1], label)
+    out = {}
+    total = 0
+    for chapter in ed1:
+        chapter["joined"] = {}
+        for i, text in enumerate(chapter["words"]):
+            total += 1
+            hit = wanted.pop(word_id(total), None)
+            if hit is None:
+                continue
+            if text != hit[0]:
+                raise SystemExit(f"{path.name}: {word_id(total)} в TEI «{text}», в записи разрыва «{hit[0]}»")
+            chapter["joined"][i] = hit[1]
+            out[word_id(total)] = hit[1]
+    if wanted:
+        raise SystemExit(f"{path.name}: нет слов {sorted(wanted)}")
+    return out
 
 
 def align_chapter(ed_words, eotc_verses):
@@ -920,7 +1002,8 @@ def main():
     for chapter in ed1:
         n = chapter["n"]
         records = []
-        for text, stop, extra in zip(chapter["words"], chapter["stops"], chapter["other"]):
+        joined_at = chapter.get("joined") or {}
+        for idx, (text, stop, extra) in enumerate(zip(chapter["words"], chapter["stops"], chapter["other"])):
             total += 1
             tr, lat = translit_word(text)
             if tr is None:
@@ -941,6 +1024,8 @@ def main():
                 "stop": stop,
                 "other": extra,
             })
+            if idx in joined_at:
+                records[-1]["joined"] = joined_at[idx]
         if chapter["brackets"]:
             editorial_brackets.append({"chapter": n, "tokens": chapter["brackets"]})
         eotc_ch = eotc_by.get(n)
@@ -1009,6 +1094,8 @@ def main():
                     "lat": rec["lat"],
                     "lang": "G",
                 }
+                if rec.get("joined"):
+                    word["joined"] = rec["joined"]
                 apply_morph(word, morph.get(rec["id"]))
                 words_out.append(word)
                 all_words.append(word["id"])

@@ -1987,7 +1987,7 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ያጐጒዑኒ",
+          "t": "ያጔጒዑኒ",
           "lemma": "L2e4243f135284d30b60e73746fac8461",
           "prefix": null,
           "morph": null
@@ -1995,7 +1995,7 @@
       ],
       "gram": "глагол, непрошедшее, они, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: አጐጕአ n=8713. ያጐጒዑኒ: Дильман n=8713 አጐጕአ «ad festinandum incitare, urgere», цитирует Hen. 14,8 и прямо помечает ያጐጕኡኒ как lectio prava; в ed1 написано ያጐጒዑኒ."
+      "note": "Разбор Opus: አጐጕአ n=8713. ያጐጒዑኒ: Дильман n=8713 አጐጕአ «ad festinandum incitare, urgere», цитирует Hen. 14,8 и прямо помечает ያጐጕኡኒ как lectio prava; в ed1 написано ያጐጒዑኒ. | 27.11.2026: текст по скану ed1 1851 (Menda typographica: legas ያጔጕዑኒ pro ያጕጕዑኒ — исправлено то чтение, которое Дильман в n=8713 называет lectio prava; написание как e01530; sources/enoch-bm/ed1-scan-corrections.json): ያጐጒዑኒ → ያጔጒዑኒ"
     },
     "e01526": {
       "status": "checked",
@@ -5489,15 +5489,15 @@
       "status": "checked",
       "segs": [
         {
-          "t": "እርዕዱ",
+          "t": "እርዕድ",
           "lemma": "Le8bac065237f46509cf6aa808d9cc7d2",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "глагол, прошедшее, они",
+      "gram": "глагол, непрошедшее, я",
       "alts": [],
-      "note": "Разбор Opus: ርዕደ n=2326."
+      "note": "Разбор Opus: ርዕደ n=2326. | 27.11.2026: текст по скану ed1 1851 (стр. 10, PDF 16; sources/enoch-bm/ed1-scan-corrections.json); እርዕድ — 1 ед. непрошедшее, как 14:14 ወእርዕድ"
     },
     "e01729": {
       "status": "checked",

@@ -87,7 +87,7 @@ class Data:
         }
 
     def lexicon_entry(self, key):
-        folder = "geez" if str(key).startswith("L") else "lexicon"
+        folder = "geez" if str(key).startswith(("L", "N-")) else "lexicon"
         return read_json(ROOT / "decisions" / folder / f"{key}.json")
 
     def geez_lexemes(self):
@@ -149,6 +149,29 @@ class Data:
             "count": len((self.geez_occurrences().get(key) or {}).get("words") or []),
         }
 
+    def name_public(self, key):
+        """Карточка имени без статьи Дильмана (N-<латиница>): формы геэза и места — из самой карточки."""
+        card = self.lexicon_entry(key)
+        if not card or card.get("kind") != "name":
+            return None
+        forms = card.get("geez") or []
+        refs = sorted(set(card.get("places") or []),
+                      key=lambda r: [int(p) for p in r.split(".")[1:]])
+        return {
+            "key": key,
+            "info": {
+                "geez": True, "nameCard": True,
+                "lemma": forms[0] if forms else "",
+                "xlit": card.get("tr") or "",
+                "lat": (card.get("display") or "").lower(),
+                "n": None, "pos": [], "senses": [], "en": [], "greek": [],
+                "forms": forms,
+            },
+            "decision": card,
+            "occurrences": [{"book": "1En", "refs": refs}] if refs else [],
+            "count": len(refs),
+        }
+
     def interpretations(self, key, ref):
         out = []
         for p in sorted((ROOT / "interpretations").glob("*.json")):
@@ -166,8 +189,8 @@ class Data:
         return out
 
     def lexeme(self, key, ref):
-        if str(key).startswith("L"):
-            base = self.geez_public(key)
+        if str(key).startswith(("L", "N-")):
+            base = self.name_public(key) if str(key).startswith("N-") else self.geez_public(key)
             if base is None:
                 return None
             notes = read_json(USER / "notes.json", {})
@@ -313,7 +336,7 @@ class Handler(SimpleHTTPRequestHandler):
         if m and m.group(1) in d.book_ids:
             ch = d.chapter(m.group(1), int(m.group(2)))
             return self.send_json(ch) if ch else self.send_json({"error": "нет такой главы"}, 404)
-        m = re.fullmatch(r"/api/lexeme/(L[0-9a-fA-F]+|\d+[a-z]?)", path)
+        m = re.fullmatch(r"/api/lexeme/(N-[A-Za-z][A-Za-z0-9\-]*|L[0-9a-fA-F]+|\d+[a-z]?)", path)
         if m:
             ref = parse_qs(urlparse(self.path).query).get("ref", [""])[0]
             lx = d.lexeme(m.group(1), ref)
@@ -337,7 +360,7 @@ class Handler(SimpleHTTPRequestHandler):
         with LOCK:
             if path == "/api/note":
                 target, text = str(body.get("target", "")), str(body.get("text", "")).strip()
-                if not re.fullmatch(r"(lexeme:(?:\d+[a-z]?|L[0-9a-fA-F]+)|place:[1-3]?[A-Za-z]+\.\d+\.\d+:\w+|verse:[1-3]?[A-Za-z]+\.\d+\.\d+)", target):
+                if not re.fullmatch(r"(lexeme:(?:\d+[a-z]?|L[0-9a-fA-F]+|N-[A-Za-z][A-Za-z0-9\-]*)|place:[1-3]?[A-Za-z]+\.\d+\.\d+:\w+|verse:[1-3]?[A-Za-z]+\.\d+\.\d+)", target):
                     return self.send_json({"error": "неверная цель заметки"}, 400)
                 notes = read_json(USER / "notes.json", {})
                 before = notes.get(target)

@@ -95,7 +95,7 @@ def main():
 
     geez_cards = 0
     for key in sorted(geez_keys):
-        card = d.geez_public(key)
+        card = d.name_public(key) if key.startswith("N-") else d.geez_public(key)
         if not card:
             continue
         card["interpretations"] = by_lemma.get(key, [])

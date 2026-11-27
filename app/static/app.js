@@ -341,7 +341,12 @@ function renderHebrew(v) {
 const GRC_EDITION = { flemming1901: "Флемминг 1901", swete1905: "Суит 1905" };
 
 function renderGeez(v) {
-  const words = v.words.map((w) => `<span class="hw" data-w="${esc(w.id)}" tabindex="0">${esc(w.text)}</span>`).join(" ");
+  // joined «eA+eB»: в скане 1851 одно слово, в TEI два токена — показываем слитно, без пробела
+  const words = v.words.map((w, i) => {
+    const title = w.joined ? ` title="В издании 1851 одно слово (в TEI разорвано на два)"` : "";
+    const glue = w.joined && v.words[i + 1]?.joined === w.joined;
+    return `<span class="hw" data-w="${esc(w.id)}" tabindex="0"${title}>${esc(w.text)}</span>${glue ? "" : " "}`;
+  }).join("").trimEnd();
   return `<p class="gez" lang="gez">${words}</p>`;
 }
 
@@ -582,7 +587,15 @@ function dillmannBlock(info) {
   return html + `</details>`;
 }
 
+function nameArticleBlock(info) {
+  const forms = (info.forms || []).map((f) => `<span lang="gez">${esc(f)}</span>`).join(", ");
+  return `<details class="dicts" open><summary>Словарь Дильмана</summary>
+    <p class="muted">У Дильмана статьи нет: имя засвидетельствовано только в тексте 1 Еноха.</p>
+    ${forms ? `<p>Формы в тексте: ${forms}</p>` : ""}</details>`;
+}
+
 function dictionariesBlock(info) {
+  if (info?.nameCard) return nameArticleBlock(info);
   if (info?.geez) return dillmannBlock(info);
   const parts = [];
   if (info.bdb) parts.push(`<p><b>BDB:</b> ${info.bdb.senses ? info.bdb.senses.map(esc).join("; ") : esc(info.bdb.text)}</p>`);

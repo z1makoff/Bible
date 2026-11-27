@@ -130,6 +130,7 @@ def clear_enoch_caches():
 GEEZ_CHAR = re.compile(r"[\u1200-\u137F]")
 DILLMANN_EVIDENCE = re.compile(r"^Dillmann:\s*(\S.*)$")
 ENOCH_REF = re.compile(r"^1En\.(\d+)\.(\d+)$")
+NAME_KEY = re.compile(r"N-[A-Za-z][A-Za-z0-9\-]*")
 
 
 def enoch_ref_exists(ref):
@@ -220,11 +221,50 @@ def load_lexicon(rep):
     return entries
 
 
+def check_name_card(e, key, where, rep):
+    """Карточка имени без статьи Дильмана (N-<латиница>): kind name, формы геэза и места.
+
+    Статьи Дильмана у такого имени нет, поэтому n и head не требуются; свидетельство —
+    места 1En.c.v, где в разметке стоит эта лемма-карточка.
+    """
+    if not NAME_KEY.fullmatch(key or ""):
+        rep.error(where, f"ключ карточки имени «{key}» должен быть вида N-<латиница>")
+    if e.get("kind") != "name":
+        rep.error(where, f"карточка имени должна иметь kind name, а не «{e.get('kind')}»")
+    display = e.get("display")
+    if not display:
+        rep.error(where, "нет латинской формы (display)")
+    elif key != f"N-{display}":
+        rep.error(where, f"ключ «{key}» не совпадает с латинской формой «{display}» (ожидается N-{display})")
+    forms = e.get("geez")
+    if not forms or not isinstance(forms, list) or not all(isinstance(f, str) and f for f in forms):
+        rep.error(where, "нет форм геэза (geez — непустой список строк)")
+    if not e.get("notes"):
+        rep.error(where, "нет заметки (notes): у Дильмана статьи нет, откуда имя")
+    if e.get("status") not in STATUSES:
+        rep.error(where, f"неизвестный статус «{e.get('status')}»")
+    if not e.get("history"):
+        rep.error(where, "нет истории изменений")
+    places = e.get("places")
+    if not places or not isinstance(places, list):
+        rep.error(where, "нет мест (places — непустой список 1En.c.v)")
+        return
+    for ref in places:
+        if not isinstance(ref, str) or not ENOCH_REF.fullmatch(ref.strip()):
+            rep.error(where, f"место «{ref}» должно быть вида 1En.c.v")
+            continue
+        if not enoch_ref_exists(ref):
+            rep.error(where, f"места {ref} нет в корпусе")
+        elif ref.strip() not in enoch_lemma_verses().get(key, set()):
+            rep.error(where, f"в {ref} этой леммы-карточки нет в разметке")
+
+
 def load_geez_lexicon(rep):
     """Словарь решений геэза: та же схема, что у ВЗ, плюс n и head статьи Дильмана.
 
     Свидетельство — место 1En.c.v, где эта лемма стоит, или строка «Dillmann: …»,
     которая есть в тексте статьи и в том же смысле есть геэзский пример.
+    Карточки имён без статьи Дильмана (N-<латиница>) проверяются отдельно.
     """
     entries = {}
     if not GEEZ_LEXICON.exists():
@@ -243,8 +283,12 @@ def load_geez_lexicon(rep):
         key = e.get("key")
         if key != path.stem:
             rep.error(where, f"ключ «{key}» не совпадает с именем файла")
+        if isinstance(key, str) and key.startswith("N-"):
+            check_name_card(e, key, where, rep)
+            entries[key] = e
+            continue
         if not isinstance(key, str) or not re.fullmatch(r"L[0-9a-fA-F]+", key):
-            rep.error(where, f"ключ геэза «{key}» должен быть вида L…")
+            rep.error(where, f"ключ геэза «{key}» должен быть вида L… или N-…")
         art = articles.get(key) if isinstance(key, str) else None
         if art is None:
             rep.error(where, f"статьи «{key}» нет в словаре Дильмана")
@@ -373,6 +417,77 @@ def check_geez_content(sp, w, keys, lex, rep, here, wid):
     if not sp.get("x") and not any(stem_at_word_start(stem, sp["t"]) for stem in match[1]["stems"]):
         rep.error(here, f"для значения «{sid}» по словарю решений ожидается «{match[1]['ru']}»; "
                         "если здесь иначе, нужно исключение с причиной (x)")
+
+
+LAT_TOKEN = re.compile(r"[A-Za-z][A-Za-z0-9\-]*")
+
+
+def gray_name_warnings(v, words, rep, where):
+    """Серая вставка, повторяющая слово корпуса из omit (имя или число без статьи Дильмана).
+
+    Решение пользователя 25.11.2026: такие имена идут обычной латиницей с карточкой имени,
+    а не серой вставкой. Здесь только предупреждение — данные правит сценарий переноса.
+    """
+    omit = v.get("omit", {})
+    if not omit:
+        return
+    ins = [s for s in v.get("spans", []) if s.get("k") == "ins" and not s.get("w")]
+    if not ins:
+        return
+    for wid, reason in omit.items():
+        w = words.get(wid)
+        if not w:
+            continue
+        reason = str(reason)
+        gram = w.get("gram") or ""
+        note = w.get("note") or ""
+        is_name = gram == "имя" or "имя" in note or "имя" in reason
+        is_number = gram.startswith("числ") or gram == "число"
+        if not (is_name or is_number):
+            continue
+        lat = (w.get("lat") or "").lower()
+        for s in ins:
+            t = s.get("t", "")
+            core = next((m for m in LAT_TOKEN.findall(t) if m[0].isupper()), None)
+            if is_name and core and (core.lower() == lat
+                                     or re.search(r"(?<![A-Za-z])" + re.escape(core) + r"(?![A-Za-z])", reason)):
+                rep.warn(where, f"{w.get('tr')} ({wid}): имя есть в тексте — дай латиницей (k: lat, карточка имени), "
+                                f"а не серой вставкой «{t}»")
+                break
+            if is_number and t and t in reason:
+                rep.warn(where, f"{w.get('tr')} ({wid}): число есть в тексте — дай латиницей или числительным, "
+                                f"а не серой вставкой «{t}»")
+                break
+
+
+GEEZ_DIGITS = re.compile(r"^[፩-፼]+$")
+
+
+def digit_warnings(v, words, lex, rep, where):
+    """Цифра ed1 внутри слова (сегмент ፩…፼) без своего фрагмента.
+
+    Решение Opus 27.11.2026 (как 6:6, 60:1): число из текста — русское числительное
+    со спаном w:[id] и значением цифры, а не серая вставка и не служебный фрагмент.
+    Предупреждение, если у цифры нет леммы или ни один фрагмент слова не несёт значения её леммы.
+    Слова из omit не проверяются: там своя причина (и gray_name_warnings).
+    """
+    omit = v.get("omit", {})
+    spans = [s for s in v.get("spans", []) if s.get("k") not in ("ins", "p", "fn")]
+    for wid, w in words.items():
+        if wid in omit:
+            continue
+        digits = [s for s in w.get("segs") or [] if GEEZ_DIGITS.match(s.get("t") or "")]
+        if not digits:
+            continue
+        bare = [s["t"] for s in digits if not s.get("lemma")]
+        if bare:
+            rep.warn(where, f"{w.get('tr')} ({wid}): у цифры {' '.join(bare)} нет леммы — число не передать своим фрагментом")
+            continue
+        senses = {x["id"] for s in digits for x in lex.get(s["lemma"], {}).get("senses", [])}
+        given = {sense_of(sp, wid) for sp in spans if wid in sp.get("w", [])}
+        if not senses & given:
+            rep.warn(where, f"{w.get('tr')} ({wid}): число есть в тексте, но у цифры нет своего фрагмента "
+                            "(числительное со значением цифры, не серая вставка и не служебное)")
 
 
 def check_chapter(path, lex, rep, version):
@@ -514,6 +629,8 @@ def check_chapter(path, lex, rep, version):
                 status = w.get("status")
                 if status != "checked":
                     rep.warn(where, f"слово {w.get('tr')} ({wid}): разметка «{status or 'нет'}», не checked")
+            gray_name_warnings(v, words, rep, where)
+            digit_warnings(v, words, lex, rep, where)
         for wid, place in v.get("places", {}).items():
             if wid not in all_words:
                 rep.error(where, f"разбор места: слова {wid} нет в стихе")
@@ -586,6 +703,8 @@ def check_interpretations(rep):
                 continue
             if about_enoch and c in geez_lexemes():
                 continue
+            if about_enoch and isinstance(c, str) and c.startswith("N-") and (GEEZ_LEXICON / f"{c}.json").exists():
+                continue
             rep.error(where, f"слова {c} нет в корпусе")
         for ref in it.get("places", []):
             if not ref_exists(ref):
@@ -647,8 +766,13 @@ def check_enoch(rep):
                 rep.error(where, f"{wid}: неизвестный статус {w['status']}")
             lemmas = [s["lemma"] for s in w["segs"] if s.get("lemma")]
             for lemma in lemmas + list(w.get("alts") or []):
-                if lemma not in geez:
-                    rep.error(where, f"{wid}: леммы {lemma} нет в словаре Дильмана")
+                if lemma in geez:
+                    continue
+                if isinstance(lemma, str) and lemma.startswith("N-"):
+                    if not (GEEZ_LEXICON / f"{lemma}.json").exists():
+                        rep.error(where, f"{wid}: карточки имени {lemma} нет в decisions/geez")
+                    continue
+                rep.error(where, f"{wid}: леммы {lemma} нет в словаре Дильмана")
             if w["status"] == "checked" and not lemmas and w.get("gram") != "числительное":
                 rep.error(where, f"{wid}: проверенное слово без леммы")
             if words and "".join(s["t"] for s in w["segs"]) != words.get(wid):

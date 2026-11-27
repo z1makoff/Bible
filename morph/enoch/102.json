@@ -5,6 +5,12 @@
       "status": "unsure",
       "segs": [
         {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
           "t": "በ",
           "lemma": null,
           "prefix": "b",
@@ -21,7 +27,7 @@
       "alts": [
         "Lc162b97441554a01b8d7f69294ab9347"
       ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ውእቱ n=6672"
+      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ውእቱ n=6672 | 27.11.2026: текст по скану ed1 1851 (Menda typographica: legas ወበእማንቱ pro በንማንቱ (в тексте напечатано በእማንቱ); sources/enoch-bm/ed1-scan-corrections.json); добавлено ወ"
     },
     "e16432": {
       "status": "auto",

@@ -320,6 +320,19 @@ class CorpusTest(unittest.TestCase):
             total += len(words)
         self.assertEqual(total, sum(len(ch["words"]) for ch in self.ed1))
 
+    def test_joined_pairs_are_adjacent(self):
+        """Разрыв слова (скан 1851): оба токена подряд и с одной пометкой joined «eA+eB»."""
+        words = [w for ch in self.chapters for v in ch["verses"] for w in v["words"]]
+        labels = {}
+        for i, word in enumerate(words):
+            if "joined" in word:
+                labels.setdefault(word["joined"], []).append(i)
+        self.assertIn("e03424+e03425", labels)  # 32:2 አድባ ር
+        for label, idx in labels.items():
+            first, second = label.split("+")
+            self.assertEqual([words[i]["id"] for i in idx], [first, second], label)
+            self.assertEqual(idx[1], idx[0] + 1, label)
+
     def test_no_word_lost_or_repeated_in_verses(self):
         for chapter in self.chapters:
             seen = []
