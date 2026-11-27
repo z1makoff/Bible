@@ -1885,15 +1885,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ይጼውዑኒ",
+          "t": "ይጼውዑ",
           "lemma": "Ld77e419a4a0f4edca01141e62f52d83c",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, они, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: ጸውዐ n=9470."
+      "note": "Разбор Opus: ጸውዐ n=9470. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01520": {
       "status": "checked",
@@ -1919,15 +1925,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ይጼውዐኒ",
+          "t": "ይጼውዐ",
           "lemma": "Ld77e419a4a0f4edca01141e62f52d83c",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, он, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: ጸውዐ n=9470."
+      "note": "Разбор Opus: ጸውዐ n=9470. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01522": {
       "status": "checked",
@@ -1987,15 +1999,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ያጔጒዑኒ",
+          "t": "ያጔጒዑ",
           "lemma": "L2e4243f135284d30b60e73746fac8461",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, они, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: አጐጕአ n=8713. ያጐጒዑኒ: Дильман n=8713 አጐጕአ «ad festinandum incitare, urgere», цитирует Hen. 14,8 и прямо помечает ያጐጕኡኒ как lectio prava; в ed1 написано ያጐጒዑኒ. | 27.11.2026: текст по скану ed1 1851 (Menda typographica: legas ያጔጕዑኒ pro ያጕጕዑኒ — исправлено то чтение, которое Дильман в n=8713 называет lectio prava; написание как e01530; sources/enoch-bm/ed1-scan-corrections.json): ያጐጒዑኒ → ያጔጒዑኒ"
+      "note": "Разбор Opus: አጐጕአ n=8713. ያጐጒዑኒ: Дильман n=8713 አጐጕአ «ad festinandum incitare, urgere», цитирует Hen. 14,8 и прямо помечает ያጐጕኡኒ как lectio prava; в ed1 написано ያጐጒዑኒ. | 27.11.2026: текст по скану ed1 1851 (Menda typographica: legas ያጔጕዑኒ pro ያጕጕዑኒ — исправлено то чтение, которое Дильман в n=8713 называет lectio prava; написание как e01530; sources/enoch-bm/ed1-scan-corrections.json): ያጐጒዑኒ → ያጔጒዑኒ Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01526": {
       "status": "checked",
@@ -2007,15 +2025,21 @@
           "morph": null
         },
         {
-          "t": "ያጽዕቁኒ",
+          "t": "ያጽዕቁ",
           "lemma": "L0739730f929d485d945575bc4573730b",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, они, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: форма II основы (приставка ያ-), статья I была ошибкой таблицы. Разбор Opus: ጽዕቀ n=9498."
+      "note": "Разбор Opus: форма II основы (приставка ያ-), статья I была ошибкой таблицы. Разбор Opus: ጽዕቀ n=9498. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01527": {
       "status": "checked",
@@ -2061,8 +2085,14 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ያሰርሩኒ",
+          "t": "ያሰርሩ",
           "lemma": "L2ca82cb75f1c42f69ada786b3e3f9790",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
@@ -2073,7 +2103,7 @@
         "L52a44572421641fa828001611a61f3d9",
         "La2e966e8c8244db390a0f817699a589b"
       ],
-      "note": "ያሰርሩኒ: приставка ያ- и ኒ «меня». Дильман n=2577 አስረረ «volare facere» прямо цитирует Hen. 14,8; рядом ሰረረ n=2576 «volare, de nubibus, de angelis», «evolare», и «cum vehementia ferri, insilire». Греческий ἐξεπέτασάν με. Значение не выбираю: «заставили лететь» и «понесли» — оба в статьях; ሠረረ n=1754 и ሣረረ n=1757 остаются в альтернативах."
+      "note": "ያሰርሩኒ: приставка ያ- и ኒ «меня». Дильман n=2577 አስረረ «volare facere» прямо цитирует Hen. 14,8; рядом ሰረረ n=2576 «volare, de nubibus, de angelis», «evolare», и «cum vehementia ferri, insilire». Греческий ἐξεπέτασάν με. Значение не выбираю: «заставили лететь» и «понесли» — оба в статьях; ሠረረ n=1754 и ሣረረ n=1757 остаются в альтернативах. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01530": {
       "status": "checked",
@@ -2085,15 +2115,21 @@
           "morph": null
         },
         {
-          "t": "ያጔጒዑኒ",
+          "t": "ያጔጒዑ",
           "lemma": "L2e4243f135284d30b60e73746fac8461",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, они, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: አጐጕአ n=8713."
+      "note": "Разбор Opus: አጐጕአ n=8713. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01531": {
       "status": "checked",
@@ -2365,15 +2401,21 @@
       "status": "checked",
       "segs": [
         {
-          "t": "ያፍርሀኒ",
+          "t": "ያፍርሀ",
           "lemma": "Lb2584e5582884ca5af926ffeb74a8dee",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, непрошедшее, он, с «меня»",
       "alts": [],
-      "note": "Разбор Opus: አፍርሀ n=9885."
+      "note": "Разбор Opus: አፍርሀ n=9885. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01548": {
       "status": "checked",
@@ -5569,15 +5611,21 @@
           "morph": null
         },
         {
-          "t": "ይቤለኒ",
+          "t": "ይቤለ",
           "lemma": "L3b4d830677ef46c0beaf9f1c172d2d24",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "глагол, прошедшее, он, с «мне»",
       "alts": [],
-      "note": "Разбор Opus: ብህለ n=3743."
+      "note": "Разбор Opus: ብህለ n=3743. Opus 27.11: ኒ n=4755 отделён (единое правило для «меня/мне»)."
     },
     "e01733": {
       "status": "checked",
