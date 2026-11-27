@@ -94,11 +94,21 @@ function deskTracts() {
   ];
 }
 
+function animateMain(cls) {
+  const m = $("#main");
+  m.classList.remove("from-desk", "view-fade", "turn-next", "turn-prev");
+  if (!cls) return;
+  void m.offsetWidth;
+  m.classList.add(cls);
+}
+
 function renderDesk() {
+  document.body.classList.remove("leaving-to-desk");
   $("#where").hidden = true;
   $("#toggles").hidden = true;
   $("#tractLink").hidden = true;
   closeCard();
+  animateMain(null);
   document.body.classList.add("on-desk");
   const from = state.tract;
   state.tract = null;
@@ -106,15 +116,18 @@ function renderDesk() {
   Desk.show($("#main"), deskTracts(), { from, local: LOCAL, onOpen: (href) => { location.hash = href; } });
 }
 
-// Уход со стола в трактат: стол убирается, страница трактата проявляется.
+// Уход со стола в трактат: стол убирается, шапка и страница трактата плавно проявляются.
 function enterTract(tract, showLink) {
+  document.body.classList.remove("leaving-to-desk");
   const fromDesk = document.body.classList.contains("on-desk");
   if (fromDesk) {
     Desk.hide();
     document.body.classList.remove("on-desk");
-    $("#main").classList.remove("from-desk");
-    void $("#main").offsetWidth;
-    $("#main").classList.add("from-desk");
+    const bar = $(".bar");
+    bar.classList.remove("from-desk");
+    void bar.offsetWidth;
+    bar.classList.add("from-desk");
+    animateMain("from-desk");
   }
   state.tract = tract;
   const link = $("#tractLink");
@@ -126,6 +139,7 @@ function enterTract(tract, showLink) {
     link.textContent = "Ветхий Завет";
   }
   link.hidden = !showLink;
+  return fromDesk;
 }
 
 function layerLabel(id, visible) {
@@ -154,10 +168,11 @@ function renderEnochMissing() {
 // ---------- библиотека ----------
 
 function renderLibrary() {
-  enterTract("ot", false);
+  const fromDesk = enterTract("ot", false);
   $("#where").hidden = true;
   $("#toggles").hidden = true;
   closeCard();
+  if (!fromDesk) animateMain("view-fade");
   const last = state.settings.last;
   let html = `<section class="library"><h1>Ветхий Завет</h1>`;
   if (last) {
@@ -224,10 +239,11 @@ async function importData(f) {
 function renderBook(id) {
   const b = state.byId[id];
   const enoch = id === "1En";
-  enterTract(enoch ? "enoch" : "ot", !enoch);
+  const fromDesk = enterTract(enoch ? "enoch" : "ot", !enoch);
   $("#where").hidden = true;
   $("#toggles").hidden = true;
   closeCard();
+  if (!fromDesk) animateMain("view-fade");
   const title = enoch ? "Книга Еноха" : b.name;
   const route = enoch ? "enoch" : id;
   let html = `<section class="library"><h1>${esc(title)}</h1><div class="chapters">`;
@@ -247,9 +263,15 @@ async function openChapter(book, chapter, verse, lookup = false) {
   const b = state.byId[book];
   const enoch = book === "1En";
   if (!b || chapter < 1 || chapter > b.chapters) return enoch ? renderBook("1En") : renderLibrary();
+  const prevCh = state.chapter;
   const data = await api(`/api/chapter/${book}/${chapter}`);
   state.chapter = data;
-  enterTract(enoch ? "enoch" : "ot", true);
+  const fromDesk = enterTract(enoch ? "enoch" : "ot", true);
+  if (!fromDesk) {
+    const dir = state.navDir || (prevCh && prevCh.book === book && prevCh.chapter !== chapter ? (chapter > prevCh.chapter ? "turn-next" : "turn-prev") : "view-fade");
+    animateMain(dir);
+  }
+  state.navDir = null;
   $("#where").hidden = false;
   $("#toggles").hidden = false;
   const back = enoch ? "enoch" : book;
@@ -724,8 +746,21 @@ function step(delta) {
   const ch = state.chapter;
   if (!ch || $("#where").hidden) return;
   const n = ch.chapter + delta;
-  if (n >= 1 && n <= state.byId[ch.book].chapters) location.hash = `#/${hashBook(ch.book)}/${n}`;
+  if (n >= 1 && n <= state.byId[ch.book].chapters) {
+    state.navDir = delta > 0 ? "turn-next" : "turn-prev";
+    location.hash = `#/${hashBook(ch.book)}/${n}`;
+  }
 }
+
+// Плавный возврат на стол: страница коротко затухает в тон фона перед обратной анимацией книги.
+$(".bar .home").addEventListener("click", (e) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+  if (document.body.classList.contains("on-desk") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  e.preventDefault();
+  if (document.body.classList.contains("leaving-to-desk")) return;
+  document.body.classList.add("leaving-to-desk");
+  setTimeout(() => { location.hash = "#/"; }, 150);
+});
 
 document.addEventListener("click", (e) => {
   const link = e.target.closest('#card a[href^="#/"]');

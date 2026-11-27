@@ -1,5 +1,5 @@
 // Стол — стартовый экран: на нём лежат трактаты (Танах, Книга Еноха, …).
-// Выбранный трактат анимацией выезжает, раскрывается и переходит в страницу чтения;
+// Выбранный трактат единым плавным движением выезжает, раскрывается и переходит в страницу чтения;
 // при возврате на стол та же анимация идёт обратно.
 // На сайте и телефоне стол двумерный с перспективой (CSS), в программе на компьютере — 3D (desk3d.js, Three.js);
 // без WebGL программа тоже показывает двумерный стол.
@@ -7,7 +7,7 @@
 
 const Desk = (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-  const EASE = "cubic-bezier(.2,.7,.2,1)";
+  const TOTAL = 1160;
   const GEEZ = "ቃለ፡ በረከት፡ ዘሄኖክ፡";
   const HEBREW = "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ";
   let token = 0;  // каждый показ или уход со стола отменяет незаконченную анимацию
@@ -68,7 +68,7 @@ const Desk = (() => {
     const open = async (t, href) => {
       if (busy) return;
       busy = true;
-      const ok = await run(plan(desk, t), my);
+      const ok = await run(plan(desk, t), my, false);
       if (ok) opts.onOpen(href);
     };
     for (const t of tracts) {
@@ -81,7 +81,7 @@ const Desk = (() => {
     if (from) close(desk, from, my);
   }
 
-  // Шаги открытия: группы анимаций [элемент, кадры, длительность], группы идут друг за другом.
+  // Единый перекрывающийся таймлайн: все дорожки идут параллельно с задержками, без пауз между шагами.
   function plan(desk, t) {
     const el = desk.querySelector(`[data-id="${t.id}"]`);
     const obj = el.querySelector(".obj");
@@ -95,44 +95,77 @@ const Desk = (() => {
     const s = desk.getBoundingClientRect();
     const dx = s.left + s.width / 2 - (r.left + r.width / 2);
     const dy = s.top + s.height / 2 - (r.top + r.height / 2);
-    const k = Math.min(s.height * 0.5 / r.height, s.width * 0.8 / r.width, 2.4);
-    const mid = `translate(${dx}px, ${dy}px) rotateX(0deg) rotateZ(0deg) scale(${k})`;
-    const near = `translate(${dx}px, ${dy}px) rotateX(0deg) rotateZ(0deg) scale(${k * 2.4})`;
-    const fade = (e) => [e, [{ opacity: getComputedStyle(e).opacity }, { opacity: 0 }], 320];
+    const k = Math.min((s.height * 0.5) / r.height, (s.width * 0.8) / r.width, 2.4);
+    const spreadShift = t.kind === "codex" ? r.width * k * 0.16 : 0;
+    const mid = `translate(${dx + spreadShift}px, ${dy}px) rotateX(6deg) rotateZ(0deg) scale(${k})`;
+    const near = `translate(${dx + spreadShift}px, ${dy}px) rotateX(0deg) rotateZ(0deg) scale(${k * 2.45})`;
+
+    const tracks = [];
     const others = [...desk.querySelectorAll(".tract-item, .desk-head")].filter((e) => e !== el)
       .concat([...el.querySelectorAll(".t-label, .t-cont")]);
-    let unfold;
+    for (const e of others) {
+      tracks.push({ el: e, frames: [{ opacity: getComputedStyle(e).opacity }, { opacity: 0 }], delay: 0, duration: 260, easing: "cubic-bezier(.4,0,.2,1)" });
+    }
+
+    // Непрерывное движение предмета: выезд -> плавное ускорение в страницу без остановки посередине
+    tracks.push({
+      el: obj,
+      frames: [
+        { transform: rest, offset: 0, easing: "cubic-bezier(.22,.68,.24,1)" },
+        { transform: mid, offset: 0.56, easing: "cubic-bezier(.42,.08,.6,1)" },
+        { transform: near, offset: 1 },
+      ],
+      delay: 0,
+      duration: TOTAL,
+      easing: "linear",
+    });
+
     if (t.kind === "scroll") {
-      const w = Math.max(60, Math.min(s.width * 0.88 / k - 52, 460));
-      unfold = [[el.querySelector(".paper"), [{ width: "8px" }, { width: `${w}px` }], 850],
-        [el.querySelector(".paper span"), [{ opacity: 0 }, { opacity: 1 }], 850]];
+      const w = Math.max(60, Math.min((s.width * 0.88) / k - 52, 460));
+      tracks.push(
+        { el: el.querySelector(".paper"), frames: [{ width: "8px" }, { width: `${w}px` }], delay: 190, duration: 640, easing: "cubic-bezier(.25,.72,.2,1)" },
+        { el: el.querySelector(".paper span"), frames: [{ opacity: 0 }, { opacity: 1 }], delay: 290, duration: 500, easing: "ease-out" },
+      );
     } else {
-      unfold = [[el.querySelector(".cover"), [{ transform: "translateZ(4px) rotateY(0deg)" }, { transform: "translateZ(4px) rotateY(-165deg)" }], 800]];
+      tracks.push({
+        el: el.querySelector(".cover"),
+        frames: [{ transform: "translateZ(4px) rotateY(0deg)" }, { transform: "translateZ(4px) rotateY(-165deg)" }],
+        delay: 180,
+        duration: 640,
+        easing: "cubic-bezier(.25,.72,.2,1)",
+      });
     }
-    return [
-      others.map(fade),
-      [[obj, [{ transform: rest }, { transform: mid }], 700]],
-      unfold,
-      [[obj, [{ transform: mid }, { transform: near }], 520], [desk.querySelector(".desk-veil"), [{ opacity: 0 }, { opacity: 1 }], 520]],
-    ];
+
+    tracks.push({
+      el: desk.querySelector(".desk-veil"),
+      frames: [{ opacity: 0 }, { opacity: 1 }],
+      delay: 760,
+      duration: 400,
+      easing: "cubic-bezier(.4,0,1,1)",
+    });
+    return tracks;
   }
 
-  async function run(steps, my) {
-    for (const group of steps) {
-      await Promise.all(group.map(([el, frames, ms]) =>
-        el.animate(frames, { duration: reduce.matches ? 1 : ms, easing: EASE, fill: "forwards" }).finished));
-      if (my !== token) return false;
-    }
-    return true;
+  async function run(tracks, my, reverse) {
+    const scale = reverse ? 0.9 : 1;
+    const anims = tracks.map(({ el, frames, delay, duration, easing }) => {
+      const d = reverse ? Math.max(0, TOTAL - (delay + duration)) : delay;
+      return el.animate(frames, {
+        duration: reduce.matches ? 1 : Math.round(duration * scale),
+        delay: reduce.matches ? 0 : Math.round(d * scale),
+        easing,
+        direction: reverse ? "reverse" : "normal",
+        fill: "both",
+      }).finished;
+    });
+    await Promise.all(anims);
+    return my === token;
   }
 
-  // Возврат на стол: трактат сразу показан раскрытым и затем закрывается обратным ходом.
+  // Возврат на стол: та же единая кривая в обратном направлении.
   async function close(desk, t, my) {
-    const steps = plan(desk, t);
-    for (const group of steps)
-      for (const [el, frames] of group) el.animate([frames[1], frames[1]], { duration: 0, fill: "forwards" });
-    const back = steps.reverse().map((g) => g.map(([el, frames, ms]) => [el, [...frames].reverse(), ms]));
-    if (!(await run(back, my))) return;
+    const tracks = plan(desk, t);
+    if (!(await run(tracks, my, true))) return;
     for (const el of desk.querySelectorAll("*")) for (const a of el.getAnimations()) a.cancel();
   }
 
