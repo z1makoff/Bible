@@ -28,7 +28,7 @@ def dump_ot(root, book, chap, only):
                 if s.get("lemma"):
                     k = s["lemma"]
                     e = lex.get(k)
-                    d = f"{e['kind']}:{e['display']}[" + ",".join(f"{x['id']}={x['ru']}" for x in e["senses"]) + "]" if e else "NEW " + lexemes[k]["xlit"] + " «" + (lexemes[k].get("indexDef") or "") + "»"
+                    d = f"{e['kind']}:{e['display']}[" + ",".join(f"{x['id']}={x['ru']}" for x in e["senses"]) + "]" if e else "NEW " + (lexemes[k].get("xlit") or "") + " «" + (lexemes[k].get("indexDef") or "") + "»"
                     parts.append(f"{k}={d} {s.get('morph') or ''}")
                 else:
                     parts.append(f"<{s.get('prefix') or ''}{s.get('t')} {s.get('morph') or ''}>")

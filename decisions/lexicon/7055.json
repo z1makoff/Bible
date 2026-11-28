@@ -4,12 +4,17 @@
   "display": "Qemuel",
   "senses": [],
   "status": "draft",
-  "notes": "Имя: не переводится.",
+  "notes": "Имя: не переводится. Быт 22:21 — сын Nahor; Чис 34:24 — вождь Efrayim (сын Shiftan).",
   "history": [
     {
       "date": "2026-10-17",
       "by": "claude",
       "change": "создано при подготовке Быт 22–24"
+    },
+    {
+      "date": "2026-11-28",
+      "by": "qwen",
+      "change": "в notes: Быт 22:21 (сын Nahor) и Чис 34:24 (вождь Efrayim) — решение Opus (31–36)"
     }
   ]
 }

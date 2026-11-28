@@ -1,0 +1,41 @@
+{
+  "key": "3996",
+  "kind": "word",
+  "display": "mavo",
+  "senses": [
+    {
+      "id": "entrance",
+      "ru": "вхождение",
+      "stems": [
+        "вхожден"
+      ],
+      "gloss": "место или действие входа (от bo 935)",
+      "evidence": [
+        "Judg.1.24",
+        "2Kgs.11.16"
+      ]
+    },
+    {
+      "id": "setting",
+      "ru": "заход",
+      "stems": [
+        "заход"
+      ],
+      "gloss": "заход солнца (в сочетании mavo ha-shemesh)",
+      "evidence": [
+        "Deut.11.30",
+        "Josh.1.4",
+        "Josh.23.4"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "«Вход» занято petach (6607).",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "gemini",
+      "change": "создано при подготовке Втор 6–11"
+    }
+  ]
+}

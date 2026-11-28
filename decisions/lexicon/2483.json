@@ -1,0 +1,29 @@
+{
+  "key": "2483",
+  "kind": "word",
+  "display": "choli",
+  "senses": [
+    {
+      "id": "sickness",
+      "ru": "недуг",
+      "stems": [
+        "недуг"
+      ],
+      "gloss": "болезнь, недуг (от chalah 2470a)",
+      "evidence": [
+        "Deut.7.15",
+        "Deut.28.59",
+        "1Kgs.17.17"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "«Болезнь» занято machalah (4245b). В Втор 7:15 стоит рядом с madveh (4064, «хворь»).",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "gemini",
+      "change": "создано при подготовке Втор 6–11"
+    }
+  ]
+}

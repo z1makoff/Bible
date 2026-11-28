@@ -612,6 +612,9 @@ def check_chapter(path, lex, rep, version):
                         elif sense and not sp.get("x") and not any(stem_at_word_start(st, sp["t"]) for st in sense["stems"]):
                             rep.error(here, f"для значения «{sid}» по словарю решений ожидается «{sense['ru']}»; "
                                             "если здесь иначе, нужно исключение с причиной (x)")
+                        if sense and not sp.get("v") and len([s for s in e.get("senses", []) if s.get("ru")]) > 1:
+                            rep.warn(here, f"{e['display']}: у слова несколько значений — нужен значок ○ "
+                                           "(решение 25.11; python tools/add_circles.py)")
                 rendered.add(alt_of.get(wid, wid))
             if sp.get("x") is not None and not str(sp.get("x")).strip():
                 rep.error(here, "исключение без причины")
@@ -791,7 +794,8 @@ def check_enoch(rep):
                         rep.error(where, f"{wid}: карточки имени {lemma} нет в decisions/geez")
                     continue
                 rep.error(where, f"{wid}: леммы {lemma} нет в словаре Дильмана")
-            if w["status"] == "checked" and not lemmas and w.get("gram") != "числительное":
+            only_prefixes = all(s.get("prefix") for s in w["segs"])  # ወበ 78:8: союз + предлог отдельным словом
+            if w["status"] == "checked" and not lemmas and w.get("gram") != "числительное" and not only_prefixes:
                 rep.error(where, f"{wid}: проверенное слово без леммы")
             if words and "".join(s["t"] for s in w["segs"]) != words.get(wid):
                 rep.error(where, f"{wid}: сегменты не складываются в слово корпуса")

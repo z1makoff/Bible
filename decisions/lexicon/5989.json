@@ -4,12 +4,17 @@
   "display": "Ammihud",
   "senses": [],
   "status": "draft",
-  "notes": "Имя: отец Elishama (Чис 1:10).",
+  "notes": "Имя: отец Elishama (Чис 1:10); также отец Shemuel (вождь Shimon, Чис 34:20) и Pedahel (вождь Naftali, Чис 34:28).",
   "history": [
     {
       "date": "2026-10-22",
       "by": "claude",
       "change": "создано при подготовке Чис 1"
+    },
+    {
+      "date": "2026-11-28",
+      "by": "qwen",
+      "change": "в notes: отец Shemuel (Чис 34:20) и Pedahel (Чис 34:28) — решение Opus (31–36)"
     }
   ]
 }

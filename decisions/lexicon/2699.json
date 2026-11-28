@@ -1,0 +1,30 @@
+{
+  "key": "2699",
+  "kind": "keep",
+  "display": "chatserim",
+  "displayForms": [
+    "Chatserim"
+  ],
+  "senses": [
+    {
+      "id": "settlements",
+      "ru": "селения",
+      "stems": [
+        "селени"
+      ],
+      "gloss": "открытые селения (по BDB — мн. ч. от chatser 2691b)",
+      "evidence": [
+        "Deut.2.23"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Встречается один раз с этим ключом OSHB (Втор 2:23, morph Ncmpa): BDB читает как нарицательное «селения» (от 2691b chatser), а Strong/STEP — как топоним Chatserim. Поскольку оба чтения живы, оставлено латиницей.",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "gemini",
+      "change": "создано при подготовке Втор 1–5"
+    }
+  ]
+}

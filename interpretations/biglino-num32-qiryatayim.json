@@ -1,0 +1,41 @@
+{
+ "id": "biglino-num32-qiryatayim",
+ "tradition": "Мауро Бильино",
+ "lemmas": [
+  "7156"
+ ],
+ "places": [
+  "Num.32.37"
+ ],
+ "claim": "Бильино связывает упоминание города Qiryatayim, отстроенного коленом Reuven (Чис 32:37), с Быт 14:5 (поражение Emim/Refaim в равнине Qiryatayim) как часть аргументации о реальном историческом существовании древних великанов (Refaim).",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "chapter": "Capitolo 4",
+  "quote": "la città fu distrutta e poi ricostruita dalla tribù di Ruben (cfr. Nm 32,37",
+  "quoteRu": "город был разрушен, а затем восстановлен коленом Рувима (ср. Чис 32:37",
+  "checked": "2026-11-27"
+ },
+ "support": [
+  {
+   "claim": "Город Qiryatayim (упоминаемый в Быт 14:5 при поражении Emim) был построен/восстановлен сынами Reuven в Чис 32:37",
+   "grade": "supported",
+   "for": [
+    "Num.32.37",
+    "Gen.14.5"
+   ],
+   "against": [],
+   "note": "Чис 32:37 называет Qiryatayim среди городов, построенных сынами Reuven; однако в Быт 14:5 не сказано прямо о разрушении города (упомянуто поражение Emim в Shaveh-Qiryatayim)."
+  },
+  {
+   "claim": "Упоминание Qiryatayim и Emim/Refaim подтверждает существование великанов ростом более 3–5 метров",
+   "grade": "speculative",
+   "for": [
+    "Deut.2.10",
+    "Deut.2.11"
+   ],
+   "against": [],
+   "note": "Во Втор 2:10–11 Emim названы высокими, как Anaqim, но точные метрические цифры в библейском тексте отсутствуют; внебиблейские сообщения о находках скелетов 3–5 м в проекте не проверены."
+  }
+ ]
+}

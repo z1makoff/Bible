@@ -15,15 +15,31 @@
         "Gen.3.15",
         "Gen.12.7"
       ]
+    },
+    {
+      "id": "sowing",
+      "ru": "сев",
+      "stems": [
+        "сев"
+      ],
+      "gloss": "сев, посев как действие (BDB 1 «a sowing, as regularly recurring at its season», Быт 8:22)",
+      "evidence": [
+        "Gen.8.22"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "",
+  "notes": "«Сев» — тот же корень, что zara 2232 («се-»), но другое слово: основа «сев» у zera.",
   "history": [
     {
       "date": "2026-10-17",
       "by": "claude",
       "change": "создано в пилоте Быт 1–3"
+    },
+    {
+      "date": "2026-11-28",
+      "by": "sonnet",
+      "change": "смысл sowing «сев» (Быт 8:22) — З1 часть 1 (подготовка/з1/решения-opus-з1-часть1.md)"
     }
   ]
 }
