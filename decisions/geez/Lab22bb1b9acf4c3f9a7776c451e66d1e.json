@@ -1,0 +1,29 @@
+{
+  "key": "Lab22bb1b9acf4c3f9a7776c451e66d1e",
+  "n": "10079",
+  "head": "ፈድፈደ",
+  "kind": "word",
+  "display": "fadefada",
+  "senses": [
+    {
+      "id": "excel",
+      "ru": "превосходить",
+      "stems": [
+        "превосход"
+      ],
+      "gloss": "превосходить (Дильман 10079 п.3: «superiorem esse vel fieri in re, excellere, praecellere … c. በ in re: Hen. 14,16»; ὑπέρκεισαι Prov. 29,47)",
+      "evidence": [
+        "1En.14.16"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Дильман 10079 ፈድፈደ: п.1 augescere, crescere, multiplicari («расти, умножаться»); п.2 abundare, superabundare («быть в избытке»), a — numero superare, b — longiorem esse, c — sufficere; п.3 «superiorem esse in re, excellere, praecellere … c. በ in re: Hen. 14,16» — стих назван. 14:16 ይፈደፍድ በ… «превосходит в sebhat и в чести и в величии» — п.3; п.1–2 к «превосходить в чём» не подходят (греч. διαφέρων). «Превосходить» совпадает с abeya (ዐብየ n=7158, exceed) и badara (በደረ n=4146, excel): это одно и то же значение «быть выше в чём-то», другого точного русского слова нет (решение Opus 29.11, решения-opus-набор-1-85.md). Корень тот же, что fadefad (ፈድፋድ n=10083) «превосходство». До 29.11 в 14:16 стояла серая вставка: в наборе TEI было ይራደፍድ, скан издания 1851 печатает ይፈደፍድ (= EOTC).",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "sonnet",
+      "change": "создано по решению Opus 29.11 (решения-opus-набор-1-85.md, 14:16): скан 1851 ይፈደፍድ, п.3 excellere; значение excel «превосходить»"
+    }
+  ]
+}

@@ -30,7 +30,7 @@
     }
   ],
   "status": "draft",
-  "notes": "Дильман 7107, III,1: I Pass. a) custodiri, b) servari, asservari, reservari «ይትዐቀብ፡ ረሲዕ፡ ለዕለት፡ እኪት፡ Prov. 16,4; Hen. 45,2; Hen. 69,23», c) conservari; II Reflex. se custodire — другие значения. 45:2 ይትዐቀብ ለዕለተ ሥራኅ ወምንዳቤ — п.b названо. ed1 ይትዐቀብ (ед.) при እለ (мн.): EOTC ይትዐቀቡ.",
+  "notes": "Дильман 7107, III,1: I Pass. a) custodiri, b) servari, asservari, reservari «ይትዐቀብ፡ ረሲዕ፡ ለዕለት፡ እኪት፡ Prov. 16,4; Hen. 45,2; Hen. 69,23», c) conservari; II Reflex. se custodire — другие значения. 45:2 ይትዐቀቡ ለዕለተ ሥራኅ ወምንዳቤ — п.b названо; скан 1851 ይትዐቀቡ (мн.) при እለ (мн.), = EOTC.",
   "history": [
     {
       "date": "2026-11-18",
@@ -46,6 +46,11 @@
       "date": "2026-11-25",
       "by": "claude",
       "change": "69:23: Дильман 7107 п.b «ይትዐቀብ ረሲዕ ለዕለት እኪት Prov. 16,4; Hen. 45,2; Hen. 69,23» называет стих — evidence на существующее значение reserved"
+    },
+    {
+      "date": "2026-11-29",
+      "by": "sonnet",
+      "change": "ошибки набора TEI 1–85 по скану 1851 (решения-opus-набор-1-85.md): 45:2: снято «ed1 ይትዐቀብ (ед.) при እለ (мн.)» — на скане ይትዐቀቡ"
     }
   ]
 }
