@@ -1,0 +1,42 @@
+{
+  "key": "Lefd7a12ee7544e4e8d2095c7c3e79b07",
+  "n": "9144",
+  "head": "ጸሊም",
+  "kind": "word",
+  "display": "tsalim",
+  "senses": [
+    {
+      "id": "black",
+      "ru": "чёрный",
+      "stems": [
+        "чёрн",
+        "черн"
+      ],
+      "gloss": "чёрный (Дильман 9144 п.1: niger, ater, fuscus — አፍራስ ጸሊማን Zach. 1,8; bubus Hen. 85,8; Hen. 86,2)",
+      "evidence": [
+        "1En.85.8",
+        "Dillmann: Zach. 1,8"
+      ]
+    },
+    {
+      "id": "dark",
+      "ru": "мрачный",
+      "stems": [
+        "мрачн"
+      ],
+      "gloss": "мрачный, без света (Дильман 9144 п.2: tenebrosus — ቤት ጸሊም Sx. Hed. 13)",
+      "evidence": [
+        "Dillmann: Sx. Hed. 13"
+      ]
+    }
+  ],
+  "notes": "Дильман 9144 ጸሊም: п.1 niger, ater, fuscus, nigricans — Hen. 85,8; 86,2 названы (о скоте); п.2 tenebrosus. Три пробы для «чёрный»: не добавляет; не теряет (волосы Cant. 5,11, кони Zach. 1,8, кожа Cant. 1,5); не выбирает — назван п.1.",
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "opus-делегат",
+      "change": "создано по главе 85 (Opus 5.5, задание-opus-перевод-81-85)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "trad-deut33-moses-king",
+ "tradition": "Традиционная (Толковая Библия Лопухина)",
+ "lemmas": [],
+ "places": [
+  "Deut.33.5"
+ ],
+ "claim": "Царь в Yeshurun — Moshe: он был как бы царём, когда вокруг него собирались главы народа.",
+ "source": {
+  "kind": "book",
+  "book": "lopuhin-deuteronomy",
+  "section": "Толкование на Втор 33:5",
+  "quote": "«И он (Моисей) был (как бы) царь Израиля",
+  "checked": "2026-11-30"
+ },
+ "support": [
+  {
+   "claim": "Ближайшее названное лицо — Moshe.",
+   "grade": "supported",
+   "for": [
+    "Deut.33.4"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Царь — Moshe.",
+   "grade": "plausible",
+   "for": [
+    "Deut.33.4"
+   ],
+   "against": [
+    "Num.23.21",
+    "Exod.15.18"
+   ],
+   "note": "Кто царь, стих не называет; в Исх 15:18 и Чис 23:21 царь — YHWH."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано при подготовке Втор 29–34 (Opus), цитата сверена с файлом книги"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "key": "L4c32bce9da5443f79b2f6c674246838d",
+  "n": "9217",
+  "head": "ጽሑፍ",
+  "kind": "word",
+  "display": "tsehuf",
+  "senses": [
+    {
+      "id": "written",
+      "ru": "написанный",
+      "stems": [
+        "написан"
+      ],
+      "gloss": "написанный (Дильман 9217: scriptus, inscriptus, perscriptus, conscriptus, de iis, quae scripta sunt in libro, tabula al. — ኵሎ ዘጽሑፍ ውስተ ዝመጽሐፍ Jer. 25,13)",
+      "evidence": [
+        "1En.81.1",
+        "Dillmann: Jer. 25,13"
+      ]
+    }
+  ],
+  "notes": "Дильман 9217 ጽሑፍ part.: основное «scriptus, inscriptus … in libro, tabula»; стих 81:1 не назван, но сочетание то же, что Jer. 25,13 (ኵሎ ዘጽሑፍ ውስተ ዝመጽሐፍ). п.a praescriptus, п.b descriptus, п.c adscriptus — не о «написанном на них». Три пробы: не добавляет; не теряет (Deut. 28,61; 1 Par. 4,41; Luc. 22,37 — «написанное»); не выбирает. «Записать» — tsahafa n=9214, «быть записанным» — tatsehefa n=9216 (тот же корень).",
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "opus-делегат",
+      "change": "создано по главе 81 (Opus 5.5, задание-opus-перевод-81-85)"
+    }
+  ]
+}

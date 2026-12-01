@@ -1,0 +1,22 @@
+{
+  "key": "N-Melkeel",
+  "kind": "name",
+  "display": "Melkeel",
+  "geez": [
+    "ምልክኤል"
+  ],
+  "tr": "mǝlǝkǝʾel",
+  "places": [
+    "1En.82.13"
+  ],
+  "senses": [],
+  "status": "draft",
+  "notes": "У Дильмана статьи нет. 82:13, ed1 ምልክኤል (e11245). EOTC ምልክኤል. Чтение Gemini 29.11 по скану መልኪኤል отклонено (Б7 Opus 29.11: на PDF 76 Opus видит ምልክኤል, как TEI). В8 Opus 28.11: ምልክኤል (82:13) и ምልክያል (82:15, N-Melkeyal) — две карточки по букве ed1; EOTC пишет обе как ምልክኤል. Латиница по Sonnet (Gemini — Melkiel). Греческого текста и Смирнова к гл. 82 в проекте нет (corpus/enoch/1En/082.json: только ed1 и EOTC). Разметка: Sonnet 28.11 и Gemini 29.11 независимо — статьи у Дильмана нет.",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "sonnet",
+      "change": "создано сценарием sonnet_names_82.py по разметке 81–85 (Б7 Opus 29.11.2026)"
+    }
+  ]
+}

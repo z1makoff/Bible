@@ -16,6 +16,18 @@
         "1En.1.4",
         "1En.45.5"
       ]
+    },
+    {
+      "id": "trample",
+      "ru": "топтать",
+      "stems": [
+        "топч",
+        "топт"
+      ],
+      "gloss": "топтать (Дильман 6341 e: calcando conterere, conculcare — Hen. 96,5)",
+      "evidence": [
+        "1En.96.5"
+      ]
     }
   ],
   "status": "draft",
@@ -30,6 +42,11 @@
       "date": "2026-11-18",
       "by": "claude",
       "change": "evidence step + 45.5 (Дильман 6341.a: calcare; viam, locum eundo, incedendo, c. ውስተ፡ Hen. 45,5 — стих и конструкция названы; ○: b–e (месить, давить, молотить, топтать))"
+    },
+    {
+      "date": "2026-11-30",
+      "by": "claude",
+      "change": "значение trample «топтать» (топтать (Дильман 6341 e: calcando conterere, conculcare — Hen. 96,5); главы 86–108, Opus, черновик)"
     }
   ]
 }

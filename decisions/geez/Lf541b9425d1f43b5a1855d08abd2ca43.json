@@ -29,6 +29,18 @@
         "1En.34.1",
         "1En.36.4"
       ]
+    },
+    {
+      "id": "bright",
+      "ru": "яркий",
+      "stems": [
+        "ярк"
+      ],
+      "gloss": "яркий (Дильман 2692 п.3: lucidus, splendidus, clarus — Hen. 108,4; Hen. 108,5)",
+      "evidence": [
+        "1En.108.4",
+        "1En.108.5"
+      ]
     }
   ],
   "status": "draft",
@@ -53,6 +65,11 @@
       "date": "2026-11-16",
       "by": "claude",
       "change": "evidence 1En.34.1, 1En.36.4 у splendid (пункт 2 называет 34,1; сочетание 36,4 — в n=7164.1)"
+    },
+    {
+      "date": "2026-11-30",
+      "by": "claude",
+      "change": "значение bright «яркий» (яркий (Дильман 2692 п.3: lucidus, splendidus, clarus — Hen. 108,4; Hen. 108,5); главы 86–108, Opus, черновик)"
     }
   ]
 }

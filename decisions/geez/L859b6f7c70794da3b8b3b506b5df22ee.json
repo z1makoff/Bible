@@ -1,0 +1,46 @@
+{
+ "key": "L859b6f7c70794da3b8b3b506b5df22ee",
+ "n": "6125",
+ "head": "ከረየ",
+ "kind": "word",
+ "display": "karaya",
+ "senses": [
+  {
+   "id": "undermine",
+   "ru": "подкопать",
+   "stems": [
+    "подкоп"
+   ],
+   "gloss": "подкопать (Дильман 6125 d: suffodere, diruendi causa — Hen. 89,66)",
+   "evidence": [
+    "1En.89.66"
+   ]
+  },
+  {
+   "id": "dig-out",
+   "ru": "выкапывать",
+   "stems": [
+    "выкап",
+    "выкоп"
+   ],
+   "gloss": "выкапывать (Дильман 6125 a: fodere, effodere oculos — Hen. 90,2)",
+   "evidence": [
+    "1En.90.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6125 ከረየ: d, стих назван; a (копать), прочие пункты — о другом.",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение dig-out «выкапывать» (выкапывать (Дильман 6125 a: fodere, effodere oculos — Hen. 90,2); главы 86–108, Opus, черновик)"
+  }
+ ]
+}

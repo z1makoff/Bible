@@ -1,0 +1,40 @@
+{
+  "key": "Lab9c2f76cf5341cd90ac83bbcd5a6697",
+  "n": "1112",
+  "head": "መለኮት",
+  "kind": "word",
+  "display": "malakot",
+  "senses": [
+    {
+      "id": "dominion",
+      "ru": "владычество",
+      "stems": [
+        "владычеств"
+      ],
+      "gloss": "владычество (Дильман 1112 п.1: dominatio, potestas in spec. Dei, δυναστεία — Ps. 102,22, coll. Hen. 84,2)",
+      "evidence": [
+        "1En.84.2"
+      ]
+    },
+    {
+      "id": "divinity",
+      "ru": "божественность",
+      "stems": [
+        "божествен"
+      ],
+      "gloss": "божественность (Дильман 1112 п.2: divinitas, deitas — ምስጢራተ መለኮትከ Sap. 12,5)",
+      "evidence": [
+        "Dillmann: Sap. 12,5"
+      ]
+    }
+  ],
+  "notes": "Дильман 1112 መለኮት: п.1 dominatio, potestas in spec. Dei, δυναστεία Ps. 102,22, coll. Hen. 84,2 — стих назван; п.2 divinitas, deitas. Три пробы для «владычество» (п.1): не добавляет (dominatio — о людях так же); не теряет (место у п.1 ещё одно, Ps. 102,22); не выбирает — назван п.1. «Власть» занято seletan n=1710 (в том же стихе), «царство» — mengest n=5194. Корень тот же, что malaka n=1098 «властвовать». Смирнов «божество», Флемминг «Gottheit» — п.2.",
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "opus-делегат",
+      "change": "создано по главе 84 (Opus 5.5, задание-opus-перевод-81-85)"
+    }
+  ]
+}

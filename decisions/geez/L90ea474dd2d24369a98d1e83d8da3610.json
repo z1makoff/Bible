@@ -1,0 +1,45 @@
+{
+ "key": "L90ea474dd2d24369a98d1e83d8da3610",
+ "n": "1261",
+ "head": "አምሰለ",
+ "kind": "word",
+ "display": "amsala",
+ "senses": [
+  {
+   "id": "liken",
+   "ru": "уподобить",
+   "stems": [
+    "уподоб"
+   ],
+   "gloss": "уподобить (Дильман 1261 п.1: similem facere, speciem praebere alicujus, c. dupl. Acc. — Hen. 96,4)",
+   "evidence": [
+    "1En.96.4"
+   ]
+  },
+  {
+   "id": "suppose",
+   "ru": "думать",
+   "stems": [
+    "дума"
+   ],
+   "gloss": "думать, полагать (Дильман 1261 п.4: putare, existimare, opinari — Hen. 98,7)",
+   "evidence": [
+    "1En.98.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1261 አምሰለ: п.1, стих назван; п.2 (внушать), п.3 (считать) не живы.",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение suppose «думать» (думать, полагать (Дильман 1261 п.4: putare, existimare, opinari — Hen. 98,7); главы 86–108, Opus, черновик)"
+  }
+ ]
+}

@@ -2,16 +2,45 @@
   "key": "L6d02245db794496fb752b24251d3f189",
   "n": "2551",
   "head": "ሰማዒ",
-  "kind": "keep",
+  "kind": "word",
   "display": "semaet",
-  "senses": [],
+  "senses": [
+    {
+      "id": "witness",
+      "ru": "свидетель",
+      "stems": [
+        "свидетел"
+      ],
+      "gloss": "свидетель (Дильман 2551 п.2.a: testis et testes; γ Pl. ሰማዕታት Hen. 95,6)",
+      "evidence": [
+        "1En.95.6",
+        "Dillmann: Deut. 19,15"
+      ]
+    },
+    {
+      "id": "testimony",
+      "ru": "свидетельство",
+      "stems": [
+        "свидетельств"
+      ],
+      "gloss": "свидетельство (Дильман 2551 п.2.a.β: nonnumquam i.q. ስምዕ testimonium)",
+      "evidence": [
+        "Dillmann: Kuf. p. 84 ann. 10"
+      ]
+    }
+  ],
   "status": "draft",
-  "notes": "25.11.2026 (67:12): ሰማዕት — Дильман 2551 п.2.a «testis et testes sing. et coll.» и п.2.a.β «nonnumquam ሰማዕት i.q. ስምዕ testimonium»; п.2.b «martyr». Hen. 67,12 не назван (п.γ называет Hen. 95,6). «свидетель» (testis) и «свидетельство» (testimonium) — два значения; «мученик» — позднее. Латиница semaet.",
+  "notes": "25.11.2026 (67:12): ሰማዕት — Дильман 2551 п.2.a «testis et testes sing. et coll.» и п.2.a.β «nonnumquam ሰማዕት i.q. ስምዕ testimonium»; п.2.b «martyr». Hen. 67,12 не назван (п.γ называет Hen. 95,6). «свидетель» (testis) и «свидетельство» (testimonium) — два значения; «мученик» — позднее. Латиница semaet. 01.12.2026: 95:6 ሰማዕታተ ሐሰት — «свидетелям лжи»: мн. ч. ሰማዕታት Дильман называет в п.2.a.γ (testes) со ссылкой Hen. 95,6, «testimonium» отнесено только к ሰማዕት (β). 67:12, 96:4, 97:4, 99:3 — латиница: стихи не названы, живы оба. «Свидетель» — судебное слово о людях (Втор 19,15), не церковное.",
   "history": [
     {
       "date": "2026-11-25",
       "by": "claude",
       "change": "создано 25.11.2026 (66–70): 67:12 ሰማዕት — латиница semaet"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "claude",
+      "change": "keep → word: значения witness, testimony; 95:6 «свидетели» (замечание Grok 01.12)"
     }
   ]
 }

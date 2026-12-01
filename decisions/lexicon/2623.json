@@ -1,0 +1,29 @@
+{
+ "key": "2623",
+ "kind": "keep",
+ "display": "chasid",
+ "senses": [
+  {
+   "id": "loyal",
+   "ru": "тот, в ком chesed",
+   "stems": [
+    "chesed"
+   ],
+   "gloss": "тот, кто держится chesed (1 Цар 2:9; 2 Цар 22:26)",
+   "evidence": [
+    "Deut.33.8",
+    "1Sam.2.9",
+    "2Sam.22.26"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не переводится: однокоренное к chesed; «благочестивый», «святой» — церковные слова.",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано при подготовке Втор 33 (Opus)"
+  }
+ ]
+}

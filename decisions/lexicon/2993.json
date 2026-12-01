@@ -1,0 +1,28 @@
+{
+  "key": "2993",
+  "kind": "word",
+  "display": "yavam",
+  "senses": [
+    {
+      "id": "brother-in-law",
+      "ru": "деверь",
+      "stems": [
+        "девер"
+      ],
+      "gloss": "брат мужа (деверь)",
+      "evidence": [
+        "Deut.25.5",
+        "Deut.25.7"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Однокоренное к глаголу 2992 yibbem («быть деверем»).",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "gemini",
+      "change": "создано при подготовке Втор 24–28"
+    }
+  ]
+}

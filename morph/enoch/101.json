@@ -2,11 +2,11 @@
   "chapter": 101,
   "words": {
     "e16294": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ጠይቅዋ",
-          "lemma": null,
+          "lemma": "L98e472f177914ffc85f95eae26d6897d",
           "prefix": null,
           "morph": null
         }
@@ -15,10 +15,10 @@
       "alts": [
         "L98e472f177914ffc85f95eae26d6897d"
       ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; Дильман ссылается на этот стих; кандидаты: ጠየቀ n=9037"
+      "note": "n=9037 называет Hen. 101,1"
     },
     "e16295": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -35,16 +35,22 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 4 раз в 1–85 (проверено дважды)"
     },
     "e16296": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ኲልክሙ",
-          "lemma": null,
+          "t": "ኲል",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ክሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S2mp"
         }
       ],
       "gram": null,
@@ -52,14 +58,14 @@
         "L34d5574842584f8f81d2803036df50fd",
         "Le489729b5d1f4422a27f57af0ad7a869"
       ],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; несколько нарезок; нарезки: ኲልክሙ | ኲል+ክሙ; кандидаты: ኵሉ n=5982, ኵል n=5981"
+      "note": "ኵሉ n=5982: по статье и форме"
     },
     "e16297": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉደ",
-          "lemma": null,
+          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
           "prefix": null,
           "morph": null
         }
@@ -69,10 +75,10 @@
         "L5de49ada412d4d12ba5044087a800c95",
         "Lc6d9143b27b64210abbcb33a1ebae48b"
       ],
-      "note": "несколько статей; кандидаты: ውሉድ n=6435, ወልድ n=6436"
+      "note": "так 19 раз в 1–85 (проверено дважды)"
     },
     "e16298": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰማይ",
@@ -83,10 +89,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 88 раз в 1–85 (проверено дважды)"
     },
     "e16299": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -103,14 +109,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 31 раз в 1–85 (проверено дважды)"
     },
     "e16300": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ግብረ",
-          "lemma": null,
+          "lemma": "L9f89a626df3640bea98e416571edcf62",
           "prefix": null,
           "morph": null
         }
@@ -120,10 +126,10 @@
         "L9f89a626df3640bea98e416571edcf62",
         "L0eb8ac47c3fe4e9db66fdff97a061550"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ግብረ | ግብረ; кандидаты: ግብር n=8427, ገብረ n=8420"
+      "note": "так 6 раз в 1–85 (проверено дважды)"
     },
     "e16301": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ልዑል",
@@ -134,30 +140,30 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 10 раз в 1–85 (проверено дважды)"
     },
     "e16302": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወፍር",
-          "lemma": "L5c03faa2ddf945728e3a7604eaaf7489",
-          "prefix": null,
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
           "morph": null
         },
         {
-          "t": "ሁ",
-          "lemma": null,
+          "t": "ፍርሁ",
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
-          "morph": "S3ms"
+          "morph": null
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "ፈርሀ n=9884, повел. 2 м. мн.; тегер: ወፍር 6893 + ሁ"
     },
     "e16303": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እምኔ",
@@ -174,10 +180,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "እምነ n=1400: по статье и форме"
     },
     "e16304": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -200,10 +206,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ገብረ n=8420: по статье и форме"
     },
     "e16305": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እኩየ",
@@ -214,10 +220,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 3 раз в 1–85 (проверено дважды)"
     },
     "e16306": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -234,14 +240,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16307": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እመ",
-          "lemma": null,
+          "lemma": "L2c08b6c148c540fbbdd89e58f2574bb4",
           "prefix": null,
           "morph": null
         }
@@ -252,24 +258,24 @@
         "L1f682bc673624a7db6581cba74eb75f7",
         "Lb3b720a0e8584d108d80fe77c5fc4cdd"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: እመ | እመ; кандидаты: እመ n=5436, እም n=5442, እም n=5437"
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16308": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዐፀወ",
-          "lemma": "Lc595f729ff9e49b99761404c53a34b8a",
+          "lemma": "Lfcf0e71a21644e9d9191e7b2da218128",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "ዐጸወ n=7400 «запереть» (окна неба), перф. 3 м. ед.; тегер: 7418 — неупотр. корень, 7407 «отсечь» не подходит"
     },
     "e16309": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "መስኮተ",
@@ -280,10 +286,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "መስኮት n=2915: по статье и форме"
     },
     "e16310": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰማይ",
@@ -294,10 +300,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 88 раз в 1–85 (проверено дважды)"
     },
     "e16311": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -307,7 +313,7 @@
         },
         {
           "t": "ከልአ",
-          "lemma": null,
+          "lemma": "L2af2bd7cb15f42c8966bb892fe04aade",
           "prefix": null,
           "morph": null
         }
@@ -317,10 +323,10 @@
         "L2af2bd7cb15f42c8966bb892fe04aade",
         "Ld8560965efd04aba9a3ab5a720447291"
       ],
-      "note": "одноимённые статьи, не выбираю молча: ከልአ n=6007, ከልዐ n=6022"
+      "note": "ከልአ n=6007: по статье и форме"
     },
     "e16312": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዝናመ",
@@ -331,14 +337,20 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ዝናም n=7621: по статье и форме"
     },
     "e16313": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወጠለ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ጠለ",
+          "lemma": "L01e365034d3a42b393588c6b46569069",
           "prefix": null,
           "morph": null
         }
@@ -349,10 +361,10 @@
         "L01e365034d3a42b393588c6b46569069",
         "L8a60b2f8faca4005a7e33f3d48eb159a"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ወ+ጠለ | ወ+ጠለ; кандидаты: ጠለ n=8758, ጠል n=8761, ጠሊ n=8780"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16314": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ከመ",
@@ -363,13 +375,13 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 166 раз в 1–85 (проверено дважды)"
     },
     "e16315": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "እ",
+          "t": "ኢ",
           "lemma": null,
           "prefix": "i",
           "morph": null
@@ -381,12 +393,12 @@
           "morph": null
         }
       ],
-      "gram": "глагол",
+      "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
+      "note": "ወረደ n=6556 называет Hen. 101,2; субъюнктив с отрицанием; текст по скану (в TEI እይረድ)"
     },
     "e16316": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዲበ",
@@ -397,10 +409,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 88 раз в 1–85 (проверено дважды)"
     },
     "e16317": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምድር",
@@ -411,10 +423,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 122 раз в 1–85 (проверено дважды)"
     },
     "e16318": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በእንቲአ",
@@ -431,26 +443,38 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16319": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ሚሀለወክሙ",
-          "lemma": null,
+          "t": "ሚ",
+          "lemma": "Lfc100298364f457e8410131780557d9c",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሀለወ",
+          "lemma": "L5de5861916074716a3aeac07398d35fd",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ክሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S2mp"
         }
       ],
       "gram": null,
       "alts": [
         "L2f8a1dcfd72443a69e2b9b5cd31e39df"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ምህላው n=20"
+      "note": "n=1039 ሚ называет Hen. 101,2"
     },
     "e16320": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ትግበሩ",
@@ -461,14 +485,20 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16321": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወእመ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "እመ",
+          "lemma": "L2c08b6c148c540fbbdd89e58f2574bb4",
           "prefix": null,
           "morph": null
         }
@@ -479,10 +509,10 @@
         "L1f682bc673624a7db6581cba74eb75f7",
         "Lb3b720a0e8584d108d80fe77c5fc4cdd"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ወእመ | ወ+እመ | ወ+እመ; кандидаты: እመ n=5436, እም n=5442, እም n=5437"
+      "note": "እመ n=5436: по статье и форме"
     },
     "e16322": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ፈነወ",
@@ -493,16 +523,22 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "ፈነወ n=10022: по статье и форме"
     },
     "e16323": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "መዐቶ",
-          "lemma": null,
+          "t": "መዐ",
+          "lemma": "L01ee980db3974c5d9859905d08d0443b",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": null,
@@ -514,10 +550,10 @@
         "L601c44b124044f6298ae6942f090b180",
         "Lb43fd38aa42a41f0bb80d4812b4e471e"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: መዐት n=1522, መአተ n=13344, ምእት n=1418, መዐት n=1510, ሙአት n=1485, ሚኦት n=10302"
+      "note": "መዐት n=1522: по статье и форме"
     },
     "e16324": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዲቤ",
@@ -534,10 +570,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16325": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -554,10 +590,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 14 раз в 1–85 (проверено дважды)"
     },
     "e16326": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኲሉ",
@@ -568,16 +604,22 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 61 раз в 1–85 (проверено дважды)"
     },
     "e16327": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ምግባሪክሙ",
-          "lemma": null,
+          "t": "ምግባሪ",
+          "lemma": "L0d2d1b4b8a7c42aa89fe21175b70c2b8",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ክሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S2mp"
         }
       ],
       "gram": null,
@@ -585,10 +627,10 @@
         "L0d2d1b4b8a7c42aa89fe21175b70c2b8",
         "La0d727cf61e9422fb6423891db5c6748"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ምግባር n=8435, መግበር n=8434"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16328": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አኮ",
@@ -599,10 +641,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "አኮ n=5772: по статье и форме"
     },
     "e16329": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አንትሙ",
@@ -613,14 +655,14 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": ""
+      "note": "так 3 раз в 1–85 (проверено дважды)"
     },
     "e16330": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እለ",
-          "lemma": null,
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
@@ -630,24 +672,30 @@
         "L9fa031f31b5e47599137f54201b3068f",
         "L9361340426b043f5a9264104cbf3c5c6"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16331": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ታስተበቊዕዎ",
+          "t": "ታስተበቊዕ",
           "lemma": "L380a01e423e4439d9ba8c442fdde922f",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "приставка ታስተ: статья IV основы"
+      "note": "አስተብቍዐ n=3969: по статье и форме"
     },
     "e16332": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስመ",
@@ -658,14 +706,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 103 раз в 1–85 (проверено дважды)"
     },
     "e16333": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ትትናገሩ",
-          "lemma": null,
+          "lemma": "L6d06ce468a604530b8b04d8123032450",
           "prefix": null,
           "morph": null
         }
@@ -675,10 +723,10 @@
         "L6d06ce468a604530b8b04d8123032450",
         "L76c33ac485c74e73b2d96cf51448459e"
       ],
-      "note": "приставка ትት: несколько статей III основы"
+      "note": "ተናገረ n=5198: по статье и форме"
     },
     "e16334": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዲበ",
@@ -689,10 +737,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 88 раз в 1–85 (проверено дважды)"
     },
     "e16335": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ጽድቀ",
@@ -703,14 +751,14 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 4 раз в 1–85 (проверено дважды)"
     },
     "e16336": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዚአሁ",
-          "lemma": null,
+          "lemma": "Lc2c02ac17163425fb7af090af0ea8d8f",
           "prefix": null,
           "morph": null
         }
@@ -721,24 +769,24 @@
         "L6d2f800ae7f04a77815a6dacb546cb54",
         "L7f88f9d1fb5c42e7ad39ba621daafec1"
       ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидаты: ዘ n=7439, ዘ n=7441, ዘ n=7442"
+      "note": "одним куском, как 23 раза в 1–85"
     },
     "e16337": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዐቢያተ",
-          "lemma": null,
+          "lemma": "L4d8b0dfb65a34df19ac18c256deb30a9",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ዐቢይ n=7164: по статье и форме"
     },
     "e16338": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -748,7 +796,7 @@
         },
         {
           "t": "ጽኑዓተ",
-          "lemma": null,
+          "lemma": "Lb1372e6307854597a28c1ded23cfe551",
           "prefix": null,
           "morph": null
         }
@@ -757,10 +805,10 @@
       "alts": [
         "Le64d23e7ef804b319dec0a3102ada384"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ጽንዐት n=9400"
+      "note": "ጽኑዕ n=9398: по статье и форме"
     },
     "e16339": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -777,10 +825,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16340": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰላም",
@@ -791,10 +839,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 14 раз в 1–85 (проверено дважды)"
     },
     "e16341": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -803,18 +851,24 @@
           "morph": null
         },
         {
-          "t": "ኢትሬእይዎሙኑ",
+          "t": "ኢ",
           "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "ትሬእይዎሙኑ",
+          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ርእየ n=2239, имперф. 2 м. мн. + суфф. 3 м. мн. + вопр. ኑ"
     },
     "e16342": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -831,10 +885,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
+      "note": "n=5189 называет Hen. 101,4"
     },
     "e16343": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አሕማር",
@@ -845,10 +899,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
+      "note": "n=559 называет Hen. 101,4"
     },
     "e16344": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እፎ",
@@ -859,14 +913,14 @@
       ],
       "gram": "наречие",
       "alts": [],
-      "note": ""
+      "note": "так 11 раз в 1–85 (проверено дважды)"
     },
     "e16345": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይትሀወኩ",
-          "lemma": null,
+          "lemma": "Le28e3f3f143c44d7895d5062b0eebacf",
           "prefix": null,
           "morph": null
         }
@@ -879,14 +933,20 @@
         "L9c964540b8684e868bdbfcc6a5a4351c",
         "Le28e3f3f143c44d7895d5062b0eebacf"
       ],
-      "note": "приставка ይት: несколько статей III основы"
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16346": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "እሞገድ",
+          "t": "እ",
           "lemma": null,
+          "prefix": "m",
+          "morph": null
+        },
+        {
+          "t": "ሞገድ",
+          "lemma": "L0b3dbe82a45b4dc385215e9cd20b7185",
           "prefix": null,
           "morph": null
         }
@@ -896,10 +956,10 @@
         "L0b3dbe82a45b4dc385215e9cd20b7185",
         "L9c16c86baca24022a3e22c08fb48182a"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; Дильман ссылается на этот стих; кандидаты: ሞገድ n=6832, አሞገደ n=6833"
+      "note": "n=6832 называет Hen. 101,4 (ሞገድ); እ — сокращённое እም перед м"
     },
     "e16347": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -909,17 +969,17 @@
         },
         {
           "t": "ያንቀለቅሉ",
-          "lemma": null,
+          "lemma": "L8c617f5dc46243b89994185d30802e9a",
           "prefix": null,
           "morph": null
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "приставка основы II: такой статьи нет"
+      "note": "n=3194 называет Hen. 101,4"
     },
     "e16348": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እም",
@@ -936,24 +996,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ነፋስ n=5325: по статье и форме"
     },
     "e16349": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "አሕማሮሙ",
+          "t": "አሕማሮ",
           "lemma": "La0efd9de30be42ea9bea0c2e962d7b7f",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
+      "note": "n=559 называет Hen. 101,4"
     },
     "e16350": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -962,18 +1028,18 @@
           "morph": null
         },
         {
-          "t": "ይትመነደብ",
+          "t": "ይትመነደቡ",
           "lemma": "La7ab37898ceb47eeadf3aba6ee5f6eac",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "глагол",
+      "gram": null,
       "alts": [],
-      "note": "приставка ይት: статья III основы"
+      "note": "n=5144 ተመንደበ называет Hen. 101,4; текст по скану (в TEI ወይትመነደብ)"
     },
     "e16351": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -990,10 +1056,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 6 раз в 1–85"
     },
     "e16352": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዝንቱ",
@@ -1004,14 +1070,14 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": ""
+      "note": "так 19 раз в 1–85 (проверено дважды)"
     },
     "e16353": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይፈርሁ",
-          "lemma": null,
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
           "morph": null
         }
@@ -1020,10 +1086,10 @@
       "alts": [
         "Lcedff978321e4376adc8ede807c9d307"
       ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ፈርሀ n=9884"
+      "note": "ፈርሀ n=9884: по статье и форме"
     },
     "e16354": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስመ",
@@ -1034,10 +1100,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 103 раз в 1–85 (проверено дважды)"
     },
     "e16355": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኲሉ",
@@ -1048,24 +1114,30 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 61 раз в 1–85 (проверено дважды)"
     },
     "e16356": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ንዋዮሙ",
+          "t": "ንዋዮ",
           "lemma": "L316ccb65d43a4a48925b1fae88f897bd",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ንዋይ n=5083: по статье и форме"
     },
     "e16357": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሠናይ",
@@ -1076,14 +1148,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 8 раз в 1–85 (проверено дважды)"
     },
     "e16358": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይወጽእ",
-          "lemma": null,
+          "lemma": "L647c7cc975c0462aa73d80eb3d52901b",
           "prefix": null,
           "morph": null
         }
@@ -1093,10 +1165,10 @@
         "L3df865c656c241fdb4def86b01741d6a",
         "L647c7cc975c0462aa73d80eb3d52901b"
       ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ወጽአ n=6864, ወፅአ n=6870"
+      "note": "так 29 раз в 1–85 (проверено дважды)"
     },
     "e16359": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -1107,10 +1179,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 75 раз в 1–85 (проверено дважды)"
     },
     "e16360": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባሕር",
@@ -1121,16 +1193,22 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16361": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ምስሌሆሙ",
-          "lemma": null,
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": null,
@@ -1138,10 +1216,10 @@
         "Ld520264a013b43b99cdba4d6f567060d",
         "L0321376e4d164939b7ab6caec845d574"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ምስሌ+ሆሙ | ምስሌሆሙ; кандидаты: ምስለ n=1270, ምስል n=1268"
+      "note": "ምስለ n=1270: по статье и форме"
     },
     "e16362": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1158,10 +1236,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ሠናይ n=1876: по статье и форме"
     },
     "e16363": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኢ",
@@ -1171,7 +1249,7 @@
         },
         {
           "t": "ይሄልዩ",
-          "lemma": null,
+          "lemma": "Ldd2148f521e442a0b1084e2d9e2ad848",
           "prefix": null,
           "morph": null
         }
@@ -1181,10 +1259,10 @@
         "L46e88b26281e44929a4e2c07f97f456a",
         "Ldd2148f521e442a0b1084e2d9e2ad848"
       ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሐለየ n=518, ኀለየ n=4422"
+      "note": "ኀለየ n=4422, 3 м. мн.; ሀ/ኀ"
     },
     "e16364": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -1193,18 +1271,24 @@
           "morph": null
         },
         {
-          "t": "ልቦሙ",
+          "t": "ልቦ",
           "lemma": "Ld4ac6e6d36b544f29d4db3578fd6037d",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16365": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስመ",
@@ -1215,10 +1299,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 103 раз в 1–85 (проверено дважды)"
     },
     "e16366": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባሕር",
@@ -1229,24 +1313,30 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16367": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ይውሕጦሙ",
+          "t": "ይውሕጦ",
           "lemma": "Lf4725d0a86ef4cecb764a937b6ae05ef",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ውኅጠ n=6661"
+      "note": "ውኅጠ n=6661: по статье и форме"
     },
     "e16368": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1263,10 +1353,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "приставка ይት: статья III основы"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16369": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስቴታ",
@@ -1277,10 +1367,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16370": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አኮኑ",
@@ -1291,10 +1381,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "አኮ n=5772: по статье и форме"
     },
     "e16371": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኲሉ",
@@ -1305,10 +1395,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 61 раз в 1–85 (проверено дважды)"
     },
     "e16372": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባሕር",
@@ -1319,10 +1409,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16373": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1339,24 +1429,30 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 36 раз в 1–85 (проверено дважды)"
     },
     "e16374": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ማያቲሃ",
-          "lemma": null,
+          "t": "ማያቲ",
+          "lemma": "La2d7972c05aa4f869136a410748aa336",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ማይ n=1555: по статье и форме"
     },
     "e16375": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1373,28 +1469,34 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 36 раз в 1–85 (проверено дважды)"
     },
     "e16376": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ሑሰታ",
+          "t": "ሑሰ",
           "lemma": "Ld4f7e241968247e7b1dc1510b0522dc7",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ታ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Дильман ссылается на этот стих"
+      "note": "n=868 называет Hen. 101,6"
     },
     "e16377": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ግብረ",
-          "lemma": null,
+          "lemma": "L9f89a626df3640bea98e416571edcf62",
           "prefix": null,
           "morph": null
         }
@@ -1404,10 +1506,10 @@
         "L9f89a626df3640bea98e416571edcf62",
         "L0eb8ac47c3fe4e9db66fdff97a061550"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ግብረ | ግብረ; кандидаты: ግብር n=8427, ገብረ n=8420"
+      "note": "так 6 раз в 1–85 (проверено дважды)"
     },
     "e16378": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ልዑል",
@@ -1418,10 +1520,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 10 раз в 1–85 (проверено дважды)"
     },
     "e16379": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውእቱ",
@@ -1432,10 +1534,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 81 раз в 1–85 (проверено дважды)"
     },
     "e16380": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1452,10 +1554,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 7 раз в 1–85 (проверено дважды)"
     },
     "e16381": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኲሎ",
@@ -1466,14 +1568,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 62 раз в 1–85 (проверено дважды)"
     },
     "e16382": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ግብረ",
-          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "lemma": "L665e1196353446b5b4727fba79925701",
           "prefix": null,
           "morph": null
         },
@@ -1481,15 +1583,15 @@
           "t": "ታ",
           "lemma": null,
           "prefix": null,
-          "morph": null
+          "morph": "S3fs"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; окончание отделено, потому что основа известна; роль окончания не auto; кандидаты: ገብረ n=8420"
+      "note": "n=8429 ግብረት называет Hen. 101,6; тегер: 8420 — глагол"
     },
     "e16383": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሐተመ",
@@ -1500,14 +1602,20 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኀተመ n=4581"
+      "note": "ኀተመ n=4581 «запечатать», перф. 3 м. ед.; ሐ/ኀ"
     },
     "e16384": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወአሠረ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አሠረ",
+          "lemma": "L0254f16a079a407bb7829d29f199f4f9",
           "prefix": null,
           "morph": null
         }
@@ -1518,10 +1626,10 @@
         "Lb8df6f2a87744b27ad4d92bb71da766f",
         "Lb2ab10ee3098432693141321583c7805"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ወ+አሠረ | ወ+አሠረ; кандидаты: አሰረ n=5550, አሠረ n=5492, አሠር n=5493"
+      "note": "አሰረ «связать», перф. 3 м. ед. (5492 አሠረ отсылает к አሰረ)"
     },
     "e16385": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኲለንታ",
@@ -1538,10 +1646,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵለንታ n=5985"
+      "note": "ኵለንታ n=5985: по статье и форме"
     },
     "e16386": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -1551,7 +1659,7 @@
         },
         {
           "t": "ኆፃ",
-          "lemma": null,
+          "lemma": "La00a2881cd8e44ddb4bbe45ba3f64a83",
           "prefix": null,
           "morph": null
         }
@@ -1563,10 +1671,10 @@
         "La00a2881cd8e44ddb4bbe45ba3f64a83",
         "L19bebe69c727459a93543bd375f3b5e0"
       ],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኀወጸ n=4619, ኀወጸ n=4617, ኆጻ n=4618, ኆጻ n=4703"
+      "note": "ኆጻ n=4618: по статье и форме"
     },
     "e16387": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1581,22 +1689,28 @@
           "morph": null
         },
         {
-          "t": "ተግሣጹ",
+          "t": "ተግሣ",
           "lemma": "L5a64ca065b0644ec8ed6f7664ae768f5",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ጹ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ተግሣጽ n=8359: по статье и форме"
     },
     "e16388": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ትየብስ",
-          "lemma": null,
+          "lemma": "L8d1161436a8245fb86ed034dc9390b78",
           "prefix": null,
           "morph": null
         }
@@ -1605,10 +1719,10 @@
       "alts": [
         "L8d1161436a8245fb86ed034dc9390b78"
       ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: የብሰ n=7756"
+      "note": "የብሰ n=7756: по статье и форме"
     },
     "e16389": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1618,7 +1732,7 @@
         },
         {
           "t": "ትፈርህ",
-          "lemma": null,
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
           "morph": null
         }
@@ -1627,10 +1741,10 @@
       "alts": [
         "L199c615290e4439580141e4174437af7"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ተፈርሀ n=9886"
+      "note": "ፈርሀ n=9884: по статье и форме"
     },
     "e16390": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1647,16 +1761,22 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 36 раз в 1–85 (проверено дважды)"
     },
     "e16391": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ዓሣቲሃ",
-          "lemma": null,
+          "t": "ዓሣቲ",
+          "lemma": "L054596e58f2f4324a26cc74a3c96cd59",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
         }
       ],
       "gram": null,
@@ -1665,10 +1785,10 @@
         "L800c890ee14f4d5a91e580cfa9f69d69",
         "Lac8868f48e6a4a81882057303043f9f2"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ዕሴት n=7085, አሶት n=5583, እሳት n=5566"
+      "note": "ዓሣ n=6964: по статье и форме"
     },
     "e16392": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይመውቱ",
@@ -1679,10 +1799,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ሞተ n=1472"
+      "note": "так 3 раз в 1–85 (проверено дважды)"
     },
     "e16393": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1699,14 +1819,20 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 36 раз в 1–85 (проверено дважды)"
     },
     "e16394": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ዘሀሎ",
+          "t": "ዘ",
           "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ሀሎ",
+          "lemma": "L5de5861916074716a3aeac07398d35fd",
           "prefix": null,
           "morph": null
         }
@@ -1722,10 +1848,10 @@
         "L5fcc4094e7e24e9ca4a7fcc1d79553bd",
         "L72dea19a659b44dea493660db96348c8"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 12, показаны 8; кандидаты: ዝሑል n=7481, ሔላ n=12913, ሐሌ n=522, ኄለ n=4623, ዛሕል n=7482, ሁል n=11455, ሄላ n=77, ዝሕለ n=7480"
+      "note": "так 7 раз в 1–85 (проверено дважды)"
     },
     "e16395": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስቴታ",
@@ -1736,10 +1862,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16396": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1756,10 +1882,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": ""
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16397": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኃጥኣን",
@@ -1770,14 +1896,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 16 раз в 1–85 (проверено дважды)"
     },
     "e16398": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እለ",
-          "lemma": null,
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
@@ -1787,10 +1913,10 @@
         "L9fa031f31b5e47599137f54201b3068f",
         "L9361340426b043f5a9264104cbf3c5c6"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16399": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -1801,10 +1927,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 75 раз в 1–85 (проверено дважды)"
     },
     "e16400": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምድር",
@@ -1815,10 +1941,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 122 раз в 1–85 (проверено дважды)"
     },
     "e16401": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኢ",
@@ -1827,18 +1953,24 @@
           "morph": null
         },
         {
-          "t": "ትፈርህዎ",
-          "lemma": null,
+          "t": "ትፈርህ",
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ፈርሀ n=9884: по статье и форме"
     },
     "e16402": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አኮኑ",
@@ -1849,10 +1981,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "አኮ n=5772: по статье и форме"
     },
     "e16403": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውእቱ",
@@ -1863,14 +1995,14 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 81 раз в 1–85 (проверено дважды)"
     },
     "e16404": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ገብረ",
-          "lemma": null,
+          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
           "prefix": null,
           "morph": null
         }
@@ -1880,10 +2012,10 @@
         "L0eb8ac47c3fe4e9db66fdff97a061550",
         "La1dde44e977e4102ad0073db0a0588c4"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: ገብረ | ገብረ; кандидаты: ገብረ n=8420, ገብር n=8428"
+      "note": "так 4 раз в 1–85 (проверено дважды)"
     },
     "e16405": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰማየ",
@@ -1894,10 +2026,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 6 раз в 1–85 (проверено дважды)"
     },
     "e16406": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1914,10 +2046,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ምድር n=1586: по статье и форме"
     },
     "e16407": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1934,14 +2066,20 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኵሉ n=5982"
+      "note": "так 31 раз в 1–85 (проверено дважды)"
     },
     "e16408": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ዘሀሎ",
+          "t": "ዘ",
           "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ሀሎ",
+          "lemma": "L5de5861916074716a3aeac07398d35fd",
           "prefix": null,
           "morph": null
         }
@@ -1957,24 +2095,30 @@
         "L5fcc4094e7e24e9ca4a7fcc1d79553bd",
         "L72dea19a659b44dea493660db96348c8"
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 12, показаны 8; кандидаты: ዝሑል n=7481, ሔላ n=12913, ሐሌ n=522, ኄለ n=4623, ዛሕል n=7482, ሁል n=11455, ሄላ n=77, ዝሕለ n=7480"
+      "note": "так 7 раз в 1–85 (проверено дважды)"
     },
     "e16409": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ውስቴቶሙ",
-          "lemma": null,
+          "t": "ውስቴቶ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ውስተ n=6597: по статье и форме"
     },
     "e16410": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1991,10 +2135,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "መኑ n=1365: по статье и форме"
     },
     "e16411": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወሀበ",
@@ -2005,10 +2149,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "ወሀበ n=6398: по статье и форме"
     },
     "e16412": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ትምህርተ",
@@ -2019,10 +2163,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ትምህርት n=1050: по статье и форме"
     },
     "e16413": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2039,14 +2183,20 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ጥበብ n=8899: по статье и форме"
     },
     "e16414": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ለኲሎሙ",
+          "t": "ለ",
           "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ኲሎሙ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
           "prefix": null,
           "morph": null
         }
@@ -2055,14 +2205,14 @@
       "alts": [
         "L34d5574842584f8f81d2803036df50fd"
       ],
-      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; несколько нарезок; нарезки: ለ+ኲሎሙ | ለ+ኲሎ+ሙ; окончание отделено, потому что основа известна; роль окончания не auto; кандидаты: ኵሉ n=5982"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16415": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እለ",
-          "lemma": null,
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
@@ -2072,10 +2222,10 @@
         "L9fa031f31b5e47599137f54201b3068f",
         "L9361340426b043f5a9264104cbf3c5c6"
       ],
-      "note": "несколько нарезок; несколько статей; нарезки: እለ | እለ; кандидаты: እለ n=5394, ዝ n=7440"
+      "note": "как в 96–100 (первая проверка Opus)"
     },
     "e16416": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይትሐወሱ",
@@ -2086,10 +2236,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ተሐውሰ n=867"
+      "note": "ተሐውሰ n=867: по статье и форме"
     },
     "e16417": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዲበ",
@@ -2100,10 +2250,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 88 раз в 1–85 (проверено дважды)"
     },
     "e16418": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምድር",
@@ -2114,14 +2264,26 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "так 122 раз в 1–85 (проверено дважды)"
     },
     "e16419": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወለእለ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "እለ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
           "prefix": null,
           "morph": null
         }
@@ -2130,10 +2292,10 @@
       "alts": [
         "L199e0483a92a4aa789cf8a2e3d1def9d"
       ],
-      "note": "несколько нарезок; нарезки: ወ+ለእለ | ወለእለ; кандидаты: ለለ n=145"
+      "note": "так 10 раз в 1–85 (проверено дважды)"
     },
     "e16420": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2144,10 +2306,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": ""
+      "note": "так 75 раз в 1–85 (проверено дважды)"
     },
     "e16421": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባሕር",
@@ -2158,10 +2320,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 9 раз в 1–85 (проверено дважды)"
     },
     "e16422": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አኮኑ",
@@ -2172,10 +2334,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "አኮ n=5772: по статье и форме"
     },
     "e16423": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውእቶሙ",
@@ -2186,10 +2348,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "так 6 раз в 1–85 (проверено дважды)"
     },
     "e16424": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ነገሥተ",
@@ -2200,10 +2362,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман ссылается на этот стих"
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16425": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አሕማር",
@@ -2214,24 +2376,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "ሐመር n=559: по статье и форме"
     },
     "e16426": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ይፈርህዎ",
-          "lemma": null,
+          "t": "ይፈርህ",
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ፈርሀ n=9884: по статье и форме"
     },
     "e16427": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -2248,10 +2416,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "ባሕር n=3818: по статье и форме"
     },
     "e16428": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2261,7 +2429,7 @@
         },
         {
           "t": "ኃጥኣን",
-          "lemma": null,
+          "lemma": "Ldbf4db65aff4434f8804d18fc6bbcde3",
           "prefix": null,
           "morph": null
         },
@@ -2269,17 +2437,17 @@
           "t": "ሰ",
           "lemma": "L80eb340ac9f94840b3e7b858005dbf9a",
           "prefix": null,
-          "morph": "Enc-ssa"
+          "morph": null
         }
       ],
       "gram": null,
       "alts": [
         "Ldbf4db65aff4434f8804d18fc6bbcde3"
       ],
-      "note": "окончание двусмысленно; ሰ — частица n=2428, но может быть и частью основы, поэтому не auto; кандидаты: ኃጥእ n=4693"
+      "note": "ኃጥእ n=4693 + ሰ n=2428: по статье и форме"
     },
     "e16429": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -2296,10 +2464,10 @@
       ],
       "gram": null,
       "alts": [],
-      "note": ""
+      "note": "так 1 раз в 1–85 (проверено дважды)"
     },
     "e16430": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኢ",
@@ -2308,15 +2476,21 @@
           "morph": null
         },
         {
-          "t": "ይፈርህዎ",
-          "lemma": null,
+          "t": "ይፈርህ",
+          "lemma": "Lcedff978321e4376adc8ede807c9d307",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": null,
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "ፈርሀ n=9884: по статье и форме"
     }
   }
 }

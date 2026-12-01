@@ -1,0 +1,40 @@
+{
+  "key": "L8811aec308ef41cfa09bf94d59e44dfd",
+  "n": "4223",
+  "head": "ተታለወ",
+  "kind": "word",
+  "display": "tatalawa",
+  "senses": [
+    {
+      "id": "mate",
+      "ru": "спариваться",
+      "stems": [
+        "спарив"
+      ],
+      "gloss": "спариваться (Дильман 4223 III,3.c: se invicem consociare (de maribus et feminis) coeundi causa Hen. 82,19 (sich paaren))",
+      "evidence": [
+        "1En.82.19"
+      ]
+    },
+    {
+      "id": "follow-each",
+      "ru": "следовать друг за другом",
+      "stems": [
+        "друг за другом"
+      ],
+      "gloss": "следовать друг за другом (Дильман 4223 III,3.a: alterum alterum sequi — እንዘ ይታልዉ ፩ድኅረ ፩ Sx. Tachs. 23)",
+      "evidence": [
+        "Dillmann: Sx. Tachs. 23"
+      ]
+    }
+  ],
+  "notes": "Дильман 4223 ተታለወ: п.a следовать друг за другом, п.b один за другим следовать за кем-то, п.c «se invicem consociare (de maribus et feminis) coeundi causa Hen. 82,19» — стих назван. Три пробы для «спариваться»: не добавляет; не теряет (место одно); не выбирает — назван п.c, дальше «и зачинают».",
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "opus-делегат",
+      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "key": "5034a",
+ "kind": "keep",
+ "display": "naval",
+ "senses": [
+  {
+   "id": "treat-as-foolish",
+   "ru": "обойтись как с naval",
+   "stems": [
+    "naval"
+   ],
+   "gloss": "обойтись как с naval; опозорить (Иер 14:21; Мих 7:6; Наум 3:6)",
+   "evidence": [
+    "Jer.14.21",
+    "Mic.7.6",
+    "Nah.3.6",
+    "Deut.32.15"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не переводится (правило 1), как однокоренное 5036 naval.",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано при подготовке Втор 32 (Opus)"
+  }
+ ]
+}

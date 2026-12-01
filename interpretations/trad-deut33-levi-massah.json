@@ -1,0 +1,47 @@
+{
+ "id": "trad-deut33-levi-massah",
+ "tradition": "Традиционная (Толковая Библия Лопухина)",
+ "lemmas": [
+  "2623"
+ ],
+ "places": [
+  "Deut.33.8"
+ ],
+ "claim": "«Святой муж», которого испытали в Massah, — Aharon (вместе с Moshe): Исх 17 и Чис 20.",
+ "source": {
+  "kind": "book",
+  "book": "lopuhin-deuteronomy",
+  "section": "Толкование на Втор 33:8",
+  "quote": "На святом муже Твоем (Аароне)",
+  "checked": "2026-11-30"
+ },
+ "support": [
+  {
+   "claim": "Названы Massah и воды Merivah.",
+   "grade": "entailed",
+   "for": [
+    "Deut.33.8"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Муж этот — Aharon.",
+   "grade": "plausible",
+   "for": [
+    "Num.20.24",
+    "Exod.28.30"
+   ],
+   "against": [
+    "Exod.17.7"
+   ],
+   "note": "Urim и tummim даны Aharon (Исх 28:30), у вод Merivah наказан он же (Чис 20:24). Но в Исх 17:7 испытывал народ YHWH, а не YHWH — Aharon; стих может говорить и о Levi в целом."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "создано при подготовке Втор 29–34 (Opus), цитата сверена с файлом книги"
+  }
+ ]
+}

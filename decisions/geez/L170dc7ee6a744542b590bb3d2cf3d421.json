@@ -1,0 +1,42 @@
+{
+  "key": "L170dc7ee6a744542b590bb3d2cf3d421",
+  "n": "5307",
+  "head": "ተነፅኀ",
+  "kind": "word",
+  "display": "tanadekha",
+  "senses": [
+    {
+      "id": "collapse",
+      "ru": "рушиться",
+      "stems": [
+        "руш",
+        "рухн"
+      ],
+      "gloss": "рушиться, рухнуть (Дильман 5307 п.1.b: corruere, concidere — ፍጡነ ትትነፃኅ ውስተ ገጸ ገዳም Hez. 29,5; Hen. 83,3)",
+      "evidence": [
+        "1En.83.3",
+        "Dillmann: Hez. 29,5"
+      ]
+    },
+    {
+      "id": "cast-down",
+      "ru": "быть повергнутым",
+      "stems": [
+        "поверг"
+      ],
+      "gloss": "быть повергнутым (Дильман 5307 п.1.a: dejici, projici, sterni — ብዙኅ አብድንቲሆሙ ዘይትነፃኅ Am. 8,3)",
+      "evidence": [
+        "Dillmann: Am. 8,3"
+      ]
+    }
+  ],
+  "notes": "Дильман 5307 ተነፅኀ: п.1.a dejici, projici, sterni; п.1.b corruere, concidere — «ሰማይ ይትነፃኅ Hen. 83,3» назван; п.1.c prostratum jacere; п.2 возвратные. Три пробы для «рушиться / рухнуть»: не добавляет (о людях Act. 5,5 «рухнул»); не теряет (Hez. 29,5); не выбирает — назван п.1.b.",
+  "status": "draft",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "opus-делегат",
+      "change": "создано по главе 83 (Opus 5.5, задание-opus-перевод-81-85)"
+    }
+  ]
+}

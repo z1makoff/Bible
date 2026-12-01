@@ -1,0 +1,31 @@
+{
+  "key": "6076b",
+  "kind": "keep",
+  "display": "ofel",
+  "displayForms": [
+    "ofalim"
+  ],
+  "senses": [
+    {
+      "id": "tumors",
+      "ru": "наросты",
+      "stems": [
+        "нарост"
+      ],
+      "gloss": "болезненные опухоли / наросты (Ketiv ofalim; Qere techorim 2914)",
+      "evidence": [
+        "Deut.28.27",
+        "1Sam.5.6"
+      ]
+    }
+  ],
+  "status": "draft",
+  "notes": "Не переводится (правило 1): точный медицинский характер болезни не установлен (геморрой / бубоны / наросты); в масоретском тексте стоит Ketiv ofalim при эвфемистическом Qere techorim.",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "gemini",
+      "change": "создано при подготовке Втор 24–28"
+    }
+  ]
+}
