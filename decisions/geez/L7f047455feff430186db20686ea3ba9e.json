@@ -16,15 +16,31 @@
       "evidence": [
         "1En.39.3"
       ]
+    },
+    {
+      "id": "tear",
+      "ru": "терзать",
+      "stems": [
+        "терза"
+      ],
+      "gloss": "терзать (Дильман 1186 п.2: discerpere, dilaniare — Hen. 90,11)",
+      "evidence": [
+        "1En.90.11"
+      ]
     }
   ],
   "status": "draft",
-  "notes": "П.1 avellere, п.2 discerpere, п.3 diripere, п.6 eripere — другие значения. «Восхитить» (2 Cor. 12,2 — церковное слово) не берётся.",
+  "notes": "П.1 avellere, п.2 discerpere, п.3 diripere, п.6 eripere — другие значения. «Восхитить» (2 Cor. 12,2 — церковное слово) не берётся. 01.12.2026: 90:11 назван в п.2, а стояло «уносят» (п.4).",
   "history": [
     {
       "date": "2026-11-18",
       "by": "claude",
       "change": "создано (глава 37–40)"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "claude",
+      "change": "значение tear «терзать» (замечание Gemini 115)"
     }
   ]
 }
