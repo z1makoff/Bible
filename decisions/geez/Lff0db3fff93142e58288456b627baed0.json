@@ -32,6 +32,25 @@
    "date": "2026-11-26",
    "by": "opus",
    "change": "Opus по 2-й проверке разметки Gemini (26.11): значение four «четыре» (1En.72.32)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "quartus (dies)",
+   "ru": "четвёртый (день)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "feria quarta hebdomadis",
+   "ru": "среда (день недели)",
+   "late": false
   }
  ]
 }

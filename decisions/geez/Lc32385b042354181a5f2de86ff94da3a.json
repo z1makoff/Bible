@@ -1,47 +1,66 @@
 {
-  "key": "Lc32385b042354181a5f2de86ff94da3a",
-  "n": "4740",
-  "head": "ኀፍረት",
-  "kind": "word",
-  "display": "khaferat",
-  "senses": [
-    {
-      "id": "shame",
-      "ru": "стыд",
-      "stems": [
-        "стыд"
-      ],
-      "gloss": "стыд (Дильман: pudor, verecundia)",
-      "evidence": [
-        "1En.13.5"
-      ]
-    },
-    {
-      "id": "genitals",
-      "ru": "половые органы",
-      "stems": [
-        "полов"
-      ],
-      "gloss": "половые органы (Дильман 4740 п.3.a: pudenda (utriusque sexus) et hominum et brutorum — Hen. 86,4; Hen. 88,3; Hen. 90,21)",
-      "evidence": [
-        "1En.86.4",
-        "1En.88.3",
-        "1En.90.21"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Греч. 13:5 αἰσχύνη.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение genitals «половые органы» (половые органы (Дильман 4740 п.3.a: pudenda (utriusque sexus) et hominum et brutorum — Hen. 86,4; Hen. 88,3; Hen. 90,21); главы 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "Lc32385b042354181a5f2de86ff94da3a",
+ "n": "4740",
+ "head": "ኀፍረት",
+ "kind": "word",
+ "display": "khaferat",
+ "senses": [
+  {
+   "id": "shame",
+   "ru": "стыд",
+   "stems": [
+    "стыд"
+   ],
+   "gloss": "стыд (Дильман: pudor, verecundia)",
+   "evidence": [
+    "1En.13.5"
+   ]
+  },
+  {
+   "id": "genitals",
+   "ru": "половые органы",
+   "stems": [
+    "полов"
+   ],
+   "gloss": "половые органы (Дильман 4740 п.3.a: pudenda (utriusque sexus) et hominum et brutorum — Hen. 86,4; Hen. 88,3; Hen. 90,21)",
+   "evidence": [
+    "1En.86.4",
+    "1En.88.3",
+    "1En.90.21"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Греч. 13:5 αἰσχύνη.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение genitals «половые органы» (половые органы (Дильман 4740 п.3.a: pudenda (utriusque sexus) et hominum et brutorum — Hen. 86,4; Hen. 88,3; Hen. 90,21); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "turpitudo, dedecus, ignominia",
+   "ru": "позор, бесчестье, срамное дело",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "excrementa",
+   "ru": "испражнения, нечистоты",
+   "late": false
+  }
+ ]
 }

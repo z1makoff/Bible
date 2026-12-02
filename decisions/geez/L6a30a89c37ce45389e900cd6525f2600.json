@@ -1,29 +1,66 @@
 {
-  "key": "L6a30a89c37ce45389e900cd6525f2600",
-  "n": "6324",
-  "head": "ተክዕወ",
-  "kind": "word",
-  "display": "takeewa",
-  "senses": [
-    {
-      "id": "pour",
-      "ru": "проливаться",
-      "stems": [
-        "прол"
-      ],
-      "gloss": "проливаться (Дильман III,1: fundi, effundi — ይትከዐው ደም Hen. 9,1)",
-      "evidence": [
-        "1En.9.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман называет Hen. 9,1 (ይትከዐው ደም). Как shafakh (8210) «пролить».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L6a30a89c37ce45389e900cd6525f2600",
+ "n": "6324",
+ "head": "ተክዕወ",
+ "kind": "word",
+ "display": "takeewa",
+ "senses": [
+  {
+   "id": "pour",
+   "ru": "проливаться",
+   "stems": [
+    "прол"
+   ],
+   "gloss": "проливаться (Дильман III,1: fundi, effundi — ይትከዐው ደም Hen. 9,1)",
+   "evidence": [
+    "1En.9.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман называет Hen. 9,1 (ይትከዐው ደም). Как shafakh (8210) «пролить».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "confundi, συγχυθέντων",
+   "ru": "смешиваться, приходить в смятение",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "diffundi",
+   "ru": "распространяться (о язве, сыпи)",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "evacuari, exinaniri",
+   "ru": "опустошаться, иссякать",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "profluvio vel effusione seminis, sanguinis laborare",
+   "ru": "страдать истечением (семени, крови)",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "poëtice: exstingui",
+   "ru": "угасать (поэт.)",
+   "late": false
+  }
+ ]
 }

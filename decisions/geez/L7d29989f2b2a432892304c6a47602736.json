@@ -1,51 +1,100 @@
 {
-  "key": "L7d29989f2b2a432892304c6a47602736",
-  "n": "3044",
-  "head": "ሰደደ",
-  "kind": "word",
-  "display": "sadada",
-  "senses": [
-    {
-      "id": "drive-off",
-      "ru": "отгонять",
-      "stems": [
-        "отгон"
-      ],
-      "gloss": "отгонять (Дильман 3044.e: excutere, dispellere — ይሰድዶን፡ Sir. 22,20; Hen. 40,7)",
-      "evidence": [
-        "1En.40.7"
-      ]
-    },
-    {
-      "id": "persecute",
-      "ru": "гнать",
-      "stems": [
-        "гон",
-        "гна"
-      ],
-      "gloss": "гнать, преследовать (Дильман 3044 п.2: persequi — Hen. 95,7)",
-      "evidence": [
-        "1En.95.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Другие пункты (посылать, гнать, преследовать) — другие значения. §3 (01.12.2026): «гнать» есть и у n=5347 ነፍኀ; у Дильмана это разные статьи с одним и тем же русским значением, развести словом без прибавки нельзя.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение persecute «гнать» (гнать, преследовать (Дильман 3044 п.2: persequi — Hen. 95,7); главы 86–108, Opus, черновик)"
-    },
-    {
-      "date": "2026-12-01",
-      "by": "claude",
-      "change": "запись §3 (замечание Gemini 116)"
-    }
-  ]
+ "key": "L7d29989f2b2a432892304c6a47602736",
+ "n": "3044",
+ "head": "ሰደደ",
+ "kind": "word",
+ "display": "sadada",
+ "senses": [
+  {
+   "id": "drive-off",
+   "ru": "отгонять",
+   "stems": [
+    "отгон"
+   ],
+   "gloss": "отгонять (Дильман 3044.e: excutere, dispellere — ይሰድዶን፡ Sir. 22,20; Hen. 40,7)",
+   "evidence": [
+    "1En.40.7"
+   ]
+  },
+  {
+   "id": "persecute",
+   "ru": "гнать",
+   "stems": [
+    "гон",
+    "гна"
+   ],
+   "gloss": "гнать, преследовать (Дильман 3044 п.2: persequi — Hen. 95,7)",
+   "evidence": [
+    "1En.95.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Другие пункты (посылать, гнать, преследовать) — другие значения. §3 (01.12.2026): «гнать» есть и у n=5347 ነፍኀ; у Дильмана это разные статьи с одним и тем же русским значением, развести словом без прибавки нельзя.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение persecute «гнать» (гнать, преследовать (Дильман 3044 п.2: persequi — Hen. 95,7); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "claude",
+   "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 7 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "propellere, expellere, extrudere, ejicere, exturbare",
+   "ru": "изгонять, выгонять",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "pellere domo uxorem, repudiare",
+   "ru": "разводиться с женой, прогонять жену",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "expellere potestate vel munere",
+   "ru": "смещать с должности",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "ejicere vel expellere ex ecclesia, excommunicare",
+   "ru": "отлучать от церкви",
+   "late": true
+  },
+  {
+   "p": "1.d",
+   "lat": "in exilium mittere, exterminare, relegare",
+   "ru": "отправлять в ссылку",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "foras emittere, excludere",
+   "ru": "высылать вон, не впускать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "mittere (aevo inferiore)",
+   "ru": "посылать",
+   "late": false
+  }
+ ]
 }

@@ -1,34 +1,59 @@
 {
-  "key": "L48a64d08ff7e41f8996e43f350d110c5",
-  "n": "2741",
-  "head": "ሰቡዕ",
-  "kind": "word",
-  "display": "sabu",
-  "senses": [
-    {
-      "id": "seven-n",
-      "ru": "семь",
-      "stems": [
-        "сем"
-      ],
-      "gloss": "семь (Дильман 2741 ሰቡዕ: septem)",
-      "evidence": [
-        "1En.74.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2741 ሰቡዕ — числительное «septem»; то же «семь», что у ሰብዑ n=2736 (варианты одного числа). Тот же русский «семь», что у ሰብዑ (sabu) и ሰብዐ (sabea); числительное.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "мягкая развязка дубля «семь» (sabea)"
-    }
-  ]
+ "key": "L48a64d08ff7e41f8996e43f350d110c5",
+ "n": "2741",
+ "head": "ሰቡዕ",
+ "kind": "word",
+ "display": "sabu",
+ "senses": [
+  {
+   "id": "seven-n",
+   "ru": "семь",
+   "stems": [
+    "сем"
+   ],
+   "gloss": "семь (Дильман 2741 ሰቡዕ: septem)",
+   "evidence": [
+    "1En.74.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2741 ሰቡዕ — числительное «septem»; то же «семь», что у ሰብዑ n=2736 (варианты одного числа). Тот же русский «семь», что у ሰብዑ (sabu) и ሰብዐ (sabea); числительное.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "мягкая развязка дубля «семь» (sabea)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "septimus (dies)",
+   "ru": "седьмой (день)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "feria septima hebdomadis",
+   "ru": "суббота (седьмой день недели)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "septimana, hebdomas",
+   "ru": "неделя, седмица",
+   "late": false
+  }
+ ]
 }

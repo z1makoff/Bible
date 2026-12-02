@@ -1,29 +1,66 @@
 {
-  "key": "L5b883f6a23c84aa48adb7fceaf09e4d7",
-  "n": "6667",
-  "head": "ተውኔት",
-  "kind": "word",
-  "display": "tawenet",
-  "senses": [
-    {
-      "id": "lust",
-      "ru": "похоть",
-      "stems": [
-        "похот"
-      ],
-      "gloss": "похоть, удовольствие (Дильман 1: oblectatio, voluptas, libido; Hen. 10,15; 67,8; 67,10)",
-      "evidence": [
-        "1En.10.15"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман называет Hen. 10,15, 67,8, 67,10. Греч. 10:15 «духи κιβδήλων» (иное чтение); Смирнов «сладострастные».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L5b883f6a23c84aa48adb7fceaf09e4d7",
+ "n": "6667",
+ "head": "ተውኔት",
+ "kind": "word",
+ "display": "tawenet",
+ "senses": [
+  {
+   "id": "lust",
+   "ru": "похоть",
+   "stems": [
+    "похот"
+   ],
+   "gloss": "похоть, удовольствие (Дильман 1: oblectatio, voluptas, libido; Hen. 10,15; 67,8; 67,10)",
+   "evidence": [
+    "1En.10.15"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман называет Hen. 10,15, 67,8, 67,10. Греч. 10:15 «духи κιβδήλων» (иное чтение); Смирнов «сладострастные».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "oblectatio, voluptas",
+   "ru": "удовольствие, наслаждение",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ludus vel lusus cujusvis generis",
+   "ru": "игра, забава",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "musica, saltatio, chorus",
+   "ru": "музыка, пляска, хоровод",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "theatrum, scena",
+   "ru": "театр, зрелище",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "illusio, ludibrium, ludicrum",
+   "ru": "насмешка, посмешище",
+   "late": false
+  }
+ ]
 }

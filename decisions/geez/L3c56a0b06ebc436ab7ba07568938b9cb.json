@@ -1,41 +1,54 @@
 {
-  "key": "L3c56a0b06ebc436ab7ba07568938b9cb",
-  "n": "1418",
-  "head": "ምእት",
-  "kind": "word",
-  "display": "meet",
-  "senses": [
-    {
-      "id": "hundred",
-      "ru": "сто",
-      "stems": [
-        "сто",
-        "ста",
-        "сот"
-      ],
-      "gloss": "сто (n. numerale, centum; ejus character est ፻ (Дильман 1418))",
-      "evidence": [
-        "1En.69.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. numerale, centum; ejus character est ፻ (Дильман 1418).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «сто»"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 1 Opus 66–70: основа «ста» для родительного (69:3 «makwanen ста их», ለ при числе)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "основа «сот» (74:13 «десять сотен» — ፲፻ без слова «тысяча»: число как в ed1)"
-    }
-  ]
+ "key": "L3c56a0b06ebc436ab7ba07568938b9cb",
+ "n": "1418",
+ "head": "ምእት",
+ "kind": "word",
+ "display": "meet",
+ "senses": [
+  {
+   "id": "hundred",
+   "ru": "сто",
+   "stems": [
+    "сто",
+    "ста",
+    "сот"
+   ],
+   "gloss": "сто (n. numerale, centum; ejus character est ፻ (Дильман 1418))",
+   "evidence": [
+    "1En.69.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. numerale, centum; ejus character est ፻ (Дильман 1418).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «сто»"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 1 Opus 66–70: основа «ста» для родительного (69:3 «makwanen ста их», ለ при числе)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "основа «сот» (74:13 «десять сотен» — ፲፻ без слова «тысяча»: число как в ed1)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "centuria",
+   "ru": "сотня (отряд)",
+   "late": false
+  }
+ ]
 }

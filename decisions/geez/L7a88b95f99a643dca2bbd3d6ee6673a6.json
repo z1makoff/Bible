@@ -1,29 +1,42 @@
 {
-  "key": "L7a88b95f99a643dca2bbd3d6ee6673a6",
-  "n": "8631",
-  "head": "ጊሜ",
-  "kind": "word",
-  "display": "gime",
-  "senses": [
-    {
-      "id": "mist",
-      "ru": "туман",
-      "stems": [
-        "туман"
-      ],
-      "gloss": "туман (Дильман: nebula, caligo)",
-      "evidence": [
-        "1En.14.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Греч. ὁμίχλη. Не снег и не облако.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L7a88b95f99a643dca2bbd3d6ee6673a6",
+ "n": "8631",
+ "head": "ጊሜ",
+ "kind": "word",
+ "display": "gime",
+ "senses": [
+  {
+   "id": "mist",
+   "ru": "туман",
+   "stems": [
+    "туман"
+   ],
+   "gloss": "туман (Дильман: nebula, caligo)",
+   "evidence": [
+    "1En.14.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Греч. ὁμίχλη. Не снег и не облако.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "nix, tempestas nivalis",
+   "ru": "снег, снегопад, иней",
+   "late": false
+  }
+ ]
 }

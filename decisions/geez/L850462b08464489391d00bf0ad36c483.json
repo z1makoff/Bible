@@ -1,29 +1,48 @@
 {
-  "key": "L850462b08464489391d00bf0ad36c483",
-  "n": "1679",
-  "head": "ሣህል",
-  "kind": "word",
-  "display": "sahel",
-  "senses": [
-    {
-      "id": "mercy",
-      "ru": "милость",
-      "stems": [
-        "милост"
-      ],
-      "gloss": "милость, жалость",
-      "evidence": [
-        "1En.1.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L850462b08464489391d00bf0ad36c483",
+ "n": "1679",
+ "head": "ሣህል",
+ "kind": "word",
+ "display": "sahel",
+ "senses": [
+  {
+   "id": "mercy",
+   "ru": "милость",
+   "stems": [
+    "милост"
+   ],
+   "gloss": "милость, жалость",
+   "evidence": [
+    "1En.1.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "καταλλαγήν",
+   "ru": "примирение",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "causa veniae, ἀντάλλαγμα",
+   "ru": "выкуп, причина прощения",
+   "late": false
+  }
+ ]
 }

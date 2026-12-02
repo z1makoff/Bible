@@ -1,46 +1,77 @@
 {
-  "key": "L0ee2b800080f412d8b790033155f64ed",
-  "n": "3865",
-  "head": "ብርሃን",
-  "kind": "word",
-  "display": "berehan",
-  "senses": [
-    {
-      "id": "light",
-      "ru": "свет",
-      "stems": [
-        "свет"
-      ],
-      "gloss": "свет",
-      "evidence": [
-        "1En.1.8"
-      ]
-    },
-    {
-      "id": "luminary",
-      "ru": "светило",
-      "stems": [
-        "светил"
-      ],
-      "gloss": "светило",
-      "evidence": [
-        "1En.2.1",
-        "1En.20.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-14",
-      "by": "claude",
-      "change": "evidence: 20.4 — luminaria i.e. sidera, Hen. 20,4 назван в пункте b"
-    }
-  ]
+ "key": "L0ee2b800080f412d8b790033155f64ed",
+ "n": "3865",
+ "head": "ብርሃን",
+ "kind": "word",
+ "display": "berehan",
+ "senses": [
+  {
+   "id": "light",
+   "ru": "свет",
+   "stems": [
+    "свет"
+   ],
+   "gloss": "свет",
+   "evidence": [
+    "1En.1.8"
+   ]
+  },
+  {
+   "id": "luminary",
+   "ru": "светило",
+   "stems": [
+    "светил"
+   ],
+   "gloss": "светило",
+   "evidence": [
+    "1En.2.1",
+    "1En.20.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-14",
+   "by": "claude",
+   "change": "evidence: 20.4 — luminaria i.e. sidera, Hen. 20,4 назван в пункте b"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "splendor, fulgor; candor",
+   "ru": "блеск, сияние, белизна",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "lumina i.e. oculi",
+   "ru": "глаза, зрение",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "Acc. ብርሃነ፡ adv. τηλαυγῶς clare, perspicue",
+   "ru": "ясно, отчётливо",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "probatio vel demonstratio evidens (arab. بُرْهَانٌ)",
+   "ru": "доказательство, очевидный довод",
+   "late": false
+  }
+ ]
 }

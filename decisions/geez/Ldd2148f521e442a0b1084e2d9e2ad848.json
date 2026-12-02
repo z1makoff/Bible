@@ -1,29 +1,72 @@
 {
-  "key": "Ldd2148f521e442a0b1084e2d9e2ad848",
-  "n": "4422",
-  "head": "ኀለየ",
-  "kind": "word",
-  "display": "khalaya",
-  "senses": [
-    {
-      "id": "think",
-      "ru": "помыслить",
-      "stems": [
-        "помысл"
-      ],
-      "gloss": "помыслить (Дильман 4422.1: cogitare, meditari, considerare; 1.b in animo habere; 2 sollicitum esse; 4 putare)",
-      "evidence": [
-        "1En.37.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "В 37:4 ሀለይኩ (ሀ/ኀ, Р3): 1 ед. перфекта корня ኀለየ (Дильман печатает ዘኀለይኩ Jer. 33,3). Другие пункты (намереваться, заботиться, полагать) — в ○.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Ldd2148f521e442a0b1084e2d9e2ad848",
+ "n": "4422",
+ "head": "ኀለየ",
+ "kind": "word",
+ "display": "khalaya",
+ "senses": [
+  {
+   "id": "think",
+   "ru": "помыслить",
+   "stems": [
+    "помысл"
+   ],
+   "gloss": "помыслить (Дильман 4422.1: cogitare, meditari, considerare; 1.b in animo habere; 2 sollicitum esse; 4 putare)",
+   "evidence": [
+    "1En.37.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "В 37:4 ሀለይኩ (ሀ/ኀ, Р3): 1 ед. перфекта корня ኀለየ (Дильман печатает ዘኀለይኩ Jer. 33,3). Другие пункты (намереваться, заботиться, полагать) — в ○.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "excogitare, comminisci, (moliri)",
+   "ru": "замышлять, придумывать",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "in animo habere, sibi proponere, animum inducere",
+   "ru": "намереваться",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "meminisse, respicere",
+   "ru": "помнить, обращать внимание",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "sollicitum esse, curare, prospicere",
+   "ru": "заботиться, беспокоиться",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "intelligere, percipere, cognoscere",
+   "ru": "понимать, постигать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "putare, existimare",
+   "ru": "полагать, считать",
+   "late": false
+  }
+ ]
 }

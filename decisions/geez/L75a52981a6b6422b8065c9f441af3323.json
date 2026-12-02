@@ -69,6 +69,43 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение reside «проживать» (55:1, 55:2: እለ ይነብሩ ዲበ የብስ — «которые проживают на суше»; Дильман 4922 п.3 habitare, incolere, commorari); значения sit, remain не тронуты"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "praesidere",
+   "ru": "председательствовать",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "obsidere urbem, c. ላዕለ፡",
+   "ru": "осаждать (город)",
+   "late": false
+  },
+  {
+   "p": "1g",
+   "lat": "esse apud scriptorem i.e. scriptum esse",
+   "ru": "значиться, быть записанным (в книге)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "contentum esse re, c. በ፡",
+   "ru": "довольствоваться чем-либо",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "habitari, habitatum esse, de urbibus et terris",
+   "ru": "быть населённым (о городах, землях)",
+   "late": false
   }
  ]
 }

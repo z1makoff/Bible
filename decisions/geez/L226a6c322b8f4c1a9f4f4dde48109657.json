@@ -99,6 +99,37 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "новое значение begin «начать» (58:1; Дильман п.3 incipere, coepisse c. Subj.: አኀዘ ይግበር); прежние значения не тронуты"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "capere ... venando ... piscando",
+   "ru": "ловить (на охоте, рыбалке)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "continere, coërcere",
+   "ru": "сдерживать, обуздывать",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "detinere, retinere, inhibere",
+   "ru": "задерживать, удерживать",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "pignus capere vel pro pignore capere aliquid ab aliquo",
+   "ru": "брать в залог",
+   "late": false
   }
  ]
 }

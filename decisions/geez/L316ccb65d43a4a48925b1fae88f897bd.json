@@ -1,45 +1,76 @@
 {
-  "key": "L316ccb65d43a4a48925b1fae88f897bd",
-  "n": "5083",
-  "head": "ንዋይ",
-  "kind": "word",
-  "display": "neway",
-  "senses": [
-    {
-      "id": "property",
-      "ru": "имущество",
-      "stems": [
-        "имуществ"
-      ],
-      "gloss": "имущество (Дильман 5083 п.5: res quas quis possidet, bona, opes, pecunia — ንዋይ ዘኀልፍ; Hen. 63,10 в п. ጸግበ n=9581: pecunia)",
-      "evidence": [
-        "1En.63.10"
-      ]
-    },
-    {
-      "id": "instrument",
-      "ru": "орудие",
-      "stems": [
-        "оруд"
-      ],
-      "gloss": "орудие (Дильман 5083 п.2: instrumentum vel instrumenta — በንዋይ ዘቀተለ ብእሲ ቦቱ ቢጾ ይትቀተል Kuf. 4; ንዋየ መዐቱ Jer. 27,25)",
-      "evidence": [
-        "1En.69.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5083 ንዋይ: п.1 vas et vasa («сосуд, утварь»); п.2 instrumentum; п.3 supellex, utensilia, apparatus; п.4 sarcinae; п.5 «res, ut: ንዋይ ዘኢያስተርኢ πράγματα οὐ βλεπόμενα Hebr. 11,1; in specie: res quas quis possidet, bona, opes, fortunae, facultates, copiae, divitiae, pecunia: ንዋይሁ Gen. 32,24; ንዋይከ Sir. 11,34». 63:10 «ትፀግብ ነፍስነ እምንዋየ ዐመፃ» — «насытится» (n=9581 ጸግበ п.1 «pecunia Hen. 63,10») при «неправде» подходит только п.5. «Имущество» не добавляет (о людях: «нажить имущество»), не теряет п.5 (bona, opes, facultates; «деньги» — одно из слов п.5); п.1–4 — ○.",
-  "history": [
-    {
-      "date": "2026-11-24",
-      "by": "claude",
-      "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:6, 69:6: ንዋየ ሞት — п.2 instrumentum («орудие смерти»; Hen. 69,6 в статье не назван): новое значение instrument «орудие»; п.1 vas, п.3 supellex/arma, п.5 res — другие (○); property (п.5) не тронуто"
-    }
-  ]
+ "key": "L316ccb65d43a4a48925b1fae88f897bd",
+ "n": "5083",
+ "head": "ንዋይ",
+ "kind": "word",
+ "display": "neway",
+ "senses": [
+  {
+   "id": "property",
+   "ru": "имущество",
+   "stems": [
+    "имуществ"
+   ],
+   "gloss": "имущество (Дильман 5083 п.5: res quas quis possidet, bona, opes, pecunia — ንዋይ ዘኀልፍ; Hen. 63,10 в п. ጸግበ n=9581: pecunia)",
+   "evidence": [
+    "1En.63.10"
+   ]
+  },
+  {
+   "id": "instrument",
+   "ru": "орудие",
+   "stems": [
+    "оруд"
+   ],
+   "gloss": "орудие (Дильман 5083 п.2: instrumentum vel instrumenta — በንዋይ ዘቀተለ ብእሲ ቦቱ ቢጾ ይትቀተል Kuf. 4; ንዋየ መዐቱ Jer. 27,25)",
+   "evidence": [
+    "1En.69.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5083 ንዋይ: п.1 vas et vasa («сосуд, утварь»); п.2 instrumentum; п.3 supellex, utensilia, apparatus; п.4 sarcinae; п.5 «res, ut: ንዋይ ዘኢያስተርኢ πράγματα οὐ βλεπόμενα Hebr. 11,1; in specie: res quas quis possidet, bona, opes, fortunae, facultates, copiae, divitiae, pecunia: ንዋይሁ Gen. 32,24; ንዋይከ Sir. 11,34». 63:10 «ትፀግብ ነፍስነ እምንዋየ ዐመፃ» — «насытится» (n=9581 ጸግበ п.1 «pecunia Hen. 63,10») при «неправде» подходит только п.5. «Имущество» не добавляет (о людях: «нажить имущество»), не теряет п.5 (bona, opes, facultates; «деньги» — одно из слов п.5); п.1–4 — ○.",
+ "history": [
+  {
+   "date": "2026-11-24",
+   "by": "claude",
+   "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:6, 69:6: ንዋየ ሞት — п.2 instrumentum («орудие смерти»; Hen. 69,6 в статье не назван): новое значение instrument «орудие»; п.1 vas, п.3 supellex/arma, п.5 res — другие (○); property (п.5) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "vas et vasa",
+   "ru": "сосуд, утварь",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "supellex, utensilia, apparatus",
+   "ru": "домашние вещи, снаряжение, утварь",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sarcinae, impedimenta exercitus",
+   "ru": "обоз, поклажа",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "res ... pecunia",
+   "ru": "вещь; деньги",
+   "late": false
+  }
+ ]
 }

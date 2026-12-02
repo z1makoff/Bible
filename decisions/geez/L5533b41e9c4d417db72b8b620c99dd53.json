@@ -25,6 +25,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "complecti i.e. efficere vel explere summam ... pervenisse ad",
+   "ru": "доходить до (числа, срока), составлять",
+   "late": false
+  },
+  {
+   "p": "1a",
+   "lat": "crebro: esse circiter, fere, plus minus",
+   "ru": "быть около, приблизительно",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "ubi de spatio dicitur, sufficere i.e. capere",
+   "ru": "вмещать",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "parem, idoneum esse, suppetere",
+   "ru": "быть пригодным, достойным",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "satis habere vel valere opibus, pecunia",
+   "ru": "иметь достаток, средства (на что-либо)",
+   "late": false
   }
  ]
 }

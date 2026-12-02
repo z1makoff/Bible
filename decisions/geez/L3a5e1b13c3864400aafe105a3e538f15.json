@@ -1,56 +1,99 @@
 {
-  "key": "L3a5e1b13c3864400aafe105a3e538f15",
-  "n": "3320",
-  "head": "ቀርበ",
-  "kind": "word",
-  "display": "qareba",
-  "senses": [
-    {
-      "id": "approach",
-      "ru": "приблизиться",
-      "stems": [
-        "приблизи",
-        "приближ"
-      ],
-      "gloss": "приблизиться (Дильман 1: appropinquare)",
-      "evidence": [
-        "1En.14.9"
-      ]
-    },
-    {
-      "id": "be-short",
-      "ru": "сокращаться",
-      "stems": [
-        "сокращ"
-      ],
-      "gloss": "сокращаться (Дильман 3320 ቀርበ п.1.a.β: brevem esse, breviorem fieri Hen. 72,34)",
-      "evidence": [
-        "1En.72.34"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не aqeraba: то — «подвести». §3 (01.12.2026): «приблизиться» есть и у n=3325 ተቃረበ; у Дильмана это разные статьи с одним и тем же русским значением, развести словом без прибавки нельзя.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение be-short «сокращаться» (72:34; п.1.a.β называет стих); approach «приблизиться» не тронуто"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы приближ к значению approach (формы глав 86–108, Opus, черновик)"
-    },
-    {
-      "date": "2026-12-01",
-      "by": "claude",
-      "change": "запись §3 (замечание Gemini 116)"
-    }
-  ]
+ "key": "L3a5e1b13c3864400aafe105a3e538f15",
+ "n": "3320",
+ "head": "ቀርበ",
+ "kind": "word",
+ "display": "qareba",
+ "senses": [
+  {
+   "id": "approach",
+   "ru": "приблизиться",
+   "stems": [
+    "приблизи",
+    "приближ"
+   ],
+   "gloss": "приблизиться (Дильман 1: appropinquare)",
+   "evidence": [
+    "1En.14.9"
+   ]
+  },
+  {
+   "id": "be-short",
+   "ru": "сокращаться",
+   "stems": [
+    "сокращ"
+   ],
+   "gloss": "сокращаться (Дильман 3320 ቀርበ п.1.a.β: brevem esse, breviorem fieri Hen. 72,34)",
+   "evidence": [
+    "1En.72.34"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не aqeraba: то — «подвести». §3 (01.12.2026): «приблизиться» есть и у n=3325 ተቃረበ; у Дильмана это разные статьи с одним и тем же русским значением, развести словом без прибавки нельзя.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение be-short «сокращаться» (72:34; п.1.a.β называет стих); approach «приблизиться» не тронуто"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы приближ к значению approach (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "claude",
+   "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "propinquum esse, prope abesse; se applicare",
+   "ru": "быть близким, примыкать к",
+   "late": false
+  },
+  {
+   "p": "1.a.α",
+   "lat": "de tempore: instare",
+   "ru": "наступать, быть близким (о времени)",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "de cognatione et affinitate",
+   "ru": "быть в родстве",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "de similitudine",
+   "ru": "быть близким по сходству",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "honesta de complexu venereo",
+   "ru": "входить к женщине, вступать в близость",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "accedere ad altaris communionem, communicare",
+   "ru": "причащаться",
+   "late": true
+  }
+ ]
 }

@@ -44,6 +44,19 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "новое значение raise «воздевать» (46:7: ያሌዕሉ እደዊሆሙ, Дильман п.1 «in altum tollere manum»); extol (п.2) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "in altum tollere; rem humi jacentem tollere; honore efferre",
+   "ru": "поднимать, возвышать",
+   "late": false
   }
  ]
 }

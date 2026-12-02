@@ -25,6 +25,31 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "tolli, auferri",
+   "ru": "быть унесённым, отнятым",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "capi, comprehendi, sumi, assumi",
+   "ru": "быть схваченным, взятым, воспринятым",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "accipi, excipi",
+   "ru": "быть принятым",
+   "late": false
   }
  ]
 }

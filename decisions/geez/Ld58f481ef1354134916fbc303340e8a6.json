@@ -1,40 +1,53 @@
 {
-  "key": "Ld58f481ef1354134916fbc303340e8a6",
-  "n": "2110",
-  "head": "ርሱን",
-  "kind": "word",
-  "display": "resun",
-  "senses": [
-    {
-      "id": "ripened",
-      "ru": "зрелый",
-      "stems": [
-        "зрел"
-      ],
-      "gloss": "зрелый (Дильман 2110 п.3: maturus (coctus) — Hen. 82,19)",
-      "evidence": [
-        "1En.82.19"
-      ]
-    },
-    {
-      "id": "red-hot",
-      "ru": "раскалённый",
-      "stems": [
-        "раскал"
-      ],
-      "gloss": "раскалённый, огненный (Дильман 2110 п.1: ignitus, igne candens — ብርት ርሱን Dan. 10,6)",
-      "evidence": [
-        "Dillmann: Dan. 10,6"
-      ]
-    }
-  ],
-  "notes": "Дильман 2110 ርሱን: п.1 ignitus, igne candens; п.2 igne probatus; п.3 «maturus (coctus, vid. ብሱል) Hen. 82,19» — стих назван. Три пробы для «зрелый»: не добавляет; не теряет (место у п.3 одно); не выбирает — стих назван в п.3. Рядом ብሱል n=3928 besul «спелый»: разные слова — разные русские.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "Ld58f481ef1354134916fbc303340e8a6",
+ "n": "2110",
+ "head": "ርሱን",
+ "kind": "word",
+ "display": "resun",
+ "senses": [
+  {
+   "id": "ripened",
+   "ru": "зрелый",
+   "stems": [
+    "зрел"
+   ],
+   "gloss": "зрелый (Дильман 2110 п.3: maturus (coctus) — Hen. 82,19)",
+   "evidence": [
+    "1En.82.19"
+   ]
+  },
+  {
+   "id": "red-hot",
+   "ru": "раскалённый",
+   "stems": [
+    "раскал"
+   ],
+   "gloss": "раскалённый, огненный (Дильман 2110 п.1: ignitus, igne candens — ብርት ርሱን Dan. 10,6)",
+   "evidence": [
+    "Dillmann: Dan. 10,6"
+   ]
+  }
+ ],
+ "notes": "Дильман 2110 ርሱን: п.1 ignitus, igne candens; п.2 igne probatus; п.3 «maturus (coctus, vid. ብሱል) Hen. 82,19» — стих назван. Три пробы для «зрелый»: не добавляет; не теряет (место у п.3 одно); не выбирает — стих назван в п.3. Рядом ብሱል n=3928 besul «спелый»: разные слова — разные русские.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "igne probatus, πεπυρωμένος",
+   "ru": "испытанный огнём, очищенный (о серебре)",
+   "late": false
+  }
+ ]
 }

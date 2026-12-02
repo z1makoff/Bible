@@ -1,30 +1,43 @@
 {
-  "key": "Lb5ab24aac1fd49029eb0e55a00ecbf25",
-  "n": "7805",
-  "head": "ተደልወ",
-  "kind": "word",
-  "display": "tadalewa",
-  "senses": [
-    {
-      "id": "be_weighed",
-      "ru": "взвешиваться",
-      "stems": [
-        "взвеш"
-      ],
-      "gloss": "взвешиваться (Дильман 7805.1: ponderari, librari, pendi; Hen. 41,1; Hen. 43,2)",
-      "evidence": [
-        "1En.41.1",
-        "1En.43.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 7805, III,1: п.1 «ponderari, librari, pendi: በመዳልው፡ ተደልወ፡ ዓለም፡ 4 Esr. 2,46; Hen. 41,1; Hen. 43,2» — стихи и сочетание «на весах» названы; п.2 librando comparari — другое значение. Не ደለወ n=7803 (другая порода).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Lb5ab24aac1fd49029eb0e55a00ecbf25",
+ "n": "7805",
+ "head": "ተደልወ",
+ "kind": "word",
+ "display": "tadalewa",
+ "senses": [
+  {
+   "id": "be_weighed",
+   "ru": "взвешиваться",
+   "stems": [
+    "взвеш"
+   ],
+   "gloss": "взвешиваться (Дильман 7805.1: ponderari, librari, pendi; Hen. 41,1; Hen. 43,2)",
+   "evidence": [
+    "1En.41.1",
+    "1En.43.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 7805, III,1: п.1 «ponderari, librari, pendi: በመዳልው፡ ተደልወ፡ ዓለም፡ 4 Esr. 2,46; Hen. 41,1; Hen. 43,2» — стихи и сочетание «на весах» названы; п.2 librando comparari — другое значение. Не ደለወ n=7803 (другая порода).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "librando comparari et comparari in genere",
+   "ru": "сравниваться, сопоставляться",
+   "late": false
+  }
+ ]
 }

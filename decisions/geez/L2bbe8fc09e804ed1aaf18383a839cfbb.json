@@ -1,30 +1,61 @@
 {
-  "key": "L2bbe8fc09e804ed1aaf18383a839cfbb",
-  "n": "3965",
-  "head": "አብቀወ",
-  "kind": "word",
-  "display": "abeqawa",
-  "senses": [
-    {
-      "id": "split",
-      "ru": "расколоть",
-      "stems": [
-        "раскол",
-        "раскол"
-      ],
-      "gloss": "расколоть, сделать трещину (Дильман II,1: 3 dehiscere facere terram — አብቅዋ ለገዳም Hen. 10,4; греч. ἄνοιξον)",
-      "evidence": [
-        "1En.10.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3 называет Hen. 10,4. Смирнов «сделай отверстие в пустыне».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L2bbe8fc09e804ed1aaf18383a839cfbb",
+ "n": "3965",
+ "head": "አብቀወ",
+ "kind": "word",
+ "display": "abeqawa",
+ "senses": [
+  {
+   "id": "split",
+   "ru": "расколоть",
+   "stems": [
+    "раскол",
+    "раскол"
+   ],
+   "gloss": "расколоть, сделать трещину (Дильман II,1: 3 dehiscere facere terram — አብቅዋ ለገዳም Hen. 10,4; греч. ἄνοιξον)",
+   "evidence": [
+    "1En.10.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3 называет Hen. 10,4. Смирнов «сделай отверстие в пустыне».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "distendere, aperire os (fauces), hiare",
+   "ru": "раскрывать рот, разевать пасть",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "ob taedium et languorem, oscitare",
+   "ru": "зевать",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "inhiare, hiando captare",
+   "ru": "жадно глотать (воздух)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "hiare, hiscere, de ore",
+   "ru": "разверзаться, открываться (об устах)",
+   "late": false
+  }
+ ]
 }

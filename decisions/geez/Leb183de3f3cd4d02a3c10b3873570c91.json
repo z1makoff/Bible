@@ -1,29 +1,60 @@
 {
-  "key": "Leb183de3f3cd4d02a3c10b3873570c91",
-  "n": "6358",
-  "head": "ከደነ",
-  "kind": "word",
-  "display": "kadana",
-  "senses": [
-    {
-      "id": "cover",
-      "ru": "покрыть",
-      "stems": [
-        "покр"
-      ],
-      "gloss": "покрыть (Дильман b: c. dupl. Acc. — Hen. 10,5)",
-      "evidence": [
-        "1En.10.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман называет Hen. 10,5.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Leb183de3f3cd4d02a3c10b3873570c91",
+ "n": "6358",
+ "head": "ከደነ",
+ "kind": "word",
+ "display": "kadana",
+ "senses": [
+  {
+   "id": "cover",
+   "ru": "покрыть",
+   "stems": [
+    "покр"
+   ],
+   "gloss": "покрыть (Дильман b: c. dupl. Acc. — Hen. 10,5)",
+   "evidence": [
+    "1En.10.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман называет Hen. 10,5.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "claudere oculos, aures",
+   "ru": "закрывать (глаза), затыкать (уши)",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "complicare vel convolvere librum",
+   "ru": "закрывать, сворачивать (книгу, свиток)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "occultare, celare",
+   "ru": "скрывать, утаивать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "protegere",
+   "ru": "защищать, укрывать",
+   "late": false
+  }
+ ]
 }

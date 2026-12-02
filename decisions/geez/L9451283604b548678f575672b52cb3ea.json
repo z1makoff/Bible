@@ -25,6 +25,31 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2a",
+   "lat": "accipere redditum, restitutum aliquid",
+   "ru": "получить обратно (заём)",
+   "late": false
+  },
+  {
+   "p": "2bα",
+   "lat": "praemium vel poenam reportare, praemio vel poena affici",
+   "ru": "получить воздаяние (награду или кару)",
+   "late": false
+  },
+  {
+   "p": "2bβ",
+   "lat": "vindictam sumere vel nancisci",
+   "ru": "быть отмщённым",
+   "late": false
   }
  ]
 }

@@ -31,6 +31,49 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "основы принёс к значению bring (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "adducere",
+   "ru": "привести (человека, животное)",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "offerre munera, sacrificia",
+   "ru": "приносить в жертву, подносить дары",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "adducere super aliquem aliquid",
+   "ru": "навести (беду, гнев) на кого-либо",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "evenire jubere, eventum dare",
+   "ru": "исполнить, привести в исполнение",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "nasci vel oriri facere vel jubere, i.e. excitare, procreare",
+   "ru": "вызвать, породить, возбудить",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "proponere, in medium proferre sermonem, argumentum, exemplum",
+   "ru": "привести (довод, притчу, пример)",
+   "late": false
   }
  ]
 }

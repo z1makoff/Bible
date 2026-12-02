@@ -1,36 +1,61 @@
 {
-  "key": "L380a01e423e4439d9ba8c442fdde922f",
-  "n": "3969",
-  "head": "አስተብቍዐ",
-  "kind": "word",
-  "display": "asetabeqwea",
-  "senses": [
-    {
-      "id": "plead",
-      "ru": "умолять",
-      "stems": [
-        "умол"
-      ],
-      "gloss": "умолять (Дильман 2: rogare, orare; называет Hen. 14,7)",
-      "evidence": [
-        "1En.13.6",
-        "1En.39.5",
-        "1En.40.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не saala «просить» и не taseela «спрашивать».",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence plead + 39.5, 40.6 (Дильман 3969.a называет Hen. 39,5; 40,6)"
-    }
-  ]
+ "key": "L380a01e423e4439d9ba8c442fdde922f",
+ "n": "3969",
+ "head": "አስተብቍዐ",
+ "kind": "word",
+ "display": "asetabeqwea",
+ "senses": [
+  {
+   "id": "plead",
+   "ru": "умолять",
+   "stems": [
+    "умол"
+   ],
+   "gloss": "умолять (Дильман 2: rogare, orare; называет Hen. 14,7)",
+   "evidence": [
+    "1En.13.6",
+    "1En.39.5",
+    "1En.40.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не saala «просить» и не taseela «спрашивать».",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence plead + 39.5, 40.6 (Дильман 3969.a называет Hen. 39,5; 40,6)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2.a.β",
+   "lat": "deprecari, intercedere pro aliquo",
+   "ru": "ходатайствовать, заступаться за",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "consolari, παρακαλεῖν",
+   "ru": "утешать",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "adhortari, admonere",
+   "ru": "увещевать, наставлять",
+   "late": false
+  }
+ ]
 }

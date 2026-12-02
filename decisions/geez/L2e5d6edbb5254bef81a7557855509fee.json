@@ -81,6 +81,31 @@
    "date": "2026-12-01",
    "by": "claude",
    "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2.a (eccl.)",
+   "lat": "ministratum corpus et sanguinem Domini accipere (ei communicare)",
+   "ru": "причащаться",
+   "late": true
+  },
+  {
+   "p": "2.d",
+   "lat": "adsciscere, repetere",
+   "ru": "почерпать, заимствовать",
+   "late": false
+  },
+  {
+   "p": "2.e",
+   "lat": "excipere benigne aliquem, accipere vel admittere sententiam",
+   "ru": "благосклонно принимать, одобрять",
+   "late": false
   }
  ]
 }

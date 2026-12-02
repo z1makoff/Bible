@@ -1,29 +1,35 @@
 {
-  "key": "La999cca38560489cbe0f6c45156414e5",
-  "n": "9246",
-  "head": "ጽሙእ",
-  "kind": "word",
-  "display": "tsemu",
-  "senses": [
-    {
-      "id": "thirsty",
-      "ru": "жаждущий",
-      "stems": [
-        "жажд"
-      ],
-      "gloss": "жаждущий (Дильман 9246: part. sitiens, siticulosus; de terra: ምድር፡ ጽምእት፡ Job 29,23; Hen. 42,3)",
-      "evidence": [
-        "1En.42.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9246, part.: «sitiens, siticulosus, de animatis … de terra: ምድር፡ ጽምእት፡ Job 29,23; Jes. 32,2; Jes. 53,2; Hen. 42,3» — стих и сочетание «жаждущая земля» названы.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "La999cca38560489cbe0f6c45156414e5",
+ "n": "9246",
+ "head": "ጽሙእ",
+ "kind": "word",
+ "display": "tsemu",
+ "senses": [
+  {
+   "id": "thirsty",
+   "ru": "жаждущий",
+   "stems": [
+    "жажд"
+   ],
+   "gloss": "жаждущий (Дильман 9246: part. sitiens, siticulosus; de terra: ምድር፡ ጽምእት፡ Job 29,23; Hen. 42,3)",
+   "evidence": [
+    "1En.42.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9246, part.: «sitiens, siticulosus, de animatis … de terra: ምድር፡ ጽምእት፡ Job 29,23; Jes. 32,2; Jes. 53,2; Hen. 42,3» — стих и сочетание «жаждущая земля» названы.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

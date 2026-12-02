@@ -1,40 +1,77 @@
 {
-  "key": "L88796bf47d3940dfa7e9c362775f5211",
-  "n": "6509",
-  "head": "አውሥአ",
-  "kind": "word",
-  "display": "awesea",
-  "senses": [
-    {
-      "id": "answer",
-      "ru": "ответить",
-      "stems": [
-        "ответ",
-        "отвеча"
-      ],
-      "gloss": "ответить",
-      "evidence": [
-        "1En.1.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Формула ወአውሥአ ወይቤ «и ответил и сказал», как еврейская пара anah (6030b) «ответить» и amar. Дильман 2.a: в библейской речи так начинают речь (exordiri sermonem); русская пара остаётся прежней.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «ответить», «говорить» убрано, по рецензии Opus"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "67:12: основа «отвеча» (отвечает/отвечая): check не покрывал форму; значение не менялось"
-    }
-  ]
+ "key": "L88796bf47d3940dfa7e9c362775f5211",
+ "n": "6509",
+ "head": "አውሥአ",
+ "kind": "word",
+ "display": "awesea",
+ "senses": [
+  {
+   "id": "answer",
+   "ru": "ответить",
+   "stems": [
+    "ответ",
+    "отвеча"
+   ],
+   "gloss": "ответить",
+   "evidence": [
+    "1En.1.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Формула ወአውሥአ ወይቤ «и ответил и сказал», как еврейская пара anah (6030b) «ответить» и amar. Дильман 2.a: в библейской речи так начинают речь (exordiri sermonem); русская пара остаётся прежней.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «ответить», «говорить» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "67:12: основа «отвеча» (отвечает/отвечая): check не покрывал форму; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "loqui, verba facere",
+   "ru": "говорить, произносить слова",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "exaudire vocantem et rogantem",
+   "ru": "услышать, внять (просящему)",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "respondere judici et inquisitori i.e. rationem reddere",
+   "ru": "давать отчёт (перед судом)",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "respondere cantando, antiphonam cantare",
+   "ru": "вторить пением, петь антифонно",
+   "late": false
+  },
+  {
+   "p": "2e",
+   "lat": "de montibus voce resonantibus",
+   "ru": "отдаваться эхом (о горах)",
+   "late": false
+  }
+ ]
 }

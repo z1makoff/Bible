@@ -29,6 +29,43 @@
    "date": "2026-12-01",
    "by": "claude",
    "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "ultimus",
+   "ru": "последний",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "Pl. ተረፋት፡ libri Paralipomenon",
+   "ru": "книги Паралипоменон",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "superfluum, abundantia, πλήρωμα; res supervacua",
+   "ru": "избыток, изобилие, излишнее",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "id quod redundat, lucrum, usura",
+   "ru": "прибыль, рост (процент)",
+   "late": false
+  },
+  {
+   "p": "3 (nota)",
+   "lat": "versio vocis λῆμμα (effatum divinum)",
+   "ru": "пророческое слово, вещание",
+   "late": false
   }
  ]
 }

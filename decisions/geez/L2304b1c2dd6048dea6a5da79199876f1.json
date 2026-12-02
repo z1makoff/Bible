@@ -1,57 +1,82 @@
 {
-  "key": "L2304b1c2dd6048dea6a5da79199876f1",
-  "n": "997",
-  "head": "ሐጸጸ",
-  "kind": "word",
-  "display": "hatsatsa",
-  "senses": [
-    {
-      "id": "diminish",
-      "ru": "уменьшаться",
-      "stems": [
-        "уменьш"
-      ],
-      "gloss": "уменьшаться, убавляться (Дильман 997.2: minui, imminui, deficere, decrescere; de luna Hen. 78,8)",
-      "evidence": [
-        "1En.41.5"
-      ]
-    },
-    {
-      "id": "lag",
-      "ru": "отставать",
-      "stems": [
-        "отстава",
-        "отстат",
-        "отста"
-      ],
-      "gloss": "отставать (Дильман 997 ሐጸጸ п.4: per singula quinquennia cursus lunae cum cursu solis comparatus reliquum efficit triginta dierum Hen. 74,1-16)",
-      "evidence": [
-        "1En.74.14"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 997: п.1 «perraro transit. imminuere, deminuere» (убавлять), п.2 «plerumque intransit. minui, imminui, deficere, decrescere» (убывать; ሐጸ፡ ማይ፡ Gen. 8,3; de luna Hen. 78,8), п.3 minorem esse. В 41:5 ወኢይዌስኩ ወኢየሐፅፁ — без объекта; взят п.2 (основной у Дильмана «plerumque»), п.1 — в ○. «Убывать» занято ነተገ n=4972 (nataga: decrescere, imminui, deficere, exhauriri — те же глоссы Дильмана): два слова геэза с близкими глоссами разведены по-русски — ሐጸጸ «уменьшаться» (minui), ነተገ «убывать, иссякать».",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "ru «убывать» → «уменьшаться» (до использования в тексте): «убывать» занято ነተገ nataga"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение lag «отставать» (74:14; п.4 называет Hen. 74,1–16); diminish «уменьшаться» не тронуто"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "основа «отста» (74:11 «отстаёт», 74:16 «отстали»: формы не покрывались основами «отстава», «отстат»)"
-    }
-  ]
+ "key": "L2304b1c2dd6048dea6a5da79199876f1",
+ "n": "997",
+ "head": "ሐጸጸ",
+ "kind": "word",
+ "display": "hatsatsa",
+ "senses": [
+  {
+   "id": "diminish",
+   "ru": "уменьшаться",
+   "stems": [
+    "уменьш"
+   ],
+   "gloss": "уменьшаться, убавляться (Дильман 997.2: minui, imminui, deficere, decrescere; de luna Hen. 78,8)",
+   "evidence": [
+    "1En.41.5"
+   ]
+  },
+  {
+   "id": "lag",
+   "ru": "отставать",
+   "stems": [
+    "отстава",
+    "отстат",
+    "отста"
+   ],
+   "gloss": "отставать (Дильман 997 ሐጸጸ п.4: per singula quinquennia cursus lunae cum cursu solis comparatus reliquum efficit triginta dierum Hen. 74,1-16)",
+   "evidence": [
+    "1En.74.14"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 997: п.1 «perraro transit. imminuere, deminuere» (убавлять), п.2 «plerumque intransit. minui, imminui, deficere, decrescere» (убывать; ሐጸ፡ ማይ፡ Gen. 8,3; de luna Hen. 78,8), п.3 minorem esse. В 41:5 ወኢይዌስኩ ወኢየሐፅፁ — без объекта; взят п.2 (основной у Дильмана «plerumque»), п.1 — в ○. «Убывать» занято ነተገ n=4972 (nataga: decrescere, imminui, deficere, exhauriri — те же глоссы Дильмана): два слова геэза с близкими глоссами разведены по-русски — ሐጸጸ «уменьшаться» (minui), ነተገ «убывать, иссякать».",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "ru «убывать» → «уменьшаться» (до использования в тексте): «убывать» занято ነተገ nataga"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение lag «отставать» (74:14; п.4 называет Hen. 74,1–16); diminish «уменьшаться» не тронуто"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "основа «отста» (74:11 «отстаёт», 74:16 «отстали»: формы не покрывались основами «отстава», «отстат»)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "perraro transit. imminuere, deminuere",
+   "ru": "уменьшать, убавлять (переходн.)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "minorem, inferiorem, minimum esse; ἐνδεεῖς",
+   "ru": "быть меньше, уступать, недоставать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "detrahi, deduci",
+   "ru": "вычитаться, сбавляться",
+   "late": false
+  }
+ ]
 }

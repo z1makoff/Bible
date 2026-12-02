@@ -29,6 +29,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "латиница → «слуга» по В11 Opus (Hen. 54,6 в п. minister, famulus)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "muneribus summis praefecti",
+   "ru": "сановник, должностное лицо",
+   "late": false
+  },
+  {
+   "p": "1 (eccl.)",
+   "lat": "diaconus (ecclesiae), et omnes in ecclesia sacris muneribus fungentes",
+   "ru": "диакон, церковнослужитель",
+   "late": true
   }
  ]
 }

@@ -1,30 +1,61 @@
 {
-  "key": "Ld0f5100f83fe4268bcde5bc53a40c0b3",
-  "n": "3120",
-  "head": "ሰፈረ",
-  "kind": "word",
-  "display": "safara",
-  "senses": [
-    {
-      "id": "measure-out",
-      "ru": "отмерить",
-      "stems": [
-        "отмер",
-        "отмеря"
-      ],
-      "gloss": "отмерить (Дильман 3120 п.b: metiendo distribuere vel attribuere — ይሰፍርዋ ለምድርከ በሐብል Am. 7,17; Hen. 70,3)",
-      "evidence": [
-        "1En.70.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3120 ሰፈረ I,1: п.1 metiri, dimetiri; п.a admetiri c. ለ pers.; п.b «metiendo distribuere vel attribuere … Hen. 70,3»; п.c mensura et numero definire; п.d castra metari. «Измерить» занято መጠነ n=1631; п.b — «отмерить» (с ለ — кому).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 70:3 ይስፍሩ ሊተ — «отмерят мне»"
-    }
-  ]
+ "key": "Ld0f5100f83fe4268bcde5bc53a40c0b3",
+ "n": "3120",
+ "head": "ሰፈረ",
+ "kind": "word",
+ "display": "safara",
+ "senses": [
+  {
+   "id": "measure-out",
+   "ru": "отмерить",
+   "stems": [
+    "отмер",
+    "отмеря"
+   ],
+   "gloss": "отмерить (Дильман 3120 п.b: metiendo distribuere vel attribuere — ይሰፍርዋ ለምድርከ በሐብል Am. 7,17; Hen. 70,3)",
+   "evidence": [
+    "1En.70.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3120 ሰፈረ I,1: п.1 metiri, dimetiri; п.a admetiri c. ለ pers.; п.b «metiendo distribuere vel attribuere … Hen. 70,3»; п.c mensura et numero definire; п.d castra metari. «Измерить» занято መጠነ n=1631; п.b — «отмерить» (с ለ — кому).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 70:3 ይስፍሩ ሊተ — «отмерят мне»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "metiri, dimetiri (fune mensorio, cubito)",
+   "ru": "измерять (в длину и в объёме)",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "metiendo distribuere vel attribuere",
+   "ru": "разделять по мере, наделять землёй",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "mensura et numero definire",
+   "ru": "исчислить, положить предел",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "in libris amharico-aethiopicis: castra metari",
+   "ru": "разбить лагерь, расположиться станом",
+   "late": false
+  }
+ ]
 }

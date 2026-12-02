@@ -1,29 +1,66 @@
 {
-  "key": "Laf2163b2ef01461cbdf0e6ead0b92a51",
-  "n": "10120",
-  "head": "ፈጸመ",
-  "kind": "word",
-  "display": "fasama",
-  "senses": [
-    {
-      "id": "finish",
-      "ru": "кончать",
-      "stems": [
-        "конч"
-      ],
-      "gloss": "кончать, доводить до конца",
-      "evidence": [
-        "1En.5.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Laf2163b2ef01461cbdf0e6ead0b92a51",
+ "n": "10120",
+ "head": "ፈጸመ",
+ "kind": "word",
+ "display": "fasama",
+ "senses": [
+  {
+   "id": "finish",
+   "ru": "кончать",
+   "stems": [
+    "конч"
+   ],
+   "gloss": "кончать, доводить до конца",
+   "evidence": [
+    "1En.5.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "implere, replere ... τελειοῦν",
+   "ru": "наполнять, восполнять; посвящать (священников)",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "explere, implere, satisfacere ... promissum, vaticinium",
+   "ru": "исполнять (закон, обет, пророчество), удовлетворять",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "plenum modum assequi",
+   "ru": "достигать зрелости, совершеннолетия",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "peragere, perficere",
+   "ru": "совершать, выполнять",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "ad perfectionem ducere, perfectum reddere aliquid",
+   "ru": "доводить до совершенства",
+   "late": false
+  }
+ ]
 }

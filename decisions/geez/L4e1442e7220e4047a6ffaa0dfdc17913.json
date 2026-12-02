@@ -24,6 +24,25 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "repudiare, abjicere, aspernari",
+   "ru": "отречься (от мира), гнушаться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "spernere, nihili aestimare, despicere",
+   "ru": "презирать, ни во что не ставить",
+   "late": false
   }
  ]
 }

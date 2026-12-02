@@ -1,45 +1,82 @@
 {
-  "key": "Lc92e4a2eb31e401f87eb7c55ec9ca5a0",
-  "n": "2201",
-  "head": "ርቱዕ",
-  "kind": "word",
-  "display": "retu",
-  "senses": [
-    {
-      "id": "straight",
-      "ru": "прямой",
-      "stems": [
-        "прям"
-      ],
-      "gloss": "прямой (Дильман 2201 part. A: 1 erectus, rectus, planus sensu physico; 2 sensu ethico probus, sincerus, integer; 3 rectus, verus; 4 justus, aequus)",
-      "evidence": [
-        "1En.71.17"
-      ]
-    },
-    {
-      "id": "true",
-      "ru": "верный",
-      "stems": [
-        "верн"
-      ],
-      "gloss": "верный (Дильман 2201 п.A.3: ubi de ordine et ratione et veritate agitur, rectus, verus, fidus Hen. 72,3)",
-      "evidence": [
-        "1En.72.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2201 ርቱዕ: п.A.1 (физический: прямой путь, ርቱዕ እገሪሆሙ Hez. 1,7) и п.A.2 (этический: честный, прямой) — у русского «прямой» тот же разброс (прямой путь, прямой человек); ПРАВИЛА §1: перевод сохраняет неоднозначность. п.A.3 verus, п.A.4 justus, aequus — другое («верный», «справедливый»), в ○. Однокоренное: ርትዕ n=2203 «прямота» (карточка rectitude). 71:17 в статье не назван. 25.11.2026 (раунд 2 Opus): 72:3 назван в п.A.3 (о порядке) — значение true «верный»; «прямой» — п.A.1–2 (Grok №29).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 2 Opus 71–75 (25.11 вечер): новое значение true «верный» (72:3)"
-    }
-  ]
+ "key": "Lc92e4a2eb31e401f87eb7c55ec9ca5a0",
+ "n": "2201",
+ "head": "ርቱዕ",
+ "kind": "word",
+ "display": "retu",
+ "senses": [
+  {
+   "id": "straight",
+   "ru": "прямой",
+   "stems": [
+    "прям"
+   ],
+   "gloss": "прямой (Дильман 2201 part. A: 1 erectus, rectus, planus sensu physico; 2 sensu ethico probus, sincerus, integer; 3 rectus, verus; 4 justus, aequus)",
+   "evidence": [
+    "1En.71.17"
+   ]
+  },
+  {
+   "id": "true",
+   "ru": "верный",
+   "stems": [
+    "верн"
+   ],
+   "gloss": "верный (Дильман 2201 п.A.3: ubi de ordine et ratione et veritate agitur, rectus, verus, fidus Hen. 72,3)",
+   "evidence": [
+    "1En.72.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2201 ርቱዕ: п.A.1 (физический: прямой путь, ርቱዕ እገሪሆሙ Hez. 1,7) и п.A.2 (этический: честный, прямой) — у русского «прямой» тот же разброс (прямой путь, прямой человек); ПРАВИЛА §1: перевод сохраняет неоднозначность. п.A.3 verus, п.A.4 justus, aequus — другое («верный», «справедливый»), в ○. Однокоренное: ርትዕ n=2203 «прямота» (карточка rectitude). 71:17 в статье не назван. 25.11.2026 (раунд 2 Opus): 72:3 назван в п.A.3 (о порядке) — значение true «верный»; «прямой» — п.A.1–2 (Grok №29).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 2 Opus 71–75 (25.11 вечер): новое значение true «верный» (72:3)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A.2",
+   "lat": "sensu ethico: probus, sincerus, integer; δίκαιος",
+   "ru": "честный, искренний, праведный",
+   "late": false
+  },
+  {
+   "p": "A.3",
+   "lat": "ርቱዐ፡ ሃይማኖት፡ orthodoxus",
+   "ru": "православный (в сочетании с «вера»)",
+   "late": true
+  },
+  {
+   "p": "A.4",
+   "lat": "justus, aequus; impers.: decet, convenit, par est, oportet",
+   "ru": "справедливый; подобает, следует, должно",
+   "late": false
+  },
+  {
+   "p": "B.1.b",
+   "lat": "e regione, exadversum",
+   "ru": "напротив",
+   "late": false
+  },
+  {
+   "p": "B.3",
+   "lat": "jure, merito",
+   "ru": "по праву, заслуженно",
+   "late": false
+  }
+ ]
 }

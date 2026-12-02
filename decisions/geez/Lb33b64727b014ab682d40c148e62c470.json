@@ -1,29 +1,54 @@
 {
-  "key": "Lb33b64727b014ab682d40c148e62c470",
-  "n": "6898",
-  "head": "ሙፋር",
-  "kind": "word",
-  "display": "mufar",
-  "senses": [
-    {
-      "id": "farmland",
-      "ru": "угодья",
-      "stems": [
-        "угодь"
-      ],
-      "gloss": "угодья, поля с усадьбой (Дильман 6898 п.1: agri, praedium rusticum, villa vel viculus cum agris — በምድሮሙ ወበሙፋሮሙ Hen. 80,2)",
-      "evidence": [
-        "1En.80.2"
-      ]
-    }
-  ],
-  "notes": "Дильман 6898 ሙፋር subst., мн. ሙፋራት: п.1 agri, praedium rusticum, villa vel viculus cum agris — «በምድሮሙ፡ ወበሙፋሮሙ፡ Hen. 80,2» (стих назван), ሙፋራት за κῶμαι (Jos. 16–21); п.2 ager pascuus, pascua «пастбище» (Prov. 27,23); п.3 exitus (в поле). Три пробы для «угодья» (п.1): не добавляет — земля с хозяйством, без оценки; не теряет — места п.1 читаются («угодья» — поля и сёла при них, Jos.); не выбирает — стих назван в п.1. «Земля» — ምድር, «поле» (если занято) не вводилось. Основа «угодь», не «угод» (занято угодный, n=5886). Смирнов «на их пастбищах (полях)», Флемминг «auf ihrem Ackerfelde».",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-28",
-      "by": "sonnet",
-      "change": "создано по главе 80 (Sonnet 5.5, задание перевод 76–80)"
-    }
-  ]
+ "key": "Lb33b64727b014ab682d40c148e62c470",
+ "n": "6898",
+ "head": "ሙፋር",
+ "kind": "word",
+ "display": "mufar",
+ "senses": [
+  {
+   "id": "farmland",
+   "ru": "угодья",
+   "stems": [
+    "угодь"
+   ],
+   "gloss": "угодья, поля с усадьбой (Дильман 6898 п.1: agri, praedium rusticum, villa vel viculus cum agris — በምድሮሙ ወበሙፋሮሙ Hen. 80,2)",
+   "evidence": [
+    "1En.80.2"
+   ]
+  }
+ ],
+ "notes": "Дильман 6898 ሙፋር subst., мн. ሙፋራት: п.1 agri, praedium rusticum, villa vel viculus cum agris — «በምድሮሙ፡ ወበሙፋሮሙ፡ Hen. 80,2» (стих назван), ሙፋራት за κῶμαι (Jos. 16–21); п.2 ager pascuus, pascua «пастбище» (Prov. 27,23); п.3 exitus (в поле). Три пробы для «угодья» (п.1): не добавляет — земля с хозяйством, без оценки; не теряет — места п.1 читаются («угодья» — поля и сёла при них, Jos.); не выбирает — стих назван в п.1. «Земля» — ምድር, «поле» (если занято) не вводилось. Основа «угодь», не «угод» (занято угодный, n=5886). Смирнов «на их пастбищах (полях)», Флемминг «auf ihrem Ackerfelde».",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-28",
+   "by": "sonnet",
+   "change": "создано по главе 80 (Sonnet 5.5, задание перевод 76–80)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "villa vel viculus cum agris, κῶμαι",
+   "ru": "селение, деревня",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "ager pascuus, pascua",
+   "ru": "пастбище, выгон",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "exitus (in rus vel campum), opp. ምእታው፡",
+   "ru": "выход (в поле)",
+   "late": false
+  }
+ ]
 }

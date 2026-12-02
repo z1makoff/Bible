@@ -15,6 +15,17 @@
    "evidence": [
     "1En.106.13"
    ]
+  },
+  {
+   "id": "produce-new",
+   "ru": "произвести",
+   "stems": [
+    "произв"
+   ],
+   "gloss": "производить новое (Дильман 951 п.2: innovare, novare, nova producere; ይሔድስ፡ እግዚእ፡ ሐዲሳተ፡ Hen. 106,13)",
+   "evidence": [
+    "1En.106.13"
+   ]
   }
  ],
  "status": "draft",
@@ -24,6 +35,36 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "новое значение produce-new «произвести» по разбору мест Дильмана 02.12 (аудит-grok/02-12/места-дильмана.md)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "librum renovare i.e. rescribere, transscribere",
+   "ru": "переписать (книгу)",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "ἐγκαινίζειν initiare",
+   "ru": "освятить, торжественно открыть",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "innovare, novare, nova producere",
+   "ru": "создавать новое, вводить новшества",
+   "late": false
   }
  ]
 }

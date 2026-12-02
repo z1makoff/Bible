@@ -24,6 +24,37 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "de doloribus parturientis; de aliis corporis doloribus",
+   "ru": "мучиться родами, испытывать боль",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "de aegritudine et dolore animi",
+   "ru": "скорбеть, переживать, болеть душой",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "de passione corporis et animi",
+   "ru": "страдать, претерпевать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "affligi, tribulari, miseria et aerumnis premi, laborare re",
+   "ru": "бедствовать, угнетаться, трудиться с усилием",
+   "late": false
   }
  ]
 }

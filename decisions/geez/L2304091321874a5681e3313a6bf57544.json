@@ -24,6 +24,43 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "создано по главам 56–60 (Р2 Opus 22.11.2026; значение — из пункта статьи Дильмана, где назван стих, иначе три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "motum rei afferre, movere, agitare, versare",
+   "ru": "двигать, колебать, сдвигать с места",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "concitare, commovere, exciere, perturbare animum alicujus",
+   "ru": "смущать, тревожить, волновать душу",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "turbare, disturbare, obturbare",
+   "ru": "нарушать, расстраивать, мешать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "excitare ad seditionem, turbas",
+   "ru": "подстрекать к мятежу, возмущать",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "labefactare, vacillare facere animum",
+   "ru": "поколебать ум, сбивать с толку",
+   "late": false
   }
  ]
 }

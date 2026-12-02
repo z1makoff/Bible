@@ -31,6 +31,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основы «взош», «взойд» (58:5 «взошёл»): совершенный вид к «восходить»; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "nasci, de nova luna; incipere, de mensibus",
+   "ru": "наступать (о новолунии), начинаться (о месяце)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "in genere: illucescere, lucere, splendere",
+   "ru": "воссиять, светить, сиять",
+   "late": false
   }
  ]
 }

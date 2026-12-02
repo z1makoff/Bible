@@ -1,31 +1,62 @@
 {
-  "key": "L5ddf72830e2c4c86884379045eb1271e",
-  "n": "2714",
-  "head": "ሰብእ",
-  "kind": "word",
-  "display": "sabe",
-  "senses": [
-    {
-      "id": "man",
-      "ru": "человек",
-      "stems": [
-        "человек",
-        "люд"
-      ],
-      "gloss": "человек, люди (собирательное; Дильман: homo, homines, genus humanum)",
-      "evidence": [
-        "1En.6.1",
-        "1En.25.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как adam (120): «человек»; собирательное, во мн. падеже «людей». Дильман: sing. et coll.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L5ddf72830e2c4c86884379045eb1271e",
+ "n": "2714",
+ "head": "ሰብእ",
+ "kind": "word",
+ "display": "sabe",
+ "senses": [
+  {
+   "id": "man",
+   "ru": "человек",
+   "stems": [
+    "человек",
+    "люд"
+   ],
+   "gloss": "человек, люди (собирательное; Дильман: homo, homines, genus humanum)",
+   "evidence": [
+    "1En.6.1",
+    "1En.25.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как adam (120): «человек»; собирательное, во мн. падеже «людей». Дильман: sing. et coll.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "vir; ὄχλος, πλῆθος",
+   "ru": "мужчина, толпа, множество",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "domestici, familiares, propinqui, cognati",
+   "ru": "домашние, слуги, родные",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "incolae, cives, indigenae, conterranei",
+   "ru": "жители, граждане, соотечественники",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "eum, qui ad aliquam rem pertinet, ejus peritus est",
+   "ru": "мастер, специалист, воин (в сочетаниях)",
+   "late": false
+  }
+ ]
 }

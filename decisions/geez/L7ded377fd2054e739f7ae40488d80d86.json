@@ -1,34 +1,65 @@
 {
-  "key": "L7ded377fd2054e739f7ae40488d80d86",
-  "n": "6613",
-  "head": "ተዋቀሠ",
-  "kind": "word",
-  "display": "tawaqasa",
-  "senses": [
-    {
-      "id": "litigate",
-      "ru": "вести тяжбу",
-      "stems": [
-        "тяжб"
-      ],
-      "gloss": "вести тяжбу",
-      "evidence": [
-        "1En.1.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман III,3: litigare, disputare, causam suam defendere (Isa 1:18 ንዑ ንትዋቀሥ διελεγχθῶμεν; Job 13,3 ἐλέγξω); греч. 1:9 ἐλέγξει. В 1:9 написано ይትዋቀስ с ሰ (ed1); статья и EOTC ወይትዋቀሥ — с ሠ. «Вести тяжбу» отдельно от riv (7378) «спорить» и shafat (8199) «судить»; «быть судимым» — takwanana (6246).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "создано: лемма назначена в разметке 1:9 e00132, по рецензии Opus"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "заметка уточнена после смены ru у takwanana"
-    }
-  ]
+ "key": "L7ded377fd2054e739f7ae40488d80d86",
+ "n": "6613",
+ "head": "ተዋቀሠ",
+ "kind": "word",
+ "display": "tawaqasa",
+ "senses": [
+  {
+   "id": "litigate",
+   "ru": "вести тяжбу",
+   "stems": [
+    "тяжб"
+   ],
+   "gloss": "вести тяжбу",
+   "evidence": [
+    "1En.1.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман III,3: litigare, disputare, causam suam defendere (Isa 1:18 ንዑ ንትዋቀሥ διελεγχθῶμεν; Job 13,3 ἐλέγξω); греч. 1:9 ἐλέγξει. В 1:9 написано ይትዋቀስ с ሰ (ed1); статья и EOTC ወይትዋቀሥ — с ሠ. «Вести тяжбу» отдельно от riv (7378) «спорить» и shafat (8199) «судить»; «быть судимым» — takwanana (6246).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "создано: лемма назначена в разметке 1:9 e00132, по рецензии Opus"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "заметка уточнена после смены ru у takwanana"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "disputare, altercari, contradicere litigando",
+   "ru": "спорить, препираться, возражать",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "causam suam defendere, rationem reddere",
+   "ru": "оправдываться, защищаться",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "c. ለ፡ pers.: causam alicujus tueri, defendere aliquem, patrocinari",
+   "ru": "заступаться, ходатайствовать (за кого-либо)",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "c. dupl. Acc.: litigando exprobrare alicui aliquid",
+   "ru": "упрекать, ставить в вину",
+   "late": false
+  }
+ ]
 }

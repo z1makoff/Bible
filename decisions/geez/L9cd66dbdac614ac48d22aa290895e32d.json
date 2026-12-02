@@ -1,29 +1,48 @@
 {
-  "key": "L9cd66dbdac614ac48d22aa290895e32d",
-  "n": "4855",
-  "head": "ነቅሀ",
-  "kind": "word",
-  "display": "naqeha",
-  "senses": [
-    {
-      "id": "awake",
-      "ru": "проснуться",
-      "stems": [
-        "просну"
-      ],
-      "gloss": "проснуться (Дильман 1: evigilare; называет Hen. 13,9)",
-      "evidence": [
-        "1En.13.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L9cd66dbdac614ac48d22aa290895e32d",
+ "n": "4855",
+ "head": "ነቅሀ",
+ "kind": "word",
+ "display": "naqeha",
+ "senses": [
+  {
+   "id": "awake",
+   "ru": "проснуться",
+   "stems": [
+    "просну"
+   ],
+   "gloss": "проснуться (Дильман 1: evigilare; называет Hen. 13,9)",
+   "evidence": [
+    "1En.13.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "convalescere a morbo",
+   "ru": "выздороветь, оправиться от болезни",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "de animo: sobrium et alacrem, cautum, attentum esse, vigilare",
+   "ru": "трезвиться, бодрствовать, быть бдительным",
+   "late": false
+  }
+ ]
 }

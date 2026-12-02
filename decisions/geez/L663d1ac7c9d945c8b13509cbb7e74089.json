@@ -1,35 +1,82 @@
 {
-  "key": "L663d1ac7c9d945c8b13509cbb7e74089",
-  "n": "1296",
-  "head": "ማሰነ",
-  "kind": "word",
-  "display": "masana",
-  "senses": [
-    {
-      "id": "spoil",
-      "ru": "испортиться",
-      "stems": [
-        "испорт"
-      ],
-      "gloss": "испортиться, прийти в негодность (Дильман 1: putrescere, vetustate corrumpi; 3: devastari — Hen. 10,8; 4: sensu ethico: depravari … Hen. 12,4; греч. φθείρεσθαι, ἀφανίζεσθαι)",
-      "evidence": [
-        "1En.8.2",
-        "1En.12.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3 называет Hen. 10,8. Дильман 4 sensu ethico: depravari называет Hen. 12,4. В 8:2 ማሰና — «испортились (все пути их)», греч. ἠφανίσθησαν. ◇ на 12:4 не ставится.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "grok",
-      "change": "О1, 13.11.2026: в глоссу spoil вписан пункт 4 «sensu ethico: depravari … Hen. 12,4», в evidence добавлен 1En.12.4. Русское «испортиться» не менялось, ◇ нет."
-    }
-  ]
+ "key": "L663d1ac7c9d945c8b13509cbb7e74089",
+ "n": "1296",
+ "head": "ማሰነ",
+ "kind": "word",
+ "display": "masana",
+ "senses": [
+  {
+   "id": "spoil",
+   "ru": "испортиться",
+   "stems": [
+    "испорт"
+   ],
+   "gloss": "испортиться, прийти в негодность (Дильман 1: putrescere, vetustate corrumpi; 3: devastari — Hen. 10,8; 4: sensu ethico: depravari … Hen. 12,4; греч. φθείρεσθαι, ἀφανίζεσθαι)",
+   "evidence": [
+    "1En.8.2",
+    "1En.12.4"
+   ]
+  },
+  {
+   "id": "desolate",
+   "ru": "запустеть",
+   "stems": [
+    "запуст"
+   ],
+   "gloss": "запустеть, быть опустошённым (Дильман 1296 п.3: everti, vastari, desolari; de terris … Hen. 10,8); греч. ἠρημώθη",
+   "evidence": [
+    "1En.10.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3 называет Hen. 10,8. Дильман 4 sensu ethico: depravari называет Hen. 12,4. В 8:2 ማሰና — «испортились (все пути их)», греч. ἠφανίσθησαν. ◇ на 12:4 не ставится.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "grok",
+   "change": "О1, 13.11.2026: в глоссу spoil вписан пункт 4 «sensu ethico: depravari … Hen. 12,4», в evidence добавлен 1En.12.4. Русское «испортиться» не менялось, ◇ нет."
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "новое значение desolate «запустеть» по разбору мест Дильмана 02.12 (аудит-grok/02-12/места-дильмана.md)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "putrescere, fracescere, marcere, deformari",
+   "ru": "гнить, увядать, дряхлеть, обезображиваться",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "dilabi, interire, evanescere",
+   "ru": "погибать, исчезать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "everti, exstingui, vastari, desolari",
+   "ru": "опустошаться, разоряться, разрушаться",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sensu ethico: depravari",
+   "ru": "развращаться",
+   "late": false
+  }
+ ]
 }

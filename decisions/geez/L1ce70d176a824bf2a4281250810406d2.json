@@ -1,45 +1,51 @@
 {
-  "key": "L1ce70d176a824bf2a4281250810406d2",
-  "n": "7749",
-  "head": "የማን",
-  "kind": "word",
-  "display": "yaman",
-  "senses": [
-    {
-      "id": "right-side",
-      "ru": "правая сторона",
-      "stems": [
-        "прав"
-      ],
-      "gloss": "правая сторона (Дильман: pars dextra, manus dextra)",
-      "evidence": [
-        "1En.13.7"
-      ]
-    },
-    {
-      "id": "right-hand",
-      "ru": "правая рука",
-      "stems": [
-        "прав"
-      ],
-      "gloss": "правая рука (Дильман 7749 п.1: plerumque manus dextra)",
-      "evidence": [
-        "1En.56.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "В 13:7 сторона (греч. δεξιῶν), не юг. «Юг» — скобка Смирнова.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-23",
-      "by": "opus",
-      "change": "раунд 1 Opus 56–60: новое значение right-hand «правая рука» для 56:7 (п.1 manus dextra; подлежащее ጸንዐ «de manibus»); right-side 13:7 не тронуто"
-    }
-  ]
+ "key": "L1ce70d176a824bf2a4281250810406d2",
+ "n": "7749",
+ "head": "የማን",
+ "kind": "word",
+ "display": "yaman",
+ "senses": [
+  {
+   "id": "right-side",
+   "ru": "правая сторона",
+   "stems": [
+    "прав"
+   ],
+   "gloss": "правая сторона (Дильман: pars dextra, manus dextra)",
+   "evidence": [
+    "1En.13.7"
+   ]
+  },
+  {
+   "id": "right-hand",
+   "ru": "правая рука",
+   "stems": [
+    "прав"
+   ],
+   "gloss": "правая рука (Дильман 7749 п.1: plerumque manus dextra)",
+   "evidence": [
+    "1En.56.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "В 13:7 сторона (греч. δεξιῶν), не юг. «Юг» — скобка Смирнова.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-23",
+   "by": "opus",
+   "change": "раунд 1 Opus 56–60: новое значение right-hand «правая рука» для 56:7 (п.1 manus dextra; подлежащее ጸንዐ «de manibus»); right-side 13:7 не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

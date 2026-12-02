@@ -1,30 +1,73 @@
 {
-  "key": "Lcbd918ad4775471493c80c831969a58f",
-  "n": "689",
-  "head": "ሐሳብ",
-  "kind": "word",
-  "display": "hasab",
-  "senses": [
-    {
-      "id": "count",
-      "ru": "счёт",
-      "stems": [
-        "счёт",
-        "счет"
-      ],
-      "gloss": "счёт (Дильман 689.1: supputatio, computus, aestimatio — አልቦሙ፡ ኍልቍ፡ ወሐሳብ፡ innumeri et infiniti)",
-      "evidence": [
-        "1En.40.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "П.2 quantitas, mensura, pretium; п.3 ratio quam aliquis reddit (отчёт); п.4 ratio, proportio; п.5 existimatio — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Lcbd918ad4775471493c80c831969a58f",
+ "n": "689",
+ "head": "ሐሳብ",
+ "kind": "word",
+ "display": "hasab",
+ "senses": [
+  {
+   "id": "count",
+   "ru": "счёт",
+   "stems": [
+    "счёт",
+    "счет"
+   ],
+   "gloss": "счёт (Дильман 689.1: supputatio, computus, aestimatio — አልቦሙ፡ ኍልቍ፡ ወሐሳብ፡ innumeri et infiniti)",
+   "evidence": [
+    "1En.40.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "П.2 quantitas, mensura, pretium; п.3 ratio quam aliquis reddit (отчёт); п.4 ratio, proportio; п.5 existimatio — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "Dei arbitrio; de computo temporum; calendarium; divinationibus",
+   "ru": "решение, календарь, гадание по звёздам",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "quantitas, mensura, pretium",
+   "ru": "количество, мера, цена, вес",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ratio, quam aliquis reddit vel reposcit",
+   "ru": "отчёт",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "ratio, proportio",
+   "ru": "соразмерность, соответствие, мера",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "existimatio, dignitas",
+   "ru": "почтение, достоинство, оценка",
+   "late": false
+  },
+  {
+   "p": "6",
+   "lat": "λογεῖον rationale",
+   "ru": "наперсник первосвященника",
+   "late": false
+  }
+ ]
 }

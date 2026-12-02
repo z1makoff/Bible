@@ -1,50 +1,99 @@
 {
-  "key": "Lf0feecf0e34940ec80c9a8fa9a1bbd0f",
-  "n": "7253",
-  "head": "ዐውድ",
-  "kind": "word",
-  "display": "awed",
-  "senses": [
-    {
-      "id": "circuit",
-      "ru": "обход",
-      "stems": [
-        "обход"
-      ],
-      "gloss": "обход, окружность (Дильман 1: circuitus, ambitus)",
-      "evidence": [
-        "Dillmann: 2 Par. 4,2"
-      ]
-    },
-    {
-      "id": "around",
-      "ru": "вокруг",
-      "stems": [
-        "вокруг"
-      ],
-      "gloss": "вокруг (Дильман 7253.1.a: Adv. et Praep. circa)",
-      "evidence": [
-        "1En.14.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не kebab «круг». Дильман 7253.1.a Adv. et Praep. circa — around «вокруг» (14:12, 14:22). circuit «обход» оставлен в карточке.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "grok",
-      "change": "Правка 30, 13.11.2026: добавлен смысл around «вокруг» (Дильман 7253.1.a circa). circuit «обход» не стёрт."
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
-    }
-  ]
+ "key": "Lf0feecf0e34940ec80c9a8fa9a1bbd0f",
+ "n": "7253",
+ "head": "ዐውድ",
+ "kind": "word",
+ "display": "awed",
+ "senses": [
+  {
+   "id": "circuit",
+   "ru": "обход",
+   "stems": [
+    "обход"
+   ],
+   "gloss": "обход, окружность (Дильман 1: circuitus, ambitus)",
+   "evidence": [
+    "Dillmann: 2 Par. 4,2"
+   ]
+  },
+  {
+   "id": "around",
+   "ru": "вокруг",
+   "stems": [
+    "вокруг"
+   ],
+   "gloss": "вокруг (Дильман 7253.1.a: Adv. et Praep. circa)",
+   "evidence": [
+    "1En.14.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не kebab «круг». Дильман 7253.1.a Adv. et Praep. circa — around «вокруг» (14:12, 14:22). circuit «обход» оставлен в карточке.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "grok",
+   "change": "Правка 30, 13.11.2026: добавлен смысл around «вокруг» (Дильман 7253.1.a circa). circuit «обход» не стёрт."
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 7 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "linea circumcurrens ... orbis ... periodus anni",
+   "ru": "окружность, круг, годовой цикл",
+   "late": false
+  },
+  {
+   "p": "1f",
+   "lat": "locus circumjacens",
+   "ru": "окрестности",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "area frumentaria, ἅλων",
+   "ru": "гумно, ток",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "area circumsepta, fundus",
+   "ru": "огороженный участок, сад",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "ዐውደ፡ መብልዕ፡ coenaculum vel refectorium in monasterio",
+   "ru": "трапезная (монастырская, в соч.)",
+   "late": true
+  },
+  {
+   "p": "3b",
+   "lat": "concio, consessus judicum, forum, συναγωγή, συνέδριον, βῆμα",
+   "ru": "собрание, синедрион, судилище, площадь",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "concilium, conciliabulum",
+   "ru": "церковный собор",
+   "late": true
+  }
+ ]
 }

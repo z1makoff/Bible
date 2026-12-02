@@ -1,45 +1,58 @@
 {
-  "key": "L4a6ce696fc5945f69052dc3532beafda",
-  "n": "8084",
-  "head": "ደንገፀ",
-  "kind": "word",
-  "display": "danegada",
-  "senses": [
-    {
-      "id": "shake",
-      "ru": "содрогнуться",
-      "stems": [
-        "содрог"
-      ],
-      "gloss": "содрогнуться",
-      "evidence": [
-        "1En.1.6"
-      ]
-    },
-    {
-      "id": "be-terrified",
-      "ru": "ужаснуться",
-      "stems": [
-        "ужас"
-      ],
-      "gloss": "ужаснуться (Дильман 8084 п.3: terrore vel pavore percelli, perterreri, consternari, expavescere — Hen. 62,5)",
-      "evidence": [
-        "1En.62.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 1 Opus 61–65: новое значение be-terrified «ужаснуться» для 62:5 (п.3 называет стих; корень ድንጋፄ n=8087 «ужас»); shake 1:6 не тронуто"
-    }
-  ]
+ "key": "L4a6ce696fc5945f69052dc3532beafda",
+ "n": "8084",
+ "head": "ደንገፀ",
+ "kind": "word",
+ "display": "danegada",
+ "senses": [
+  {
+   "id": "shake",
+   "ru": "содрогнуться",
+   "stems": [
+    "содрог"
+   ],
+   "gloss": "содрогнуться",
+   "evidence": [
+    "1En.1.6"
+   ]
+  },
+  {
+   "id": "be-terrified",
+   "ru": "ужаснуться",
+   "stems": [
+    "ужас"
+   ],
+   "gloss": "ужаснуться (Дильман 8084 п.3: terrore vel pavore percelli, perterreri, consternari, expavescere — Hen. 62,5)",
+   "evidence": [
+    "1En.62.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 1 Opus 61–65: новое значение be-terrified «ужаснуться» для 62:5 (п.3 называет стих; корень ድንጋፄ n=8087 «ужас»); shake 1:6 не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "mente percelli, attonitum esse, obstupescere, stupere, perturbari animo",
+   "ru": "изумиться, остолбенеть, смутиться духом",
+   "late": false
+  }
+ ]
 }

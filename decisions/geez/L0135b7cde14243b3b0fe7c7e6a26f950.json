@@ -24,6 +24,31 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "создано по главам 51–55 (Р3 Opus 21.11.2026; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "proficere, utilitatem percipere",
+   "ru": "получать пользу, преуспевать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "idoneum, aptum, commodum esse",
+   "ru": "годиться, быть пригодным",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "gratificari, favere; obsecro, quaeso, oro",
+   "ru": "угождать, оказывать милость; умоляю, пожалуйста",
+   "late": false
   }
  ]
 }

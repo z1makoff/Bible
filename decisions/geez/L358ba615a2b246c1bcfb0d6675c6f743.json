@@ -1,29 +1,72 @@
 {
-  "key": "L358ba615a2b246c1bcfb0d6675c6f743",
-  "n": "8010",
-  "head": "ተድኅረ",
-  "kind": "word",
-  "display": "tadekhera",
-  "senses": [
-    {
-      "id": "be-late",
-      "ru": "запаздывать",
-      "stems": [
-        "запазд"
-      ],
-      "gloss": "запаздывать (Дильман 8010 ተድኅረ п.1: tardare, morari, cunctari: ኢይበድሩ ወኢይዴኀሩ ፩ ዕለተ Hen. 74,12)",
-      "evidence": [
-        "1En.74.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 8010 ተድኅረ п.1 называет Hen. 74,12. «Запаздывать» (tardare); п.1.a sero venire («опоздать»), п.2 retro relinqui («отстать»), п.3 retardari — другие, в ○. «Отставать» занято ሐጸጸ n=997 (lag).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L358ba615a2b246c1bcfb0d6675c6f743",
+ "n": "8010",
+ "head": "ተድኅረ",
+ "kind": "word",
+ "display": "tadekhera",
+ "senses": [
+  {
+   "id": "be-late",
+   "ru": "запаздывать",
+   "stems": [
+    "запазд"
+   ],
+   "gloss": "запаздывать (Дильман 8010 ተድኅረ п.1: tardare, morari, cunctari: ኢይበድሩ ወኢይዴኀሩ ፩ ዕለተ Hen. 74,12)",
+   "evidence": [
+    "1En.74.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8010 ተድኅረ п.1 называет Hen. 74,12. «Запаздывать» (tardare); п.1.a sero venire («опоздать»), п.2 retro relinqui («отстать»), п.3 retardari — другие, в ○. «Отставать» занято ሐጸጸ n=997 (lag).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "tardare (tardum esse), morari, cunctari",
+   "ru": "медлить, мешкать",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "non interesse, non comparere",
+   "ru": "не являться, отсутствовать (в собрании)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "retro relinqui, remanere",
+   "ru": "отставать, оставаться позади",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "ultimum, postremum, novissimum esse",
+   "ru": "быть последним",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "deesse rei faciendae",
+   "ru": "уклоняться от дела",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "retardari, differri",
+   "ru": "задерживаться, откладываться",
+   "late": false
+  }
+ ]
 }

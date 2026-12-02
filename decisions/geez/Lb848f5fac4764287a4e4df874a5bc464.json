@@ -1,29 +1,42 @@
 {
-  "key": "Lb848f5fac4764287a4e4df874a5bc464",
-  "n": "6587",
-  "head": "ወሰከ",
-  "kind": "word",
-  "display": "wasaka",
-  "senses": [
-    {
-      "id": "add",
-      "ru": "прибавлять",
-      "stems": [
-        "прибавл"
-      ],
-      "gloss": "прибавлять (Дильман 6587: addere, adjicere, accumulare; absol. Hen. 41,5)",
-      "evidence": [
-        "1En.41.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6587, I,2: «addere, adjicere, accumulare, c. Acc. rei additae, crebro omisso Acc.»; «absol. Koh. 2,26; Hen. 41,5» — стих назван (без объекта, как в 41:5 ወኢይዌስኩ); a) addendo augere, b) seq. verbo «porro facere» — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Lb848f5fac4764287a4e4df874a5bc464",
+ "n": "6587",
+ "head": "ወሰከ",
+ "kind": "word",
+ "display": "wasaka",
+ "senses": [
+  {
+   "id": "add",
+   "ru": "прибавлять",
+   "stems": [
+    "прибавл"
+   ],
+   "gloss": "прибавлять (Дильман 6587: addere, adjicere, accumulare; absol. Hen. 41,5)",
+   "evidence": [
+    "1En.41.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6587, I,2: «addere, adjicere, accumulare, c. Acc. rei additae, crebro omisso Acc.»; «absol. Koh. 2,26; Hen. 41,5» — стих назван (без объекта, как в 41:5 ወኢይዌስኩ); a) addendo augere, b) seq. verbo «porro facere» — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "passim: progressus facere in re",
+   "ru": "преуспевать (в чём-либо)",
+   "late": false
+  }
+ ]
 }

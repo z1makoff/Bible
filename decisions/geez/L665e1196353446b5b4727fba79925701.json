@@ -24,6 +24,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "confectio, factura, figura et modus quo quid factum est, opus",
+   "ru": "изготовление, выделка, устройство, изделие",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "res gestae",
+   "ru": "деяния, история",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,48 @@
 {
-  "key": "La853d341ed814898bc035984337ec283",
-  "n": "3807",
-  "head": "ብሉይ",
-  "kind": "word",
-  "display": "beluy",
-  "senses": [
-    {
-      "id": "old",
-      "ru": "старый",
-      "stems": [
-        "стар"
-      ],
-      "gloss": "старый",
-      "evidence": [
-        "1En.3.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "La853d341ed814898bc035984337ec283",
+ "n": "3807",
+ "head": "ብሉይ",
+ "kind": "word",
+ "display": "beluy",
+ "senses": [
+  {
+   "id": "old",
+   "ru": "старый",
+   "stems": [
+    "стар"
+   ],
+   "gloss": "старый",
+   "evidence": [
+    "1En.3.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1 (eccl.)",
+   "lat": "In specie: vetus testamentum",
+   "ru": "Ветхий Завет",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "inveteratus, antiquus; ብሉየ፡ መዋዕል፡",
+   "ru": "древний (Ветхий днями)",
+   "late": false
+  }
+ ]
 }

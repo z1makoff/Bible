@@ -1,41 +1,47 @@
 {
-  "key": "L125a758bec2c4a0687f487636ca7c9f4",
-  "n": "91",
-  "head": "ተሀይደ",
-  "kind": "word",
-  "display": "tahayeda",
-  "senses": [
-    {
-      "id": "be-snatched",
-      "ru": "похищаться",
-      "stems": [
-        "похи"
-      ],
-      "gloss": "похищаться (Дильман 91 п.1: auferri, eripi, diripi — ሰማይ ይትሀየድ Hen. 83,3; በሥና ተሀይዳ አዕይንቲሁ Judith 16,9)",
-      "evidence": [
-        "1En.83.3",
-        "Dillmann: Judith 16,9"
-      ]
-    },
-    {
-      "id": "seize-self",
-      "ru": "захватывать себе",
-      "stems": [
-        "захват"
-      ],
-      "gloss": "захватывать себе (Дильман 91 п.2 refl.: ad se rapere, diripere — መንግሥተ ይትሀየዱ 1 Esr. 2,18)",
-      "evidence": [
-        "Dillmann: 1 Esr. 2,18"
-      ]
-    }
-  ],
-  "notes": "Дильман 91 ተሀይደ: п.1 pass. auferri, eripi, diripi (c. Nomt. rei, quae rapitur) — «ሰማይ ይትሀየድ Hen. 83,3» назван; п.2 refl. ad se rapere. Три пробы для «похищаться»: не добавляет (дети «похищены» 4 Esr. 10,35; глаза Judith 16,9); не теряет (Matth. 21,43 читается); не выбирает — назван п.1. «Отниматься» — занято корнем nataga n=4972 «отнимать». Смирнов «уменьшилось», Флемминг «schwinden» — не значения статьи.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 83 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L125a758bec2c4a0687f487636ca7c9f4",
+ "n": "91",
+ "head": "ተሀይደ",
+ "kind": "word",
+ "display": "tahayeda",
+ "senses": [
+  {
+   "id": "be-snatched",
+   "ru": "похищаться",
+   "stems": [
+    "похи"
+   ],
+   "gloss": "похищаться (Дильман 91 п.1: auferri, eripi, diripi — ሰማይ ይትሀየድ Hen. 83,3; በሥና ተሀይዳ አዕይንቲሁ Judith 16,9)",
+   "evidence": [
+    "1En.83.3",
+    "Dillmann: Judith 16,9"
+   ]
+  },
+  {
+   "id": "seize-self",
+   "ru": "захватывать себе",
+   "stems": [
+    "захват"
+   ],
+   "gloss": "захватывать себе (Дильман 91 п.2 refl.: ad se rapere, diripere — መንግሥተ ይትሀየዱ 1 Esr. 2,18)",
+   "evidence": [
+    "Dillmann: 1 Esr. 2,18"
+   ]
+  }
+ ],
+ "notes": "Дильман 91 ተሀይደ: п.1 pass. auferri, eripi, diripi (c. Nomt. rei, quae rapitur) — «ሰማይ ይትሀየድ Hen. 83,3» назван; п.2 refl. ad se rapere. Три пробы для «похищаться»: не добавляет (дети «похищены» 4 Esr. 10,35; глаза Judith 16,9); не теряет (Matth. 21,43 читается); не выбирает — назван п.1. «Отниматься» — занято корнем nataga n=4972 «отнимать». Смирнов «уменьшилось», Флемминг «schwinden» — не значения статьи.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 83 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

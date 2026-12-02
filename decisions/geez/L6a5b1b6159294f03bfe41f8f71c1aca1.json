@@ -24,6 +24,49 @@
    "date": "2026-11-08",
    "by": "grok",
    "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "relictio, dimissio",
+   "ru": "оставление, отречение",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "relictio haereditatis",
+   "ru": "оставление наследства",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "repudium",
+   "ru": "развод",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "manumissio",
+   "ru": "освобождение (рабов)",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "remissio debiti, immunitas",
+   "ru": "отпущение долгов, освобождение от податей",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "venia legis (dispensatio)",
+   "ru": "послабление закона, разрешение",
+   "late": false
   }
  ]
 }

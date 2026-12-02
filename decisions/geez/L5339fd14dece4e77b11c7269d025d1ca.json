@@ -1,30 +1,36 @@
 {
-  "key": "L5339fd14dece4e77b11c7269d025d1ca",
-  "n": "6662",
-  "head": "ተውኅጠ",
-  "kind": "word",
-  "display": "tawekhta",
-  "senses": [
-    {
-      "id": "be-swallowed",
-      "ru": "поглощаться",
-      "stems": [
-        "поглощ"
-      ],
-      "gloss": "поглощаться (Дильман 6662: deglutiri, devorari, absorberi — ዘኢይትወኀጥ Job 20,18; in aqua Hen. 83,4)",
-      "evidence": [
-        "1En.83.4",
-        "Dillmann: Job 20,18"
-      ]
-    }
-  ],
-  "notes": "Дильман 6662 ተውኅጠ: deglutiri, devorari, absorberi — единственное значение, Hen. 83,4 назван. Три пробы: не добавляет, не теряет, не выбирает. Основа «поглощ» есть у wekheta n=6661 «поглотить»: актив и пассив одного корня.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 83 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L5339fd14dece4e77b11c7269d025d1ca",
+ "n": "6662",
+ "head": "ተውኅጠ",
+ "kind": "word",
+ "display": "tawekhta",
+ "senses": [
+  {
+   "id": "be-swallowed",
+   "ru": "поглощаться",
+   "stems": [
+    "поглощ"
+   ],
+   "gloss": "поглощаться (Дильман 6662: deglutiri, devorari, absorberi — ዘኢይትወኀጥ Job 20,18; in aqua Hen. 83,4)",
+   "evidence": [
+    "1En.83.4",
+    "Dillmann: Job 20,18"
+   ]
+  }
+ ],
+ "notes": "Дильман 6662 ተውኅጠ: deglutiri, devorari, absorberi — единственное значение, Hen. 83,4 назван. Три пробы: не добавляет, не теряет, не выбирает. Основа «поглощ» есть у wekheta n=6661 «поглотить»: актив и пассив одного корня.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 83 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

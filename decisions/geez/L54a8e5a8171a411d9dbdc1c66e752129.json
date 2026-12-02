@@ -1,31 +1,50 @@
 {
-  "key": "L54a8e5a8171a411d9dbdc1c66e752129",
-  "n": "2186",
-  "head": "ራብዕ",
-  "kind": "word",
-  "display": "rabe",
-  "senses": [
-    {
-      "id": "fourth",
-      "ru": "четвёртый",
-      "stems": [
-        "четвёрт",
-        "четверт"
-      ],
-      "gloss": "четвёртый (Дильман 2186: ordinale)",
-      "evidence": [
-        "1En.40.7",
-        "1En.40.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знака ፬ статья не содержит (он — в n=2183 አርባዕ).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "L54a8e5a8171a411d9dbdc1c66e752129",
+ "n": "2186",
+ "head": "ራብዕ",
+ "kind": "word",
+ "display": "rabe",
+ "senses": [
+  {
+   "id": "fourth",
+   "ru": "четвёртый",
+   "stems": [
+    "четвёрт",
+    "четверт"
+   ],
+   "gloss": "четвёртый (Дильман 2186: ordinale)",
+   "evidence": [
+    "1En.40.7",
+    "1En.40.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знака ፬ статья не содержит (он — в n=2183 አርባዕ).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "quarta pars, quadrans",
+   "ru": "четверть, четвёртая часть",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "quarta vice, quartum",
+   "ru": "в четвёртый раз",
+   "late": false
+  }
+ ]
 }

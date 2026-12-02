@@ -1,30 +1,49 @@
 {
-  "key": "La7e1f1a3255a428a90e6d93c8ee4487c",
-  "n": "2901",
-  "head": "ምስካብ",
-  "kind": "word",
-  "display": "meskab",
-  "senses": [
-    {
-      "id": "bed",
-      "ru": "ложе",
-      "stems": [
-        "лож"
-      ],
-      "gloss": "ложе (Дильман 2901.a: cubile, stratum, lectus, torus — ምስካባት፡ Hen. 39,4; 39,5; 46,4)",
-      "evidence": [
-        "1En.39.4",
-        "1En.39.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "П.b lectus concumbentium, п.c cubile bestiae, п.d lectus carnificandi — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "La7e1f1a3255a428a90e6d93c8ee4487c",
+ "n": "2901",
+ "head": "ምስካብ",
+ "kind": "word",
+ "display": "meskab",
+ "senses": [
+  {
+   "id": "bed",
+   "ru": "ложе",
+   "stems": [
+    "лож"
+   ],
+   "gloss": "ложе (Дильман 2901.a: cubile, stratum, lectus, torus — ምስካባት፡ Hen. 39,4; 39,5; 46,4)",
+   "evidence": [
+    "1En.39.4",
+    "1En.39.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "П.b lectus concumbentium, п.c cubile bestiae, п.d lectus carnificandi — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "c",
+   "lat": "cubile, lustrum bestiae",
+   "ru": "логово зверя",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "lectus carnificando et cruciando inserviens",
+   "ru": "пыточное ложе",
+   "late": true
+  }
+ ]
 }

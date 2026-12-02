@@ -1,30 +1,79 @@
 {
-  "key": "L8207eed39cac499fbc1a66a02e34a1c2",
-  "n": "2481",
-  "head": "ሰሐበ",
-  "kind": "word",
-  "display": "sahaba",
-  "senses": [
-    {
-      "id": "drag",
-      "ru": "тащить",
-      "stems": [
-        "тащ",
-        "потащ"
-      ],
-      "gloss": "тащить, влечь (Дильман 2481: trahere (ducere); g captivum trahere, deducere in custodiam, judicium, supplicium: ይስሕብዎ፡ Job 18,10; Hen. 41,2)",
-      "evidence": [
-        "1En.41.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2481: основное «trahere (ducere)»; п.g «captivum trahere, deducere in custodiam, judicium, supplicium: ይስሕብዎ፡ ἡ σύλληψις αὐτοῦ Job 18,10; ሞት፡ ይስሕባ፡ Job 20,28; Hen. 41,2» называет стих. «Тащить» — общее значение, под которым п.g (влечь пленного) — частный случай; прочие пункты (a–i) — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "L8207eed39cac499fbc1a66a02e34a1c2",
+ "n": "2481",
+ "head": "ሰሐበ",
+ "kind": "word",
+ "display": "sahaba",
+ "senses": [
+  {
+   "id": "drag",
+   "ru": "тащить",
+   "stems": [
+    "тащ",
+    "потащ"
+   ],
+   "gloss": "тащить, влечь (Дильман 2481: trahere (ducere); g captivum trahere, deducere in custodiam, judicium, supplicium: ይስሕብዎ፡ Job 18,10; Hen. 41,2)",
+   "evidence": [
+    "1En.41.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2481: основное «trahere (ducere)»; п.g «captivum trahere, deducere in custodiam, judicium, supplicium: ይስሕብዎ፡ ἡ σύλληψις αὐτοῦ Job 18,10; ሞት፡ ይስሕባ፡ Job 20,28; Hen. 41,2» называет стих. «Тащить» — общее значение, под которым п.g (влечь пленного) — частный случай; прочие пункты (a–i) — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 7 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "de jumentis, quae trahunt vel vehunt vehiculum",
+   "ru": "везти (повозку)",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "adducere, intendere; diducere, extendere",
+   "ru": "натягивать (лук), протягивать (вервь)",
+   "late": false
+  },
+  {
+   "p": "g",
+   "lat": "captivum trahere, deducere in custodiam, judicium, supplicium",
+   "ru": "уводить в плен, вести на суд или казнь",
+   "late": false
+  },
+  {
+   "p": "l",
+   "lat": "distrahere; distrahendo destruere murum",
+   "ru": "разрывать (о львах), растаскивать стену",
+   "late": false
+  },
+  {
+   "p": "m",
+   "lat": "contrahere vel consciscere sibi",
+   "ru": "навлекать на себя (вину, грех)",
+   "late": false
+  },
+  {
+   "p": "n",
+   "lat": "protrahere, producere, in longius trahere; diuturnum esse",
+   "ru": "затягивать (речь, спор), длиться долго",
+   "late": false
+  },
+  {
+   "p": "o",
+   "lat": "inducere (illicere, pellicere)",
+   "ru": "увлекать, соблазнять, склонять к",
+   "late": false
+  }
+ ]
 }

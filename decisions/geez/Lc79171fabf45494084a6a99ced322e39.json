@@ -1,29 +1,35 @@
 {
-  "key": "Lc79171fabf45494084a6a99ced322e39",
-  "n": "419",
-  "head": "እምላዕለ",
-  "kind": "word",
-  "display": "emelaela",
-  "senses": [
-    {
-      "id": "above",
-      "ru": "сверху",
-      "stems": [
-        "сверх"
-      ],
-      "gloss": "сверху, от-над (Дильман 419: desuper, ab, ex — ወፅአ፡ ጋኔኑ፡ እምላዕሌሁ፡ Matth. 17,18)",
-      "evidence": [
-        "1En.41.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 419: «de recedendo ab eo, in quo vel super quo vel apud quem fuit res vel persona: desuper, ab, ex». В 41:4 እምላዕለ ምድር при глаголе покоя (የኅድር): без движения; передано первой из глосс — «сверху». Составное из እም + ላዕለ, но Дильман даёт отдельную статью; «над» (ላዕለ n=416) не берётся: статья говорит о месте, откуда.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Lc79171fabf45494084a6a99ced322e39",
+ "n": "419",
+ "head": "እምላዕለ",
+ "kind": "word",
+ "display": "emelaela",
+ "senses": [
+  {
+   "id": "above",
+   "ru": "сверху",
+   "stems": [
+    "сверх"
+   ],
+   "gloss": "сверху, от-над (Дильман 419: desuper, ab, ex — ወፅአ፡ ጋኔኑ፡ እምላዕሌሁ፡ Matth. 17,18)",
+   "evidence": [
+    "1En.41.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 419: «de recedendo ab eo, in quo vel super quo vel apud quem fuit res vel persona: desuper, ab, ex». В 41:4 እምላዕለ ምድር при глаголе покоя (የኅድር): без движения; передано первой из глосс — «сверху». Составное из እም + ላዕለ, но Дильман даёт отдельную статью; «над» (ላዕለ n=416) не берётся: статья говорит о месте, откуда.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

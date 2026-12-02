@@ -1,29 +1,60 @@
 {
-  "key": "L489c335dc9224268b966aaef6e81ad2f",
-  "n": "4656",
-  "head": "ኀደረ",
-  "kind": "word",
-  "display": "khadara",
-  "senses": [
-    {
-      "id": "dwell",
-      "ru": "обитать",
-      "stems": [
-        "обита"
-      ],
-      "gloss": "обитать (Дильман 2: manere, habitare; κατασκηνοῦν — Hen. 10,5)",
-      "evidence": [
-        "1En.10.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2 называет Hen. 10,5.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L489c335dc9224268b966aaef6e81ad2f",
+ "n": "4656",
+ "head": "ኀደረ",
+ "kind": "word",
+ "display": "khadara",
+ "senses": [
+  {
+   "id": "dwell",
+   "ru": "обитать",
+   "stems": [
+    "обита"
+   ],
+   "gloss": "обитать (Дильман 2: manere, habitare; κατασκηνοῦν — Hen. 10,5)",
+   "evidence": [
+    "1En.10.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2 называет Hen. 10,5.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "devertere ad aliquem ... in specie devertere pernoctandi causa",
+   "ru": "остановиться на постой, заночевать",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "de agmine, exercitu: στρατοπεδεύειν, παρεμβάλλειν; c. ላዕለ፡ obsidere",
+   "ru": "стать лагерем, осаждать",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "nidulari, nidificare, de avibus",
+   "ru": "гнездиться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "inter sese committi, contineri, de partibus corporis, aedificii",
+   "ru": "скрепляться, прилаживаться друг к другу",
+   "late": false
+  }
+ ]
 }

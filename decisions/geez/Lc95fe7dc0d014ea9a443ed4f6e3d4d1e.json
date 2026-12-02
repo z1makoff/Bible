@@ -1,45 +1,64 @@
 {
-  "key": "Lc95fe7dc0d014ea9a443ed4f6e3d4d1e",
-  "n": "6536",
-  "head": "ወርኅ",
-  "kind": "word",
-  "display": "warekh",
-  "senses": [
-    {
-      "id": "moon",
-      "ru": "луна",
-      "stems": [
-        "лун"
-      ],
-      "gloss": "луна (Дильман 1: luna; 2: mensis)",
-      "evidence": [
-        "1En.8.3"
-      ]
-    },
-    {
-      "id": "month",
-      "ru": "месяц",
-      "stems": [
-        "месяц"
-      ],
-      "gloss": "месяц (Дильман 2.b: menses astrorum Hen. 33,3; Hen. 72,1; 2: mensis)",
-      "evidence": [
-        "1En.33.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как yareach (3394) «луна». 16.11.2026 (33–36): 33:3 ወአውራኂሆሙ — Дильман 2.b «menses astrorum Hen. 33,3; Hen. 72,1» называет стих: «месяцы» (пункт 2 mensis, не 1 luna). Значение moon «луна» (8:3) не менялось.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-16",
-      "by": "claude",
-      "change": "добавлено month «месяц» (пункт 2.b называет Hen. 33,3), evidence 1En.33.3; moon не менялось"
-    }
-  ]
+ "key": "Lc95fe7dc0d014ea9a443ed4f6e3d4d1e",
+ "n": "6536",
+ "head": "ወርኅ",
+ "kind": "word",
+ "display": "warekh",
+ "senses": [
+  {
+   "id": "moon",
+   "ru": "луна",
+   "stems": [
+    "лун"
+   ],
+   "gloss": "луна (Дильман 1: luna; 2: mensis)",
+   "evidence": [
+    "1En.8.3"
+   ]
+  },
+  {
+   "id": "month",
+   "ru": "месяц",
+   "stems": [
+    "месяц"
+   ],
+   "gloss": "месяц (Дильман 2.b: menses astrorum Hen. 33,3; Hen. 72,1; 2: mensis)",
+   "evidence": [
+    "1En.33.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как yareach (3394) «луна». 16.11.2026 (33–36): 33:3 ወአውራኂሆሙ — Дильман 2.b «menses astrorum Hen. 33,3; Hen. 72,1» называет стих: «месяцы» (пункт 2 mensis, не 1 luna). Значение moon «луна» (8:3) не менялось.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-16",
+   "by": "claude",
+   "change": "добавлено month «месяц» (пункт 2.b называет Hen. 33,3), evidence 1En.33.3; moon не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2a",
+   "lat": "novilunia",
+   "ru": "новолуние",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "tempus in genere ... maxime apud poëtas",
+   "ru": "время, пора, эпоха",
+   "late": false
+  }
+ ]
 }

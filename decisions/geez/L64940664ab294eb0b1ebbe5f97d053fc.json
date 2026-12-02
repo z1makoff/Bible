@@ -46,6 +46,61 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "добавлена основа развяж- (форма «развяжет», 46:4); значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2bα",
+   "lat": "discindere, dirumpere, irritum facere",
+   "ru": "разрушить, расторгнуть (брак), нарушить (заповедь)",
+   "late": false
+  },
+  {
+   "p": "2bβ",
+   "lat": "intermittere: ፍታሕ፡ ጾመከ፡",
+   "ru": "разрешить, прервать (пост)",
+   "late": true
+  },
+  {
+   "p": "2c",
+   "lat": "dimittere",
+   "ru": "отпустить (узника, народ)",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "absolvere aliquem in judicio vel a peccato",
+   "ru": "оправдать (на суде), разрешить от грехов",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "controversiam dirimere i.e. jus dicere, judicare, dijudicare",
+   "ru": "судить, рассудить, вершить суд",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "ei jus reddere, ejus jus tueri",
+   "ru": "вступаться на суде, защищать право",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "sententiam pronuntiare contra aliquem",
+   "ru": "осудить, вынести приговор",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "decernere, sancire, de legislatore",
+   "ru": "постановить, узаконить",
+   "late": false
   }
  ]
 }

@@ -1,30 +1,55 @@
 {
-  "key": "L0c9aba4b7837495ebd240ee7a2cb2c00",
-  "n": "1693",
-  "head": "ሣልስ",
-  "kind": "word",
-  "display": "salis",
-  "senses": [
-    {
-      "id": "third",
-      "ru": "третий",
-      "stems": [
-        "трет"
-      ],
-      "gloss": "третий (Дильман 1693: tertius — ordinale)",
-      "evidence": [
-        "1En.40.6",
-        "1En.40.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "L0c9aba4b7837495ebd240ee7a2cb2c00",
+ "n": "1693",
+ "head": "ሣልስ",
+ "kind": "word",
+ "display": "salis",
+ "senses": [
+  {
+   "id": "third",
+   "ru": "третий",
+   "stems": [
+    "трет"
+   ],
+   "gloss": "третий (Дильман 1693: tertius — ordinale)",
+   "evidence": [
+    "1En.40.6",
+    "1En.40.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "c",
+   "lat": "tertium, tertia vice",
+   "ru": "в третий раз",
+   "late": false
+  },
+  {
+   "p": "d.α",
+   "lat": "tertia pars τὸ τρίτον",
+   "ru": "треть, третья часть",
+   "late": false
+  },
+  {
+   "p": "d.β",
+   "lat": "tertia dies; perendie; nudius tertius",
+   "ru": "третий день, послезавтра, позавчера",
+   "late": false
+  }
+ ]
 }

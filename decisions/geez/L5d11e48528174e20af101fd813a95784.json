@@ -24,6 +24,37 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "justo minus facere vel habere i.e. deficere in re",
+   "ru": "недоделывать, отставать, недоставать",
+   "late": false
+  },
+  {
+   "p": "3.a",
+   "lat": "remittere",
+   "ru": "сбавлять, облегчать (повинность, наказание)",
+   "late": false
+  },
+  {
+   "p": "3.b",
+   "lat": "jacturam vel detrimentum inferre alicui, detrahere de fama",
+   "ru": "наносить ущерб, умалять честь",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "inferiorem existimare, vilipendere",
+   "ru": "пренебрегать, ставить ни во что",
+   "late": false
   }
  ]
 }

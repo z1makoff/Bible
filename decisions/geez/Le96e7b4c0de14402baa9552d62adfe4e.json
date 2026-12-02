@@ -1,30 +1,55 @@
 {
-  "key": "Le96e7b4c0de14402baa9552d62adfe4e",
-  "n": "6451",
-  "head": "ወለጠ",
-  "kind": "word",
-  "display": "walata",
-  "senses": [
-    {
-      "id": "change",
-      "ru": "изменить",
-      "stems": [
-        "измен"
-      ],
-      "gloss": "изменить, преобразовать (Дильман 6451: mutare, commutare, permutare, immutare; ወለጥኮ፡ ለማይ፡ መሪር፡ … Hen. 45,4; Hen. 45,5)",
-      "evidence": [
-        "1En.45.4",
-        "1En.45.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6451, I,2: «mutare, commutare, permutare, immutare, c. Acc.: ወለጥኮ፡ ለማይ፡ መሪር፡ ወረሰይኮ፡ ጥዑመ፡ Kedr f. 12; Hen. 45,4; Hen. 45,5; Hen. 74,4» — стихи названы; a) mutare i.e. violare, b) describere — другие значения. «Изменить» — mutare без добавленного «преобразовать» (трактовка Смирнова).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Le96e7b4c0de14402baa9552d62adfe4e",
+ "n": "6451",
+ "head": "ወለጠ",
+ "kind": "word",
+ "display": "walata",
+ "senses": [
+  {
+   "id": "change",
+   "ru": "изменить",
+   "stems": [
+    "измен"
+   ],
+   "gloss": "изменить, преобразовать (Дильман 6451: mutare, commutare, permutare, immutare; ወለጥኮ፡ ለማይ፡ መሪር፡ … Hen. 45,4; Hen. 45,5)",
+   "evidence": [
+    "1En.45.4",
+    "1En.45.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6451, I,2: «mutare, commutare, permutare, immutare, c. Acc.: ወለጥኮ፡ ለማይ፡ መሪር፡ ወረሰይኮ፡ ጥዑመ፡ Kedr f. 12; Hen. 45,4; Hen. 45,5; Hen. 74,4» — стихи названы; a) mutare i.e. violare, b) describere — другие значения. «Изменить» — mutare без добавленного «преобразовать» (трактовка Смирнова).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "commutare, permutare, c.c. በ፡ alius rei",
+   "ru": "обменять, променять (на что-либо)",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "mutare i.e. violare",
+   "ru": "нарушить (слово, устав), извратить",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "describere vel transscribere librum",
+   "ru": "переписывать (книгу)",
+   "late": false
+  }
+ ]
 }

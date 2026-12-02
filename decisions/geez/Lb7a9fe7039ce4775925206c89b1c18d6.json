@@ -24,6 +24,43 @@
    "date": "2026-11-08",
    "by": "grok",
    "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "locus standi, locus; φυλακαί; መዓርግ",
+   "ru": "место, положение, сан, пост",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "statumen, basis, fundamentum; ἐσχάρα",
+   "ru": "подставка, основание, подножие",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "stagnum, ምቅዋመ፡ ማይ፡",
+   "ru": "водоём, пруд (в сочетании с «вода»)",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "commoratio, mansio",
+   "ru": "пребывание, обитель",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "sectio, caput libri",
+   "ru": "раздел, глава книги",
+   "late": false
   }
  ]
 }

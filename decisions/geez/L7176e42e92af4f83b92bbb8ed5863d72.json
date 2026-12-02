@@ -1,35 +1,60 @@
 {
-  "key": "L7176e42e92af4f83b92bbb8ed5863d72",
-  "n": "2643",
-  "head": "ስቁል",
-  "kind": "word",
-  "display": "sequl",
-  "senses": [
-    {
-      "id": "hung",
-      "ru": "подвешенный",
-      "stems": [
-        "подвеш"
-      ],
-      "gloss": "подвешенный (Дильман 2643.2: suspensus, pendens, pendulus, adhaerens, affixus — одно значение; Hen. 38,2; Hen. 40,5). П.1 crucifixus и п.3 ponderatus не этот пункт.",
-      "evidence": [
-        "1En.38.2",
-        "1En.40.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2643 ስቁል: п.1 «suspensus; in specie crucifixus», п.2 «suspensus, pendens, pendulus, adhaerens, affixus» (ተግባሮሙ፡ ስቁል፡ በእግዚአ፡ መናፍስት፡ Hen. 38,2; Hen. 40,5; Hen. 46,8 — названо), п.3 «ponderatus». В п.2 несколько латинских глосс. Прежний вывод этой карточки (18.11, до раунда 1): глоссы различают то, чего геэз не различает, поэтому латиница sequl. «Взвешены» (п.3, Смирнов) — другой пункт. 18.11.2026, раунд 1: Opus — глоссы п.2 одно значение «подвешенный»; в 38:2 и 40:5 «подвешены○», в ○ весь п.2, Phlx. 126 «quae pendent ab i.e. continentur amore», Hos. 11,7. П.1 и п.3 не взяты. Перечень глосс не стёрт.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "grok",
-      "change": "раунд 1: значение hung «подвешенный» (п.2), evidence 38.2 и 40.5; kind word. Прежние глоссы п.1 и п.3 и прежний вывод «латиница» не стёрты"
-    }
-  ]
+ "key": "L7176e42e92af4f83b92bbb8ed5863d72",
+ "n": "2643",
+ "head": "ስቁል",
+ "kind": "word",
+ "display": "sequl",
+ "senses": [
+  {
+   "id": "hung",
+   "ru": "подвешенный",
+   "stems": [
+    "подвеш"
+   ],
+   "gloss": "подвешенный (Дильман 2643.2: suspensus, pendens, pendulus, adhaerens, affixus — одно значение; Hen. 38,2; Hen. 40,5). П.1 crucifixus и п.3 ponderatus не этот пункт.",
+   "evidence": [
+    "1En.38.2",
+    "1En.40.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2643 ስቁል: п.1 «suspensus; in specie crucifixus», п.2 «suspensus, pendens, pendulus, adhaerens, affixus» (ተግባሮሙ፡ ስቁል፡ በእግዚአ፡ መናፍስት፡ Hen. 38,2; Hen. 40,5; Hen. 46,8 — названо), п.3 «ponderatus». В п.2 несколько латинских глосс. Прежний вывод этой карточки (18.11, до раунда 1): глоссы различают то, чего геэз не различает, поэтому латиница sequl. «Взвешены» (п.3, Смирнов) — другой пункт. 18.11.2026, раунд 1: Opus — глоссы п.2 одно значение «подвешенный»; в 38:2 и 40:5 «подвешены○», в ○ весь п.2, Phlx. 126 «quae pendent ab i.e. continentur amore», Hos. 11,7. П.1 и п.3 не взяты. Перечень глосс не стёрт.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "grok",
+   "change": "раунд 1: значение hung «подвешенный» (п.2), evidence 38.2 и 40.5; kind word. Прежние глоссы п.1 и п.3 и прежний вывод «латиница» не стёрты"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "in specie crucifixus",
+   "ru": "распятый",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "pendens, pendulus, adhaerens, affixus",
+   "ru": "висящий, привязанный, зависящий от",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ponderatus",
+   "ru": "взвешенный (на весах)",
+   "late": false
+  }
+ ]
 }

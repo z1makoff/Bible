@@ -41,6 +41,25 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "новое значение be-said «говориться» (62:3 ይትበሀል: Дильман III,1 «dici (pronuntiari, narrari vel referri) … Hen. 62,3» названо); значение be-commanded (п.c) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "nominari, appellari, vocari (inscribi)",
+   "ru": "называться, именоваться",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "annuntiari vel promitti",
+   "ru": "быть возвещённым, обещанным",
+   "late": false
   }
  ]
 }

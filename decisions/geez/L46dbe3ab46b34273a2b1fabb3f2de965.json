@@ -1,29 +1,60 @@
 {
-  "key": "L46dbe3ab46b34273a2b1fabb3f2de965",
-  "n": "9977",
-  "head": "ፍትሕ",
-  "kind": "word",
-  "display": "feteh",
-  "senses": [
-    {
-      "id": "judgment",
-      "ru": "суд",
-      "stems": [
-        "суд"
-      ],
-      "gloss": "суд",
-      "evidence": [
-        "1En.1.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L46dbe3ab46b34273a2b1fabb3f2de965",
+ "n": "9977",
+ "head": "ፍትሕ",
+ "kind": "word",
+ "display": "feteh",
+ "senses": [
+  {
+   "id": "judgment",
+   "ru": "суд",
+   "stems": [
+    "суд"
+   ],
+   "gloss": "суд",
+   "evidence": [
+    "1En.1.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "causa forensis, lis",
+   "ru": "тяжба, судебное дело",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "praemium ex sententia reportatum",
+   "ru": "награда (по решению судьи)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "jus, quod justum vel legitimum est",
+   "ru": "право, справедливость, правда",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "jus quatenus est norma judicandi et complectitur leges et statuta",
+   "ru": "закон, устав, постановление",
+   "late": false
+  }
+ ]
 }

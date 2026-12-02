@@ -1,45 +1,82 @@
 {
-  "key": "Le0a478c790de4a518c93f2dcedad4a0c",
-  "n": "8506",
-  "head": "ገነየ",
-  "kind": "word",
-  "display": "ganaya",
-  "senses": [
-    {
-      "id": "humble",
-      "ru": "смириться",
-      "stems": [
-        "смир"
-      ],
-      "gloss": "смириться, покориться",
-      "evidence": [
-        "1En.5.8"
-      ]
-    },
-    {
-      "id": "confess",
-      "ru": "исповедовать",
-      "stems": [
-        "исповед"
-      ],
-      "gloss": "исповедовать (Дильман 3.g: humili animo confiteri, Phil. 2,11)",
-      "evidence": [
-        "Dillmann: Phil. 2,11"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Отдельное слово от ተቀንየ.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "значение confess «исповедовать» (Дильман 3.g, Phil. 2,11); 3.f «благодарить» занято n=5795 и не добавлено"
-    }
-  ]
+ "key": "Le0a478c790de4a518c93f2dcedad4a0c",
+ "n": "8506",
+ "head": "ገነየ",
+ "kind": "word",
+ "display": "ganaya",
+ "senses": [
+  {
+   "id": "humble",
+   "ru": "смириться",
+   "stems": [
+    "смир"
+   ],
+   "gloss": "смириться, покориться",
+   "evidence": [
+    "1En.5.8"
+   ]
+  },
+  {
+   "id": "confess",
+   "ru": "исповедовать",
+   "stems": [
+    "исповед"
+   ],
+   "gloss": "исповедовать (Дильман 3.g: humili animo confiteri, Phil. 2,11)",
+   "evidence": [
+    "Dillmann: Phil. 2,11"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Отдельное слово от ተቀንየ.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "значение confess «исповедовать» (Дильман 3.g, Phil. 2,11); 3.f «благодарить» занято n=5795 и не добавлено"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "pronum se inclinare, procumbere",
+   "ru": "пасть ниц, склониться",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "se submittere vel subjicere, obsequium praestare, (servire)",
+   "ru": "покориться, подчиниться, служить",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "humiliter adorare",
+   "ru": "поклоняться",
+   "late": false
+  },
+  {
+   "p": "3e",
+   "lat": "humiliter rogare, supplicare",
+   "ru": "умолять, просить",
+   "late": false
+  },
+  {
+   "p": "3f",
+   "lat": "humiles gratias agere ... celebrare vel laudare Deum",
+   "ru": "благодарить, прославлять (Бога)",
+   "late": false
+  }
+ ]
 }

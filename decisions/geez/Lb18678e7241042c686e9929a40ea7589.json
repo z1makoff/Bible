@@ -1,29 +1,90 @@
 {
-  "key": "Lb18678e7241042c686e9929a40ea7589",
-  "n": "940",
-  "head": "ሐይወ",
-  "kind": "word",
-  "display": "hayewa",
-  "senses": [
-    {
-      "id": "live",
-      "ru": "жить",
-      "stems": [
-        "жи"
-      ],
-      "gloss": "жить",
-      "evidence": [
-        "1En.5.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lb18678e7241042c686e9929a40ea7589",
+ "n": "940",
+ "head": "ሐይወ",
+ "kind": "word",
+ "display": "hayewa",
+ "senses": [
+  {
+   "id": "live",
+   "ru": "жить",
+   "stems": [
+    "жи"
+   ],
+   "gloss": "жить",
+   "evidence": [
+    "1En.5.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.c",
+   "lat": "vivum servari, superstitem esse",
+   "ru": "выжить, остаться в живых",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "de animo: refici, recreari",
+   "ru": "ожить духом, ободриться, воспрянуть",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "de plantis: germinare",
+   "ru": "прорастать, зеленеть",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "de mortuis: in vitam revocari, resurgere",
+   "ru": "ожить, воскреснуть",
+   "late": false
+  },
+  {
+   "p": "2.d.α",
+   "lat": "revalescere, convalescere, sanari",
+   "ru": "выздороветь, исцелиться",
+   "late": false
+  },
+  {
+   "p": "2.d.β",
+   "lat": "consanescere, sanari",
+   "ru": "зажить (о ране)",
+   "late": false
+  },
+  {
+   "p": "2.e",
+   "lat": "de rebus fractis: reparari, restitui",
+   "ru": "восстановиться, починиться",
+   "late": false
+  },
+  {
+   "p": "3.a",
+   "lat": "de valetudine: bene valere",
+   "ru": "быть здоровым, здравствовать",
+   "late": false
+  },
+  {
+   "p": "3.b",
+   "lat": "de salute aeterna: salvum fieri, salvari",
+   "ru": "спастись",
+   "late": false
+  }
+ ]
 }

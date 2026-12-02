@@ -1,47 +1,72 @@
 {
-  "key": "L4c62600361844d70b6f31c022c5eb11e",
-  "n": "7105",
-  "head": "ዐቀበ",
-  "kind": "word",
-  "display": "aqaba",
-  "senses": [
-    {
-      "id": "keep",
-      "ru": "хранить",
-      "stems": [
-        "хран"
-      ],
-      "gloss": "хранить, беречь",
-      "evidence": [
-        "1En.1.8"
-      ]
-    },
-    {
-      "id": "watch",
-      "ru": "стеречь",
-      "stems": [
-        "стерег",
-        "стереч",
-        "стереж"
-      ],
-      "gloss": "стеречь, нести стражу без дополнения (Дильман 7105 п.1.a: absol. vigilare, excubias agere — Judith 7,5; Matth. 28,4)",
-      "evidence": [
-        "1En.66.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Объект — люди. «Соблюдать заповедь» здесь не стоит.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 1 Opus 66–70: 66:2 ወይዕቀቡ без винительного — п.1.a absol.; «хранили» без объекта не читается (Grok №2)"
-    }
-  ]
+ "key": "L4c62600361844d70b6f31c022c5eb11e",
+ "n": "7105",
+ "head": "ዐቀበ",
+ "kind": "word",
+ "display": "aqaba",
+ "senses": [
+  {
+   "id": "keep",
+   "ru": "хранить",
+   "stems": [
+    "хран"
+   ],
+   "gloss": "хранить, беречь",
+   "evidence": [
+    "1En.1.8"
+   ]
+  },
+  {
+   "id": "watch",
+   "ru": "стеречь",
+   "stems": [
+    "стерег",
+    "стереч",
+    "стереж"
+   ],
+   "gloss": "стеречь, нести стражу без дополнения (Дильман 7105 п.1.a: absol. vigilare, excubias agere — Judith 7,5; Matth. 28,4)",
+   "evidence": [
+    "1En.66.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Объект — люди. «Соблюдать заповедь» здесь не стоит.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 1 Opus 66–70: 66:2 ወይዕቀቡ без винительного — п.1.a absol.; «хранили» без объекта не читается (Grok №2)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1d",
+   "lat": "rationem vel curam habere alicujus, respicere, colere",
+   "ru": "заботиться о ком-либо, навещать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "observare, attendere ... in malam partem: insidiari",
+   "ru": "наблюдать, следить, подстерегать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "servare, observare praecepta, legem al.",
+   "ru": "соблюдать (закон, заповедь, субботу)",
+   "late": false
+  }
+ ]
 }

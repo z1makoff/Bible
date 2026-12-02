@@ -37,6 +37,31 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "основа готов- для «готовят» (53:4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "Nonnumquam parare i.q. creare, facere ... vel constituere",
+   "ru": "сотворить, устроить, утвердить",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "pro dignitate tractare, in honore habere aliquem",
+   "ru": "почитать, воздавать честь",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "benigne facere alicui, commodam et bonam vitam praebere",
+   "ru": "благодетельствовать, доставлять благополучие",
+   "late": false
   }
  ]
 }

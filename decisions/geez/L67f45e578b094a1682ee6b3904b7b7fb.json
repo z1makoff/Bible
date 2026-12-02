@@ -1,35 +1,72 @@
 {
-  "key": "L67f45e578b094a1682ee6b3904b7b7fb",
-  "n": "890",
-  "head": "ሐወጸ",
-  "kind": "word",
-  "display": "hawatsa",
-  "senses": [
-    {
-      "id": "look-down",
-      "ru": "взглянуть",
-      "stems": [
-        "взгляну",
-        "взглян"
-      ],
-      "gloss": "взглянуть, выглянуть (Дильман 1: spectare, speculari, prospicere, despectare; греч. παρακύπτειν)",
-      "evidence": [
-        "1En.9.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1: spectare, speculari, prospicere. Греч. 9:1 παρακύψαντες «наклонившись, выглянув». Как евр. shaah (8159) gaze «взглянуть». 25:3 የሐውጻ ለምድር: греч. ἐπισκέψασθαι τὴν γῆν «посетить/осмотреть землю» — пункт 2 «inspicere, visitare» (2.a «ἐπισκέπτειν, ἐπισκοπή»); стих в статье не назван. Карточка look-down «взглянуть» — пункт 1 (9:1). Греческий указывает на пункт 2, карточка (9:1) — на пункт 1: оба живы, в 25:3 латиница hawatsa. 15.11.2026.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "25:3: латиница hawatsa (пункты 1 и 2)"
-    }
-  ]
+ "key": "L67f45e578b094a1682ee6b3904b7b7fb",
+ "n": "890",
+ "head": "ሐወጸ",
+ "kind": "word",
+ "display": "hawatsa",
+ "senses": [
+  {
+   "id": "look-down",
+   "ru": "взглянуть",
+   "stems": [
+    "взгляну",
+    "взглян"
+   ],
+   "gloss": "взглянуть, выглянуть (Дильман 1: spectare, speculari, prospicere, despectare; греч. παρακύπτειν)",
+   "evidence": [
+    "1En.9.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1: spectare, speculari, prospicere. Греч. 9:1 παρακύψαντες «наклонившись, выглянув». Как евр. shaah (8159) gaze «взглянуть». 25:3 የሐውጻ ለምድር: греч. ἐπισκέψασθαι τὴν γῆν «посетить/осмотреть землю» — пункт 2 «inspicere, visitare» (2.a «ἐπισκέπτειν, ἐπισκοπή»); стих в статье не назван. Карточка look-down «взглянуть» — пункт 1 (9:1). Греческий указывает на пункт 2, карточка (9:1) — на пункт 1: оба живы, в 25:3 латиница hawatsa. 15.11.2026.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "25:3: латиница hawatsa (пункты 1 и 2)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "spectare, speculari, introspicere, prospicere",
+   "ru": "наблюдать, высматривать, заглядывать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "inspicere, visitare",
+   "ru": "посещать, навещать, осматривать",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "visitare homines aut benefaciendo aut puniendo et rationi reposcendae",
+   "ru": "посещать (милостью или карой), взыскивать",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "de Dei providentia: prospicere, providere",
+   "ru": "заботиться, промышлять, призирать",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "recensere, lustrare populum, exercitum",
+   "ru": "переписывать, делать смотр (народу, войску)",
+   "late": false
+  }
+ ]
 }

@@ -41,6 +41,43 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "новое значение cord «шнур» (61:3 п.c funis, funiculus Hen. 61,3); chain «цепь» (п.b, 54:3) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "vincula, lora, frena jugi, currus, jumenti",
+   "ru": "ремни, поводья, вожжи",
+   "late": false
+  },
+  {
+   "p": "1f",
+   "lat": "vincula spiritualia vel ecclesiastica ... excommunicationis",
+   "ru": "церковное запрещение, отлучение",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "vox architectonica: compages, contignatio, contabulatio",
+   "ru": "скрепление, деревянная балка (в кладке)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "obligatio, votum abstinentiae (אִסָּר)",
+   "ru": "обет воздержания, зарок",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "fasciculus",
+   "ru": "узел, связка",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,35 @@
 {
-  "key": "L5c1bf9fbb8344d6ca7d125b9bf8ba33b",
-  "n": "6973",
-  "head": "ዐሥሩ",
-  "kind": "word",
-  "display": "aseru",
-  "senses": [
-    {
-      "id": "ten",
-      "ru": "десять",
-      "stems": [
-        "десят"
-      ],
-      "gloss": "десять (n. num. (ዐሥር cum suff. û), decem; ejus character est ፲ (Дильман 6973))",
-      "evidence": [
-        "1En.69.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. num. (ዐሥር cum suff. û), decem; ejus character est ፲ (Дильман 6973). «Десять» у n=6973 и n=6974 (ዐሠርቱ) — одно русское слово на два написания одного числа: вопрос Opus.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «десять»"
-    }
-  ]
+ "key": "L5c1bf9fbb8344d6ca7d125b9bf8ba33b",
+ "n": "6973",
+ "head": "ዐሥሩ",
+ "kind": "word",
+ "display": "aseru",
+ "senses": [
+  {
+   "id": "ten",
+   "ru": "десять",
+   "stems": [
+    "десят"
+   ],
+   "gloss": "десять (n. num. (ዐሥር cum suff. û), decem; ejus character est ፲ (Дильман 6973))",
+   "evidence": [
+    "1En.69.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. num. (ዐሥር cum suff. û), decem; ejus character est ፲ (Дильман 6973). «Десять» у n=6973 и n=6974 (ዐሠርቱ) — одно русское слово на два написания одного числа: вопрос Opus.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «десять»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

@@ -1,36 +1,61 @@
 {
-  "key": "L2d417be91261494990015aae6b9b5d81",
-  "n": "1472",
-  "head": "ሞተ",
-  "kind": "word",
-  "display": "mota",
-  "senses": [
-    {
-      "id": "die",
-      "ru": "умереть",
-      "stems": [
-        "умр",
-        "умер",
-        "умира"
-      ],
-      "gloss": "умереть",
-      "evidence": [
-        "1En.5.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы умира к значению die (формы глав 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L2d417be91261494990015aae6b9b5d81",
+ "n": "1472",
+ "head": "ሞተ",
+ "kind": "word",
+ "display": "mota",
+ "senses": [
+  {
+   "id": "die",
+   "ru": "умереть",
+   "stems": [
+    "умр",
+    "умер",
+    "умира"
+   ],
+   "gloss": "умереть",
+   "evidence": [
+    "1En.5.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы умира к значению die (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2.a",
+   "lat": "de plantis",
+   "ru": "засохнуть, погибнуть (о растении)",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "de sole (eclipsi obscurato)",
+   "ru": "померкнуть, затмиться (о солнце)",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "de animi facultatibus et affectionibus",
+   "ru": "оцепенеть, омертветь (о душе, уме)",
+   "late": false
+  }
+ ]
 }

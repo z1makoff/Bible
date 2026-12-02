@@ -1,34 +1,40 @@
 {
-  "key": "L29c1fedf46544e78877b7055897d25d9",
-  "n": "8363",
-  "head": "ገራህት",
-  "kind": "word",
-  "display": "garahet",
-  "senses": [
-    {
-      "id": "field",
-      "ru": "поле",
-      "stems": [
-        "поле",
-        "поля",
-        "полю",
-        "полей",
-        "полям",
-        "полях"
-      ],
-      "gloss": "поле, пашня (Дильман 8363: ager vel campus arabilis, terra arva, arvum, rus — Gen. 23,13)",
-      "evidence": [
-        "1En.82.19"
-      ]
-    }
-  ],
-  "notes": "Дильман 8363 ገራህት: ager vel campus arabilis, terra arva, arvum, rus (Gen. 23,13; 23,17). 82:19 не назван, значение одно. Три пробы: не добавляет; не теряет — «поле» держит и пашню, и участок; не выбирает. «Равнина», «пустыня» — gadam n=8682.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L29c1fedf46544e78877b7055897d25d9",
+ "n": "8363",
+ "head": "ገራህት",
+ "kind": "word",
+ "display": "garahet",
+ "senses": [
+  {
+   "id": "field",
+   "ru": "поле",
+   "stems": [
+    "поле",
+    "поля",
+    "полю",
+    "полей",
+    "полям",
+    "полях"
+   ],
+   "gloss": "поле, пашня (Дильман 8363: ager vel campus arabilis, terra arva, arvum, rus — Gen. 23,13)",
+   "evidence": [
+    "1En.82.19"
+   ]
+  }
+ ],
+ "notes": "Дильман 8363 ገራህት: ager vel campus arabilis, terra arva, arvum, rus (Gen. 23,13; 23,17). 82:19 не назван, значение одно. Три пробы: не добавляет; не теряет — «поле» держит и пашню, и участок; не выбирает. «Равнина», «пустыня» — gadam n=8682.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

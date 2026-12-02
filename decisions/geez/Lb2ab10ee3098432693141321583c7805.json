@@ -40,6 +40,31 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "новое значение path «тропа» (56:6; Дильман [c] называет Hen. 56,6: semita, callis, via trita); прежнее значение trace не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "planta pedis",
+   "ru": "стопа, подошва ноги",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "gressus",
+   "ru": "шаг, поступь",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "reliquiae, rudera",
+   "ru": "остатки, развалины",
+   "late": false
   }
  ]
 }

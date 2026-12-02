@@ -32,6 +32,43 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "основа «ляг» добавлена к «леч», «лег», «лёг» (форма «лягут», 62:14); значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "cubare, recumbere, procumbere, discumbere",
+   "ru": "лежать, возлежать",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "cubitum ire, dormire",
+   "ru": "спать",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "de aegrotantibus",
+   "ru": "лежать больным",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "de morientibus et mortuis: occumbere, obdormiscere, dormire",
+   "ru": "усопнуть, почить (умереть)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "concumbere",
+   "ru": "возлечь с (вступить в половую близость)",
+   "late": false
   }
  ]
 }

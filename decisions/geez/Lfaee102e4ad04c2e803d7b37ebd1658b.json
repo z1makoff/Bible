@@ -40,6 +40,73 @@
    "date": "2026-11-18",
    "by": "claude",
    "change": "новое значение allow «позволять» (40:7, Дильман 4667.6: sinere, permittere — ኢየኀድጎ፡ ይኑም፡ Koh. 5,11; Hen. 40,7); leave «оставить» не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 10 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A2",
+   "lat": "committere alicui aliquid",
+   "ru": "вверять, поручать",
+   "late": false
+  },
+  {
+   "p": "A3b",
+   "lat": "liberum dimittere, missum facere",
+   "ru": "отпускать на свободу, освобождать",
+   "late": false
+  },
+  {
+   "p": "A3c",
+   "lat": "dimittere uxorem i.e. repudiare, divortium facere",
+   "ru": "разводиться с женой, отпускать жену",
+   "late": false
+  },
+  {
+   "p": "A4",
+   "lat": "remittere, condonare (debitum, peccatum)",
+   "ru": "прощать (долг, грех), отпускать",
+   "late": false
+  },
+  {
+   "p": "A5a",
+   "lat": "omittere, praetermittere",
+   "ru": "пропускать, упускать",
+   "late": false
+  },
+  {
+   "p": "A5b",
+   "lat": "negligere, curam rei vel pers. abjicere",
+   "ru": "пренебрегать",
+   "late": false
+  },
+  {
+   "p": "A5d",
+   "lat": "desistere vel abstinere a re, finem facere rei, desinere",
+   "ru": "переставать, воздерживаться",
+   "late": false
+  },
+  {
+   "p": "B1",
+   "lat": "intransitive: remittere, cessare",
+   "ru": "утихать, прекращаться",
+   "late": false
+  },
+  {
+   "p": "B2",
+   "lat": "deficere",
+   "ru": "истощаться, ослабевать",
+   "late": false
+  },
+  {
+   "p": "B3",
+   "lat": "cedere alicui in re, eo inferiorem esse",
+   "ru": "уступать (кому-либо в чём-либо)",
+   "late": false
   }
  ]
 }

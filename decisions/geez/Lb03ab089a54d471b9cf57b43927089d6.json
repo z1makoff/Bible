@@ -24,6 +24,43 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "ቀርነ፡ ነጌ፡ (cornu i.e. dens elephanti)",
+   "ru": "бивень, слоновая кость",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "cornu, buccina, tuba: σάλπιγξ",
+   "ru": "труба (музыкальный инструмент)",
+   "late": false
+  },
+  {
+   "p": "1.g",
+   "lat": "cornu, quo pro vasculo utuntur; φακός",
+   "ru": "сосуд (для елея)",
+   "late": false
+  },
+  {
+   "p": "1.h",
+   "lat": "frustum panis cornu simile; κλάσμα ἄρτου",
+   "ru": "ломоть, кусок хлеба",
+   "late": false
+  },
+  {
+   "p": "1.i",
+   "lat": "pars rei anterior vel extrema (Spitze)",
+   "ru": "остриё, край, вершина",
+   "late": false
   }
  ]
 }

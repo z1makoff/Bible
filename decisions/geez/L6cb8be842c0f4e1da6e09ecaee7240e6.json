@@ -1,36 +1,61 @@
 {
-  "key": "L6cb8be842c0f4e1da6e09ecaee7240e6",
-  "n": "4511",
-  "head": "ኅሩይ",
-  "kind": "word",
-  "display": "heruy",
-  "senses": [
-    {
-      "id": "chosen",
-      "ru": "избранный",
-      "stems": [
-        "избран"
-      ],
-      "gloss": "избранный",
-      "evidence": [
-        "1En.1.1",
-        "1En.38.2",
-        "1En.40.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Hen. 40,5 назван дважды: в «de sanctis et justis» и в «de Messia» (Asc. Jes. 8,7; Hen. 40,5) — это толкование Дильмана; в тексте 40:5 «избранного» строчными (ed1 ለኅሩይ).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence chosen + 38.2, 40.5 (Дильман 4511.1 называет Hen. 38,2; Hen. 40,5; во втором упоминании Hen. 40,5 — «de Messia» — чтение самого Дильмана, в текст не идёт, заглавной буквы в ed1 нет)"
-    }
-  ]
+ "key": "L6cb8be842c0f4e1da6e09ecaee7240e6",
+ "n": "4511",
+ "head": "ኅሩይ",
+ "kind": "word",
+ "display": "heruy",
+ "senses": [
+  {
+   "id": "chosen",
+   "ru": "избранный",
+   "stems": [
+    "избран"
+   ],
+   "gloss": "избранный",
+   "evidence": [
+    "1En.1.1",
+    "1En.38.2",
+    "1En.40.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Hen. 40,5 назван дважды: в «de sanctis et justis» и в «de Messia» (Asc. Jes. 8,7; Hen. 40,5) — это толкование Дильмана; в тексте 40:5 «избранного» строчными (ed1 ለኅሩይ).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence chosen + 38.2, 40.5 (Дильман 4511.1 называет Hen. 38,2; Hen. 40,5; во втором упоминании Hen. 40,5 — «de Messia» — чтение самого Дильмана, в текст не идёт, заглавной буквы в ed1 нет)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "praestans (ἐκλεκτος)",
+   "ru": "отборный, превосходный",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "acceptus, gratus, approbatus (δεκτός)",
+   "ru": "угодный, благоприятный",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "arbiter (a litigantibus electus), conciliator, mediator",
+   "ru": "посредник, третейский судья",
+   "late": false
+  }
+ ]
 }

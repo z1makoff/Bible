@@ -1,56 +1,87 @@
 {
-  "key": "Ldaa54ac322b7401d91bd1b82f2ef0d17",
-  "n": "7107",
-  "head": "ተዐቀበ",
-  "kind": "word",
-  "display": "taaqaba",
-  "senses": [
-    {
-      "id": "reserved",
-      "ru": "приберегаться",
-      "stems": [
-        "приберега"
-      ],
-      "gloss": "приберегаться, откладываться (Дильман 7107.I.b: servari, asservari, reservari — Hen. 45,2; Prov. 16,4)",
-      "evidence": [
-        "1En.45.2",
-        "1En.69.23"
-      ]
-    },
-    {
-      "id": "be-preserved",
-      "ru": "сохраняться",
-      "stems": [
-        "сохран"
-      ],
-      "gloss": "сохраняться (Дильман 7107 п.c: conservari — Hen. 69,25; Matth. 9,17)",
-      "evidence": [
-        "1En.69.25"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 7107, III,1: I Pass. a) custodiri, b) servari, asservari, reservari «ይትዐቀብ፡ ረሲዕ፡ ለዕለት፡ እኪት፡ Prov. 16,4; Hen. 45,2; Hen. 69,23», c) conservari; II Reflex. se custodire — другие значения. 45:2 ይትዐቀቡ ለዕለተ ሥራኅ ወምንዳቤ — п.b названо; скан 1851 ይትዐቀቡ (мн.) при እለ (мн.), = EOTC.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:25: п.c «conservari Hen. 69,25; Matth. 9,17» называет стих — новое значение be-preserved «сохраняться»; reserved (п.b, Hen. 69,23) не тронуто"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:23: Дильман 7107 п.b «ይትዐቀብ ረሲዕ ለዕለት እኪት Prov. 16,4; Hen. 45,2; Hen. 69,23» называет стих — evidence на существующее значение reserved"
-    },
-    {
-      "date": "2026-11-29",
-      "by": "sonnet",
-      "change": "ошибки набора TEI 1–85 по скану 1851 (решения-opus-набор-1-85.md): 45:2: снято «ed1 ይትዐቀብ (ед.) при እለ (мн.)» — на скане ይትዐቀቡ"
-    }
-  ]
+ "key": "Ldaa54ac322b7401d91bd1b82f2ef0d17",
+ "n": "7107",
+ "head": "ተዐቀበ",
+ "kind": "word",
+ "display": "taaqaba",
+ "senses": [
+  {
+   "id": "reserved",
+   "ru": "приберегаться",
+   "stems": [
+    "приберега"
+   ],
+   "gloss": "приберегаться, откладываться (Дильман 7107.I.b: servari, asservari, reservari — Hen. 45,2; Prov. 16,4)",
+   "evidence": [
+    "1En.45.2",
+    "1En.69.23"
+   ]
+  },
+  {
+   "id": "be-preserved",
+   "ru": "сохраняться",
+   "stems": [
+    "сохран"
+   ],
+   "gloss": "сохраняться (Дильман 7107 п.c: conservari — Hen. 69,25; Matth. 9,17)",
+   "evidence": [
+    "1En.69.25"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 7107, III,1: I Pass. a) custodiri, b) servari, asservari, reservari «ይትዐቀብ፡ ረሲዕ፡ ለዕለት፡ እኪት፡ Prov. 16,4; Hen. 45,2; Hen. 69,23», c) conservari; II Reflex. se custodire — другие значения. 45:2 ይትዐቀቡ ለዕለተ ሥራኅ ወምንዳቤ — п.b названо; скан 1851 ይትዐቀቡ (мн.) при እለ (мн.), = EOTC.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:25: п.c «conservari Hen. 69,25; Matth. 9,17» называет стих — новое значение be-preserved «сохраняться»; reserved (п.b, Hen. 69,23) не тронуто"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:23: Дильман 7107 п.b «ይትዐቀብ ረሲዕ ለዕለት እኪት Prov. 16,4; Hen. 45,2; Hen. 69,23» называет стих — evidence на существующее значение reserved"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "sonnet",
+   "change": "ошибки набора TEI 1–85 по скану 1851 (решения-opus-набор-1-85.md): 45:2: снято «ed1 ይትዐቀብ (ед.) при እለ (мн.)» — на скане ይትዐቀቡ"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "II1",
+   "lat": "Reflex. se custodire, se abstinere, sibi cavere, cavere",
+   "ru": "остерегаться, беречься, воздерживаться",
+   "late": false
+  },
+  {
+   "p": "II3a",
+   "lat": "observare, attendere ad aliquid vel aliquem",
+   "ru": "наблюдать, следить, обращать внимание",
+   "late": false
+  },
+  {
+   "p": "II3b",
+   "lat": "callide observare, insidiari, παρατηρεῖν",
+   "ru": "подстерегать, выслеживать",
+   "late": false
+  },
+  {
+   "p": "II3c",
+   "lat": "sibi observandum vel servandum sumere praeceptum vel ceremoniam",
+   "ru": "соблюдать (предписание, обряд)",
+   "late": false
+  }
+ ]
 }

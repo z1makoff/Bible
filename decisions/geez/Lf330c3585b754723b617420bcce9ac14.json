@@ -24,6 +24,37 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "favor, benignitas, χάρις",
+   "ru": "благодать, милость, благоволение",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "donum gratiae, beneficium, donum, munus, dona",
+   "ru": "дар, дарование, благодеяние",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "በጸጋ፡ gratis",
+   "ru": "даром, безвозмездно",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "Dei munera i.e. bona, opes",
+   "ru": "богатство, имущество",
+   "late": false
   }
  ]
 }

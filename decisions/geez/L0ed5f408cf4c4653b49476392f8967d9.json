@@ -25,6 +25,25 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "Passim: unaquaeque, quaelibet",
+   "ru": "каждая, всякая",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "uxor, conjux; concubina, sponsa; noverca",
+   "ru": "жена, супруга (наложница, невеста, мачеха)",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,35 @@
 {
-  "key": "L6db0f1c3c6e4432eac1455b472fa6492",
-  "n": "3031",
-  "head": "ስሱ",
-  "kind": "word",
-  "display": "sesu",
-  "senses": [
-    {
-      "id": "six",
-      "ru": "шесть",
-      "stems": [
-        "шест"
-      ],
-      "gloss": "шесть (Дильман 3031 ስሱ; знак ፮)",
-      "evidence": [
-        "1En.74.11"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Числительное; цифра внутри токена — отдельный сегмент (Р1 Opus 66–70); значение — по знаку («character est»).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L6db0f1c3c6e4432eac1455b472fa6492",
+ "n": "3031",
+ "head": "ስሱ",
+ "kind": "word",
+ "display": "sesu",
+ "senses": [
+  {
+   "id": "six",
+   "ru": "шесть",
+   "stems": [
+    "шест"
+   ],
+   "gloss": "шесть (Дильман 3031 ስሱ; знак ፮)",
+   "evidence": [
+    "1En.74.11"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Числительное; цифра внутри токена — отдельный сегмент (Р1 Opus 66–70); значение — по знаку («character est»).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

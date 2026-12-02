@@ -41,6 +41,31 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "значение repay «отплатить» (отплатить (Дильман 10071 b: retribuere, c. ለ pers. — Hen. 95,5); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "solvere, persolvere debitum ... voti",
+   "ru": "уплатить (долг), исполнить (обет)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "reddere, restituere ... compensando damno",
+   "ru": "вернуть (заём), возместить ущерб",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "remunerari benefacta praemiis",
+   "ru": "вознаградить, воздать наградой",
+   "late": false
   }
  ]
 }

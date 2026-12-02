@@ -1,41 +1,84 @@
 {
-  "key": "L0d2d1b4b8a7c42aa89fe21175b70c2b8",
-  "n": "8435",
-  "head": "ምግባር",
-  "kind": "word",
-  "display": "megbar",
-  "senses": [
-    {
-      "id": "action",
-      "ru": "действие",
-      "stems": [
-        "действ"
-      ],
-      "gloss": "действие",
-      "evidence": [
-        "1En.2.2",
-        "1En.5.2",
-        "1En.33.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Отдельное слово от gebr «дело»: Дильман 1 actio, agendi ratio, facta, opera quae quis facere solet (πράξεις, ποιήματα, ἔργα). «Деяние» занято peullah (6468), «дело» — maaseh (4639) и gebr, поэтому «действие». 16.11.2026 (33–36): 33:4 ወምግባራቲሆሙ — статья стих не называет; «действия их» (как 2:2, 5:2).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "значение «действие» вместо «деяние» и «создание», по рецензии Opus"
-    },
-    {
-      "date": "2026-11-16",
-      "by": "claude",
-      "change": "evidence 1En.33.4 у action"
-    }
-  ]
+ "key": "L0d2d1b4b8a7c42aa89fe21175b70c2b8",
+ "n": "8435",
+ "head": "ምግባር",
+ "kind": "word",
+ "display": "megbar",
+ "senses": [
+  {
+   "id": "action",
+   "ru": "действие",
+   "stems": [
+    "действ"
+   ],
+   "gloss": "действие",
+   "evidence": [
+    "1En.2.2",
+    "1En.5.2",
+    "1En.33.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Отдельное слово от gebr «дело»: Дильман 1 actio, agendi ratio, facta, opera quae quis facere solet (πράξεις, ποιήματα, ἔργα). «Деяние» занято peullah (6468), «дело» — maaseh (4639) и gebr, поэтому «действие». 16.11.2026 (33–36): 33:4 ወምግባራቲሆሙ — статья стих не называет; «действия их» (как 2:2, 5:2).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "значение «действие» вместо «деяние» и «создание», по рецензии Opus"
+  },
+  {
+   "date": "2026-11-16",
+   "by": "claude",
+   "change": "evidence 1En.33.4 у action"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "agendi ratio, institutum vitae, facinora, facta vel opera",
+   "ru": "поступок, деяние, поведение, образ жизни",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "negotium, officium, munus, res agenda",
+   "ru": "дело, обязанность, должность",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "quaestus",
+   "ru": "заработок, промысел",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "opus vel ministerium sacrum",
+   "ru": "священнослужение, служба",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "opera quae quis produxit ... a Deo creata ... confecta",
+   "ru": "творение, изделие",
+   "late": false
+  },
+  {
+   "p": "4c",
+   "lat": "merces labore parta",
+   "ru": "награда за труд",
+   "late": false
+  }
+ ]
 }

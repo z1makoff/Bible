@@ -33,6 +33,37 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "основа увел- для «увели» (52:1)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "inducere, adducere",
+   "ru": "привести, ввести, побудить",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "ferre ... afferre ... efferre ... secum ferre",
+   "ru": "нести, приносить, уносить",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "offerre",
+   "ru": "приносить в дар, жертву",
+   "late": false
+  },
+  {
+   "p": "2g",
+   "lat": "immittere: ኢትሰድ፡ ልበከ፡",
+   "ru": "обращать (сердце к чему-либо)",
+   "late": false
   }
  ]
 }

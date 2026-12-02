@@ -1,29 +1,48 @@
 {
-  "key": "L860c435bed3744cbb165f6bfdb724dde",
-  "n": "7880",
-  "head": "ደመና",
-  "kind": "word",
-  "display": "damana",
-  "senses": [
-    {
-      "id": "cloud",
-      "ru": "облако",
-      "stems": [
-        "облак"
-      ],
-      "gloss": "облако",
-      "evidence": [
-        "1En.2.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L860c435bed3744cbb165f6bfdb724dde",
+ "n": "7880",
+ "head": "ደመና",
+ "kind": "word",
+ "display": "damana",
+ "senses": [
+  {
+   "id": "cloud",
+   "ru": "облако",
+   "stems": [
+    "облак"
+   ],
+   "gloss": "облако",
+   "evidence": [
+    "1En.2.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "aër i.e. nubes",
+   "ru": "воздух",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "nimbus, velamen tenue",
+   "ru": "покров, тонкое покрывало",
+   "late": true
+  }
+ ]
 }

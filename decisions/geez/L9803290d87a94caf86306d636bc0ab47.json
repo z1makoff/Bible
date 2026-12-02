@@ -30,6 +30,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "записана причина совпадения «бездна» с карточкой n=3228 (keep)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "profundum, locus profundus",
+   "ru": "глубина, глубь (моря, сердца)",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "locus depressus, vallis, φάραγξ",
+   "ru": "долина, овраг, ущелье",
+   "late": false
   }
  ]
 }

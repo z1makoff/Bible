@@ -1,30 +1,55 @@
 {
-  "key": "Lc5593af6cc18468dac3bf23a4e2f2d33",
-  "n": "411",
-  "head": "ተልዕለ",
-  "kind": "word",
-  "display": "taleela",
-  "senses": [
-    {
-      "id": "be-exalted",
-      "ru": "возвыситься",
-      "stems": [
-        "возвыс",
-        "возвыш"
-      ],
-      "gloss": "возвыситься, быть поднятым (Дильман 411 п.1: se efferre, efferri, tolli, extolli, exaltari — ተለዐለ ማይ ዲበ አድባር Kuf. 5; Hen. 96,2)",
-      "evidence": [
-        "1En.70.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 411 ተልዕለ (ተለዐለ III,2): п.1 se efferre, efferri, tolli, extolli, exaltari; п.2 efferri, augeri, proficere; п.3 laudibus extolli (Ps. 98,10). Hen. 70,1–2 не названо; 70:1 «ተለዐለ ስሙ», 70:2 «ተለዐለ በሠረገላተ» — п.1 (подъём). «Подняться» занято ዐርገ n=7042, «вознести» — አዕረገ n=7043. п.2 «преуспеть», п.3 «быть прославленным» — ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 70:1–2 ተለዐለ — «возвысилось»"
-    }
-  ]
+ "key": "Lc5593af6cc18468dac3bf23a4e2f2d33",
+ "n": "411",
+ "head": "ተልዕለ",
+ "kind": "word",
+ "display": "taleela",
+ "senses": [
+  {
+   "id": "be-exalted",
+   "ru": "возвыситься",
+   "stems": [
+    "возвыс",
+    "возвыш"
+   ],
+   "gloss": "возвыситься, быть поднятым (Дильман 411 п.1: se efferre, efferri, tolli, extolli, exaltari — ተለዐለ ማይ ዲበ አድባር Kuf. 5; Hen. 96,2)",
+   "evidence": [
+    "1En.70.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 411 ተልዕለ (ተለዐለ III,2): п.1 se efferre, efferri, tolli, extolli, exaltari; п.2 efferri, augeri, proficere; п.3 laudibus extolli (Ps. 98,10). Hen. 70,1–2 не названо; 70:1 «ተለዐለ ስሙ», 70:2 «ተለዐለ በሠረገላተ» — п.1 (подъём). «Подняться» занято ዐርገ n=7042, «вознести» — አዕረገ n=7043. п.2 «преуспеть», п.3 «быть прославленным» — ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 70:1–2 ተለዐለ — «возвысилось»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "se efferre, efferri, tolli; altiorem esse",
+   "ru": "подняться, взмыть, быть выше",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "efferri, augeri, proficere, eminere in re",
+   "ru": "возрастать, преуспевать, отличаться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "laudibus extolli",
+   "ru": "быть прославляемым",
+   "late": false
+  }
+ ]
 }

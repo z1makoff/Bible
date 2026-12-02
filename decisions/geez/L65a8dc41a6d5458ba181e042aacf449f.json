@@ -1,50 +1,75 @@
 {
-  "key": "L65a8dc41a6d5458ba181e042aacf449f",
-  "n": "5451",
-  "head": "እሙር",
-  "kind": "word",
-  "display": "emur",
-  "senses": [
-    {
-      "id": "certain",
-      "ru": "некоторый",
-      "stems": [
-        "некотор"
-      ],
-      "gloss": "некоторый (Дильман 5451 п.3: certus i.e. quidam, ut Hen. 74,4)",
-      "evidence": [
-        "1En.74.4"
-      ]
-    },
-    {
-      "id": "known",
-      "ru": "известный",
-      "stems": [
-        "извест"
-      ],
-      "gloss": "известный (Дильман 5451 п.2: notus, cognitus — Hen. 97,2)",
-      "evidence": [
-        "1En.97.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5451 እሙር (part.): п.1 clarus, illustris, pellucidus («ясный»); п.2 notus, cognitus («известный»); п.3 significatus vel notatus i.e. certus, constitutus, status («определённый», Hen. 78,9; በእምርት ዕለት Ps. 80,3). 75:4 (በአዝማን እለ እሙራን) не назван (Дильман называет Hen. 75,4 в ዘመን n=7520 без номера пункта); три русских слова — выбрать нельзя → латиница emur. 25.11.2026 (раунд 2 Opus): 74:4 назван в п.3 как quidam — значение certain «некоторый»; 75:4 (не назван) — по-прежнему латиница emur.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 2 Opus 71–75 (25.11 вечер): новое значение certain «некоторый» (74:4), kind keep → word"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение known «известный» (известный (Дильман 5451 п.2: notus, cognitus — Hen. 97,2); главы 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L65a8dc41a6d5458ba181e042aacf449f",
+ "n": "5451",
+ "head": "እሙር",
+ "kind": "word",
+ "display": "emur",
+ "senses": [
+  {
+   "id": "certain",
+   "ru": "некоторый",
+   "stems": [
+    "некотор"
+   ],
+   "gloss": "некоторый (Дильман 5451 п.3: certus i.e. quidam, ut Hen. 74,4)",
+   "evidence": [
+    "1En.74.4"
+   ]
+  },
+  {
+   "id": "known",
+   "ru": "известный",
+   "stems": [
+    "извест"
+   ],
+   "gloss": "известный (Дильман 5451 п.2: notus, cognitus — Hen. 97,2)",
+   "evidence": [
+    "1En.97.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5451 እሙር (part.): п.1 clarus, illustris, pellucidus («ясный»); п.2 notus, cognitus («известный»); п.3 significatus vel notatus i.e. certus, constitutus, status («определённый», Hen. 78,9; በእምርት ዕለት Ps. 80,3). 75:4 (በአዝማን እለ እሙራን) не назван (Дильман называет Hen. 75,4 в ዘመን n=7520 без номера пункта); три русских слова — выбрать нельзя → латиница emur. 25.11.2026 (раунд 2 Opus): 74:4 назван в п.3 как quidam — значение certain «некоторый»; 75:4 (не назван) — по-прежнему латиница emur.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 2 Opus 71–75 (25.11 вечер): новое значение certain «некоторый» (74:4), kind keep → word"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение known «известный» (известный (Дильман 5451 п.2: notus, cognitus — Hen. 97,2); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "clarus, illustris, pellucidus, ἐπιφανέστατα",
+   "ru": "явный, видный, светлый",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "bene notus, insignis",
+   "ru": "знаменитый, знатный",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "significatus vel notatus i.e. certus, constitutus, status",
+   "ru": "назначенный, установленный, определённый",
+   "late": false
+  }
+ ]
 }

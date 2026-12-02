@@ -1,29 +1,72 @@
 {
-  "key": "L41564137f82448ebbaa409075ea6a43f",
-  "n": "3322",
-  "head": "አቅረበ",
-  "kind": "word",
-  "display": "aqeraba",
-  "senses": [
-    {
-      "id": "bring-near",
-      "ru": "подвести",
-      "stems": [
-        "подв"
-      ],
-      "gloss": "подвести, заставить приблизиться (Дильман 1: appropinquare facere)",
-      "evidence": [
-        "1En.14.25"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не qareba «приблизиться».",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L41564137f82448ebbaa409075ea6a43f",
+ "n": "3322",
+ "head": "አቅረበ",
+ "kind": "word",
+ "display": "aqeraba",
+ "senses": [
+  {
+   "id": "bring-near",
+   "ru": "подвести",
+   "stems": [
+    "подв"
+   ],
+   "gloss": "подвести, заставить приблизиться (Дильман 1: appropinquare facere)",
+   "evidence": [
+    "1En.14.25"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не qareba «приблизиться».",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "adhaerere facere, adjungere",
+   "ru": "приблизить к себе, присоединить",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "admovere, afferre",
+   "ru": "приложить, придвинуть, поднести",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "apponere, anteponere mensam, cibum; objicere pabulum",
+   "ru": "подать (еду, стол), положить корм",
+   "late": false
+  },
+  {
+   "p": "5.a",
+   "lat": "offerre munera",
+   "ru": "поднести дары",
+   "late": false
+  },
+  {
+   "p": "5.b",
+   "lat": "offerre sacrificia",
+   "ru": "принести жертву",
+   "late": false
+  },
+  {
+   "p": "6",
+   "lat": "ad communionem altaris admittere; eucharistiam communicare vel administrare",
+   "ru": "причащать, совершать евхаристию",
+   "late": true
+  }
+ ]
 }

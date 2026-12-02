@@ -31,6 +31,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основа «песк» (60:15 «песка»): родительный падеж не покрывался основами; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "locus glareosus, syrtis",
+   "ru": "отмель, мель",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "nonnumquam lapillus glareae",
+   "ru": "камешек, галька",
+   "late": false
   }
  ]
 }

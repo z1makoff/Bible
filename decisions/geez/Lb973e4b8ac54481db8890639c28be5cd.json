@@ -1,30 +1,91 @@
 {
-  "key": "Lb973e4b8ac54481db8890639c28be5cd",
-  "n": "7957",
-  "head": "ደቂቅ",
-  "kind": "word",
-  "display": "deqiq",
-  "senses": [
-    {
-      "id": "children",
-      "ru": "дети",
-      "stems": [
-        "дет",
-        "дит"
-      ],
-      "gloss": "дети (Дильман 7957.II.2.b: liberi; II.2.c filii; II.2.a parvuli; 39,1 назван в п.ε как «sine dubio pro ደቂቀ፡ ሰማይ፡»)",
-      "evidence": [
-        "1En.39.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Русское «дети» то же, что у ወልድ n=6436 (walad, «дети»): walad — «сын, ребёнок»; ደቂቅ — «малые, дети». 39:1: ed1 ደቂቅ (не ደቂቀ) — «дети избранные и qedus» (приложение). Чтение Дильмана «ደቂቀ ሰማይ» («сыны неба») в текст не подставляется.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Lb973e4b8ac54481db8890639c28be5cd",
+ "n": "7957",
+ "head": "ደቂቅ",
+ "kind": "word",
+ "display": "deqiq",
+ "senses": [
+  {
+   "id": "children",
+   "ru": "дети",
+   "stems": [
+    "дет",
+    "дит"
+   ],
+   "gloss": "дети (Дильман 7957.II.2.b: liberi; II.2.c filii; II.2.a parvuli; 39,1 назван в п.ε как «sine dubio pro ደቂቀ፡ ሰማይ፡»)",
+   "evidence": [
+    "1En.39.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Русское «дети» то же, что у ወልድ n=6436 (walad, «дети»): walad — «сын, ребёнок»; ደቂቅ — «малые, дети». 39:1: ed1 ደቂቅ (не ደቂቀ) — «дети избранные и qedus» (приложение). Чтение Дильмана «ደቂቀ ሰማይ» («сыны неба») в текст не подставляется.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "I1",
+   "lat": "comminutus, contusus, contritus",
+   "ru": "измельчённый, толчёный",
+   "late": false
+  },
+  {
+   "p": "I2",
+   "lat": "minutus, parvus, pusillus, tenuis",
+   "ru": "мелкий, малый, тонкий",
+   "late": false
+  },
+  {
+   "p": "II2c",
+   "lat": "plerumque: filii (opp. filiabus)",
+   "ru": "сыновья",
+   "late": false
+  },
+  {
+   "p": "II2cβ",
+   "lat": "posteri, progenies",
+   "ru": "потомки, потомство",
+   "late": false
+  },
+  {
+   "p": "II2cγ",
+   "lat": "alumni, discipuli, asseclae, sodales",
+   "ru": "ученики, последователи, сподвижники",
+   "late": false
+  },
+  {
+   "p": "II2cε",
+   "lat": "cives, incolae",
+   "ru": "жители, граждане",
+   "late": false
+  },
+  {
+   "p": "II2d",
+   "lat": "ደቃውቃት፡ (opp. ዐቢይ፡ ክርስቲያን፡) neophyti",
+   "ru": "новообращённые, неофиты",
+   "late": true
+  },
+  {
+   "p": "II2e",
+   "lat": "famuli, servi",
+   "ru": "слуги, отроки",
+   "late": false
+  },
+  {
+   "p": "II2f",
+   "lat": "pulli animalium",
+   "ru": "детёныши, птенцы",
+   "late": false
+  }
+ ]
 }

@@ -1,29 +1,35 @@
 {
-  "key": "L1d85d680d6ba43e1a73a74940232ef58",
-  "n": "4452",
-  "head": "ኀምስ",
-  "kind": "word",
-  "display": "khames",
-  "senses": [
-    {
-      "id": "five",
-      "ru": "пять",
-      "stems": [
-        "пят"
-      ],
-      "gloss": "пять (nom. num., quinque; ejus character ፭ (Дильман 4452))",
-      "evidence": [
-        "1En.69.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). nom. num., quinque; ejus character ፭ (Дильман 4452).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «пять»"
-    }
-  ]
+ "key": "L1d85d680d6ba43e1a73a74940232ef58",
+ "n": "4452",
+ "head": "ኀምስ",
+ "kind": "word",
+ "display": "khames",
+ "senses": [
+  {
+   "id": "five",
+   "ru": "пять",
+   "stems": [
+    "пят"
+   ],
+   "gloss": "пять (nom. num., quinque; ejus character ፭ (Дильман 4452))",
+   "evidence": [
+    "1En.69.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). nom. num., quinque; ejus character ፭ (Дильман 4452).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «пять»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

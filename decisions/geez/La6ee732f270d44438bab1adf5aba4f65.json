@@ -1,45 +1,70 @@
 {
-  "key": "La6ee732f270d44438bab1adf5aba4f65",
-  "n": "7550",
-  "head": "ዘርእ",
-  "kind": "word",
-  "display": "zare",
-  "senses": [
-    {
-      "id": "seed",
-      "ru": "семя",
-      "stems": [
-        "сем"
-      ],
-      "gloss": "семя, потомство (Дильман 1: satio, sementis)",
-      "evidence": [
-        "1En.10.3"
-      ]
-    },
-    {
-      "id": "sown",
-      "ru": "посев",
-      "stems": [
-        "посев"
-      ],
-      "gloss": "посев (Дильман 7550 п.3: quae ex semine oriuntur, satum, seges — Hen. 80,2). Основа «посе» есть у ዘርአ zarea «сеять» — тот же корень (глагол)",
-      "evidence": [
-        "1En.80.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как zera (2233) «семя».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-28",
-      "by": "sonnet",
-      "change": "О1 Opus 76–80: добавлено значение sown «посев» (evidence 1En.80.2); проверка §3 по основам среди карточек геэза — см. gloss"
-    }
-  ]
+ "key": "La6ee732f270d44438bab1adf5aba4f65",
+ "n": "7550",
+ "head": "ዘርእ",
+ "kind": "word",
+ "display": "zare",
+ "senses": [
+  {
+   "id": "seed",
+   "ru": "семя",
+   "stems": [
+    "сем"
+   ],
+   "gloss": "семя, потомство (Дильман 1: satio, sementis)",
+   "evidence": [
+    "1En.10.3"
+   ]
+  },
+  {
+   "id": "sown",
+   "ru": "посев",
+   "stems": [
+    "посев"
+   ],
+   "gloss": "посев (Дильман 7550 п.3: quae ex semine oriuntur, satum, seges — Hen. 80,2). Основа «посе» есть у ዘርአ zarea «сеять» — тот же корень (глагол)",
+   "evidence": [
+    "1En.80.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как zera (2233) «семя».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-28",
+   "by": "sonnet",
+   "change": "О1 Opus 76–80: добавлено значение sown «посев» (evidence 1En.80.2); проверка §3 по основам среди карточек геэза — см. gloss"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "3",
+   "lat": "quae ex semine oriuntur, satum, seges, olus, viride",
+   "ru": "всходы, зелень, овощи",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "proles, soboles ... stirps, gens, genus",
+   "ru": "потомство, род, племя",
+   "late": false
+  },
+  {
+   "p": "3bβ",
+   "lat": "proles singularum aetatum sese excipientium, aetas",
+   "ru": "поколение",
+   "late": false
+  }
+ ]
 }

@@ -1,47 +1,78 @@
 {
-  "key": "L41b690c5f3f84b48a2eabd9939f88795",
-  "n": "4803",
-  "head": "አንሥአ",
-  "kind": "word",
-  "display": "anesea",
-  "senses": [
-    {
-      "id": "lift",
-      "ru": "поднять",
-      "stems": [
-        "подня",
-        "подним"
-      ],
-      "gloss": "поднять (Дильман 1: tollere, attollere)",
-      "evidence": [
-        "1En.13.5"
-      ]
-    },
-    {
-      "id": "utter",
-      "ru": "произносить",
-      "stems": [
-        "произнос",
-        "произнес"
-      ],
-      "gloss": "произносить (Дильман 4803 п.1.e: voce proferre vel efferre Hen. 60,6)",
-      "evidence": [
-        "1En.60.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не nasea «взять». 13:5 — глаза, 14:25 — поднял меня.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-23",
-      "by": "opus",
-      "change": "раунд 1 Opus 56–60: новое значение utter «произносить» (стих назван в п.1.e); lift не тронуто"
-    }
-  ]
+ "key": "L41b690c5f3f84b48a2eabd9939f88795",
+ "n": "4803",
+ "head": "አንሥአ",
+ "kind": "word",
+ "display": "anesea",
+ "senses": [
+  {
+   "id": "lift",
+   "ru": "поднять",
+   "stems": [
+    "подня",
+    "подним"
+   ],
+   "gloss": "поднять (Дильман 1: tollere, attollere)",
+   "evidence": [
+    "1En.13.5"
+   ]
+  },
+  {
+   "id": "utter",
+   "ru": "произносить",
+   "stems": [
+    "произнос",
+    "произнес"
+   ],
+   "gloss": "произносить (Дильман 4803 п.1.e: voce proferre vel efferre Hen. 60,6)",
+   "evidence": [
+    "1En.60.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не nasea «взять». 13:5 — глаза, 14:25 — поднял меня.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-23",
+   "by": "opus",
+   "change": "раунд 1 Opus 56–60: новое значение utter «произносить» (стих назван в п.1.e); lift не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "surgere facere, excitare, suscitare",
+   "ru": "разбудить, воздвигнуть, возбудить",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "resuscitare mortuum",
+   "ru": "воскресить (мёртвого)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "castra movere, proficisci; currum jumentis jungere",
+   "ru": "сняться с места, отправиться; запрячь колесницу",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "restituere, instaurare",
+   "ru": "восстановить, отстроить",
+   "late": false
+  }
+ ]
 }

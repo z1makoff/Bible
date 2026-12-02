@@ -24,6 +24,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "d",
+   "lat": "exsilire, prosilire contra aliquem, insilire",
+   "ru": "броситься, напасть на кого-либо",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "adsilire i.e. (beispringen) succurrere",
+   "ru": "прийти на помощь, поспешить на выручку",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,48 @@
 {
-  "key": "Lf520a60c81734c4bbc5378f54c888a9f",
-  "n": "6263",
-  "head": "ከንፈር",
-  "kind": "word",
-  "display": "kanefar",
-  "senses": [
-    {
-      "id": "lip",
-      "ru": "губа",
-      "stems": [
-        "губ"
-      ],
-      "gloss": "губа (Дильман 6263.1: labium, labrum — ከናፍር፡, ከናፍሪሁ፡ Job 11,5)",
-      "evidence": [
-        "1En.39.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Р4 (Opus): 39:7 ወከናፍሪሆሙ — мн. ከናፍር + ሆሙ «и губы их», а не «крылья» (прежняя пометка тегера ложна). П.2 ora, limbus, margo (край) — другое значение.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Lf520a60c81734c4bbc5378f54c888a9f",
+ "n": "6263",
+ "head": "ከንፈር",
+ "kind": "word",
+ "display": "kanefar",
+ "senses": [
+  {
+   "id": "lip",
+   "ru": "губа",
+   "stems": [
+    "губ"
+   ],
+   "gloss": "губа (Дильман 6263.1: labium, labrum — ከናፍር፡, ከናፍሪሁ፡ Job 11,5)",
+   "evidence": [
+    "1En.39.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Р4 (Opus): 39:7 ወከናፍሪሆሙ — мн. ከናፍር + ሆሙ «и губы их», а не «крылья» (прежняя пометка тегера ложна). П.2 ora, limbus, margo (край) — другое значение.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "transl. (pro lingua)",
+   "ru": "язык, наречие",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "ora, limbus, margo, aulaei, mensae, poculi, fluvii, maris",
+   "ru": "край, кромка, берег",
+   "late": false
+  }
+ ]
 }

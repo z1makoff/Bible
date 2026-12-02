@@ -64,6 +64,67 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "значение deliver «предать» (предать, отдать в руки (Дильман 8456 п.3: tradere — Hen. 95,3); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "avertere, convertere",
+   "ru": "обратить, отвратить, перетянуть",
+   "late": false
+  },
+  {
+   "p": "2eγ",
+   "lat": "retribuere, referre, rependere",
+   "ru": "воздать, отплатить",
+   "late": false
+  },
+  {
+   "p": "2eδ",
+   "lat": "reddere rationem",
+   "ru": "дать отчёт",
+   "late": false
+  },
+  {
+   "p": "2eε",
+   "lat": "reddere i.e. ferre sententiam",
+   "ru": "вынести приговор, вершить суд",
+   "late": false
+  },
+  {
+   "p": "2f",
+   "lat": "reposcere",
+   "ru": "требовать назад",
+   "late": false
+  },
+  {
+   "p": "2g",
+   "lat": "referre tributa, vectigalia, i.e. pendere",
+   "ru": "платить дань, подать",
+   "late": false
+  },
+  {
+   "p": "2hβ",
+   "lat": "aliquem i.e. adigere",
+   "ru": "понуждать, побуждать",
+   "late": false
+  },
+  {
+   "p": "2i",
+   "lat": "transmutare aliquid in aliquid",
+   "ru": "превратить (одно в другое)",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "subjicere",
+   "ru": "покорить, подчинить",
+   "late": false
   }
  ]
 }

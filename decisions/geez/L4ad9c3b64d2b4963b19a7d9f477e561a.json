@@ -1,29 +1,48 @@
 {
-  "key": "L4ad9c3b64d2b4963b19a7d9f477e561a",
-  "n": "6448",
-  "head": "ትውልድ",
-  "kind": "word",
-  "display": "teweled",
-  "senses": [
-    {
-      "id": "generation",
-      "ru": "поколение",
-      "stems": [
-        "поколен"
-      ],
-      "gloss": "поколение",
-      "evidence": [
-        "1En.1.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L4ad9c3b64d2b4963b19a7d9f477e561a",
+ "n": "6448",
+ "head": "ትውልድ",
+ "kind": "word",
+ "display": "teweled",
+ "senses": [
+  {
+   "id": "generation",
+   "ru": "поколение",
+   "stems": [
+    "поколен"
+   ],
+   "gloss": "поколение",
+   "evidence": [
+    "1En.1.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "progenies, et bestiarum ... et hominum",
+   "ru": "потомство, порождение",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "gens, stirps, familia, stemma, cognati",
+   "ru": "род, семейство, родословие",
+   "late": false
+  }
+ ]
 }

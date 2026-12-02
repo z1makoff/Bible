@@ -30,6 +30,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "54:3: «весов» → латиница medlot"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "pondus quo ponderatur ... quod res ponderata habet",
+   "ru": "вес, гиря",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "pretium, aestimatio, σταθμὸς, ἀντάλλαγμα",
+   "ru": "цена, ценность, равноценная замена",
+   "late": false
   }
  ]
 }

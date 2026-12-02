@@ -1,29 +1,72 @@
 {
-  "key": "L3459efecd6ab453c84822bd8f4583984",
-  "n": "5808",
-  "head": "እኩይ",
-  "kind": "word",
-  "display": "ekuy",
-  "senses": [
-    {
-      "id": "bad",
-      "ru": "злой",
-      "stems": [
-        "зл"
-      ],
-      "gloss": "злой",
-      "evidence": [
-        "1En.1.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L3459efecd6ab453c84822bd8f4583984",
+ "n": "5808",
+ "head": "እኩይ",
+ "kind": "word",
+ "display": "ekuy",
+ "senses": [
+  {
+   "id": "bad",
+   "ru": "злой",
+   "stems": [
+    "зл"
+   ],
+   "gloss": "злой",
+   "evidence": [
+    "1En.1.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A1",
+   "lat": "vilis, futilis, foedus aspectu",
+   "ru": "плохой, негодный, худой на вид",
+   "late": false
+  },
+  {
+   "p": "A2",
+   "lat": "noxius, perniciosus, malignus, de morbis, vulneribus, ulceribus",
+   "ru": "вредный, пагубный, тяжкий (о болезни)",
+   "late": false
+  },
+  {
+   "p": "A3",
+   "lat": "adversus, molestus, gravis, sinister, miser",
+   "ru": "бедственный, тяжёлый, несчастный",
+   "late": false
+  },
+  {
+   "p": "B1",
+   "lat": "Subst. sive እኩይ፡ sive እኪት፡ pravum, malitia",
+   "ru": "зло, злоба, злодеяние",
+   "late": false
+  },
+  {
+   "p": "B2",
+   "lat": "res adversae, calamitas, miseria, infortunium",
+   "ru": "беда, бедствие, несчастье",
+   "late": false
+  },
+  {
+   "p": "C",
+   "lat": "በእኩይ፡ male ... dolose",
+   "ru": "дурно, коварно",
+   "late": false
+  }
+ ]
 }

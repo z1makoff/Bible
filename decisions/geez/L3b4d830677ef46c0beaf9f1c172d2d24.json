@@ -31,6 +31,43 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основа «говор» (58:1 «начал говорить»): несовершенный вид к «сказать»; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.d",
+   "lat": "ብሂል፡ significat, id est",
+   "ru": "означать, то есть",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "loqui; ኢትብል፡ በትእምርታት፡ ne divines",
+   "ru": "говорить, гадать по знамениям",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "appellare, nominare, vocare",
+   "ru": "называть, именовать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "jubere",
+   "ru": "велеть, приказывать",
+   "late": false
+  },
+  {
+   "p": "6.d",
+   "lat": "putare, opinari, sibi videri",
+   "ru": "думать, считать, воображать",
+   "late": false
   }
  ]
 }

@@ -24,6 +24,37 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "inaedificari, obstrui",
+   "ru": "быть заграждённым, обнесённым стеной",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "restitui, instaurari",
+   "ru": "быть восстановленным",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "superaedificari",
+   "ru": "надстраиваться, созидаться",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "statui, stabiliri, confirmari",
+   "ru": "устанавливаться, утверждаться, назидаться",
+   "late": false
   }
  ]
 }

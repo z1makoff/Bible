@@ -1,29 +1,35 @@
 {
-  "key": "L7f9ffed4a5ca40879f0c6fb5de9ba77d",
-  "n": "1470",
-  "head": "ሙቀት",
-  "kind": "word",
-  "display": "muqat",
-  "senses": [
-    {
-      "id": "warmth",
-      "ru": "тепло",
-      "stems": [
-        "тепл"
-      ],
-      "gloss": "тепло",
-      "evidence": [
-        "1En.4.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L7f9ffed4a5ca40879f0c6fb5de9ba77d",
+ "n": "1470",
+ "head": "ሙቀት",
+ "kind": "word",
+ "display": "muqat",
+ "senses": [
+  {
+   "id": "warmth",
+   "ru": "тепло",
+   "stems": [
+    "тепл"
+   ],
+   "gloss": "тепло",
+   "evidence": [
+    "1En.4.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

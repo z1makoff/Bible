@@ -1,51 +1,76 @@
 {
-  "key": "Lc336ca6f5f1c444d8ebccfdcd233da6f",
-  "n": "2808",
-  "head": "ሰንበት",
-  "kind": "word",
-  "display": "sanebat",
-  "senses": [
-    {
-      "id": "sabbath",
-      "ru": "суббота",
-      "stems": [
-        "суббот"
-      ],
-      "gloss": "суббота (Дильман 1: sabbatum, dies hebdomadis septimus; ዕለተ ሰንበት Ex. 20,8)",
-      "evidence": [
-        "Dillmann: Ex. 20,8"
-      ]
-    },
-    {
-      "id": "week",
-      "ru": "неделя",
-      "stems": [
-        "недел"
-      ],
-      "gloss": "неделя (Дильман 2808 п.3: sabbatum i.e. hebdomas, septimana; Lev. 23,15; Hen. 91,12-17). 79:4 не назван: «двадцать и пять [недель] и два дня» = 177 дней (25 × 7 + 2) — п.1 «суббота» счёт не даёт",
-      "evidence": [
-        "1En.79.4",
-        "Dillmann: Kuf. 6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4 называет Hen. 10,17: «sabbatum i.e. feriae aetatis sive extrema aetas» (противопоставлено መዋዕለ ውርዙት); в тексте «суббота», это толкование Дильмана в разбор места.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-28",
-      "by": "sonnet",
-      "change": "О1 Opus 76–80: добавлено значение week «неделя» (evidence 1En.79.4); проверка §3 по основам среди карточек геэза — см. gloss"
-    },
-    {
-      "date": "2026-11-29",
-      "by": "sonnet",
-      "change": "к месту Еноха у week добавлена цитата Дильмана с геэзским примером в самом пункте: ሰንበታተ፡ መዋዕል፡ ፶ወ፪፡ Kuf. 6 — п.3 hebdomas (А11 Opus 29.11, решения-opus-76-85-29-11.md)"
-    }
-  ]
+ "key": "Lc336ca6f5f1c444d8ebccfdcd233da6f",
+ "n": "2808",
+ "head": "ሰንበት",
+ "kind": "word",
+ "display": "sanebat",
+ "senses": [
+  {
+   "id": "sabbath",
+   "ru": "суббота",
+   "stems": [
+    "суббот"
+   ],
+   "gloss": "суббота (Дильман 1: sabbatum, dies hebdomadis septimus; ዕለተ ሰንበት Ex. 20,8)",
+   "evidence": [
+    "Dillmann: Ex. 20,8"
+   ]
+  },
+  {
+   "id": "week",
+   "ru": "неделя",
+   "stems": [
+    "недел"
+   ],
+   "gloss": "неделя (Дильман 2808 п.3: sabbatum i.e. hebdomas, septimana; Lev. 23,15; Hen. 91,12-17). 79:4 не назван: «двадцать и пять [недель] и два дня» = 177 дней (25 × 7 + 2) — п.1 «суббота» счёт не даёт",
+   "evidence": [
+    "1En.79.4",
+    "Dillmann: Kuf. 6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4 называет Hen. 10,17: «sabbatum i.e. feriae aetatis sive extrema aetas» (противопоставлено መዋዕለ ውርዙት); в тексте «суббота», это толкование Дильмана в разбор места.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-28",
+   "by": "sonnet",
+   "change": "О1 Opus 76–80: добавлено значение week «неделя» (evidence 1En.79.4); проверка §3 по основам среди карточек геэза — см. gloss"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "sonnet",
+   "change": "к месту Еноха у week добавлена цитата Дильмана с геэзским примером в самом пункте: ሰንበታተ፡ መዋዕል፡ ፶ወ፪፡ Kuf. 6 — п.3 hebdomas (А11 Opus 29.11, решения-opus-76-85-29-11.md)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2.b",
+   "lat": "feria prima, dominica; ሰንበተ፡ ክርስቲያን፡",
+   "ru": "воскресенье (день Господень)",
+   "late": true
+  },
+  {
+   "p": "4",
+   "lat": "transl. sabbatum i.e. feriae aetatis sive extrema aetas",
+   "ru": "старость, закат жизни",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "ut videtur, dies festus, solemnia in genere",
+   "ru": "праздник, торжество",
+   "late": false
+  }
+ ]
 }

@@ -1,33 +1,46 @@
 {
-  "key": "Lcb6f770cac5c44c0948f77bead2a8c56",
-  "n": "5056",
-  "head": "ኖመ",
-  "kind": "word",
-  "display": "noma",
-  "senses": [
-    {
-      "id": "sleep",
-      "ru": "спать",
-      "stems": [
-        "спа",
-        "спят",
-        "спит",
-        "спал"
-      ],
-      "gloss": "спать (Дильман 5056.1: dormire, dormitare — ኢይነውሙ፡ Jes. 5,27)",
-      "evidence": [
-        "1En.39.12",
-        "1En.39.13"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "П.2 obdormire i.e. vita defungi (умереть) — другое значение.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Lcb6f770cac5c44c0948f77bead2a8c56",
+ "n": "5056",
+ "head": "ኖመ",
+ "kind": "word",
+ "display": "noma",
+ "senses": [
+  {
+   "id": "sleep",
+   "ru": "спать",
+   "stems": [
+    "спа",
+    "спят",
+    "спит",
+    "спал"
+   ],
+   "gloss": "спать (Дильман 5056.1: dormire, dormitare — ኢይነውሙ፡ Jes. 5,27)",
+   "evidence": [
+    "1En.39.12",
+    "1En.39.13"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "П.2 obdormire i.e. vita defungi (умереть) — другое значение.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "obdormire i.e. vita defungi vel defunctum esse",
+   "ru": "почить, умереть",
+   "late": false
+  }
+ ]
 }

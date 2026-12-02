@@ -26,6 +26,25 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "emetiri mente i.e. ratiocinatione comprehendere",
+   "ru": "постигнуть умом, охватить рассудком",
+   "late": false
+  },
+  {
+   "p": "2 (Marc. 16,18)",
+   "lat": "de certo quodam ritu manus imponendi",
+   "ru": "возлагать руки (обряд исцеления)",
+   "late": true
   }
  ]
 }

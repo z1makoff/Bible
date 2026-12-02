@@ -24,6 +24,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "c",
+   "lat": "labare",
+   "ru": "колебаться, шататься",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "in parturiendo i.e. abortum pati",
+   "ru": "иметь выкидыш, выкинуть плод",
+   "late": false
   }
  ]
 }

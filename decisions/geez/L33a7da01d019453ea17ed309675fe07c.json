@@ -1,34 +1,64 @@
 {
-  "key": "L33a7da01d019453ea17ed309675fe07c",
-  "n": "6728",
-  "head": "ዋዕይ",
-  "kind": "word",
-  "display": "way",
-  "senses": [
-    {
-      "id": "heat",
-      "ru": "жар",
-      "stems": [
-        "жар"
-      ],
-      "gloss": "жар",
-      "evidence": [
-        "1En.4.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "«Жар» солнца: Дильман 2 ardor, fervor, aestus называет Hen. 4 (ዋዕየ ፀሓይ); как charon (2740) «жар». «Пожар» (1 incendium) — beerah (1200). Отдельное слово от harur «зной» и muqat «тепло».",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «жар», «пожар» убрано, по рецензии Opus"
-    }
-  ]
+ "key": "L33a7da01d019453ea17ed309675fe07c",
+ "n": "6728",
+ "head": "ዋዕይ",
+ "kind": "word",
+ "display": "way",
+ "senses": [
+  {
+   "id": "heat",
+   "ru": "жар",
+   "stems": [
+    "жар"
+   ],
+   "gloss": "жар",
+   "evidence": [
+    "1En.4.1"
+   ]
+  },
+  {
+   "id": "fire",
+   "ru": "пожар",
+   "stems": [
+    "пожар"
+   ],
+   "gloss": "пожар (Дильман 6728 п.1: incendium … Hen. 10,6; Hen. 100,9); греч. 10:6 ἐμπυρισμός",
+   "evidence": [
+    "1En.10.6",
+    "1En.100.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "«Жар» солнца: Дильман 2 ardor, fervor, aestus называет Hen. 4 (ዋዕየ ፀሓይ); как charon (2740) «жар». «Пожар» (1 incendium) — beerah (1200). Отдельное слово от harur «зной» и muqat «тепло».",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «жар», «пожар» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "новое значение fire «пожар» по разбору мест Дильмана 02.12 (аудит-grok/02-12/места-дильмана.md)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "incendium",
+   "ru": "пожар, пламя",
+   "late": false
+  }
+ ]
 }

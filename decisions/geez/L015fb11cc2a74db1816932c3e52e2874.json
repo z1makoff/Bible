@@ -1,29 +1,60 @@
 {
-  "key": "L015fb11cc2a74db1816932c3e52e2874",
-  "n": "3818",
-  "head": "ባሕር",
-  "kind": "word",
-  "display": "baher",
-  "senses": [
-    {
-      "id": "sea",
-      "ru": "море",
-      "stems": [
-        "мор"
-      ],
-      "gloss": "море",
-      "evidence": [
-        "1En.5.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L015fb11cc2a74db1816932c3e52e2874",
+ "n": "3818",
+ "head": "ባሕር",
+ "kind": "word",
+ "display": "baher",
+ "senses": [
+  {
+   "id": "sea",
+   "ru": "море",
+   "stems": [
+    "мор"
+   ],
+   "gloss": "море",
+   "evidence": [
+    "1En.5.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "lacus magnus",
+   "ru": "большое озеро",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "de fluviis magnis",
+   "ru": "большая река",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "de labro vel lavacro magno: ባሕር፡ ዘብርት፡",
+   "ru": "медный умывальник (в храме)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "secundum Hebraeorum loquendi usum: plaga occidentalis",
+   "ru": "запад (сторона света)",
+   "late": false
+  }
+ ]
 }

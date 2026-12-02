@@ -1,29 +1,42 @@
 {
-  "key": "Leca71093cd7a437e833495977077057d",
-  "n": "8085",
-  "head": "አደንገፀ",
-  "kind": "word",
-  "display": "adanegatsa",
-  "senses": [
-    {
-      "id": "terrify",
-      "ru": "ужаснуть",
-      "stems": [
-        "ужасн"
-      ],
-      "gloss": "ужаснуть (Дильман 8085 II: stupefacere, perturbare, percellere, consternare, terrere — Hen. 69,1)",
-      "evidence": [
-        "1En.69.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 8085 አደንገፀ II: «stupefacere, perturbare, percellere, consternare, terrere … Hen. 69,1». Одна статья-кластер; каузатив ደንገፀ n=8084 («ужаснуться»). «Устрашать» занято (8366, 9885).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 69:1 ያደነግፅዎሙ — «ужаснут их»"
-    }
-  ]
+ "key": "Leca71093cd7a437e833495977077057d",
+ "n": "8085",
+ "head": "አደንገፀ",
+ "kind": "word",
+ "display": "adanegatsa",
+ "senses": [
+  {
+   "id": "terrify",
+   "ru": "ужаснуть",
+   "stems": [
+    "ужасн"
+   ],
+   "gloss": "ужаснуть (Дильман 8085 II: stupefacere, perturbare, percellere, consternare, terrere — Hen. 69,1)",
+   "evidence": [
+    "1En.69.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8085 አደንገፀ II: «stupefacere, perturbare, percellere, consternare, terrere … Hen. 69,1». Одна статья-кластер; каузатив ደንገፀ n=8084 («ужаснуться»). «Устрашать» занято (8366, 9885).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 69:1 ያደነግፅዎሙ — «ужаснут их»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "stupefacere, perturbare, percellere",
+   "ru": "изумить, смутить, потрясти",
+   "late": false
+  }
+ ]
 }

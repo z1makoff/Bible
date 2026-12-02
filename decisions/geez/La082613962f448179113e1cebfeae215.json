@@ -36,6 +36,61 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основа «узна» (57:2 «[они] узнали», п.1 percipere): русская форма не покрывалась основами; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "percipere, videre, animadvertere, sentire",
+   "ru": "заметить, почувствовать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "comperire, percontari, rescire",
+   "ru": "разузнать, выведать",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "experiendo cognoscere aliquid i.e. experiri",
+   "ru": "испытать, изведать на опыте",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "agnoscere",
+   "ru": "узнать, опознать",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "dignoscere",
+   "ru": "различать, распознавать",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "cognoscere mulierem vel virum, euphemistice (concumbere)",
+   "ru": "познать (вступить в близость)",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "mente capere, comprehendere, intelligere, perspicere",
+   "ru": "понимать, постигать",
+   "late": false
+  },
+  {
+   "p": "6a",
+   "lat": "scire i.q. didicisse, peritum, scitum, gnarum esse",
+   "ru": "уметь, быть искусным",
+   "late": false
   }
  ]
 }

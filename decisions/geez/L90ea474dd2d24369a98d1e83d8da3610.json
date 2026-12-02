@@ -40,6 +40,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "значение suppose «думать» (думать, полагать (Дильман 1261 п.4: putare, existimare, opinari — Hen. 98,7); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "inducere aliquem ut putet; persuadet",
+   "ru": "внушать мысль, убеждать, заставлять думать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "similem putare aliquem alicui, habere aliquem pro aliquo",
+   "ru": "принимать за кого-либо, считать кем-либо",
+   "late": false
   }
  ]
 }

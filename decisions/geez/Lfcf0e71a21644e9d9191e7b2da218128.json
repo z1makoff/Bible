@@ -1,31 +1,56 @@
 {
-  "key": "Lfcf0e71a21644e9d9191e7b2da218128",
-  "n": "7400",
-  "head": "ዐጸወ",
-  "kind": "word",
-  "display": "atsawa",
-  "senses": [
-    {
-      "id": "confine",
-      "ru": "запереть",
-      "stems": [
-        "запр",
-        "запер",
-        "запёр"
-      ],
-      "gloss": "запереть, заключить в тюрьму (Дильман 7400 п.b: includere vel concludere, in specie in carcerem vel in custodiam tradere — Hen. 67,4; Luc. 3,20)",
-      "evidence": [
-        "1En.67.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 7400 п.b: «includere vel concludere: in specie: in carcerem vel in custodiam tradere: Kuf. 10; Kuf. 42; … Hen. 67,4; Luc. 3,20». Hen. 67,4 — нумерация EOTC; в ed1 слово ወየዐፅውዎሙ стоит в конце 67:3 (EOTC читает ወየዐጽውዎሙ ለእልክቱ መላእክት в 67:4). п.1 claudere (закрыть), п.a praecludere, п.c excludere — ○. «Заключить» занято 7402 ተዐጽወ.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 67:3 ወየዐፅውዎሙ — «запрут их»"
-    }
-  ]
+ "key": "Lfcf0e71a21644e9d9191e7b2da218128",
+ "n": "7400",
+ "head": "ዐጸወ",
+ "kind": "word",
+ "display": "atsawa",
+ "senses": [
+  {
+   "id": "confine",
+   "ru": "запереть",
+   "stems": [
+    "запр",
+    "запер",
+    "запёр"
+   ],
+   "gloss": "запереть, заключить в тюрьму (Дильман 7400 п.b: includere vel concludere, in specie in carcerem vel in custodiam tradere — Hen. 67,4; Luc. 3,20)",
+   "evidence": [
+    "1En.67.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 7400 п.b: «includere vel concludere: in specie: in carcerem vel in custodiam tradere: Kuf. 10; Kuf. 42; … Hen. 67,4; Luc. 3,20». Hen. 67,4 — нумерация EOTC; в ed1 слово ወየዐፅውዎሙ стоит в конце 67:3 (EOTC читает ወየዐጽውዎሙ ለእልክቱ መላእክት в 67:4). п.1 claudere (закрыть), п.a praecludere, п.c excludere — ○. «Заключить» занято 7402 ተዐጽወ.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 67:3 ወየዐፅውዎሙ — «запрут их»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "praecludere, obstruere",
+   "ru": "перегородить, запрудить",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "in carcerem vel in custodiam tradere ... tradere in potestatem",
+   "ru": "заключить в темницу, предать (в руки)",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "excludere",
+   "ru": "не впустить, оставить за дверью",
+   "late": false
+  }
+ ]
 }

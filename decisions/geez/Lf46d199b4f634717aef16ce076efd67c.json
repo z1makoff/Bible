@@ -1,92 +1,129 @@
 {
-  "key": "Lf46d199b4f634717aef16ce076efd67c",
-  "n": "2243",
-  "head": "አስተርአየ",
-  "kind": "word",
-  "display": "astareaya",
-  "senses": [
-    {
-      "id": "appear",
-      "ru": "явиться",
-      "stems": [
-        "яви",
-        "явл"
-      ],
-      "gloss": "явиться",
-      "evidence": [
-        "1En.1.4",
-        "1En.38.1",
-        "1En.38.2"
-      ]
-    },
-    {
-      "id": "seem",
-      "ru": "казаться",
-      "stems": [
-        "каж"
-      ],
-      "gloss": "казаться (Дильман 1.f: speciem praebere, similem esse, speciem induere vel prae se ferre; Hen. 17,1)",
-      "evidence": [
-        "1En.17.1"
-      ]
-    },
-    {
-      "id": "visible",
-      "ru": "быть видимым",
-      "stems": [
-        "вид"
-      ],
-      "gloss": "быть видимым (Дильман 2243 п.1.d: visibilem esse; ዘኢያስተርኢ invisibilis)",
-      "evidence": [
-        "1En.60.8"
-      ]
-    },
-    {
-      "id": "reveal",
-      "ru": "явить",
-      "stems": [
-        "яви",
-        "явл"
-      ],
-      "gloss": "явить, сделать видимым (Дильман 2243 п.1.a: facere ut in conspectum prodeat; переходное)",
-      "evidence": [
-        "1En.53.6",
-        "1En.59.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "«Явиться», по образцу 1:4 и 2:2. В 3:1 деревья «являются как сухие»: Дильман 1.f (speciem praebere, similem esse) называет Hen. 3, но русское «являться» держит тот же разброс. «Казаться» отдельно не вводится; оно в n у 3:1. 17:1 — Дильман 1.f: speciem praebere, similem esse (Hen. 17,1 назван; Притч 20,9 መኑ ያስተርኢ ንጹሐ «кто кажется чистым»). `appear` «явиться» (1.a se aperire) — другой пункт. Тот же пункт 1.f называет Hen. 3 (3:1) — см. отчёт.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «явиться», «казаться» убрано, по рецензии Opus"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "добавлено значение `seem` «казаться» (главы 17–19)"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence appear + 38.1, 38.2 (Дильман 2243.a называет Hen. 38,1; 38,2)"
-    },
-    {
-      "date": "2026-11-23",
-      "by": "opus",
-      "change": "раунд 1 Opus 56–60: ዘኢያስተርኢ «который не виден» — форма напечатана в п.1.d; appear/seem не тронуты"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "Opus по аудиту Gemini 01 (25.11): новое значение reveal «явить» (переходное, 53:6, 59:2)"
-    }
-  ]
+ "key": "Lf46d199b4f634717aef16ce076efd67c",
+ "n": "2243",
+ "head": "አስተርአየ",
+ "kind": "word",
+ "display": "astareaya",
+ "senses": [
+  {
+   "id": "appear",
+   "ru": "явиться",
+   "stems": [
+    "яви",
+    "явл"
+   ],
+   "gloss": "явиться",
+   "evidence": [
+    "1En.1.4",
+    "1En.38.1",
+    "1En.38.2"
+   ]
+  },
+  {
+   "id": "seem",
+   "ru": "казаться",
+   "stems": [
+    "каж"
+   ],
+   "gloss": "казаться (Дильман 1.f: speciem praebere, similem esse, speciem induere vel prae se ferre; Hen. 17,1)",
+   "evidence": [
+    "1En.17.1"
+   ]
+  },
+  {
+   "id": "visible",
+   "ru": "быть видимым",
+   "stems": [
+    "вид"
+   ],
+   "gloss": "быть видимым (Дильман 2243 п.1.d: visibilem esse; ዘኢያስተርኢ invisibilis)",
+   "evidence": [
+    "1En.60.8"
+   ]
+  },
+  {
+   "id": "reveal",
+   "ru": "явить",
+   "stems": [
+    "яви",
+    "явл"
+   ],
+   "gloss": "явить, сделать видимым (Дильман 2243 п.1.a: facere ut in conspectum prodeat; переходное)",
+   "evidence": [
+    "1En.53.6",
+    "1En.59.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "«Явиться», по образцу 1:4 и 2:2. В 3:1 деревья «являются как сухие»: Дильман 1.f (speciem praebere, similem esse) называет Hen. 3, но русское «являться» держит тот же разброс. «Казаться» отдельно не вводится; оно в n у 3:1. 17:1 — Дильман 1.f: speciem praebere, similem esse (Hen. 17,1 назван; Притч 20,9 መኑ ያስተርኢ ንጹሐ «кто кажется чистым»). `appear` «явиться» (1.a se aperire) — другой пункт. Тот же пункт 1.f называет Hen. 3 (3:1) — см. отчёт.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «явиться», «казаться» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "добавлено значение `seem` «казаться» (главы 17–19)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence appear + 38.1, 38.2 (Дильман 2243.a называет Hen. 38,1; 38,2)"
+  },
+  {
+   "date": "2026-11-23",
+   "by": "opus",
+   "change": "раунд 1 Opus 56–60: ዘኢያስተርኢ «который не виден» — форма напечатана в п.1.d; appear/seem не тронуты"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "Opus по аудиту Gemini 01 (25.11): новое значение reveal «явить» (переходное, 53:6, 59:2)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "cognoscendum se praebere, manifestari, revelari, innotescere",
+   "ru": "открыться, стать известным",
+   "late": false
+  },
+  {
+   "p": "1.b (eccl.)",
+   "lat": "ዘአስተርእዮ፡ i.q. ኤጲፋንያ፡ epiphania",
+   "ru": "Богоявление (праздник)",
+   "late": true
+  },
+  {
+   "p": "1.c",
+   "lat": "in conspectum alicujus prodire",
+   "ru": "предстать перед кем-либо",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "speciem praebere, similem esse",
+   "ru": "быть похожим, принимать вид",
+   "late": false
+  },
+  {
+   "p": "1.g",
+   "lat": "lucere, de astris",
+   "ru": "светить, сиять",
+   "late": false
+  }
+ ]
 }

@@ -1,29 +1,60 @@
 {
-  "key": "L2ca82cb75f1c42f69ada786b3e3f9790",
-  "n": "2577",
-  "head": "አስረረ",
-  "kind": "word",
-  "display": "aserara",
-  "senses": [
-    {
-      "id": "fly",
-      "ru": "летать",
-      "stems": [
-        "лет"
-      ],
-      "gloss": "давать лететь (Дильман 2: volare facere; называет Hen. 14,8)",
-      "evidence": [
-        "1En.14.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Каузатив. В тексте «дали лететь». Греч. ἐξεπέτασαν.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L2ca82cb75f1c42f69ada786b3e3f9790",
+ "n": "2577",
+ "head": "አስረረ",
+ "kind": "word",
+ "display": "aserara",
+ "senses": [
+  {
+   "id": "fly",
+   "ru": "летать",
+   "stems": [
+    "лет"
+   ],
+   "gloss": "давать лететь (Дильман 2: volare facere; называет Hen. 14,8)",
+   "evidence": [
+    "1En.14.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Каузатив. В тексте «дали лететь». Греч. ἐξεπέτασαν.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "insilire vel irruere facere",
+   "ru": "натравливать, заставлять броситься",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "volare facere; alatum facere",
+   "ru": "заставлять лететь, окрылять, поднимать в воздух",
+   "late": false
+  },
+  {
+   "p": "2.b.α",
+   "lat": "abigere",
+   "ru": "прогонять (сон)",
+   "late": false
+  },
+  {
+   "p": "2.b.β",
+   "lat": "abstrahere vel subducere animos (e corpore) admiratione",
+   "ru": "пленять, восхищать (сердца)",
+   "late": false
+  }
+ ]
 }

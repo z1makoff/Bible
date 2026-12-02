@@ -1,45 +1,58 @@
 {
-  "key": "Lda2ce5beedc745aaa38965fe0ab5d808",
-  "n": "3520",
-  "head": "ተቀንየ",
-  "kind": "word",
-  "display": "taqaneya",
-  "senses": [
-    {
-      "id": "submit",
-      "ru": "покориться",
-      "stems": [
-        "покор"
-      ],
-      "gloss": "покориться",
-      "evidence": [
-        "1En.5.2"
-      ]
-    },
-    {
-      "id": "serve",
-      "ru": "служить",
-      "stems": [
-        "служ"
-      ],
-      "gloss": "служить, исполнять службу (Дильман 3520 ተቀንየ п.2.c: in genere ministri munere fungi; Hen. 75,1; Hen. 75,2)",
-      "evidence": [
-        "1En.75.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение serve «служить» (75:1, 75:2; п.2.c называет стихи); submit «подчиниться» не тронуто"
-    }
-  ]
+ "key": "Lda2ce5beedc745aaa38965fe0ab5d808",
+ "n": "3520",
+ "head": "ተቀንየ",
+ "kind": "word",
+ "display": "taqaneya",
+ "senses": [
+  {
+   "id": "submit",
+   "ru": "покориться",
+   "stems": [
+    "покор"
+   ],
+   "gloss": "покориться",
+   "evidence": [
+    "1En.5.2"
+   ]
+  },
+  {
+   "id": "serve",
+   "ru": "служить",
+   "stems": [
+    "служ"
+   ],
+   "gloss": "служить, исполнять службу (Дильман 3520 ተቀንየ п.2.c: in genere ministri munere fungi; Hen. 75,1; Hen. 75,2)",
+   "evidence": [
+    "1En.75.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение serve «служить» (75:1, 75:2; п.2.c называет стихи); submit «подчиниться» не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "3",
+   "lat": "operari, laborare, opus facere in specie rusticum; agrum colere",
+   "ru": "работать, трудиться, возделывать землю",
+   "late": false
+  }
+ ]
 }

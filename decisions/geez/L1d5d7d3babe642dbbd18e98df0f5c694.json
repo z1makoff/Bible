@@ -1,35 +1,48 @@
 {
-  "key": "L1d5d7d3babe642dbbd18e98df0f5c694",
-  "n": "1710",
-  "head": "ሥልጣን",
-  "kind": "word",
-  "display": "seletan",
-  "senses": [
-    {
-      "id": "authority",
-      "ru": "власть",
-      "stems": [
-        "власт"
-      ],
-      "gloss": "власть, полномочие (Дильман 1: potestas, facultas, auctoritas; ἐξουσία); п.2 «potestas (ሥልጣናት) nonnumquam vocantur ii, qui potestatibus praesunt, ut: ሥልጣናተ ሰማይ Hen. 82,8; in specie angeli cujusdam ordinis»: русское «власти», как и геэз, держит и полномочие, и лиц; кто это — не решается (О6 Opus 81–85)",
-      "evidence": [
-        "1En.9.5",
-        "1En.82.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1. Греч. 9:5, 9:7 ἐξουσία.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-29",
-      "by": "sonnet",
-      "change": "О6 Opus 81–85 (обсуждение-81-85.md): 82:8 ሥልጣናተ ሰማይ — «власти» (п.2, стих назван); в gloss authority дописан п.2, evidence 1En.82.8. Новое значение не заводилось: «власти» держит оба пункта"
-    }
-  ]
+ "key": "L1d5d7d3babe642dbbd18e98df0f5c694",
+ "n": "1710",
+ "head": "ሥልጣን",
+ "kind": "word",
+ "display": "seletan",
+ "senses": [
+  {
+   "id": "authority",
+   "ru": "власть",
+   "stems": [
+    "власт"
+   ],
+   "gloss": "власть, полномочие (Дильман 1: potestas, facultas, auctoritas; ἐξουσία); п.2 «potestas (ሥልጣናት) nonnumquam vocantur ii, qui potestatibus praesunt, ut: ሥልጣናተ ሰማይ Hen. 82,8; in specie angeli cujusdam ordinis»: русское «власти», как и геэз, держит и полномочие, и лиц; кто это — не решается (О6 Opus 81–85)",
+   "evidence": [
+    "1En.9.5",
+    "1En.82.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1. Греч. 9:5, 9:7 ἐξουσία.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "sonnet",
+   "change": "О6 Opus 81–85 (обсуждение-81-85.md): 82:8 ሥልጣናተ ሰማይ — «власти» (п.2, стих назван); в gloss authority дописан п.2, evidence 1En.82.8. Новое значение не заводилось: «власти» держит оба пункта"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "ii, qui potestatibus praesunt; angeli cujusdam ordinis",
+   "ru": "властители, чин ангелов («власти»)",
+   "late": false
+  }
+ ]
 }

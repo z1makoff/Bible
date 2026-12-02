@@ -46,6 +46,43 @@
    "date": "2026-11-29",
    "by": "sonnet",
    "change": "ошибки набора TEI 1–85 по скану 1851 (решения-opus-набор-1-85.md): 52:8 እይትፈቀድ → ኢይትፈቀድ (скан 1851); запись 21.11 приводит форму по набору TEI"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "recenseri, numerari",
+   "ru": "быть исчисленным, причисляться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "inspici, explorari",
+   "ru": "исследоваться, рассматриваться",
+   "late": false
+  },
+  {
+   "p": "5a",
+   "lat": "expeti",
+   "ru": "быть желанным",
+   "late": false
+  },
+  {
+   "p": "5b",
+   "lat": "esse voluntatem alicujus",
+   "ru": "быть угодным, быть волей кого-либо",
+   "late": false
+  },
+  {
+   "p": "5c",
+   "lat": "opus esse, necessarium esse",
+   "ru": "быть нужным, необходимым",
+   "late": false
   }
  ]
 }

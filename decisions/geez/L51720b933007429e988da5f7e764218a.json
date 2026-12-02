@@ -1,29 +1,42 @@
 {
-  "key": "L51720b933007429e988da5f7e764218a",
-  "n": "6171",
-  "head": "ከብረ",
-  "kind": "word",
-  "display": "kabara",
-  "senses": [
-    {
-      "id": "honored",
-      "ru": "почитаться",
-      "stems": [
-        "почита"
-      ],
-      "gloss": "быть в чести, почитаться (Дильман 6171.1: magni aestimari, honorari, celebrari; comparative honoratiorem esse aliquo c.c. እምነ፡ — Hen. 41,5)",
-      "evidence": [
-        "1En.41.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6171, I,1: п.1 «magni aestimari, honorari, celebrari, gloriosum, illustrem, honoratum esse» и «Comparative: honoratiorem, gloriosiorem esse aliquo, c.c. እምነ፡ … Hen. 41,5» — стих и конструкция названы; п.2 pretiosum esse (быть драгоценным) — другое значение (в ○). «Почитаться» — honorari, без оценочного «славный».",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "L51720b933007429e988da5f7e764218a",
+ "n": "6171",
+ "head": "ከብረ",
+ "kind": "word",
+ "display": "kabara",
+ "senses": [
+  {
+   "id": "honored",
+   "ru": "почитаться",
+   "stems": [
+    "почита"
+   ],
+   "gloss": "быть в чести, почитаться (Дильман 6171.1: magni aestimari, honorari, celebrari; comparative honoratiorem esse aliquo c.c. እምነ፡ — Hen. 41,5)",
+   "evidence": [
+    "1En.41.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6171, I,1: п.1 «magni aestimari, honorari, celebrari, gloriosum, illustrem, honoratum esse» и «Comparative: honoratiorem, gloriosiorem esse aliquo, c.c. እምነ፡ … Hen. 41,5» — стих и конструкция названы; п.2 pretiosum esse (быть драгоценным) — другое значение (в ○). «Почитаться» — honorari, без оценочного «славный».",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "pretiosum, pretiosiorem esse",
+   "ru": "быть драгоценным, ценным",
+   "late": false
+  }
+ ]
 }

@@ -1,46 +1,59 @@
 {
-  "key": "Ld8baeef4a1804a509a786f44ae4181e2",
-  "n": "1000",
-  "head": "ሕጸጽ",
-  "kind": "word",
-  "display": "hetsats",
-  "senses": [
-    {
-      "id": "difference",
-      "ru": "разность",
-      "stems": [
-        "разност"
-      ],
-      "gloss": "разность (Дильман 1000 ሕጸጽ п.3: ubi in arithm. duo numeri inter se comparantur, differentia, reliquum Hen. 74,16)",
-      "evidence": [
-        "1En.74.16"
-      ]
-    },
-    {
-      "id": "decrease",
-      "ru": "уменьшение",
-      "stems": [
-        "уменьшени"
-      ],
-      "gloss": "уменьшение (Дильман 1000 п.1: deminutio, decrementum — በሕጸጸ ወርኅ Hen. 78,8; Hen. 79,3). Основа «уменьш» есть у ሐጸጸ hatsatsa «уменьшаться» — тот же корень (глагол); «убавление» — ታሕጻጺት n=1004",
-      "evidence": [
-        "1En.78.8",
-        "1En.79.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1000 ሕጸጽ п.3 называет Hen. 74,16 («ሕጸጽ est differentia, reliquum»). п.1 deminutio («убывание»), п.2 defectus, exiguitas («недостаток») — другие значения, в ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-28",
-      "by": "sonnet",
-      "change": "О1 Opus 76–80: добавлено значение decrease «уменьшение» (evidence 1En.78.8, 1En.79.3); проверка §3 по основам среди карточек геэза — см. gloss"
-    }
-  ]
+ "key": "Ld8baeef4a1804a509a786f44ae4181e2",
+ "n": "1000",
+ "head": "ሕጸጽ",
+ "kind": "word",
+ "display": "hetsats",
+ "senses": [
+  {
+   "id": "difference",
+   "ru": "разность",
+   "stems": [
+    "разност"
+   ],
+   "gloss": "разность (Дильман 1000 ሕጸጽ п.3: ubi in arithm. duo numeri inter se comparantur, differentia, reliquum Hen. 74,16)",
+   "evidence": [
+    "1En.74.16"
+   ]
+  },
+  {
+   "id": "decrease",
+   "ru": "уменьшение",
+   "stems": [
+    "уменьшени"
+   ],
+   "gloss": "уменьшение (Дильман 1000 п.1: deminutio, decrementum — በሕጸጸ ወርኅ Hen. 78,8; Hen. 79,3). Основа «уменьш» есть у ሐጸጸ hatsatsa «уменьшаться» — тот же корень (глагол); «убавление» — ታሕጻጺት n=1004",
+   "evidence": [
+    "1En.78.8",
+    "1En.79.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1000 ሕጸጽ п.3 называет Hen. 74,16 («ሕጸጽ est differentia, reliquum»). п.1 deminutio («убывание»), п.2 defectus, exiguitas («недостаток») — другие значения, в ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-28",
+   "by": "sonnet",
+   "change": "О1 Opus 76–80: добавлено значение decrease «уменьшение» (evidence 1En.78.8, 1En.79.3); проверка §3 по основам среди карточек геэза — см. gloss"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "defectus, exiguitas",
+   "ru": "недостаток, оскудение, несовершенство",
+   "late": false
+  }
+ ]
 }

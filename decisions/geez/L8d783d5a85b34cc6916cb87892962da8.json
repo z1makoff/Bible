@@ -40,6 +40,37 @@
    "date": "2026-12-01",
    "by": "claude",
    "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "durum, difficilem, arduum, molestum esse",
+   "ru": "быть трудным, тяжёлым",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "gravem vel graviorem i.e. majoris momenti esse",
+   "ru": "быть важнее, значительнее",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "durum i.e. mirum esse vel videri alicui",
+   "ru": "казаться странным, несообразным",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "opus, necesse, necessarium esse, c. pron. suff.",
+   "ru": "быть нужным, необходимым",
+   "late": false
   }
  ]
 }

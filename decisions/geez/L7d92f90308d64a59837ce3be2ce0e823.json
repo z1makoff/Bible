@@ -1,31 +1,44 @@
 {
-  "key": "L7d92f90308d64a59837ce3be2ce0e823",
-  "n": "2870",
-  "head": "ስእነ",
-  "kind": "word",
-  "display": "seena",
-  "senses": [
-    {
-      "id": "fail",
-      "ru": "не мочь",
-      "stems": [
-        "не смог",
-        "не мог",
-        "не смож"
-      ],
-      "gloss": "не мочь, быть бессильным (Дильман I,1: impotentem, rei imparem esse, non posse)",
-      "evidence": [
-        "1En.7.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман: impotentem esse, non posse; с Acc. Infin.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L7d92f90308d64a59837ce3be2ce0e823",
+ "n": "2870",
+ "head": "ስእነ",
+ "kind": "word",
+ "display": "seena",
+ "senses": [
+  {
+   "id": "fail",
+   "ru": "не мочь",
+   "stems": [
+    "не смог",
+    "не мог",
+    "не смож"
+   ],
+   "gloss": "не мочь, быть бессильным (Дильман I,1: impotentem, rei imparem esse, non posse)",
+   "evidence": [
+    "1En.7.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман: impotentem esse, non posse; с Acc. Infin.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "ἀσθενήσουσιν; iis non praevaluit; de impotentia",
+   "ru": "быть бессильным, не одолеть, быть неспособным",
+   "late": false
+  }
+ ]
 }

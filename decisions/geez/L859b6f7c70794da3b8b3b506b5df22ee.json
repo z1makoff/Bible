@@ -41,6 +41,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "значение dig-out «выкапывать» (выкапывать (Дильман 6125 a: fodere, effodere oculos — Hen. 90,2); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "perfodere parietes, muros al. ... (einbrechen)",
+   "ru": "проламывать (стену), вламываться в дом",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "pastinare, repastinare",
+   "ru": "вскапывать, окапывать (землю)",
+   "late": false
+  },
+  {
+   "p": "1e",
+   "lat": "incisiones facere",
+   "ru": "делать надрезы на теле (в трауре)",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "fodere, effodere oculos",
+   "ru": "выкалывать глаза",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "transl.: incitare aliquem ad lasciviam, ferociam",
+   "ru": "подстрекать к распутству, буйству",
+   "late": false
   }
  ]
 }

@@ -1,34 +1,77 @@
 {
-  "key": "L9b7ebd24b3b14560ba8030b4f1e2dece",
-  "n": "7302",
-  "head": "ትዕይንት",
-  "kind": "word",
-  "display": "teeyent",
-  "senses": [
-    {
-      "id": "camp",
-      "ru": "стан",
-      "stems": [
-        "стан"
-      ],
-      "gloss": "стан",
-      "evidence": [
-        "1En.1.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "«Стан», как machaneh (4264): одно русское слово покрывает и лагерь, и войско. Дильман ставит Hen. 1,4 в 3.a exercitus, copiae; Смирнов множит число. Значение «войско» отдельно не заводится.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «стан», «войско» убрано, по рецензии Opus"
-    }
-  ]
+ "key": "L9b7ebd24b3b14560ba8030b4f1e2dece",
+ "n": "7302",
+ "head": "ትዕይንት",
+ "kind": "word",
+ "display": "teeyent",
+ "senses": [
+  {
+   "id": "camp",
+   "ru": "стан",
+   "stems": [
+    "стан"
+   ],
+   "gloss": "стан",
+   "evidence": [
+    "1En.1.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "«Стан», как machaneh (4264): одно русское слово покрывает и лагерь, и войско. Дильман ставит Hen. 1,4 в 3.a exercitus, copiae; Смирнов множит число. Значение «войско» отдельно не заводится.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «стан», «войско» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "tentorium, tabernaculum",
+   "ru": "шатёр, скиния",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "vici vel pagi nomadum, ἐπαύλεις",
+   "ru": "селения, стойбища",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "exercitus, copiae",
+   "ru": "войско, ополчение",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "multitudo congregata, agmen, turba",
+   "ru": "толпа, сборище",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "coetus, conventus, συναγωγή ... consessus, concilium",
+   "ru": "собрание, община, совет",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "chorus",
+   "ru": "хор",
+   "late": false
+  }
+ ]
 }

@@ -1,34 +1,53 @@
 {
-  "key": "L3b90751b36094addaf78dee46a6830bc",
-  "n": "8942",
-  "head": "ጥንቁቅ",
-  "kind": "word",
-  "display": "tenequq",
-  "senses": [
-    {
-      "id": "exactly",
-      "ru": "точно",
-      "stems": [
-        "точн"
-      ],
-      "gloss": "точно (Дильман 8942 п.1.b.α adv.: exacte, accurate; Hen. 72,10; 72,16; 74,12; 82,5)",
-      "evidence": [
-        "1En.73.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 8942 ጥንቁቅ: adv. በጥንቁቅ / ጥንቁቀ п.1.b.α «exacte, accurate» (называет Hen. 72,10; 72,16; 74,12; 82,5); 73:8 стих не назван, но наречие то же. п.1.b.β scrupulose, diligenter («тщательно»), п.2 perfectus — другое, в ○. Тот же русский «точно», что у ጥቅ… (teq): 73:8 наречие ጥንቁቀ.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "мягкая развязка дубля «точно» (teq)"
-    }
-  ]
+ "key": "L3b90751b36094addaf78dee46a6830bc",
+ "n": "8942",
+ "head": "ጥንቁቅ",
+ "kind": "word",
+ "display": "tenequq",
+ "senses": [
+  {
+   "id": "exactly",
+   "ru": "точно",
+   "stems": [
+    "точн"
+   ],
+   "gloss": "точно (Дильман 8942 п.1.b.α adv.: exacte, accurate; Hen. 72,10; 72,16; 74,12; 82,5)",
+   "evidence": [
+    "1En.73.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8942 ጥንቁቅ: adv. በጥንቁቅ / ጥንቁቀ п.1.b.α «exacte, accurate» (называет Hen. 72,10; 72,16; 74,12; 82,5); 73:8 стих не назван, но наречие то же. п.1.b.β scrupulose, diligenter («тщательно»), п.2 perfectus — другое, в ○. Тот же русский «точно», что у ጥቅ… (teq): 73:8 наречие ጥንቁቀ.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "мягкая развязка дубля «точно» (teq)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "accuratus",
+   "ru": "точный, сведущий, выверенный",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "perfectus, excellens",
+   "ru": "совершенный, превосходный",
+   "late": false
+  }
+ ]
 }

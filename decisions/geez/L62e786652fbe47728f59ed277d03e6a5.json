@@ -62,6 +62,43 @@
    "date": "2026-12-01",
    "by": "claude",
    "change": "запись §3 (замечание Gemini 116)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "suscipere, tollere, elevare",
+   "ru": "поднять, вознести, принять на себя",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "auferre, e medio tollere, abripere, adimere, rapere",
+   "ru": "унести, отнять, похитить",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "terras, urbes i.e. occupare",
+   "ru": "захватить, занять (землю, город)",
+   "late": false
+  },
+  {
+   "p": "5a",
+   "lat": "accipere rem oblatam vel datam; admittere, approbare",
+   "ru": "принять, одобрить",
+   "late": false
+  },
+  {
+   "p": "5b",
+   "lat": "rem quaesitam, optatam capere, adipisci, nancisci; exigere",
+   "ru": "получить, обрести, взимать (подать)",
+   "late": false
   }
  ]
 }

@@ -30,6 +30,25 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "основа «рожд» добавлена (форма «рождаются», 65:8); значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "de rebus: nasci, gigni, oriri",
+   "ru": "возникать, происходить (о вещах, страстях)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "prolem nancisci, liberos suscipere",
+   "ru": "обзавестись детьми",
+   "late": false
   }
  ]
 }

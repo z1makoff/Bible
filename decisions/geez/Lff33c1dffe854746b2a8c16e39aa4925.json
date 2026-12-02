@@ -1,29 +1,54 @@
 {
-  "key": "Lff33c1dffe854746b2a8c16e39aa4925",
-  "n": "6431",
-  "head": "አውለደ",
-  "kind": "word",
-  "display": "awelada",
-  "senses": [
-    {
-      "id": "beget",
-      "ru": "породить",
-      "stems": [
-        "пород"
-      ],
-      "gloss": "породить, сделать рождённым (Дильман 1: parere facere, facere ut nascatur)",
-      "evidence": [
-        "1En.15.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не walada «рожать»: каузатив.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "Lff33c1dffe854746b2a8c16e39aa4925",
+ "n": "6431",
+ "head": "አውለደ",
+ "kind": "word",
+ "display": "awelada",
+ "senses": [
+  {
+   "id": "beget",
+   "ru": "породить",
+   "stems": [
+    "пород"
+   ],
+   "gloss": "породить, сделать рождённым (Дильман 1: parere facere, facere ut nascatur)",
+   "evidence": [
+    "1En.15.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не walada «рожать»: каузатив.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "prolem dare sterili",
+   "ru": "даровать чадородие бесплодной",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "parturientem adjuvare",
+   "ru": "принимать роды, повивать",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "nativitatem attribuere alicui, nativum censere aliquem",
+   "ru": "приписывать рождение (богосл.)",
+   "late": true
+  }
+ ]
 }

@@ -1,41 +1,60 @@
 {
-  "key": "L2683b2c5711a48908ce33e7683b0468e",
-  "n": "4245",
-  "head": "መትሕት",
-  "kind": "word",
-  "display": "matehet",
-  "senses": [
-    {
-      "id": "lower",
-      "ru": "нижняя часть",
-      "stems": [
-        "нижн"
-      ],
-      "gloss": "нижняя часть, низ (Дильман A: pars vel locus inferior — ውስተ መትሕተ እሳት Hen. 10,13)",
-      "evidence": [
-        "1En.10.13"
-      ]
-    },
-    {
-      "id": "under",
-      "ru": "под",
-      "stems": [
-        "под"
-      ],
-      "gloss": "под, внизу (Дильман b: በመትሕተ praep. — Hen. 10,12)",
-      "evidence": [
-        "1En.10.12",
-        "1En.26.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман A называет Hen. 10,13 («в нижнюю часть огня»), b — Hen. 10,12 и 10,20 («под»).",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L2683b2c5711a48908ce33e7683b0468e",
+ "n": "4245",
+ "head": "መትሕት",
+ "kind": "word",
+ "display": "matehet",
+ "senses": [
+  {
+   "id": "lower",
+   "ru": "нижняя часть",
+   "stems": [
+    "нижн"
+   ],
+   "gloss": "нижняя часть, низ (Дильман A: pars vel locus inferior — ውስተ መትሕተ እሳት Hen. 10,13)",
+   "evidence": [
+    "1En.10.13"
+   ]
+  },
+  {
+   "id": "under",
+   "ru": "под",
+   "stems": [
+    "под"
+   ],
+   "gloss": "под, внизу (Дильман b: በመትሕተ praep. — Hen. 10,12)",
+   "evidence": [
+    "1En.10.12",
+    "1En.26.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман A называет Hen. 10,13 («в нижнюю часть огня»), b — Hen. 10,12 и 10,20 («под»).",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A",
+   "lat": "In specie: pars ima terrae, inferna",
+   "ru": "преисподняя, недра земли",
+   "late": false
+  },
+  {
+   "p": "B",
+   "lat": "Adv.: infra, subter, subtus, deorsum",
+   "ru": "внизу, вниз",
+   "late": false
+  }
+ ]
 }

@@ -1,29 +1,35 @@
 {
-  "key": "Lbdfea167f13e4b6ca29a2de1c1c02d6d",
-  "n": "2183",
-  "head": "አርባዕ",
-  "kind": "word",
-  "display": "arbaa",
-  "senses": [
-    {
-      "id": "four",
-      "ru": "четыре",
-      "stems": [
-        "четыр"
-      ],
-      "gloss": "четыре (Дильман 2183: numerale, ejus character ፬)",
-      "evidence": [
-        "1En.40.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак ፬ — «character» статьи; n=2186 ራብዕ (ordinale) знака не содержит. В ed1 слит со следующим словом (፬ገጸ, ወበ፬ክነፊሁ, ፬ገጽ, ፬መላእክቲሁ, ወ፬ቃለ) — токен не режется (Р5).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "Lbdfea167f13e4b6ca29a2de1c1c02d6d",
+ "n": "2183",
+ "head": "አርባዕ",
+ "kind": "word",
+ "display": "arbaa",
+ "senses": [
+  {
+   "id": "four",
+   "ru": "четыре",
+   "stems": [
+    "четыр"
+   ],
+   "gloss": "четыре (Дильман 2183: numerale, ejus character ፬)",
+   "evidence": [
+    "1En.40.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак ፬ — «character» статьи; n=2186 ራብዕ (ordinale) знака не содержит. В ed1 слит со следующим словом (፬ገጸ, ወበ፬ክነፊሁ, ፬ገጽ, ፬መላእክቲሁ, ወ፬ቃለ) — токен не режется (Р5).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

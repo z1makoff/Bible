@@ -41,6 +41,49 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "основа насад- для «насадил» (52:5)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A.1",
+   "lat": "figere, infigere, feriendo figere (clavum, paxillum)",
+   "ru": "вбивать (гвоздь, кол)",
+   "late": false
+  },
+  {
+   "p": "A.1.a",
+   "lat": "figere, statuere, tentorium; cippum",
+   "ru": "ставить, раскидывать (шатёр), воздвигать (столб)",
+   "late": false
+  },
+  {
+   "p": "A.1.b",
+   "lat": "statuere, stabilire ሥርዐት፡",
+   "ru": "устанавливать (устав, порядок)",
+   "late": false
+  },
+  {
+   "p": "A.1.c",
+   "lat": "affigere",
+   "ru": "прикреплять",
+   "late": false
+  },
+  {
+   "p": "A.2.c",
+   "lat": "inserere",
+   "ru": "прививать (ветвь)",
+   "late": false
+  },
+  {
+   "p": "A.3",
+   "lat": "substituere i.e. compensare",
+   "ru": "возмещать, заменять",
+   "late": false
   }
  ]
 }

@@ -1,34 +1,77 @@
 {
-  "key": "Lb284a617c02042bf978e8cd468993adb",
-  "n": "7297",
-  "head": "ዐይን",
-  "kind": "word",
-  "display": "ayen",
-  "senses": [
-    {
-      "id": "eye",
-      "ru": "глаз",
-      "stems": [
-        "глаз"
-      ],
-      "gloss": "глаз",
-      "evidence": [
-        "1En.1.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "14.11.2026: 21:7 ነጽሮ ዐይኑ. Дильман 7297.3 «fons … fortasse Hen. 21,7» (с оговоркой) и 7297.1 oculus; Флемминг: во всех рукописях текст испорчен из-за εἰκάσαι и ‘ain «глаз, источник». Подходят оба → латиница.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-14",
-      "by": "claude",
-      "change": "запись о 21:7: латиница ayen — «глаз» и «источник» (fortasse Hen. 21,7)"
-    }
-  ]
+ "key": "Lb284a617c02042bf978e8cd468993adb",
+ "n": "7297",
+ "head": "ዐይን",
+ "kind": "word",
+ "display": "ayen",
+ "senses": [
+  {
+   "id": "eye",
+   "ru": "глаз",
+   "stems": [
+    "глаз"
+   ],
+   "gloss": "глаз",
+   "evidence": [
+    "1En.1.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "14.11.2026: 21:7 ነጽሮ ዐይኑ. Дильман 7297.3 «fons … fortasse Hen. 21,7» (с оговоркой) и 7297.1 oculus; Флемминг: во всех рукописях текст испорчен из-за εἰκάσαι и ‘ain «глаз, источник». Подходят оба → латиница.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-14",
+   "by": "claude",
+   "change": "запись о 21:7: латиница ayen — «глаз» и «источник» (fortasse Hen. 21,7)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1eα",
+   "lat": "speculator, explorator",
+   "ru": "соглядатай, лазутчик",
+   "late": false
+  },
+  {
+   "p": "1eβ",
+   "lat": "insidiator, ἐπίβουλος",
+   "ru": "злоумышленник, противник",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "examen bilancis, ῥοπὴ ζυγοῦ",
+   "ru": "стрелка весов, перевес",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "species vel imago insculpta, sculptura sigilli",
+   "ru": "резьба, изображение (на печати)",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "in libris ex Arabico translatis: ipse ille (sicut عَيْنٌ)",
+   "ru": "сам, та же самая вещь",
+   "late": true
+  },
+  {
+   "p": "3",
+   "lat": "fons",
+   "ru": "источник, родник",
+   "late": false
+  }
+ ]
 }

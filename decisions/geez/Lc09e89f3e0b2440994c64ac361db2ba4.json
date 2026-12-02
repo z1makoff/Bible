@@ -1,29 +1,66 @@
 {
-  "key": "Lc09e89f3e0b2440994c64ac361db2ba4",
-  "n": "7972",
-  "head": "ደብር",
-  "kind": "word",
-  "display": "daber",
-  "senses": [
-    {
-      "id": "mountain",
-      "ru": "гора",
-      "stems": [
-        "гор"
-      ],
-      "gloss": "гора",
-      "evidence": [
-        "1En.1.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lc09e89f3e0b2440994c64ac361db2ba4",
+ "n": "7972",
+ "head": "ደብር",
+ "kind": "word",
+ "display": "daber",
+ "senses": [
+  {
+   "id": "mountain",
+   "ru": "гора",
+   "stems": [
+    "гор"
+   ],
+   "gloss": "гора",
+   "evidence": [
+    "1En.1.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "ደብረ፡ ሀገር፡ ... ደብረ፡ አህጉር፡ metropolis",
+   "ru": "столица, главный город (в соч.)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "finis, terminus",
+   "ru": "граница, предел",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "in specie አድባራት፡ dioecesis episcopi",
+   "ru": "епархия, диоцез",
+   "late": true
+  },
+  {
+   "p": "2a",
+   "lat": "monasterium sive coenobium",
+   "ru": "монастырь, обитель",
+   "late": true
+  },
+  {
+   "p": "2b",
+   "lat": "regio monasteriorum",
+   "ru": "монашеская область",
+   "late": true
+  }
+ ]
 }

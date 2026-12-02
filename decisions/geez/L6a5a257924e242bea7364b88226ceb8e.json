@@ -1,30 +1,43 @@
 {
-  "key": "L6a5a257924e242bea7364b88226ceb8e",
-  "n": "437",
-  "head": "ሌለየ",
-  "kind": "word",
-  "display": "lelaya",
-  "senses": [
-    {
-      "id": "disjoin",
-      "ru": "разъединять",
-      "stems": [
-        "разъедин"
-      ],
-      "gloss": "разъединять (Дильман 437 I.1: a se invicem separare, dividere, disjungere — ይሌሊ ሥርወ እመሌሊት Hebr. 4,12; Hen. 82,11)",
-      "evidence": [
-        "1En.82.11",
-        "Dillmann: Hebr. 4,12"
-      ]
-    }
-  ],
-  "notes": "Дильман 437 ሌለየ: п.1 separare, dividere, disjungere называет Hen. 82,11; п.2 distinguere, secernere (различать). 82:4 не назван, те же четыре части года — тот же пункт. Три пробы: не добавляет; не теряет (Prov. 16,28 «разъединяет друзей»; Hebr. 4,12); не выбирает — стих назван в п.1. «Отделять» — falata n=9843, «отделиться» — talelaya n=439 (тот же корень). «Разделять» занято kafala n=6372 (ከፈለ, другой корень) — поэтому «разъединять» (п.1 disjungere; ПРАВИЛА §3).",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L6a5a257924e242bea7364b88226ceb8e",
+ "n": "437",
+ "head": "ሌለየ",
+ "kind": "word",
+ "display": "lelaya",
+ "senses": [
+  {
+   "id": "disjoin",
+   "ru": "разъединять",
+   "stems": [
+    "разъедин"
+   ],
+   "gloss": "разъединять (Дильман 437 I.1: a se invicem separare, dividere, disjungere — ይሌሊ ሥርወ እመሌሊት Hebr. 4,12; Hen. 82,11)",
+   "evidence": [
+    "1En.82.11",
+    "Dillmann: Hebr. 4,12"
+   ]
+  }
+ ],
+ "notes": "Дильман 437 ሌለየ: п.1 separare, dividere, disjungere называет Hen. 82,11; п.2 distinguere, secernere (различать). 82:4 не назван, те же четыре части года — тот же пункт. Три пробы: не добавляет; не теряет (Prov. 16,28 «разъединяет друзей»; Hebr. 4,12); не выбирает — стих назван в п.1. «Отделять» — falata n=9843, «отделиться» — talelaya n=439 (тот же корень). «Разделять» занято kafala n=6372 (ከፈለ, другой корень) — поэтому «разъединять» (п.1 disjungere; ПРАВИЛА §3).",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "distinguere, secernere, discrimen facere",
+   "ru": "различать, проводить различие",
+   "late": false
+  }
+ ]
 }

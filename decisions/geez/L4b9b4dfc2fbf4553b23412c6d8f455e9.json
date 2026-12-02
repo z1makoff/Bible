@@ -1,45 +1,70 @@
 {
-  "key": "L4b9b4dfc2fbf4553b23412c6d8f455e9",
-  "n": "3907",
-  "head": "በረከት",
-  "kind": "word",
-  "display": "barakat",
-  "senses": [
-    {
-      "id": "blessing",
-      "ru": "благословение",
-      "stems": [
-        "благослов"
-      ],
-      "gloss": "благословение",
-      "evidence": [
-        "1En.1.1"
-      ]
-    },
-    {
-      "id": "praising",
-      "ru": "славление",
-      "stems": [
-        "славлен"
-      ],
-      "gloss": "славление (Дильман 3907 п.1: laudatio, celebratio … ባረከ п.1 laudare Deum; Hen. 71,12)",
-      "evidence": [
-        "1En.71.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман ставит Hen. 1,1 в благопожелание, не в хвалу.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение praising «славление» (71:12; Дильман п.1 laudatio, celebratio называет стих); blessing (п.2–3, 1:1) не тронуто; родственно ባረከ praise «славить» (n=3901)"
-    }
-  ]
+ "key": "L4b9b4dfc2fbf4553b23412c6d8f455e9",
+ "n": "3907",
+ "head": "በረከት",
+ "kind": "word",
+ "display": "barakat",
+ "senses": [
+  {
+   "id": "blessing",
+   "ru": "благословение",
+   "stems": [
+    "благослов"
+   ],
+   "gloss": "благословение",
+   "evidence": [
+    "1En.1.1"
+   ]
+  },
+  {
+   "id": "praising",
+   "ru": "славление",
+   "stems": [
+    "славлен"
+   ],
+   "gloss": "славление (Дильман 3907 п.1: laudatio, celebratio … ባረከ п.1 laudare Deum; Hen. 71,12)",
+   "evidence": [
+    "1En.71.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман ставит Hen. 1,1 в благопожелание, не в хвалу.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение praising «славление» (71:12; Дильман п.1 laudatio, celebratio называет стих); blessing (п.2–3, 1:1) не тронуто; родственно ባረከ praise «славить» (n=3901)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "3",
+   "lat": "dona vel munera Dei, prosperitas",
+   "ru": "дар, процветание",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "bonum, optimum, bona, (opes, fortunae); ἀγαθωσύνη",
+   "ru": "благо, имущество, достаток, доброта",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "consecratio benedictione facta; panis a clerico consecratus",
+   "ru": "освящение, антидор (благословенный хлеб)",
+   "late": true
+  }
+ ]
 }

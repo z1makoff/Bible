@@ -25,6 +25,67 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "ejicere",
+   "ru": "выбросить, изгнать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "transl. movere aliquem officio vel dignitate",
+   "ru": "сместить с должности, низложить",
+   "late": true
+  },
+  {
+   "p": "3a",
+   "lat": "repudiare, reprobare",
+   "ru": "отвергнуть",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "derelinquere, negligere",
+   "ru": "покинуть, оставить, пренебречь",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "abjicere i.e. dimittere, missum facere",
+   "ru": "отказаться, отбросить",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "amittere, perdere",
+   "ru": "потерять, утратить, погубить",
+   "late": false
+  },
+  {
+   "p": "3fα",
+   "lat": "detrahere, deducere, subtrahere",
+   "ru": "вычитать (в арифметике)",
+   "late": false
+  },
+  {
+   "p": "3fβ",
+   "lat": "seq. በበ፡ dividere",
+   "ru": "делить (в арифметике)",
+   "late": true
+  },
+  {
+   "p": "3fγ",
+   "lat": "missum facere, omittere numerum",
+   "ru": "отбрасывать число (в арифметике)",
+   "late": true
   }
  ]
 }

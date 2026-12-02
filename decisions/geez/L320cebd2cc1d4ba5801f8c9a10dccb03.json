@@ -1,68 +1,139 @@
 {
-  "key": "L320cebd2cc1d4ba5801f8c9a10dccb03",
-  "n": "3543",
-  "head": "ቆመ",
-  "kind": "word",
-  "display": "qoma",
-  "senses": [
-    {
-      "id": "stand",
-      "ru": "стоять",
-      "stems": [
-        "сто"
-      ],
-      "gloss": "стоять (Дильман: stare; называет Hen. 14,22)",
-      "evidence": [
-        "1En.14.22",
-        "1En.39.12",
-        "1En.39.13",
-        "1En.40.1",
-        "1En.40.2"
-      ]
-    },
-    {
-      "id": "persist",
-      "ru": "устоять",
-      "stems": [
-        "устоя",
-        "устои",
-        "устоят"
-      ],
-      "gloss": "устоять, выстоять (Дильман 3543.e.α: perstare i.e. perdurare, constare — Hen. 50,4; Hen. 41,2)",
-      "evidence": [
-        "1En.41.2"
-      ]
-    },
-    {
-      "id": "arise",
-      "ru": "возникать",
-      "stems": [
-        "возника",
-        "возник"
-      ],
-      "gloss": "возникать, появляться (Дильман 3543.ζ: exsistere; oriri c. እምነ፡ — Hen. 44)",
-      "evidence": [
-        "1En.44.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Основа «сто» короткая: в «стоит», «стоят», «стоял».",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence stand + 39.12, 39.13, 40.1, 40.2"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "новые значения persist «устоять» (41:2 ወቀዊም አልቦሙ: ቀዊም — инфинитив, п.e.α называет Hen. 41,2) и arise «возникать» (44:1 ይቀውሙ እምከዋክብት: п.ζ «oriri c. እምነ፡ Hen. 44»); stand не менялось"
-    }
-  ]
+ "key": "L320cebd2cc1d4ba5801f8c9a10dccb03",
+ "n": "3543",
+ "head": "ቆመ",
+ "kind": "word",
+ "display": "qoma",
+ "senses": [
+  {
+   "id": "stand",
+   "ru": "стоять",
+   "stems": [
+    "сто"
+   ],
+   "gloss": "стоять (Дильман: stare; называет Hen. 14,22)",
+   "evidence": [
+    "1En.14.22",
+    "1En.39.12",
+    "1En.39.13",
+    "1En.40.1",
+    "1En.40.2"
+   ]
+  },
+  {
+   "id": "persist",
+   "ru": "устоять",
+   "stems": [
+    "устоя",
+    "устои",
+    "устоят"
+   ],
+   "gloss": "устоять, выстоять (Дильман 3543.e.α: perstare i.e. perdurare, constare — Hen. 50,4; Hen. 41,2)",
+   "evidence": [
+    "1En.41.2"
+   ]
+  },
+  {
+   "id": "arise",
+   "ru": "возникать",
+   "stems": [
+    "возника",
+    "возник"
+   ],
+   "gloss": "возникать, появляться (Дильман 3543.ζ: exsistere; oriri c. እምነ፡ — Hen. 44)",
+   "evidence": [
+    "1En.44.1"
+   ]
+  },
+  {
+   "id": "stop",
+   "ru": "остановиться",
+   "stems": [
+    "останов"
+   ],
+   "gloss": "остановиться о том, что двигалось (Дильман 3543 b: consistere, inhiberi, de iis, quae antea movebantur … Hen. 90,41)",
+   "evidence": [
+    "1En.90.41"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Основа «сто» короткая: в «стоит», «стоят», «стоял».",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence stand + 39.12, 39.13, 40.1, 40.2"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "новые значения persist «устоять» (41:2 ወቀዊም አልቦሙ: ቀዊም — инфинитив, п.e.α называет Hen. 41,2) и arise «возникать» (44:1 ይቀውሙ እምከዋክብት: п.ζ «oriri c. እምነ፡ Hen. 44»); stand не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "новое значение stop «остановиться» по разбору мест Дильмана 02.12 (аудит-grok/02-12/места-дильмана.md)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "consistere, insistere, subsistere, inhiberi; pausam fac",
+   "ru": "остановиться, прекратиться, сделать паузу",
+   "late": false
+  },
+  {
+   "p": "e.γ",
+   "lat": "manere; mane me",
+   "ru": "оставаться, ждать",
+   "late": false
+  },
+  {
+   "p": "e.δ",
+   "lat": "ratum esse vel fieri",
+   "ru": "иметь силу, оставаться в силе",
+   "late": false
+  },
+  {
+   "p": "e.ε",
+   "lat": "confirmari",
+   "ru": "утвердиться, наладиться",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "praepositum esse, praeesse",
+   "ru": "стоять во главе, начальствовать",
+   "late": false
+  },
+  {
+   "p": "g",
+   "lat": "resistere, insurgere, obsistere",
+   "ru": "восстать против, противостоять",
+   "late": false
+  },
+  {
+   "p": "h",
+   "lat": "assistere, adesse alicui protegendo vel defendendo",
+   "ru": "заступиться за, защищать",
+   "late": false
+  },
+  {
+   "p": "i",
+   "lat": "foras stare i.e. segregari; ἀφοριζέσθω",
+   "ru": "быть отлучённым от церкви",
+   "late": true
+  }
+ ]
 }

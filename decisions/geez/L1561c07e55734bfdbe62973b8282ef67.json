@@ -24,6 +24,19 @@
    "date": "2026-11-13",
    "by": "grok",
    "change": "Правка 47, 13.11.2026: создано. 15:11 ይትበዐሱ — ተባአሰ n=4013 (Дильман: pugnare, luctari, Hen. 15,11), не n=4012."
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "de altercantibus; contendere, certare",
+   "ru": "спорить, ссориться, состязаться",
+   "late": false
   }
  ]
 }

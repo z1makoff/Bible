@@ -1,46 +1,83 @@
 {
-  "key": "L340972bdc1394754bdc683cd53df69ea",
-  "n": "1086",
-  "head": "መልአ",
-  "kind": "word",
-  "display": "malea",
-  "senses": [
-    {
-      "id": "fill",
-      "ru": "наполниться",
-      "stems": [
-        "наполн"
-      ],
-      "gloss": "наполниться",
-      "evidence": [
-        "1En.2.3",
-        "1En.39.7"
-      ]
-    },
-    {
-      "id": "fill-tr",
-      "ru": "наполнять",
-      "stems": [
-        "наполн"
-      ],
-      "gloss": "наполнять (Дильман 1086 [A].1: implere, replere, complere — c.c. Acc. loci vel rei; c. dupl. Acc. loci et rei: Gen. 21,19; Hen. 39,12 ይመልእ ምድረ መንፈሳት)",
-      "evidence": [
-        "1En.39.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "В 2:3 непереходный. Переходный «наполнить» здесь не стоит.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence fill + 39.7 (Дильман 1086 [B].1.a: impleri c. Acc. rei); новое значение fill-tr «наполнять» (39:12, Дильман 1086 [A].1.b: c. dupl. Acc. loci et rei — Gen. 21,19)"
-    }
-  ]
+ "key": "L340972bdc1394754bdc683cd53df69ea",
+ "n": "1086",
+ "head": "መልአ",
+ "kind": "word",
+ "display": "malea",
+ "senses": [
+  {
+   "id": "fill",
+   "ru": "наполниться",
+   "stems": [
+    "наполн"
+   ],
+   "gloss": "наполниться",
+   "evidence": [
+    "1En.2.3",
+    "1En.39.7"
+   ]
+  },
+  {
+   "id": "fill-tr",
+   "ru": "наполнять",
+   "stems": [
+    "наполн"
+   ],
+   "gloss": "наполнять (Дильман 1086 [A].1: implere, replere, complere — c.c. Acc. loci vel rei; c. dupl. Acc. loci et rei: Gen. 21,19; Hen. 39,12 ይመልእ ምድረ መንፈሳት)",
+   "evidence": [
+    "1En.39.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "В 2:3 непереходный. Переходный «наполнить» здесь не стоит.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence fill + 39.7 (Дильман 1086 [B].1.a: impleri c. Acc. rei); новое значение fill-tr «наполнять» (39:12, Дильман 1086 [A].1.b: c. dupl. Acc. loci et rei — Gen. 21,19)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A.2",
+   "lat": "abundare facere aliquid, copiam rei multiplicare, πληθύνειν",
+   "ru": "умножать, делать обильным",
+   "late": false
+  },
+  {
+   "p": "B.2",
+   "lat": "compleri, ad finem perductum esse; ad maturitatem pervenisse",
+   "ru": "исполниться (о сроке), завершиться, созреть",
+   "late": false
+  },
+  {
+   "p": "B.3",
+   "lat": "multiplicari, augeri, crescere πληθύνεσθαι",
+   "ru": "умножаться, увеличиваться, расти",
+   "late": false
+  },
+  {
+   "p": "B.4",
+   "lat": "exuberare, abundare, abunde exstare",
+   "ru": "изобиловать, разливаться",
+   "late": false
+  },
+  {
+   "p": "B.5",
+   "lat": "impleri i.e. satiari re",
+   "ru": "насытиться",
+   "late": false
+  }
+ ]
 }

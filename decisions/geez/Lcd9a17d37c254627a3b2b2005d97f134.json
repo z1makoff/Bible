@@ -25,6 +25,49 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "praestantissimum",
+   "ru": "наилучшее, отборное",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "principium, initium",
+   "ru": "начало",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "exordium, prolegomena, introductio librorum",
+   "ru": "введение, предисловие (книги)",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "adverbialiter: primum, primo, initio, primitus, potissimum",
+   "ru": "сперва, сначала, прежде всего",
+   "late": false
+  },
+  {
+   "p": "1.e.α",
+   "lat": "praepos. ante",
+   "ru": "прежде, до",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "principatus, imperium",
+   "ru": "главенство, власть",
+   "late": false
   }
  ]
 }

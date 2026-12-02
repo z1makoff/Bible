@@ -40,6 +40,25 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение dominate «властвовать» (52:4; Дильман 5841 п.1 potentem esse, dominari, стих назван); значение command «повелеть» (п.2) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2c",
+   "lat": "testamentum facere, testamento legare (vox technica forensis)",
+   "ru": "завещать, составлять завещание",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "subjicere alicui aliquid, subigere",
+   "ru": "подчинять, покорять",
+   "late": false
   }
  ]
 }

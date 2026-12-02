@@ -24,6 +24,31 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "porrigere, praebere, ministrare; διακονεῖν",
+   "ru": "протягивать, подавать, прислуживать",
+   "late": false
+  },
+  {
+   "p": "1 (eccl.)",
+   "lat": "praebere panem et calicem, ministrare corpus et sanguinem Christi",
+   "ru": "преподавать причастие",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "in potestatem alicujus tradere; tradere animam i.e. exspirare",
+   "ru": "предать (во власть), испустить дух",
+   "late": false
   }
  ]
 }

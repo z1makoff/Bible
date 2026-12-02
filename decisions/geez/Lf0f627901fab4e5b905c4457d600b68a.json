@@ -25,6 +25,31 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "laborare in re usque ad defatigationem, κοπιᾶν",
+   "ru": "трудиться, утомляться трудом",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "affligi, miseria vel aerumnis laborare, molestia premi",
+   "ru": "бедствовать, томиться, страдать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "secundum usum loquendi Amharicum: fabricari",
+   "ru": "изготавливать, выделывать",
+   "late": false
   }
  ]
 }

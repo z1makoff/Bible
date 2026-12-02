@@ -1,52 +1,77 @@
 {
-  "key": "Ld6b825418be3449294c090c4c475a0cc",
-  "n": "6716",
-  "head": "ሞዐልት",
-  "kind": "word",
-  "display": "moalet",
-  "senses": [
-    {
-      "id": "day",
-      "ru": "день",
-      "stems": [
-        "дн",
-        "ден"
-      ],
-      "gloss": "день",
-      "evidence": [
-        "1En.4.1"
-      ]
-    },
-    {
-      "id": "daytime",
-      "ru": "день",
-      "stems": [
-        "день",
-        "дн"
-      ],
-      "gloss": "день как светлое время, в противопоставлении ночи (Дильман 6716: tempus diurnum)",
-      "evidence": [
-        "1En.75.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Отдельное слово от elat.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "основа «ден» (день) добавлена к «дн»: «день» (Acc. времени) в 23:2; прежнее исключение x в 18:6 остаётся"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "смысл daytime перенесён из ወዐለ n=6711: መዓልት — существительное n=6716 (Дильман: tempus diurnum)"
-    }
-  ]
+ "key": "Ld6b825418be3449294c090c4c475a0cc",
+ "n": "6716",
+ "head": "ሞዐልት",
+ "kind": "word",
+ "display": "moalet",
+ "senses": [
+  {
+   "id": "day",
+   "ru": "день",
+   "stems": [
+    "дн",
+    "ден"
+   ],
+   "gloss": "день",
+   "evidence": [
+    "1En.4.1"
+   ]
+  },
+  {
+   "id": "daytime",
+   "ru": "день",
+   "stems": [
+    "день",
+    "дн"
+   ],
+   "gloss": "день как светлое время, в противопоставлении ночи (Дильман 6716: tempus diurnum)",
+   "evidence": [
+    "1En.75.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Отдельное слово от elat.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "основа «ден» (день) добавлена к «дн»: «день» (Acc. времени) в 23:2; прежнее исключение x в 18:6 остаётся"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "смысл daytime перенесён из ወዐለ n=6711: መዓልት — существительное n=6716 (Дильман: tempus diurnum)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "tempus diurnum, in specie meridianum, meridies",
+   "ru": "полдень",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "In Plur.: tempus (χρόνος, καιρός)",
+   "ru": "время, пора (во мн. ч.)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "Abyssini quadriennii singulos annos nomine quaternorum Evangelistarum insignire solent",
+   "ru": "год (в 4-летнем цикле евангелистов)",
+   "late": true
+  }
+ ]
 }

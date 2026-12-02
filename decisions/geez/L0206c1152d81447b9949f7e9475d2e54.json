@@ -24,6 +24,37 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "vehementia",
+   "ru": "сила, неистовость",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "amplitudo",
+   "ru": "величие, обилие",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "onus ... Pl. ክበዳት፡ onera i.e. servitutes (praediorum)",
+   "ru": "бремя, обуза; повинности",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "moles",
+   "ru": "громада, масса",
+   "late": false
   }
  ]
 }

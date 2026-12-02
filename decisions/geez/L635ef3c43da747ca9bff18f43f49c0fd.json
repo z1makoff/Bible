@@ -1,30 +1,36 @@
 {
-  "key": "L635ef3c43da747ca9bff18f43f49c0fd",
-  "n": "4100",
-  "head": "ተባዝኀ",
-  "kind": "word",
-  "display": "tabazekha",
-  "senses": [
-    {
-      "id": "be-multiplied",
-      "ru": "умножаться",
-      "stems": [
-        "умножа",
-        "умножи"
-      ],
-      "gloss": "умножаться (Дильман 4100: III,3 se invicem multiplicare vel augeri, incrementum capere — Hen. 67,3)",
-      "evidence": [
-        "1En.67.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4100 ተባዝኀ III,3: «se invicem multiplicare vel augeri, incrementum capere Gen. 1,22; … Hen. 67,3; Ps. 143,16; ይትባዝኁ ወይትዋለዱ Job 39,4». «Умножаться» — не «множиться» (በዝኀ n=4097) и не «умножить» (አብዝኀ n=4098).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 67:3 ይትባዛኅ (Дильман печатает ይትባዝኁ — пара гласных лемму не отвергает)"
-    }
-  ]
+ "key": "L635ef3c43da747ca9bff18f43f49c0fd",
+ "n": "4100",
+ "head": "ተባዝኀ",
+ "kind": "word",
+ "display": "tabazekha",
+ "senses": [
+  {
+   "id": "be-multiplied",
+   "ru": "умножаться",
+   "stems": [
+    "умножа",
+    "умножи"
+   ],
+   "gloss": "умножаться (Дильман 4100: III,3 se invicem multiplicare vel augeri, incrementum capere — Hen. 67,3)",
+   "evidence": [
+    "1En.67.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4100 ተባዝኀ III,3: «se invicem multiplicare vel augeri, incrementum capere Gen. 1,22; … Hen. 67,3; Ps. 143,16; ይትባዝኁ ወይትዋለዱ Job 39,4». «Умножаться» — не «множиться» (በዝኀ n=4097) и не «умножить» (አብዝኀ n=4098).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 67:3 ይትባዛኅ (Дильман печатает ይትባዝኁ — пара гласных лемму не отвергает)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

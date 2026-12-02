@@ -1,30 +1,36 @@
 {
-  "key": "La55b06a5a7a74990b94a628afcc20f3e",
-  "n": "6299",
-  "head": "ኮከብ",
-  "kind": "word",
-  "display": "kokab",
-  "senses": [
-    {
-      "id": "star",
-      "ru": "звезда",
-      "stems": [
-        "звезд",
-        "звёзд"
-      ],
-      "gloss": "звезда (Дильман: stella, sidus; b: ረአይያነ ኮከብ — astrologi, Hen. 8,3)",
-      "evidence": [
-        "1En.8.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как kokhav (3556) «звезда».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "La55b06a5a7a74990b94a628afcc20f3e",
+ "n": "6299",
+ "head": "ኮከብ",
+ "kind": "word",
+ "display": "kokab",
+ "senses": [
+  {
+   "id": "star",
+   "ru": "звезда",
+   "stems": [
+    "звезд",
+    "звёзд"
+   ],
+   "gloss": "звезда (Дильман: stella, sidus; b: ረአይያነ ኮከብ — astrologi, Hen. 8,3)",
+   "evidence": [
+    "1En.8.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как kokhav (3556) «звезда».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

@@ -24,6 +24,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "создано по главам 56–60 (Р2 Opus 22.11.2026; значение — из пункта статьи Дильмана, где назван стих, иначе три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "laqueus, tendicula, plaga, rete, sagena, hamus; insidiis",
+   "ru": "силок, западня, сеть, невод, крючок, козни",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "vox architectonica: opus reticulatum",
+   "ru": "сетка, решётка (архитектурная)",
+   "late": false
   }
  ]
 }

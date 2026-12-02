@@ -40,6 +40,31 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение be-reckoned «считаться» (52:8: ወኢይትኌለቊ; Дильман 4416 п.5 aestimari, existimari, стих назван); значение be-counted «исчисляться» (п.1) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "annumerari, in numerum referri",
+   "ru": "причисляться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "in rationem induci alicui, imputari alicui",
+   "ru": "вменяться, засчитываться",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "recenseri, lustrari",
+   "ru": "проходить перепись, смотр",
+   "late": false
   }
  ]
 }

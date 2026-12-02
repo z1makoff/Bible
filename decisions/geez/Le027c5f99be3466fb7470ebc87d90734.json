@@ -1,29 +1,84 @@
 {
-  "key": "Le027c5f99be3466fb7470ebc87d90734",
-  "n": "5872",
-  "head": "እድ",
-  "kind": "word",
-  "display": "ide",
-  "senses": [
-    {
-      "id": "hand",
-      "ru": "рука",
-      "stems": [
-        "рук"
-      ],
-      "gloss": "рука (Дильман 1: manus cum brachio)",
-      "evidence": [
-        "1En.10.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как yad (3027) «рука».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Le027c5f99be3466fb7470ebc87d90734",
+ "n": "5872",
+ "head": "እድ",
+ "kind": "word",
+ "display": "ide",
+ "senses": [
+  {
+   "id": "hand",
+   "ru": "рука",
+   "stems": [
+    "рук"
+   ],
+   "gloss": "рука (Дильман 1: manus cum brachio)",
+   "evidence": [
+    "1En.10.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как yad (3027) «рука».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2b",
+   "lat": "armus bestiarum, manus quarumdam bestiarum",
+   "ru": "передняя лапа, плечо (животного)",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "manubrium",
+   "ru": "рукоятка, ручка",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "axis rotae",
+   "ru": "ось колеса",
+   "late": false
+  },
+  {
+   "p": "3e",
+   "lat": "monumentum (quatenus manus instar indicat aliquid)",
+   "ru": "памятник",
+   "late": false
+  },
+  {
+   "p": "3f",
+   "lat": "brachia (fulcra lateralia) solii",
+   "ru": "подлокотники (трона)",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "pars (sicut יָד): δέκα μέρη",
+   "ru": "часть, доля (также в дробях и кратности)",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "latus",
+   "ru": "сторона, край, берег",
+   "late": false
+  },
+  {
+   "p": "6",
+   "lat": "locus",
+   "ru": "место",
+   "late": false
+  }
+ ]
 }

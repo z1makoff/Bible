@@ -1,37 +1,43 @@
 {
-  "key": "Lc308b778b31448d6b56a231f985b0f71",
-  "n": "7008",
-  "head": "ዐረብ",
-  "kind": "word",
-  "display": "arab",
-  "senses": [
-    {
-      "id": "west",
-      "ru": "запад",
-      "stems": [
-        "запад"
-      ],
-      "gloss": "запад (Дильман 1: occidens)",
-      "evidence": [
-        "1En.13.7",
-        "1En.23.1",
-        "1En.23.4",
-        "1En.26.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2 Arabia. В 13:7 запад (греч. δύσεως, рядом Armon), не Аравия.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "evidence: 23:1 (пункт 1 occidens называет Hen. 23,1), 23:4, 26:4"
-    }
-  ]
+ "key": "Lc308b778b31448d6b56a231f985b0f71",
+ "n": "7008",
+ "head": "ዐረብ",
+ "kind": "word",
+ "display": "arab",
+ "senses": [
+  {
+   "id": "west",
+   "ru": "запад",
+   "stems": [
+    "запад"
+   ],
+   "gloss": "запад (Дильман 1: occidens)",
+   "evidence": [
+    "1En.13.7",
+    "1En.23.1",
+    "1En.23.4",
+    "1En.26.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2 Arabia. В 13:7 запад (греч. δύσεως, рядом Armon), не Аравия.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "evidence: 23:1 (пункт 1 occidens называет Hen. 23,1), 23:4, 26:4"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

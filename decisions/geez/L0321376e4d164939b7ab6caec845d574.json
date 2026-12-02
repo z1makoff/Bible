@@ -1,61 +1,67 @@
 {
-  "key": "L0321376e4d164939b7ab6caec845d574",
-  "n": "1268",
-  "head": "ምስል",
-  "kind": "word",
-  "display": "mesel",
-  "senses": [
-    {
-      "id": "image",
-      "ru": "образ",
-      "stems": [
-        "образ"
-      ],
-      "gloss": "образ (Дильман 1268.1: similitudo, forma, figura; አነ ሰይጣን እትሜሰል በኵሉ አምሳል Clem. f. 224). П.3 effigies, imago — другое значение.",
-      "evidence": [
-        "Dillmann: Clem. f. 224"
-      ]
-    },
-    {
-      "id": "parable",
-      "ru": "притча",
-      "stems": [
-        "притч"
-      ],
-      "gloss": "притча (Дильман 2: parabola, proverbium, simile; Koh. 12,9)",
-      "evidence": [
-        "Dillmann: Koh. 12,9"
-      ]
-    },
-    {
-      "id": "effigy",
-      "ru": "изображение",
-      "stems": [
-        "изображ"
-      ],
-      "gloss": "изображение (Дильман 3: effigies, imago, simulacrum, statua; 1 Reg. 6,5)",
-      "evidence": [
-        "Dillmann: 1 Reg. 6,5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1268 ምስል. П.1 «similitudo, forma, figura» и «Hen. 40 (ubi ምሰሊሆሙ vel ምስሎሙ legendum est)». П.2 «parabola, proverbium, simile». П.3 «effigies, imago, simulacrum, statua»; примечание: «pro ምስሊሆሙ vel ምሰሊሆሙ errore librariorum passim ምስሌሆሙ reperiri, ut Hen. 40». В главе 40 ed1 ምስሌሆሙ нет. 44:1 читается как это место: имя п.1, в тексте «образ»; п.3 в ○. Пробы «образ»: не добавляет — forma, figura о виде, не икона и не притча; не теряет — 44:1 «оставить образ их» читается; не выбирает — примечание Дильмана относит написание к п.1, п.2 здесь не назван. 43:4 ምስለ ዘዚአሆሙ: стих не назван, п.1 и п.2 оба живы → латиница mesel (lat заголовка в корпусе). Предлог n=1270 «с» не взят: у አርአየከ тогда нет дополнения. 27.11.2026 (решение Opus, проверка Sonnet): 44:1 ምስሌሆሙ — латиница meselehomu, лемма ምስለ n=1270, эта статья в alts: «образ их» требует ምስሊሆሙ (примечание Дильмана к п.3 называет ምስሌሆሙ ошибкой переписчиков), «с ними» — правильная форма предлога. Свидетельство image 1En.44.1 заменено ссылкой Дильмана Clem. f. 224.",
-  "history": [
-    {
-      "date": "2026-11-20",
-      "by": "grok",
-      "change": "создано (раунд 1, главы 41–45): значение image «образ», evidence 1En.44.1; в 43:4 латиница mesel, п.1 и п.2 оба живы"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "значения parable «притча» (Дильман 2) и effigy «изображение» (Дильман 3); 43:4 остаётся латиницей"
-    },
-    {
-      "date": "2026-11-27",
-      "by": "claude",
-      "change": "44:1 переразмечено на ምስለ n=1270 (латиница meselehomu, это чтение в alts); evidence image: 1En.44.1 → Dillmann: Clem. f. 224"
-    }
-  ]
+ "key": "L0321376e4d164939b7ab6caec845d574",
+ "n": "1268",
+ "head": "ምስል",
+ "kind": "word",
+ "display": "mesel",
+ "senses": [
+  {
+   "id": "image",
+   "ru": "образ",
+   "stems": [
+    "образ"
+   ],
+   "gloss": "образ (Дильман 1268.1: similitudo, forma, figura; አነ ሰይጣን እትሜሰል በኵሉ አምሳል Clem. f. 224). П.3 effigies, imago — другое значение.",
+   "evidence": [
+    "Dillmann: Clem. f. 224"
+   ]
+  },
+  {
+   "id": "parable",
+   "ru": "притча",
+   "stems": [
+    "притч"
+   ],
+   "gloss": "притча (Дильман 2: parabola, proverbium, simile; Koh. 12,9)",
+   "evidence": [
+    "Dillmann: Koh. 12,9"
+   ]
+  },
+  {
+   "id": "effigy",
+   "ru": "изображение",
+   "stems": [
+    "изображ"
+   ],
+   "gloss": "изображение (Дильман 3: effigies, imago, simulacrum, statua; 1 Reg. 6,5)",
+   "evidence": [
+    "Dillmann: 1 Reg. 6,5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1268 ምስል. П.1 «similitudo, forma, figura» и «Hen. 40 (ubi ምሰሊሆሙ vel ምስሎሙ legendum est)». П.2 «parabola, proverbium, simile». П.3 «effigies, imago, simulacrum, statua»; примечание: «pro ምስሊሆሙ vel ምሰሊሆሙ errore librariorum passim ምስሌሆሙ reperiri, ut Hen. 40». В главе 40 ed1 ምስሌሆሙ нет. 44:1 читается как это место: имя п.1, в тексте «образ»; п.3 в ○. Пробы «образ»: не добавляет — forma, figura о виде, не икона и не притча; не теряет — 44:1 «оставить образ их» читается; не выбирает — примечание Дильмана относит написание к п.1, п.2 здесь не назван. 43:4 ምስለ ዘዚአሆሙ: стих не назван, п.1 и п.2 оба живы → латиница mesel (lat заголовка в корпусе). Предлог n=1270 «с» не взят: у አርአየከ тогда нет дополнения. 27.11.2026 (решение Opus, проверка Sonnet): 44:1 ምስሌሆሙ — латиница meselehomu, лемма ምስለ n=1270, эта статья в alts: «образ их» требует ምስሊሆሙ (примечание Дильмана к п.3 называет ምስሌሆሙ ошибкой переписчиков), «с ними» — правильная форма предлога. Свидетельство image 1En.44.1 заменено ссылкой Дильмана Clem. f. 224.",
+ "history": [
+  {
+   "date": "2026-11-20",
+   "by": "grok",
+   "change": "создано (раунд 1, главы 41–45): значение image «образ», evidence 1En.44.1; в 43:4 латиница mesel, п.1 и п.2 оба живы"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "значения parable «притча» (Дильман 2) и effigy «изображение» (Дильман 3); 43:4 остаётся латиницей"
+  },
+  {
+   "date": "2026-11-27",
+   "by": "claude",
+   "change": "44:1 переразмечено на ምስለ n=1270 (латиница meselehomu, это чтение в alts); evidence image: 1En.44.1 → Dillmann: Clem. f. 224"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

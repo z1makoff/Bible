@@ -1,29 +1,54 @@
 {
-  "key": "Ld639abf2d2da42b5b12679728de0be4d",
-  "n": "5326",
-  "head": "ነፍስት",
-  "kind": "word",
-  "display": "nafeset",
-  "senses": [
-    {
-      "id": "body",
-      "ru": "тело",
-      "stems": [
-        "тел"
-      ],
-      "gloss": "тело (Дильман: corpus; animatum)",
-      "evidence": [
-        "1En.15.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не nafes и не sega «плоть».",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "Ld639abf2d2da42b5b12679728de0be4d",
+ "n": "5326",
+ "head": "ነፍስት",
+ "kind": "word",
+ "display": "nafeset",
+ "senses": [
+  {
+   "id": "body",
+   "ru": "тело",
+   "stems": [
+    "тел"
+   ],
+   "gloss": "тело (Дильман: corpus; animatum)",
+   "evidence": [
+    "1En.15.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не nafes и не sega «плоть».",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "venter",
+   "ru": "живот, желудок",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "verecunde: pudenda, anus, podex",
+   "ru": "задний проход",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "genitalia, in specie viri",
+   "ru": "половые органы (особ. мужские)",
+   "late": false
+  }
+ ]
 }

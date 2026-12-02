@@ -1,30 +1,55 @@
 {
-  "key": "L6845c45b21cb49ee8af3633972800138",
-  "n": "5839",
-  "head": "ማእዝን",
-  "kind": "word",
-  "display": "maezen",
-  "senses": [
-    {
-      "id": "corner",
-      "ru": "угол",
-      "stems": [
-        "угол",
-        "угл"
-      ],
-      "gloss": "угол (Дильман c: angulus, γωνία; እብነ ማእዘንት lapis angularis Hen. 18,2)",
-      "evidence": [
-        "1En.18.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5839.c.α: እብነ ማእዘንት lapis angularis (1 Петр 2,6; Hen. 18,2). ማእዘንት — вариант ед. числа (Pl. መኣዝን). «Краеугольный» (церковное) не берётся: «камень угла».",
-  "history": [
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "создано по главам 17–19"
-    }
-  ]
+ "key": "L6845c45b21cb49ee8af3633972800138",
+ "n": "5839",
+ "head": "ማእዝን",
+ "kind": "word",
+ "display": "maezen",
+ "senses": [
+  {
+   "id": "corner",
+   "ru": "угол",
+   "stems": [
+    "угол",
+    "угл"
+   ],
+   "gloss": "угол (Дильман c: angulus, γωνία; እብነ ማእዘንት lapis angularis Hen. 18,2)",
+   "evidence": [
+    "1En.18.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5839.c.α: እብነ ማእዘንት lapis angularis (1 Петр 2,6; Hen. 18,2). ማእዘንት — вариант ед. числа (Pl. መኣዝን). «Краеугольный» (церковное) не берётся: «камень угла».",
+ "history": [
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "создано по главам 17–19"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "lacinia, ora vestis",
+   "ru": "край, кайма одежды",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "vertex, prominens (montis)",
+   "ru": "вершина, выступ (горы)",
+   "late": false
+  },
+  {
+   "p": "cγ",
+   "lat": "transl.: principes populi (פִּנּוֹת)",
+   "ru": "вожди, главы народа",
+   "late": false
+  }
+ ]
 }

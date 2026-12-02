@@ -1,29 +1,48 @@
 {
-  "key": "Lb3c324d1081f46eab0e4db77cb7e2b78",
-  "n": "3457",
-  "head": "ቀትል",
-  "kind": "word",
-  "display": "qatel",
-  "senses": [
-    {
-      "id": "slaughter",
-      "ru": "убийство",
-      "stems": [
-        "убийств"
-      ],
-      "gloss": "убийство, избиение (Дильман 1: caedes, interfectio, homicidium; φόνος)",
-      "evidence": [
-        "1En.10.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1 называет Hen. 12,6 (по его счёту); в 10:9 — በቀትል «в убийстве». Греч. 10:9 ἐν πολέμῳ ἀπωλείας «в войне погибели».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Lb3c324d1081f46eab0e4db77cb7e2b78",
+ "n": "3457",
+ "head": "ቀትል",
+ "kind": "word",
+ "display": "qatel",
+ "senses": [
+  {
+   "id": "slaughter",
+   "ru": "убийство",
+   "stems": [
+    "убийств"
+   ],
+   "gloss": "убийство, избиение (Дильман 1: caedes, interfectio, homicidium; φόνος)",
+   "evidence": [
+    "1En.10.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1 называет Hen. 12,6 (по его счёту); в 10:9 — በቀትል «в убийстве». Греч. 10:9 ἐν πολέμῳ ἀπωλείας «в войне погибели».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "bellum, pugna, proelium, πόλεμος, μάχη, πάλη, παράταξις",
+   "ru": "война, битва, сражение, боевой строй",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "clades, strages, πληγή, θραῦσις",
+   "ru": "поражение, разгром",
+   "late": false
+  }
+ ]
 }

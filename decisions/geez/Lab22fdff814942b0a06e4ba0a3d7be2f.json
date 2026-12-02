@@ -1,30 +1,55 @@
 {
-  "key": "Lab22fdff814942b0a06e4ba0a3d7be2f",
-  "n": "9663",
-  "head": "አፅምአ",
-  "kind": "word",
-  "display": "atsemea",
-  "senses": [
-    {
-      "id": "hearken",
-      "ru": "прислушиваться",
-      "stems": [
-        "прислуш"
-      ],
-      "gloss": "прислушиваться, приклонять ухо (Дильман 9663 II,1: admovere vel praebere aurem, auscultare, attendere — ኢያፅማእክሙ እዘኒክሙ Jer. 25,4; አፅምእ እዝነከ ወስምዐኒ 4 Reg. 19,16)",
-      "evidence": [
-        "1En.82.3",
-        "Dillmann: Jer. 25,4"
-      ]
-    }
-  ],
-  "notes": "Дильман 9663 አፅምአ: основное «audire facere, i.e. admovere vel praebere aurem, auscultare, attendere»; п.a exaudire «услышать просьбу», п.b obedire «слушаться», п.c выслушать обе стороны. 82:3 не назван, но стоит с እዝን («ухом своим»), как Jer. 25,4 и 4 Reg. 19,16 основного пункта. Три пробы: не добавляет (о людях); не теряет (Sir. 6,33; Jer. 25,4 читаются); не выбирает — п.a, b, c с «ухом» не живы.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "Lab22fdff814942b0a06e4ba0a3d7be2f",
+ "n": "9663",
+ "head": "አፅምአ",
+ "kind": "word",
+ "display": "atsemea",
+ "senses": [
+  {
+   "id": "hearken",
+   "ru": "прислушиваться",
+   "stems": [
+    "прислуш"
+   ],
+   "gloss": "прислушиваться, приклонять ухо (Дильман 9663 II,1: admovere vel praebere aurem, auscultare, attendere — ኢያፅማእክሙ እዘኒክሙ Jer. 25,4; አፅምእ እዝነከ ወስምዐኒ 4 Reg. 19,16)",
+   "evidence": [
+    "1En.82.3",
+    "Dillmann: Jer. 25,4"
+   ]
+  }
+ ],
+ "notes": "Дильман 9663 አፅምአ: основное «audire facere, i.e. admovere vel praebere aurem, auscultare, attendere»; п.a exaudire «услышать просьбу», п.b obedire «слушаться», п.c выслушать обе стороны. 82:3 не назван, но стоит с እዝን («ухом своим»), как Jer. 25,4 и 4 Reg. 19,16 основного пункта. Три пробы: не добавляет (о людях); не теряет (Sir. 6,33; Jer. 25,4 читаются); не выбирает — п.a, b, c с «ухом» не живы.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "exaudire",
+   "ru": "услышать (молитву)",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "obedire",
+   "ru": "слушаться, повиноваться",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "c. ማእከለ፡ utriusque partis audiendae ... διακούων",
+   "ru": "выслушать обе стороны, рассудить",
+   "late": false
+  }
+ ]
 }

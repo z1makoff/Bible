@@ -30,6 +30,25 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "уточнена формулировка пробы «не добавляет»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "refl. sibi rapere vel diripere aliquid",
+   "ru": "похитить себе, урвать себе",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "diripi, ἀφαιρεῖσθαι; de raptu mentis",
+   "ru": "быть разграбленным, быть отнятым, прийти в исступление",
+   "late": false
   }
  ]
 }

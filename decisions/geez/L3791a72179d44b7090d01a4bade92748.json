@@ -25,6 +25,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "pungere, icere, transfigere",
+   "ru": "колоть, пронзать (копьём, шипом)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "contundere, pulsare, confodere, percutere, percellere",
+   "ru": "поражать, разить, сокрушать",
+   "late": false
   }
  ]
 }

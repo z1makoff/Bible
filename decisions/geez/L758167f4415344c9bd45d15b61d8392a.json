@@ -1,29 +1,60 @@
 {
-  "key": "L758167f4415344c9bd45d15b61d8392a",
-  "n": "3614",
-  "head": "ቅድም",
-  "kind": "word",
-  "display": "qedm",
-  "senses": [
-    {
-      "id": "primordium",
-      "ru": "первоначало",
-      "stems": [
-        "первоначал"
-      ],
-      "gloss": "первоначало (Дильман 3614.2.a: initium, primordium — እምቅድም፡ ወእስከ፡ ለዓለም፡ Hen. 39,10; Hen. 62,7)",
-      "evidence": [
-        "1En.39.10"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не «начало» (занято ቀዳሚ.beginning, ርእስ.beginning). П.1 de loco (передняя часть), п.2.b tempus praeteritum, п.2.c primitiae — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "L758167f4415344c9bd45d15b61d8392a",
+ "n": "3614",
+ "head": "ቅድም",
+ "kind": "word",
+ "display": "qedm",
+ "senses": [
+  {
+   "id": "primordium",
+   "ru": "первоначало",
+   "stems": [
+    "первоначал"
+   ],
+   "gloss": "первоначало (Дильман 3614.2.a: initium, primordium — እምቅድም፡ ወእስከ፡ ለዓለም፡ Hen. 39,10; Hen. 62,7)",
+   "evidence": [
+    "1En.39.10"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не «начало» (занято ቀዳሚ.beginning, ርእስ.beginning). П.1 de loco (передняя часть), п.2.b tempus praeteritum, п.2.c primitiae — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "de loco: id quod ante est, pars antica (frons)",
+   "ru": "передняя сторона, перед",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "tempus praeteritum, prius",
+   "ru": "прошлое, прежнее время",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "primitiae",
+   "ru": "начатки (первых плодов)",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "prioratus",
+   "ru": "первенство, первородство",
+   "late": false
+  }
+ ]
 }

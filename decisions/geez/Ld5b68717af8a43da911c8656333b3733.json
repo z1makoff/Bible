@@ -26,6 +26,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "I1bα",
+   "lat": "sustentandi et opitulandi causa: ἀντιλαμβάνεσθαι",
+   "ru": "поддержать, заступиться, помочь",
+   "late": false
+  },
+  {
+   "p": "I1bβ",
+   "lat": "in specie: suscipere in baptismo aliquem",
+   "ru": "быть восприемником при крещении",
+   "late": true
+  },
+  {
+   "p": "I2aα",
+   "lat": "aurem praebere, obtemperare, assentire",
+   "ru": "послушаться, внять, согласиться",
+   "late": false
+  },
+  {
+   "p": "I2b",
+   "lat": "suscipere i.e. subire, tolerare",
+   "ru": "претерпевать, переносить (бедствия, муки)",
+   "late": false
+  },
+  {
+   "p": "II",
+   "lat": "Pass. excipi, accipi, suscipi, recipi",
+   "ru": "быть принятым",
+   "late": false
   }
  ]
 }

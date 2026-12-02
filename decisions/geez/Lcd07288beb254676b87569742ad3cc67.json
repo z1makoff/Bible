@@ -1,29 +1,48 @@
 {
-  "key": "Lcd07288beb254676b87569742ad3cc67",
-  "n": "4097",
-  "head": "በዝኀ",
-  "kind": "word",
-  "display": "bazeha",
-  "senses": [
-    {
-      "id": "multiply",
-      "ru": "множиться",
-      "stems": [
-        "множ"
-      ],
-      "gloss": "быть многим, множиться",
-      "evidence": [
-        "1En.5.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lcd07288beb254676b87569742ad3cc67",
+ "n": "4097",
+ "head": "በዝኀ",
+ "kind": "word",
+ "display": "bazeha",
+ "senses": [
+  {
+   "id": "multiply",
+   "ru": "множиться",
+   "stems": [
+    "множ"
+   ],
+   "gloss": "быть многим, множиться",
+   "evidence": [
+    "1En.5.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "multum esse, numerosum esse",
+   "ru": "быть многочисленным, обильным",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "Comparative: plurem vel plurimum esse; plurima pars",
+   "ru": "быть больше (по числу), составлять большинство",
+   "late": false
+  }
+ ]
 }

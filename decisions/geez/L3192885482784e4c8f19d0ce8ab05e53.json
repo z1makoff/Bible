@@ -46,6 +46,31 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение vexation «притеснение» (53:7; Дильман 9250 п.β, стих и форма названы); значение toil «труд» (п.a labore partum) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "labore partum",
+   "ru": "плод труда, нажитое трудом",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "molestia, aerumna, sollicitudo, afflictio",
+   "ru": "тягота, скорбь, страдание",
+   "late": false
+  },
+  {
+   "p": "bα",
+   "lat": "de miseriis et aerumnis eorum qui jejunia et abstinentiam exercent",
+   "ru": "аскетический подвиг, воздержание",
+   "late": true
   }
  ]
 }

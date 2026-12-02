@@ -1,46 +1,52 @@
 {
-  "key": "L42d96d0518834126988ce37d21ff899d",
-  "n": "8013",
-  "head": "ድኅረ",
-  "kind": "word",
-  "display": "dekhera",
-  "senses": [
-    {
-      "id": "behind",
-      "ru": "позади",
-      "stems": [
-        "позад"
-      ],
-      "gloss": "позади (Дильман I.1: loci — post, retro)",
-      "evidence": [
-        "1En.8.1"
-      ]
-    },
-    {
-      "id": "after",
-      "ru": "после",
-      "stems": [
-        "после"
-      ],
-      "gloss": "после (Дильман 2.c: temporis, እምድኅረ post; Gen. 7,10; እምድኅረዝ post haec)",
-      "evidence": [
-        "1En.32.1",
-        "Dillmann: Gen. 7,10"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман: praep. loci. В 8:1 ዘእምድኅሬሆሙ — «то, что позади них» (Смирнов «что было позади них»). 15.11.2026 (27–32): 32:1 ወእምድኅረ እሉ አፈው — п.2.c temporis «creberrime እምድኅረ፡ post: Gen. 7,10 … እምድኅረዝ post haec» (стих не назван; формула та же). Греч. в начале 32:1 пропуск, EOTC тот же оборот. Новое значение after «после»; behind «позади» (п.1.a, 8:1) не менялось.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "новое значение after «после» (Дильман п.2.c «creberrime እምድኅረ post»); значение behind не менялось"
-    }
-  ]
+ "key": "L42d96d0518834126988ce37d21ff899d",
+ "n": "8013",
+ "head": "ድኅረ",
+ "kind": "word",
+ "display": "dekhera",
+ "senses": [
+  {
+   "id": "behind",
+   "ru": "позади",
+   "stems": [
+    "позад"
+   ],
+   "gloss": "позади (Дильман I.1: loci — post, retro)",
+   "evidence": [
+    "1En.8.1"
+   ]
+  },
+  {
+   "id": "after",
+   "ru": "после",
+   "stems": [
+    "после"
+   ],
+   "gloss": "после (Дильман 2.c: temporis, እምድኅረ post; Gen. 7,10; እምድኅረዝ post haec)",
+   "evidence": [
+    "1En.32.1",
+    "Dillmann: Gen. 7,10"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман: praep. loci. В 8:1 ዘእምድኅሬሆሙ — «то, что позади них» (Смирнов «что было позади них»). 15.11.2026 (27–32): 32:1 ወእምድኅረ እሉ አፈው — п.2.c temporis «creberrime እምድኅረ፡ post: Gen. 7,10 … እምድኅረዝ post haec» (стих не назван; формула та же). Греч. в начале 32:1 пропуск, EOTC тот же оборот. Новое значение after «после»; behind «позади» (п.1.a, 8:1) не менялось.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "новое значение after «после» (Дильман п.2.c «creberrime እምድኅረ post»); значение behind не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

@@ -24,6 +24,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.1a",
+   "lat": "operam dare rei, elaborare, operando acquirere",
+   "ru": "стараться, добиваться, приобретать трудом",
+   "late": false
+  },
+  {
+   "p": "1.1b",
+   "lat": "labore conficere",
+   "ru": "изготавливать, выделывать",
+   "late": false
+  },
+  {
+   "p": "1.1c",
+   "lat": "colere agrum, vites",
+   "ru": "возделывать (землю, виноградник)",
+   "late": false
+  },
+  {
+   "p": "1.1d",
+   "lat": "mercaturam facere, negotiari",
+   "ru": "торговать, пускать в оборот",
+   "late": false
+  },
+  {
+   "p": "1.2",
+   "lat": "raro Pass. i.q. III,1",
+   "ru": "делаться, праздноваться",
+   "late": false
   }
  ]
 }

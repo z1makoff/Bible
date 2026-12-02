@@ -1,33 +1,88 @@
 {
-  "key": "L71017b7261634702bdca7bf0dada3c28",
-  "n": "8455",
-  "head": "ገብአ",
-  "kind": "word",
-  "display": "gabea",
-  "senses": [
-    {
-      "id": "return",
-      "ru": "возвращаться",
-      "stems": [
-        "возвраща",
-        "вернул",
-        "верну",
-        "верн"
-      ],
-      "gloss": "возвращаться (Дильман 8455.1: recedere, reverti, redire — ገብአት Hen. 42,2; አይቴ፡ ይገብኡ፡ Hen. 41,5)",
-      "evidence": [
-        "1En.41.5",
-        "1En.42.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 8455, I,1: п.1 «recedere, reverti, redire … እገብእ፡ ውስተ፡ ምድር፡ Job 1,21; Hen. 42,2; … አይቴ፡ ይገብኡ፡ Hen. 41,5» — стихи названы; п.2 devenire vel transire in aliquid, cedere, п.h reduci in statum — другие значения (в ○).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "L71017b7261634702bdca7bf0dada3c28",
+ "n": "8455",
+ "head": "ገብአ",
+ "kind": "word",
+ "display": "gabea",
+ "senses": [
+  {
+   "id": "return",
+   "ru": "возвращаться",
+   "stems": [
+    "возвраща",
+    "вернул",
+    "верну",
+    "верн"
+   ],
+   "gloss": "возвращаться (Дильман 8455.1: recedere, reverti, redire — ገብአት Hen. 42,2; አይቴ፡ ይገብኡ፡ Hen. 41,5)",
+   "evidence": [
+    "1En.41.5",
+    "1En.42.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8455, I,1: п.1 «recedere, reverti, redire … እገብእ፡ ውስተ፡ ምድር፡ Job 1,21; Hen. 42,2; … አይቴ፡ ይገብኡ፡ Hen. 41,5» — стихи названы; п.2 devenire vel transire in aliquid, cedere, п.h reduci in statum — другие значения (в ○).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "se convertere ... ad Deum ... vel resipiscere",
+   "ru": "обратиться (к Богу), покаяться",
+   "late": false
+  },
+  {
+   "p": "1dα",
+   "lat": "iterum facere aliquid",
+   "ru": "снова, опять делать (вспом. глагол)",
+   "late": false
+  },
+  {
+   "p": "1i",
+   "lat": "converti vel transmutari in aliquid vel fieri aliquid",
+   "ru": "превратиться, стать чем-либо",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "cedere alicui",
+   "ru": "достаться, перейти во владение",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "se convertere ad aliquem, se adjungere alicui",
+   "ru": "примкнуть, присоединиться к кому-либо",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "se dedere vel tradere in fidem, ditionem alicujus",
+   "ru": "сдаться, перебежать (на сторону врага)",
+   "late": false
+  },
+  {
+   "p": "2e",
+   "lat": "se subjicere vel submittere",
+   "ru": "подчиниться, покориться",
+   "late": false
+  },
+  {
+   "p": "2f",
+   "lat": "tradi",
+   "ru": "быть преданным (в руки врагов)",
+   "late": false
+  }
+ ]
 }

@@ -24,6 +24,31 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "jacere, conjicere, projicere",
+   "ru": "бросать, метать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "lapidibus petere aliquem ... lapidibus obrutis necare, lapidare",
+   "ru": "побивать камнями, забрасывать камнями",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "in specie: thura jacere i.e. suffire Deo vel diis",
+   "ru": "воскурять фимиам, кадить",
+   "late": false
   }
  ]
 }

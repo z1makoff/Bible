@@ -1,29 +1,48 @@
 {
-  "key": "L90cbddf1281c4577b912b9f23cd464b3",
-  "n": "9141",
-  "head": "ጸልመ",
-  "kind": "word",
-  "display": "tsalema",
-  "senses": [
-    {
-      "id": "grow-dark",
-      "ru": "темнеть",
-      "stems": [
-        "темн"
-      ],
-      "gloss": "темнеть (Дильман 9141 п.1: obscurari, tenebris circumfundi; п.1.c de sole, luna et stellis deficere)",
-      "evidence": [
-        "1En.73.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9141 ጸልመ п.1.c «de sole, luna et stellis (deficere)»: ጸልመ ፀሓይ Apoc. 6,12; Joel 2,10. 73:7 стих не назван; «темнеть» не добавляет (о небе: «небо темнеет»); п.1.a (о лице), п.1.b (о глазах), п.2 nigrescere («чернеть») — другое, в ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L90cbddf1281c4577b912b9f23cd464b3",
+ "n": "9141",
+ "head": "ጸልመ",
+ "kind": "word",
+ "display": "tsalema",
+ "senses": [
+  {
+   "id": "grow-dark",
+   "ru": "темнеть",
+   "stems": [
+    "темн"
+   ],
+   "gloss": "темнеть (Дильман 9141 п.1: obscurari, tenebris circumfundi; п.1.c de sole, luna et stellis deficere)",
+   "evidence": [
+    "1En.73.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9141 ጸልመ п.1.c «de sole, luna et stellis (deficere)»: ጸልመ ፀሓይ Apoc. 6,12; Joel 2,10. 73:7 стих не назван; «темнеть» не добавляет (о небе: «небо темнеет»); п.1.a (о лице), п.1.b (о глазах), п.2 nigrescere («чернеть») — другое, в ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "de oculis (caligare, occaecari)",
+   "ru": "ослепнуть, померкнуть (о глазах)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "nigrum esse, nigrescere",
+   "ru": "быть чёрным, чернеть",
+   "late": false
+  }
+ ]
 }

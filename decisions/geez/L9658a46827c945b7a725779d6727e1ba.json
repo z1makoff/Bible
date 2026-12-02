@@ -24,6 +24,37 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "libertati restituere, redimere",
+   "ru": "выкупить, отпустить на волю, искупить",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "servare vel reservare",
+   "ru": "сберечь, сохранить про запас",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "culpa liberare vel excusare",
+   "ru": "оправдать, освободить от вины",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "sensu forensi: fide interposita liberare aliquem i.e. vadem fieri",
+   "ru": "поручиться за кого-либо (юр.)",
+   "late": true
   }
  ]
 }

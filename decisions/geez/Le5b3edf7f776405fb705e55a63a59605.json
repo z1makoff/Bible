@@ -24,6 +24,25 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "tres, potissimum nominibus mensurarum conjunctum",
+   "ru": "три (особенно при мерах)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ut videtur, etiam triens, tertia pars",
+   "ru": "треть, третья часть",
+   "late": false
   }
  ]
 }

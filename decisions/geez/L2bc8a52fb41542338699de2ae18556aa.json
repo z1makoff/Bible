@@ -25,6 +25,25 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "vice substantivi: heros ... vel potens ... In malam partem: tyrannus",
+   "ru": "герой, вельможа, тиран",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "de lapide: firmus, durus",
+   "ru": "твёрдый (о камне)",
+   "late": false
   }
  ]
 }

@@ -26,6 +26,37 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "создано по главам 51–55 (Р3 Opus 21.11.2026; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A2",
+   "lat": "intermitti",
+   "ru": "прекращаться на время, прерываться",
+   "late": false
+  },
+  {
+   "p": "A3",
+   "lat": "prohiberi ... vetari",
+   "ru": "быть запрещённым, не допускаться",
+   "late": false
+  },
+  {
+   "p": "A3b",
+   "lat": "prohiberi ad tempus a munere; a communione sacramenti",
+   "ru": "быть временно отлучённым от служения или причастия",
+   "late": true
+  },
+  {
+   "p": "B",
+   "lat": "Refl., se avertere i.e. aversari, repudiare, abstinere",
+   "ru": "отвергать, воздерживаться, уклоняться",
+   "late": false
   }
  ]
 }

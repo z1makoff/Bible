@@ -48,6 +48,37 @@
    "date": "2026-11-29",
    "by": "sonnet",
    "change": "заметка: совпадение основы с n=6769 be-put (А1 Opus 29.11, решения-opus-76-85-29-11.md)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "3a",
+   "lat": "de liquidis: infundere, inspergere",
+   "ru": "налить, влить, покропить",
+   "late": false
+  },
+  {
+   "p": "3bβ",
+   "lat": "subjicere, suggerere alicui aliquid",
+   "ru": "внушить (мысль, слова)",
+   "late": false
+  },
+  {
+   "p": "4a",
+   "lat": "spargere in vel super aliquid, allinere",
+   "ru": "посыпать (пеплом), помазать (кровью)",
+   "late": false
+  },
+  {
+   "p": "4b",
+   "lat": "de tegumentis capitis, annulis: imponere, inducere, induere",
+   "ru": "надеть (кольцо, шлем, головную повязку)",
+   "late": false
   }
  ]
 }

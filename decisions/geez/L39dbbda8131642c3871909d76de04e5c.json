@@ -40,6 +40,49 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "новое значение change «перемена» (50:1: Дильман п.4 «conversio, mutatio, immutatio Hen. 50,1»); turn_round «оборот» (п.1.a astrorum, 43:2) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "directio rerum (fatum)",
+   "ru": "ход вещей, судьба, устроение",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "sensu ethico: peccatoris ad poenitentiam",
+   "ru": "обращение (к покаянию)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "aversio",
+   "ru": "отвращение (лица)",
+   "late": false
+  },
+  {
+   "p": "3.a",
+   "lat": "reditus",
+   "ru": "возвращение",
+   "late": false
+  },
+  {
+   "p": "3.b",
+   "lat": "reductio",
+   "ru": "возвращение (из плена)",
+   "late": false
+  },
+  {
+   "p": "3.c",
+   "lat": "responsum, rescriptum",
+   "ru": "ответ, ответное письмо",
+   "late": false
   }
  ]
 }

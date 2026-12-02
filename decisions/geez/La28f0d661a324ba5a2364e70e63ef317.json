@@ -41,6 +41,37 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "новое значение investigate «исследовать» (65:10 አውራኅ ዘኀሠሡ: п.3 anquirere, investigare, explorare; прежнее значение seek «искать» не тронуто)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "mihi opus est re",
+   "ru": "нуждаться в чём-либо",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "percontari, sciscitari",
+   "ru": "расспрашивать, вопрошать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "poscere, postulare et reposcere vel requirere",
+   "ru": "требовать, взыскивать",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "contendere, operam dare, studere",
+   "ru": "стараться, стремиться",
+   "late": false
   }
  ]
 }

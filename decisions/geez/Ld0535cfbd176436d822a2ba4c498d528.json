@@ -1,42 +1,61 @@
 {
-  "key": "Ld0535cfbd176436d822a2ba4c498d528",
-  "n": "7547",
-  "head": "ዘርአ",
-  "kind": "word",
-  "display": "zarea",
-  "senses": [
-    {
-      "id": "sow",
-      "ru": "сеять",
-      "stems": [
-        "сея",
-        "сеют",
-        "посе",
-        "посея"
-      ],
-      "gloss": "сеять (Дильман I,1: semen spargere, seminare, serere)",
-      "evidence": [
-        "1En.67.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман I,1. Греч. 10:19 σπόρος. 26.11.2026: 10:19 ዘይዘራእ и 62:8 ወይዘራእ — пассив ተዘርአ n=7548 (be-sown), не этот глагол (2-я проверка разметки Gemini).",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "Opus по аудиту Gemini 01 (25.11): 67:3 ወእዘርኦሙ «и посею их»"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "opus",
-      "change": "Opus по 2-й проверке разметки Gemini (26.11): свидетельство 1En.10.19 снято (там пассив n=7548)"
-    }
-  ]
+ "key": "Ld0535cfbd176436d822a2ba4c498d528",
+ "n": "7547",
+ "head": "ዘርአ",
+ "kind": "word",
+ "display": "zarea",
+ "senses": [
+  {
+   "id": "sow",
+   "ru": "сеять",
+   "stems": [
+    "сея",
+    "сеют",
+    "посе",
+    "посея"
+   ],
+   "gloss": "сеять (Дильман I,1: semen spargere, seminare, serere)",
+   "evidence": [
+    "1En.67.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман I,1. Греч. 10:19 σπόρος. 26.11.2026: 10:19 ዘይዘራእ и 62:8 ወይዘራእ — пассив ተዘርአ n=7548 (be-sown), не этот глагол (2-я проверка разметки Gemini).",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "Opus по аудиту Gemini 01 (25.11): 67:3 ወእዘርኦሙ «и посею их»"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "opus",
+   "change": "Opus по 2-й проверке разметки Gemini (26.11): свидетельство 1En.10.19 снято (там пассив n=7548)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "semen immittere feminis, seminare, fecundare",
+   "ru": "оплодотворять",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "spargere, dispergere, disseminare",
+   "ru": "рассыпать, рассеивать",
+   "late": false
+  }
+ ]
 }

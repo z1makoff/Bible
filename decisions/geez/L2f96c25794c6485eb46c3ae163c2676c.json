@@ -35,6 +35,61 @@
    "date": "2026-11-08",
    "by": "grok",
    "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "ratio loquendi i.e. lingua, dialectus, locutio",
+   "ru": "язык, наречие",
+   "late": false
+  },
+  {
+   "p": "2aα",
+   "lat": "mandatum",
+   "ru": "повеление, приказ",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "relatio, enarratio, sermocinatio, interpretatio",
+   "ru": "повествование, рассказ, толкование",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "meditatio",
+   "ru": "размышление",
+   "late": false
+  },
+  {
+   "p": "2f",
+   "lat": "fabula, dicterium, proverbium, id quod in ore vulgi est",
+   "ru": "притча, поговорка, предмет пересудов",
+   "late": false
+  },
+  {
+   "p": "2g",
+   "lat": "rumor, fama",
+   "ru": "слух, молва",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "res gesta, factum",
+   "ru": "событие, деяние, дело",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "causa (forensis)",
+   "ru": "судебное дело, тяжба",
+   "late": false
   }
  ]
 }

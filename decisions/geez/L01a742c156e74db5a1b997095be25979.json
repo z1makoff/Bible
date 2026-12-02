@@ -24,6 +24,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "sobrius, νηφάλιος",
+   "ru": "трезвый, воздержанный",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "philosophus",
+   "ru": "философ",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "medicus",
+   "ru": "врач, лекарь",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "peritus vaticinandi vel incantandi, σοφισταί, Χαλδαῖοι",
+   "ru": "волхв, маг, прорицатель",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "peritus, gnarus, sciens",
+   "ru": "искусный мастер, знаток",
+   "late": false
   }
  ]
 }

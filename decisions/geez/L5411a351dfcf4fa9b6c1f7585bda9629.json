@@ -24,6 +24,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "paratio, praeparatio, ἑτοιμασία",
+   "ru": "приготовление, устроение",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "decus, honor, δόξα",
+   "ru": "слава, честь",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "commodum, συμφέρον",
+   "ru": "польза, выгода",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "affluentia rerum bonarum, fortunae, prosperitas, felicitas",
+   "ru": "изобилие, благоденствие, благополучие",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "amoenitas, laetitia, jucunditas, voluptas, deliciae, τρυφή",
+   "ru": "наслаждение, радость, роскошь, блаженство",
+   "late": false
   }
  ]
 }

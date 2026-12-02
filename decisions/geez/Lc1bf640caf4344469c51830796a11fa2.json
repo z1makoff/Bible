@@ -1,29 +1,48 @@
 {
-  "key": "Lc1bf640caf4344469c51830796a11fa2",
-  "n": "6793",
-  "head": "ወግር",
-  "kind": "word",
-  "display": "wager",
-  "senses": [
-    {
-      "id": "hill",
-      "ru": "холм",
-      "stems": [
-        "холм"
-      ],
-      "gloss": "холм",
-      "evidence": [
-        "1En.1.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Высота-святилище здесь не нужна: холмы рядом с горами.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lc1bf640caf4344469c51830796a11fa2",
+ "n": "6793",
+ "head": "ወግር",
+ "kind": "word",
+ "display": "wager",
+ "senses": [
+  {
+   "id": "hill",
+   "ru": "холм",
+   "stems": [
+    "холм"
+   ],
+   "gloss": "холм",
+   "evidence": [
+    "1En.1.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Высота-святилище здесь не нужна: холмы рядом с горами.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "in specie: delubra in collibus exstructa (בָּמוֹת)",
+   "ru": "высоты, капища на высотах",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "scopuli maris",
+   "ru": "морские скалы, утёсы",
+   "late": false
+  }
+ ]
 }

@@ -53,6 +53,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "новое значение each «каждый» (56:3 ፩፩; Дильман [b] называет удвоение ፩፩: singuli, unusquisque); прежнее значение one не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "passim: primus, in numerandis annis",
+   "ru": "первый (в счёте лет)",
+   "late": false
+  },
+  {
+   "p": "kα",
+   "lat": "አሐተ፡ semel",
+   "ru": "однажды, раз",
+   "late": false
   }
  ]
 }

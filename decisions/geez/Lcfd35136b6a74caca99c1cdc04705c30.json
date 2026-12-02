@@ -1,51 +1,82 @@
 {
-  "key": "Lcfd35136b6a74caca99c1cdc04705c30",
-  "n": "2240",
-  "head": "አርአየ",
-  "kind": "word",
-  "display": "areaya",
-  "senses": [
-    {
-      "id": "show",
-      "ru": "показать",
-      "stems": [
-        "показ",
-        "покаж"
-      ],
-      "gloss": "показать",
-      "evidence": [
-        "1En.1.2"
-      ]
-    },
-    {
-      "id": "inform",
-      "ru": "извещать",
-      "stems": [
-        "извещ"
-      ],
-      "gloss": "извещать, давать знать (Дильман 1.d: notum facere, certiorem reddere: አርእየኒ ወኣእምር γνώρισόν μοι Jer. 11,17; etiam cum በእንተ rei Hen. 22,12)",
-      "evidence": [
-        "1En.22.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "15.11.2026: 22:12 ለእለ ያርእዩ በእንተ ሕጒለት: «извещают о гибели» (греч. ἐμφανίζουσιν περὶ ἀπωλείας). Прежняя карточка знала только show (1:2); стих назван в пункте d (расхождение п.7 отчёта).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "новый смысл inform «извещать» (Дильман 2240.1.d notum facere: «etiam cum በእንተ rei Hen. 22,12» назван)"
-    },
-    {
-      "date": "2026-11-21",
-      "by": "claude",
-      "change": "основа «покаж» для формы в 1En 50 (значение «show» не изменено)"
-    }
-  ]
+ "key": "Lcfd35136b6a74caca99c1cdc04705c30",
+ "n": "2240",
+ "head": "አርአየ",
+ "kind": "word",
+ "display": "areaya",
+ "senses": [
+  {
+   "id": "show",
+   "ru": "показать",
+   "stems": [
+    "показ",
+    "покаж"
+   ],
+   "gloss": "показать",
+   "evidence": [
+    "1En.1.2"
+   ]
+  },
+  {
+   "id": "inform",
+   "ru": "извещать",
+   "stems": [
+    "извещ"
+   ],
+   "gloss": "извещать, давать знать (Дильман 1.d: notum facere, certiorem reddere: አርእየኒ ወኣእምር γνώρισόν μοι Jer. 11,17; etiam cum በእንተ rei Hen. 22,12)",
+   "evidence": [
+    "1En.22.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "15.11.2026: 22:12 ለእለ ያርእዩ በእንተ ሕጒለት: «извещают о гибели» (греч. ἐμφανίζουσιν περὶ ἀπωλείας). Прежняя карточка знала только show (1:2); стих назван в пункте d (расхождение п.7 отчёта).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "новый смысл inform «извещать» (Дильман 2240.1.d notum facere: «etiam cum በእንተ rei Hen. 22,12» назван)"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "основа «покаж» для формы в 1En 50 (значение «show» не изменено)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "visibilem reddere",
+   "ru": "сделать видимым",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "manifestum facere, revelare; ἐγύμνωσε",
+   "ru": "открыть, обнажить, возвестить",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "afficere aliquem re (erzeigen)",
+   "ru": "дать испытать, оказать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "lumen perfundere (ut videre possis), lucere (scheinen)",
+   "ru": "светить, озарять",
+   "late": false
+  }
+ ]
 }

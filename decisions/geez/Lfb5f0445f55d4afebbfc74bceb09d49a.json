@@ -1,31 +1,37 @@
 {
-  "key": "Lfb5f0445f55d4afebbfc74bceb09d49a",
-  "n": "5904",
-  "head": "እጐልት",
-  "kind": "word",
-  "display": "egwalet",
-  "senses": [
-    {
-      "id": "heifer",
-      "ru": "тёлка",
-      "stems": [
-        "тёлк",
-        "тёлок"
-      ],
-      "gloss": "тёлка (Дильман 5904: vitula, juvenca — እጐልት እምውስተ አልህምት Jes. 7,21; collective: Hen. 85,8)",
-      "evidence": [
-        "1En.85.8",
-        "Dillmann: Jes. 7,21"
-      ]
-    }
-  ],
-  "notes": "Дильман 5904 እጐልት fem.: vitula, juvenca — Lev. 22,27; Num. 19,2; collective Hen. 85,8 (назван); Pl. Hen. 86,4. Графика ዕጐልት (85:6, 85:8). Одно значение. Три пробы: не добавляет, не теряет, не выбирает. То же слово, что עֶגְלָה (ВЗ eglah 5697a «тёлка»). «Телёнок» — taewa n=9012.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 85 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "Lfb5f0445f55d4afebbfc74bceb09d49a",
+ "n": "5904",
+ "head": "እጐልት",
+ "kind": "word",
+ "display": "egwalet",
+ "senses": [
+  {
+   "id": "heifer",
+   "ru": "тёлка",
+   "stems": [
+    "тёлк",
+    "тёлок"
+   ],
+   "gloss": "тёлка (Дильман 5904: vitula, juvenca — እጐልት እምውስተ አልህምት Jes. 7,21; collective: Hen. 85,8)",
+   "evidence": [
+    "1En.85.8",
+    "Dillmann: Jes. 7,21"
+   ]
+  }
+ ],
+ "notes": "Дильман 5904 እጐልት fem.: vitula, juvenca — Lev. 22,27; Num. 19,2; collective Hen. 85,8 (назван); Pl. Hen. 86,4. Графика ዕጐልት (85:6, 85:8). Одно значение. Три пробы: не добавляет, не теряет, не выбирает. То же слово, что עֶגְלָה (ВЗ eglah 5697a «тёлка»). «Телёнок» — taewa n=9012.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 85 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

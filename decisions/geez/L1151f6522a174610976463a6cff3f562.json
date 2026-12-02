@@ -1,29 +1,48 @@
 {
-  "key": "L1151f6522a174610976463a6cff3f562",
-  "n": "5236",
-  "head": "ተነግፈ",
-  "kind": "word",
-  "display": "tanagefa",
-  "senses": [
-    {
-      "id": "fall",
-      "ru": "опадать",
-      "stems": [
-        "опад"
-      ],
-      "gloss": "опадать",
-      "evidence": [
-        "1En.3.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L1151f6522a174610976463a6cff3f562",
+ "n": "5236",
+ "head": "ተነግፈ",
+ "kind": "word",
+ "display": "tanagefa",
+ "senses": [
+  {
+   "id": "fall",
+   "ru": "опадать",
+   "stems": [
+    "опад"
+   ],
+   "gloss": "опадать",
+   "evidence": [
+    "1En.3.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "excuti, decuti",
+   "ru": "быть стряхнутым, сбитым",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "folia sua dejicere, foliis nudari",
+   "ru": "сбрасывать листву, обнажаться (о деревьях)",
+   "late": false
+  }
+ ]
 }

@@ -1,37 +1,62 @@
 {
-  "key": "L7afc77c720954eeba5c81cd750c540e7",
-  "n": "6824",
-  "head": "አውገዘ",
-  "kind": "word",
-  "display": "awegaza",
-  "senses": [
-    {
-      "id": "curse-bind",
-      "ru": "заклясть",
-      "stems": [
-        "заклян",
-        "заклял",
-        "заклясть",
-        "закли"
-      ],
-      "gloss": "заклясть, предать заклятию (Дильман II,2: exsecrari, diris devovere; Hen. 6,5; 95,4)",
-      "evidence": [
-        "1En.6.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман II,2 называет Hen. 6,5. Как евр. alah (423) «заклятие»: связывание клятвой под страхом проклятия. «Проклясть» занято qelalah/arar. Греч. ἀνεθεμάτισαν.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы закли к значению curse-bind (формы глав 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L7afc77c720954eeba5c81cd750c540e7",
+ "n": "6824",
+ "head": "አውገዘ",
+ "kind": "word",
+ "display": "awegaza",
+ "senses": [
+  {
+   "id": "curse-bind",
+   "ru": "заклясть",
+   "stems": [
+    "заклян",
+    "заклял",
+    "заклясть",
+    "закли"
+   ],
+   "gloss": "заклясть, предать заклятию (Дильман II,2: exsecrari, diris devovere; Hen. 6,5; 95,4)",
+   "evidence": [
+    "1En.6.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман II,2 называет Hen. 6,5. Как евр. alah (423) «заклятие»: связывание клятвой под страхом проклятия. «Проклясть» занято qelalah/arar. Греч. ἀνεθεμάτισαν.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы закли к значению curse-bind (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "excommunicare, interdicere, anathematizare",
+   "ru": "отлучать (от церкви/общины), предавать анафеме",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "in specie: diabolum ... ያውግዝ፡ ሰይጣነ፡",
+   "ru": "отрекаться (от сатаны при крещении)",
+   "late": true
+  },
+  {
+   "p": "3",
+   "lat": "interdicere i.e. vetare",
+   "ru": "запрещать",
+   "late": false
+  }
+ ]
 }

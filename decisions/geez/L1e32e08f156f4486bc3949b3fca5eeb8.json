@@ -1,29 +1,96 @@
 {
-  "key": "L1e32e08f156f4486bc3949b3fca5eeb8",
-  "n": "4114",
-  "head": "ቤት",
-  "kind": "word",
-  "display": "bet",
-  "senses": [
-    {
-      "id": "house",
-      "ru": "дом",
-      "stems": [
-        "дом"
-      ],
-      "gloss": "дом (Дильман 1: domus, domicilium)",
-      "evidence": [
-        "1En.10.13"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как bayit (1004b) «дом».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L1e32e08f156f4486bc3949b3fca5eeb8",
+ "n": "4114",
+ "head": "ቤት",
+ "kind": "word",
+ "display": "bet",
+ "senses": [
+  {
+   "id": "house",
+   "ru": "дом",
+   "stems": [
+    "дом"
+   ],
+   "gloss": "дом (Дильман 1: domus, domicilium)",
+   "evidence": [
+    "1En.10.13"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как bayit (1004b) «дом».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 10 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "tentorium: አብያት፡ σκηνώματα",
+   "ru": "шатёр, скиния",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "domus regia, palatium, arx",
+   "ru": "дворец, крепость",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "aedes, templum Dei deorumve",
+   "ru": "храм",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "ecclesia (tam aedificium quam congregatio fidelium)",
+   "ru": "церковь",
+   "late": true
+  },
+  {
+   "p": "1.e.α",
+   "lat": "conclave, cubiculum; τὸ παστοφόριον",
+   "ru": "комната, покой, кладовая",
+   "late": false
+  },
+  {
+   "p": "1.e.β",
+   "lat": "cella, cellula monachorum",
+   "ru": "келья",
+   "late": true
+  },
+  {
+   "p": "1.e.γ",
+   "lat": "aedicula, sacellum ecclesiae",
+   "ru": "часовня, придел",
+   "late": true
+  },
+  {
+   "p": "2.a",
+   "lat": "familia; prosapia, progenies, gens",
+   "ru": "семья, род, потомство",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "res familiaris",
+   "ru": "имущество, хозяйство",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "receptaculum, theca; vagina gladii; manubrium",
+   "ru": "вместилище, футляр, ножны, рукоять",
+   "late": false
+  }
+ ]
 }

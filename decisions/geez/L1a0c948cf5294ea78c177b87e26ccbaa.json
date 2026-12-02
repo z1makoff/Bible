@@ -1,45 +1,88 @@
 {
-  "key": "L1a0c948cf5294ea78c177b87e26ccbaa",
-  "n": "7419",
-  "head": "ዕፅ",
-  "kind": "word",
-  "display": "ed",
-  "senses": [
-    {
-      "id": "tree",
-      "ru": "дерево",
-      "stems": [
-        "дерев"
-      ],
-      "gloss": "дерево",
-      "evidence": [
-        "1En.3.1"
-      ]
-    },
-    {
-      "id": "timber",
-      "ru": "древесина",
-      "stems": [
-        "древес"
-      ],
-      "gloss": "древесина (Дильман 7419 п.b: ዕፀው caesa ad urendum vel ad aedificandum — Hen. 67,2)",
-      "evidence": [
-        "1En.67.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "67:2: п.b «… vel ad aedificandum Hen. 67,2» — новое значение timber «древесина»; tree (п.1) не тронуто"
-    }
-  ]
+ "key": "L1a0c948cf5294ea78c177b87e26ccbaa",
+ "n": "7419",
+ "head": "ዕፅ",
+ "kind": "word",
+ "display": "ed",
+ "senses": [
+  {
+   "id": "tree",
+   "ru": "дерево",
+   "stems": [
+    "дерев"
+   ],
+   "gloss": "дерево",
+   "evidence": [
+    "1En.3.1"
+   ]
+  },
+  {
+   "id": "timber",
+   "ru": "древесина",
+   "stems": [
+    "древес"
+   ],
+   "gloss": "древесина (Дильман 7419 п.b: ዕፀው caesa ad urendum vel ad aedificandum — Hen. 67,2)",
+   "evidence": [
+    "1En.67.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "67:2: п.b «… vel ad aedificandum Hen. 67,2» — новое значение timber «древесина»; tree (п.1) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "frutex, arbuscula, φυτά",
+   "ru": "куст, кустарник, растение",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "patibulum, crux",
+   "ru": "виселица, крест",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "fustis, pertica, contus ... hastile",
+   "ru": "палка, шест, древко",
+   "late": false
+  },
+  {
+   "p": "5b",
+   "lat": "in specie ዕፀው፡ ligna ad comburendum caesa",
+   "ru": "дрова",
+   "late": false
+  },
+  {
+   "p": "5d",
+   "lat": "i.q. أَلْعُودُ cithara, lyra",
+   "ru": "лютня, кифара (уд)",
+   "late": true
+  },
+  {
+   "p": "6",
+   "lat": "sors",
+   "ru": "жребий",
+   "late": false
+  }
+ ]
 }

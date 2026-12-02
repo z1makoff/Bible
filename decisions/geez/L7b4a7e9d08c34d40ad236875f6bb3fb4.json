@@ -1,29 +1,35 @@
 {
-  "key": "L7b4a7e9d08c34d40ad236875f6bb3fb4",
-  "n": "4709",
-  "head": "ኅጸር",
-  "kind": "word",
-  "display": "khetsar",
-  "senses": [
-    {
-      "id": "brevity",
-      "ru": "краткость",
-      "stems": [
-        "кратк"
-      ],
-      "gloss": "краткость (Дильман 4709 ኅጸር: brevitas, Hen. 72,23; F.N. 37)",
-      "evidence": [
-        "1En.72.33"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4709 ኅጸር: «subst. brevitas, Hen. 72,23» — в нумерации ed1 слово стоит в 72:33 (сдвиг Дильмана на 10 стихов: ed1 72:33 — «ወኑኃ ለዕለት ወለሌሊት ወኅጸራ»); named по слову. Одно значение.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L7b4a7e9d08c34d40ad236875f6bb3fb4",
+ "n": "4709",
+ "head": "ኅጸር",
+ "kind": "word",
+ "display": "khetsar",
+ "senses": [
+  {
+   "id": "brevity",
+   "ru": "краткость",
+   "stems": [
+    "кратк"
+   ],
+   "gloss": "краткость (Дильман 4709 ኅጸር: brevitas, Hen. 72,23; F.N. 37)",
+   "evidence": [
+    "1En.72.33"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4709 ኅጸር: «subst. brevitas, Hen. 72,23» — в нумерации ed1 слово стоит в 72:33 (сдвиг Дильмана на 10 стихов: ed1 72:33 — «ወኑኃ ለዕለት ወለሌሊት ወኅጸራ»); named по слову. Одно значение.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

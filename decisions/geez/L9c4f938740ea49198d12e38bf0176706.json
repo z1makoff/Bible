@@ -1,61 +1,86 @@
 {
-  "key": "L9c4f938740ea49198d12e38bf0176706",
-  "n": "4333",
-  "head": "ተክል",
-  "kind": "word",
-  "display": "takel",
-  "senses": [
-    {
-      "id": "plant-n",
-      "ru": "растение",
-      "stems": [
-        "растен"
-      ],
-      "gloss": "растение, насаждение (Дильман 3: ተክለ ጽድቅ — Kuf. 16; Hen. 10,16; 93,2)",
-      "evidence": [
-        "1En.10.16"
-      ]
-    },
-    {
-      "id": "instead",
-      "ru": "вместо",
-      "stems": [
-        "вместо"
-      ],
-      "gloss": "вместо (Дильман 4333 п.4: pro vel loco — Hen. 89,39)",
-      "evidence": [
-        "1En.89.39"
-      ]
-    },
-    {
-      "id": "stake",
-      "ru": "кол",
-      "stems": [
-        "кол"
-      ],
-      "gloss": "кол (Дильман 4333 п.1: paxillus — Hen. 90,28)",
-      "evidence": [
-        "1En.90.28"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3 называет Hen. 10,16 и 93,2. Греч. 10:16 τὸ φυτόν «растение».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение instead «вместо» (вместо (Дильман 4333 п.4: pro vel loco — Hen. 89,39); главы 86–108, Opus, черновик)"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение stake «кол» (кол (Дильман 4333 п.1: paxillus — Hen. 90,28); главы 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L9c4f938740ea49198d12e38bf0176706",
+ "n": "4333",
+ "head": "ተክል",
+ "kind": "word",
+ "display": "takel",
+ "senses": [
+  {
+   "id": "plant-n",
+   "ru": "растение",
+   "stems": [
+    "растен"
+   ],
+   "gloss": "растение, насаждение (Дильман 3: ተክለ ጽድቅ — Kuf. 16; Hen. 10,16; 93,2)",
+   "evidence": [
+    "1En.10.16"
+   ]
+  },
+  {
+   "id": "instead",
+   "ru": "вместо",
+   "stems": [
+    "вместо"
+   ],
+   "gloss": "вместо (Дильман 4333 п.4: pro vel loco — Hen. 89,39)",
+   "evidence": [
+    "1En.89.39"
+   ]
+  },
+  {
+   "id": "stake",
+   "ru": "кол",
+   "stems": [
+    "кол"
+   ],
+   "gloss": "кол (Дильман 4333 п.1: paxillus — Hen. 90,28)",
+   "evidence": [
+    "1En.90.28"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3 называет Hen. 10,16 и 93,2. Греч. 10:16 τὸ φυτόν «растение».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение instead «вместо» (вместо (Дильман 4333 п.4: pro vel loco — Hen. 89,39); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение stake «кол» (кол (Дильман 4333 п.1: paxillus — Hen. 90,28); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "plantatio, plantarium",
+   "ru": "насаждение, сад, питомник",
+   "late": false
+  },
+  {
+   "p": "3 (eccl.)",
+   "lat": "neophytus 1 Tim. 3,6; F.N. 5",
+   "ru": "новообращённый (неофит)",
+   "late": true
+  },
+  {
+   "p": "4",
+   "lat": "id quod compensationis causa substituitur (Ersatz)",
+   "ru": "замена, возмещение",
+   "late": false
+  }
+ ]
 }

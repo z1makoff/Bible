@@ -1,29 +1,42 @@
 {
-  "key": "Le827a3dba49140aaaf98591419040a4a",
-  "n": "8702",
-  "head": "ነጐድጓድ",
-  "kind": "word",
-  "display": "nagwadegwad",
-  "senses": [
-    {
-      "id": "thunder",
-      "ru": "гром",
-      "stems": [
-        "гром"
-      ],
-      "gloss": "гром (Дильман 2: tonitru; Hen. 17,3)",
-      "evidence": [
-        "1En.17.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 8702.2: tonitru (Пс 76,17; Hen. 17,3). Пункт 1 pultatio — другое (инфинитив).",
-  "history": [
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "создано по главам 17–19"
-    }
-  ]
+ "key": "Le827a3dba49140aaaf98591419040a4a",
+ "n": "8702",
+ "head": "ነጐድጓድ",
+ "kind": "word",
+ "display": "nagwadegwad",
+ "senses": [
+  {
+   "id": "thunder",
+   "ru": "гром",
+   "stems": [
+    "гром"
+   ],
+   "gloss": "гром (Дильман 2: tonitru; Hen. 17,3)",
+   "evidence": [
+    "1En.17.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 8702.2: tonitru (Пс 76,17; Hen. 17,3). Пункт 1 pultatio — другое (инфинитив).",
+ "history": [
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "создано по главам 17–19"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "pultatio",
+   "ru": "стук (в дверь)",
+   "late": false
+  }
+ ]
 }

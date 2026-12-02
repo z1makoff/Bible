@@ -1,29 +1,42 @@
 {
-  "key": "Lcedff978321e4376adc8ede807c9d307",
-  "n": "9884",
-  "head": "ፈርሀ",
-  "kind": "word",
-  "display": "fareha",
-  "senses": [
-    {
-      "id": "fear",
-      "ru": "бояться",
-      "stems": [
-        "бо"
-      ],
-      "gloss": "бояться",
-      "evidence": [
-        "1En.1.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lcedff978321e4376adc8ede807c9d307",
+ "n": "9884",
+ "head": "ፈርሀ",
+ "kind": "word",
+ "display": "fareha",
+ "senses": [
+  {
+   "id": "fear",
+   "ru": "бояться",
+   "stems": [
+    "бо"
+   ],
+   "gloss": "бояться",
+   "evidence": [
+    "1En.1.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "vereri, revereri",
+   "ru": "благоговеть, почитать",
+   "late": false
+  }
+ ]
 }

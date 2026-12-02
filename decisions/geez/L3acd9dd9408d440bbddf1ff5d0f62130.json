@@ -1,34 +1,119 @@
 {
-  "key": "L3acd9dd9408d440bbddf1ff5d0f62130",
-  "n": "2129",
-  "head": "ረሰየ",
-  "kind": "word",
-  "display": "rasaya",
-  "senses": [
-    {
-      "id": "commit",
-      "ru": "совершать",
-      "stems": [
-        "соверш"
-      ],
-      "gloss": "делать, совершать",
-      "evidence": [
-        "1En.1.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман ставит Hen. 1,9 в «делать, совершать» (commit). В 15:7 статья даёт и ponere, и facere: одного русского нет, место оставлено латиницей rasaya. Смысл не выбирался.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "grok",
-      "change": "Правка 45, 13.11.2026: 15:7 оставлен латиницей rasaya. Дильман на этом стихе не сводит ponere и facere к одному русскому. commit «совершать» (Hen. 1,9) не стёрт."
-    }
-  ]
+ "key": "L3acd9dd9408d440bbddf1ff5d0f62130",
+ "n": "2129",
+ "head": "ረሰየ",
+ "kind": "word",
+ "display": "rasaya",
+ "senses": [
+  {
+   "id": "commit",
+   "ru": "совершать",
+   "stems": [
+    "соверш"
+   ],
+   "gloss": "делать, совершать",
+   "evidence": [
+    "1En.1.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман ставит Hen. 1,9 в «делать, совершать» (commit). В 15:7 статья даёт и ponere, и facere: одного русского нет, место оставлено латиницей rasaya. Смысл не выбирался.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "grok",
+   "change": "Правка 45, 13.11.2026: 15:7 оставлен латиницей rasaya. Дильман на этом стихе не сводит ponere и facere к одному русскому. commit «совершать» (Hen. 1,9) не стёрт."
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 13 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "ponere, injicere, indere, admovere",
+   "ru": "класть, помещать, надевать, налагать",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "transponere, transferre",
+   "ru": "переносить, переводить",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "constituere, praeponere, praeficere",
+   "ru": "назначать, поставлять",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "c. ታሕተ፡ subdere, subjicere",
+   "ru": "подчинять, покорять",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "vestes applicare, induere",
+   "ru": "надевать (одежду)",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "parare, praeparare",
+   "ru": "готовить, приготовлять, устроять",
+   "late": false
+  },
+  {
+   "p": "1.g",
+   "lat": "imputare; excusare aliquem",
+   "ru": "вменять, извинять",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "aestimare, censere, putare, aequiparare",
+   "ru": "считать, почитать, оценивать",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "habere vel tractare aliquem pro vel tamquam",
+   "ru": "обращаться как с, принимать за",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "declarare",
+   "ru": "объявлять, признавать кем-либо",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "simulare",
+   "ru": "притворяться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "facere vel reddere aliquem talem, convertere rem in rem",
+   "ru": "делать каким-либо, превращать, заставлять",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "mali quid inferre alicui, afficere aliquem re",
+   "ru": "причинять (зло, вред) кому-либо",
+   "late": false
+  }
+ ]
 }

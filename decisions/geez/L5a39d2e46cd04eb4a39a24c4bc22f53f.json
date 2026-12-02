@@ -1,30 +1,67 @@
 {
-  "key": "L5a39d2e46cd04eb4a39a24c4bc22f53f",
-  "n": "1310",
-  "head": "ተመስወ",
-  "kind": "word",
-  "display": "tamasewa",
-  "senses": [
-    {
-      "id": "melt",
-      "ru": "таять",
-      "stems": [
-        "тая",
-        "та"
-      ],
-      "gloss": "таять",
-      "evidence": [
-        "1En.1.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L5a39d2e46cd04eb4a39a24c4bc22f53f",
+ "n": "1310",
+ "head": "ተመስወ",
+ "kind": "word",
+ "display": "tamasewa",
+ "senses": [
+  {
+   "id": "melt",
+   "ru": "таять",
+   "stems": [
+    "тая",
+    "та"
+   ],
+   "gloss": "таять",
+   "evidence": [
+    "1En.1.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "liquefieri, liquescere (de metallo)",
+   "ru": "плавиться (о металле)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "diffluere, dissolvi, dilabi, tabescere",
+   "ru": "разлагаться, истаивать, разрушаться, угасать",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "ad manus remissas",
+   "ru": "ослабевать, опускаться (о руках)",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "ad animum demissum vel pavore, moerore, pudore",
+   "ru": "падать духом, робеть, скорбеть",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "ad animum dissolutum libidinibus",
+   "ru": "распускаться в похоти",
+   "late": false
+  }
+ ]
 }

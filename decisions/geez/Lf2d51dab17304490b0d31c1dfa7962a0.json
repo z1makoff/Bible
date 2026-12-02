@@ -1,29 +1,48 @@
 {
-  "key": "Lf2d51dab17304490b0d31c1dfa7962a0",
-  "n": "1744",
-  "head": "ሠርሐ",
-  "kind": "word",
-  "display": "sareha",
-  "senses": [
-    {
-      "id": "prosper",
-      "ru": "благоденствовать",
-      "stems": [
-        "благоден"
-      ],
-      "gloss": "благоденствовать",
-      "evidence": [
-        "1En.1.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lf2d51dab17304490b0d31c1dfa7962a0",
+ "n": "1744",
+ "head": "ሠርሐ",
+ "kind": "word",
+ "display": "sareha",
+ "senses": [
+  {
+   "id": "prosper",
+   "ru": "благоденствовать",
+   "stems": [
+    "благоден"
+   ],
+   "gloss": "благоденствовать",
+   "evidence": [
+    "1En.1.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "prosperum successum dare, prosperare, secundare",
+   "ru": "даровать успех, благопоспешать, устроить успешно",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "conjicio: successum deprecari vel imprecari",
+   "ru": "испрашивать благопоспешение, благословлять (в литургии)",
+   "late": true
+  }
+ ]
 }

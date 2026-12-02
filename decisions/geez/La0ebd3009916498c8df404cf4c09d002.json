@@ -1,31 +1,56 @@
 {
-  "key": "La0ebd3009916498c8df404cf4c09d002",
-  "n": "9875",
-  "head": "ተፈሥሐ",
-  "kind": "word",
-  "display": "tafaseha",
-  "senses": [
-    {
-      "id": "rejoice",
-      "ru": "радоваться",
-      "stems": [
-        "радо",
-        "рад"
-      ],
-      "gloss": "радоваться (Дильман 1: gaudere, laetari; Sa называет Hen. 12,5 — наш 12:6)",
-      "evidence": [
-        "1En.12.6",
-        "1En.25.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Существительное ፍሥሐ — «радость». Дильман Sa: c. በ. В геэзе 12:6 отрицание; греч. χαίρουσιν без отрицания.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "grok",
-      "change": "черновик по главам 12–16"
-    }
-  ]
+ "key": "La0ebd3009916498c8df404cf4c09d002",
+ "n": "9875",
+ "head": "ተፈሥሐ",
+ "kind": "word",
+ "display": "tafaseha",
+ "senses": [
+  {
+   "id": "rejoice",
+   "ru": "радоваться",
+   "stems": [
+    "радо",
+    "рад"
+   ],
+   "gloss": "радоваться (Дильман 1: gaudere, laetari; Sa называет Hen. 12,5 — наш 12:6)",
+   "evidence": [
+    "1En.12.6",
+    "1En.25.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Существительное ፍሥሐ — «радость». Дильман Sa: c. በ. В геэзе 12:6 отрицание; греч. χαίρουσιν без отрицания.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "grok",
+   "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "se oblectare vel cum gaudio frui aliqua re",
+   "ru": "наслаждаться, услаждаться чем-либо",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "gaudere casu, infortunio alicujus ... ἐπιχαίρειν",
+   "ru": "злорадствовать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "pass.: solatio affici ... εὐαγγελίζεσθαι, παρακαλεῖσθαι",
+   "ru": "утешаться; принимать благую весть",
+   "late": false
+  }
+ ]
 }

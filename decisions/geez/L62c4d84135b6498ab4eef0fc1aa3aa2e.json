@@ -1,29 +1,60 @@
 {
-  "key": "L62c4d84135b6498ab4eef0fc1aa3aa2e",
-  "n": "4269",
-  "head": "ተርፈ",
-  "kind": "word",
-  "display": "tarefa",
-  "senses": [
-    {
-      "id": "be-left",
-      "ru": "оставаться",
-      "stems": [
-        "оста"
-      ],
-      "gloss": "оставаться (Дильман 4269 п.1: reliquum esse vel fieri, superesse, residuum esse, restare)",
-      "evidence": [
-        "1En.73.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4269 ተርፈ п.1: reliquum esse vel fieri, superesse (a), redundare (b), reliquum vel residuum esse (c, in arithmetica), relictum esse (d); п.2 remanere. 73:8 стих не назван (Hen. 83,8). Русское «оставаться» покрывает п.1.a, c, d; п.1.b redundare («избыточествовать») и п.2 remanere («оставаться на месте») — другие, в ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L62c4d84135b6498ab4eef0fc1aa3aa2e",
+ "n": "4269",
+ "head": "ተርፈ",
+ "kind": "word",
+ "display": "tarefa",
+ "senses": [
+  {
+   "id": "be-left",
+   "ru": "оставаться",
+   "stems": [
+    "оста"
+   ],
+   "gloss": "оставаться (Дильман 4269 п.1: reliquum esse vel fieri, superesse, residuum esse, restare)",
+   "evidence": [
+    "1En.73.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4269 ተርፈ п.1: reliquum esse vel fieri, superesse (a), redundare (b), reliquum vel residuum esse (c, in arithmetica), relictum esse (d); п.2 remanere. 73:8 стих не назван (Hen. 83,8). Русское «оставаться» покрывает п.1.a, c, d; п.1.b redundare («избыточествовать») и п.2 remanere («оставаться на месте») — другие, в ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "superstitem esse",
+   "ru": "уцелеть, пережить",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "redundare, superfluum esse, abundare",
+   "ru": "быть в избытке, преизобиловать",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "paulum abest, quin",
+   "ru": "ещё немного — и, чуть не",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "ዘተርፈ፡ postscriptum in literis",
+   "ru": "приписка в письме (постскриптум)",
+   "late": true
+  }
+ ]
 }

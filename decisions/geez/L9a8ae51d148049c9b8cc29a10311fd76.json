@@ -1,31 +1,50 @@
 {
-  "key": "L9a8ae51d148049c9b8cc29a10311fd76",
-  "n": "3683",
-  "head": "ቈጽል",
-  "kind": "word",
-  "display": "qwasel",
-  "senses": [
-    {
-      "id": "leaf",
-      "ru": "лист",
-      "stems": [
-        "лист"
-      ],
-      "gloss": "лист",
-      "evidence": [
-        "1En.3.1",
-        "1En.24.4",
-        "1En.24.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L9a8ae51d148049c9b8cc29a10311fd76",
+ "n": "3683",
+ "head": "ቈጽል",
+ "kind": "word",
+ "display": "qwasel",
+ "senses": [
+  {
+   "id": "leaf",
+   "ru": "лист",
+   "stems": [
+    "лист"
+   ],
+   "gloss": "лист",
+   "evidence": [
+    "1En.3.1",
+    "1En.24.4",
+    "1En.24.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "ቈጽለ፡ በለስ፡ (ὄλυνθοι)",
+   "ru": "незрелые смоквы",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "lamina, bractea; στάμνος",
+   "ru": "тонкая пластина, дощечка; сосуд",
+   "late": false
+  }
+ ]
 }

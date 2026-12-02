@@ -1,40 +1,53 @@
 {
-  "key": "L94c17c61462d4a84900d0081fdb05d46",
-  "n": "6990",
-  "head": "አዕረቀ",
-  "kind": "word",
-  "display": "aeraqa",
-  "senses": [
-    {
-      "id": "lay-bare",
-      "ru": "обнажить",
-      "stems": [
-        "обнаж"
-      ],
-      "gloss": "обнажить (Дильман 6990 п.1: nudare, denudare — አዘዘ ከመ ያዕርቅዎ አልባሲሁ Sx. Jac. 9; п.1.b orbare, nudare terram incolis: Hen. 84,5)",
-      "evidence": [
-        "1En.84.5"
-      ]
-    },
-    {
-      "id": "empty-out",
-      "ru": "опустошать",
-      "stems": [
-        "опустош"
-      ],
-      "gloss": "опустошать (Дильман 6990 п.3: vacuefacere, evacuare, exinanire — ከመ ያዕርቅ ነፍሰ ጽምእተ Jes. 32,6)",
-      "evidence": [
-        "Dillmann: Jes. 32,6"
-      ]
-    }
-  ],
-  "notes": "Дильман 6990 አዕረቀ: п.1 nudare, exuere; п.1.a privare; п.1.b orbare, nudare terram incolis — Hen. 84,5 назван; п.2 открыть покров; п.3 опустошить (Jes. 32,6). Три пробы для «обнажить»: не добавляет — «от жителей» (incolis) в тексте нет и в перевод не идёт; не теряет (п.1 — снять одежду, п.1.b — то же переносно); не выбирает — назван п.1.b. «Лишить» (п.1.a) занято akhetea n=4690 — в карточку не вынесено.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 84 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L94c17c61462d4a84900d0081fdb05d46",
+ "n": "6990",
+ "head": "አዕረቀ",
+ "kind": "word",
+ "display": "aeraqa",
+ "senses": [
+  {
+   "id": "lay-bare",
+   "ru": "обнажить",
+   "stems": [
+    "обнаж"
+   ],
+   "gloss": "обнажить (Дильман 6990 п.1: nudare, denudare — አዘዘ ከመ ያዕርቅዎ አልባሲሁ Sx. Jac. 9; п.1.b orbare, nudare terram incolis: Hen. 84,5)",
+   "evidence": [
+    "1En.84.5"
+   ]
+  },
+  {
+   "id": "empty-out",
+   "ru": "опустошать",
+   "stems": [
+    "опустош"
+   ],
+   "gloss": "опустошать (Дильман 6990 п.3: vacuefacere, evacuare, exinanire — ከመ ያዕርቅ ነፍሰ ጽምእተ Jes. 32,6)",
+   "evidence": [
+    "Dillmann: Jes. 32,6"
+   ]
+  }
+ ],
+ "notes": "Дильман 6990 አዕረቀ: п.1 nudare, exuere; п.1.a privare; п.1.b orbare, nudare terram incolis — Hen. 84,5 назван; п.2 открыть покров; п.3 опустошить (Jes. 32,6). Три пробы для «обнажить»: не добавляет — «от жителей» (incolis) в тексте нет и в перевод не идёт; не теряет (п.1 — снять одежду, п.1.b — то же переносно); не выбирает — назван п.1.b. «Лишить» (п.1.a) занято akhetea n=4690 — в карточку не вынесено.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 84 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "transl. privare",
+   "ru": "лишать (чего-либо)",
+   "late": false
+  }
+ ]
 }

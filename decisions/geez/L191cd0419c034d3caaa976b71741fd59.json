@@ -1,29 +1,66 @@
 {
-  "key": "L191cd0419c034d3caaa976b71741fd59",
-  "n": "6438",
-  "head": "ወለት",
-  "kind": "word",
-  "display": "walat",
-  "senses": [
-    {
-      "id": "daughter",
-      "ru": "дочь",
-      "stems": [
-        "доч"
-      ],
-      "gloss": "дочь (Дильман 1: filia; Pl. አዋልድ)",
-      "evidence": [
-        "1En.6.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6438: filia, Pl. አዋልድ (Gen. 6,1 seq.). Греч. θυγατέρες.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L191cd0419c034d3caaa976b71741fd59",
+ "n": "6438",
+ "head": "ወለት",
+ "kind": "word",
+ "display": "walat",
+ "senses": [
+  {
+   "id": "daughter",
+   "ru": "дочь",
+   "stems": [
+    "доч"
+   ],
+   "gloss": "дочь (Дильман 1: filia; Pl. አዋልድ)",
+   "evidence": [
+    "1En.6.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6438: filia, Pl. አዋልድ (Gen. 6,1 seq.). Греч. θυγατέρες.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "neptis",
+   "ru": "внучка",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "nurus",
+   "ru": "невестка, сноха",
+   "late": false
+  },
+  {
+   "p": "3e",
+   "lat": "filiae urbis i.e. vici minores in ejus ditione siti",
+   "ru": "пригородные селения, пригороды",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "puella, adolescentula, mulier",
+   "ru": "девушка, девица, женщина",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "famula, ancilla, serva",
+   "ru": "служанка, рабыня",
+   "late": false
+  }
+ ]
 }

@@ -1,29 +1,48 @@
 {
-  "key": "L243ee3d27a9f4b1dbf648087aea8d6de",
-  "n": "2562",
-  "head": "ስም",
-  "kind": "word",
-  "display": "sem",
-  "senses": [
-    {
-      "id": "name",
-      "ru": "имя",
-      "stems": [
-        "им"
-      ],
-      "gloss": "имя (Дильман 1: nomen)",
-      "evidence": [
-        "1En.6.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как shem (8034) «имя».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L243ee3d27a9f4b1dbf648087aea8d6de",
+ "n": "2562",
+ "head": "ስም",
+ "kind": "word",
+ "display": "sem",
+ "senses": [
+  {
+   "id": "name",
+   "ru": "имя",
+   "stems": [
+    "им"
+   ],
+   "gloss": "имя (Дильман 1: nomen)",
+   "evidence": [
+    "1En.6.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как shem (8034) «имя».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.f",
+   "lat": "nomen i.e. signum vel monumentum",
+   "ru": "памятник, знак",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "nomen i.e. fama; fama post mortem, memoria; nomen celebre",
+   "ru": "слава, молва, репутация, память",
+   "late": false
+  }
+ ]
 }

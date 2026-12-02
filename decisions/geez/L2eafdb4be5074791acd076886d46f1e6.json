@@ -1,29 +1,48 @@
 {
-  "key": "L2eafdb4be5074791acd076886d46f1e6",
-  "n": "3307",
-  "head": "ቈረረ",
-  "kind": "word",
-  "display": "qwarara",
-  "senses": [
-    {
-      "id": "cool",
-      "ru": "охладиться",
-      "stems": [
-        "охлад"
-      ],
-      "gloss": "охладиться (Дильман 3307 п.1: frigidum esse, algere, frigescere, refrigerari — Hen. 67,11)",
-      "evidence": [
-        "1En.67.11"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3307 п.1 «frigidum esse, algere, frigescere, refrigerari … Hen. 67,11»; п.2 defervescere, remittere (de ira) — другое значение (○).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 67:11 ይቈርር — «охладится»"
-    }
-  ]
+ "key": "L2eafdb4be5074791acd076886d46f1e6",
+ "n": "3307",
+ "head": "ቈረረ",
+ "kind": "word",
+ "display": "qwarara",
+ "senses": [
+  {
+   "id": "cool",
+   "ru": "охладиться",
+   "stems": [
+    "охлад"
+   ],
+   "gloss": "охладиться (Дильман 3307 п.1: frigidum esse, algere, frigescere, refrigerari — Hen. 67,11)",
+   "evidence": [
+    "1En.67.11"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3307 п.1 «frigidum esse, algere, frigescere, refrigerari … Hen. 67,11»; п.2 defervescere, remittere (de ira) — другое значение (○).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 67:11 ይቈርር — «охладится»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "frigidum esse, algere",
+   "ru": "быть холодным, мёрзнуть",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "defervescere, remittere, de ira",
+   "ru": "утихнуть, улечься (о гневе)",
+   "late": false
+  }
+ ]
 }

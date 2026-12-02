@@ -1,30 +1,85 @@
 {
-  "key": "Lf5de899d550045c4a2d69ed0563846ed",
-  "n": "941",
-  "head": "አሕየወ",
-  "kind": "word",
-  "display": "aheyawa",
-  "senses": [
-    {
-      "id": "revive",
-      "ru": "оживить",
-      "stems": [
-        "оживи",
-        "оживл"
-      ],
-      "gloss": "оживить (Дильман II,1: 1 vivificare, vivere jubere; 2 vivum servare)",
-      "evidence": [
-        "1En.10.7"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1: vivificare. Греч. 10:7 ἰαθήσεται / ἰάσωνται «исцелится / исцелят»: в геэзе корень «жить», и ሕይወታ (e00886) «жизнь» (Дильман heyewat) стоит там, где греч. ἴασιν «исцеление». ed1 держится.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Lf5de899d550045c4a2d69ed0563846ed",
+ "n": "941",
+ "head": "አሕየወ",
+ "kind": "word",
+ "display": "aheyawa",
+ "senses": [
+  {
+   "id": "revive",
+   "ru": "оживить",
+   "stems": [
+    "оживи",
+    "оживл"
+   ],
+   "gloss": "оживить (Дильман II,1: 1 vivificare, vivere jubere; 2 vivum servare)",
+   "evidence": [
+    "1En.10.7"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1: vivificare. Греч. 10:7 ἰαθήσεται / ἰάσωνται «исцелится / исцелят»: в геэзе корень «жить», и ሕይወታ (e00886) «жизнь» (Дильман heyewat) стоит там, где греч. ἴασιν «исцеление». ed1 держится.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "vivum servare",
+   "ru": "сохранить в живых",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "alimento sustentare (ne pereat)",
+   "ru": "прокормить, поддержать жизнь пищей",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "vitam concedere alicui, parcere vitae alicujus",
+   "ru": "пощадить жизнь, оставить в живых",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "reum absolvere in judicio, liberum dimittere",
+   "ru": "оправдать на суде, отпустить на свободу",
+   "late": false
+  },
+  {
+   "p": "3.a",
+   "lat": "languidum refocillare, recreare",
+   "ru": "подкрепить, ободрить",
+   "late": false
+  },
+  {
+   "p": "3.c",
+   "lat": "aegrotos: valetudini reddere, sanare",
+   "ru": "исцелить, вылечить",
+   "late": false
+  },
+  {
+   "p": "3.d",
+   "lat": "res fractas, scissas reparare, reficere",
+   "ru": "починить, восстановить",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sensu theologico: salvum reddere, salvare",
+   "ru": "спасти",
+   "late": false
+  }
+ ]
 }

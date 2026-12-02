@@ -1,29 +1,42 @@
 {
-  "key": "L3d99144cd43140609e873f653f238730",
-  "n": "3034",
-  "head": "ሳድስ",
-  "kind": "word",
-  "display": "sades",
-  "senses": [
-    {
-      "id": "sixth",
-      "ru": "шестой",
-      "stems": [
-        "шест"
-      ],
-      "gloss": "шестой (Дильман 3034: adj. num. (ordin.), sextus — Gen. 1,31; Luc. 1,26)",
-      "evidence": [
-        "1En.69.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3034: adj. num. (ordin.), sextus — Gen. 1,31; Luc. 1,26. Порядковое числительное; ряд имён 69:2 (ወ шестой).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): порядковое числительное 69:2 — «шестой»"
-    }
-  ]
+ "key": "L3d99144cd43140609e873f653f238730",
+ "n": "3034",
+ "head": "ሳድስ",
+ "kind": "word",
+ "display": "sades",
+ "senses": [
+  {
+   "id": "sixth",
+   "ru": "шестой",
+   "stems": [
+    "шест"
+   ],
+   "gloss": "шестой (Дильман 3034: adj. num. (ordin.), sextus — Gen. 1,31; Luc. 1,26)",
+   "evidence": [
+    "1En.69.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3034: adj. num. (ordin.), sextus — Gen. 1,31; Luc. 1,26. Порядковое числительное; ряд имён 69:2 (ወ шестой).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): порядковое числительное 69:2 — «шестой»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "ሳድስተ፡ (sexta pars)",
+   "ru": "шестая часть",
+   "late": false
+  }
+ ]
 }

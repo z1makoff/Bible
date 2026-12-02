@@ -50,6 +50,73 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение side «сторона» (54:1: ካልአ ገጸ ምድር — «другая сторона земли»; Дильман 8728 п.3.e latus, pars, Seite); значение face (п.1 facies) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 10 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1c",
+   "lat": "species, forma, aspectus",
+   "ru": "вид, облик, внешность",
+   "late": false
+  },
+  {
+   "p": "1cα",
+   "lat": "effigies, imago",
+   "ru": "образ, начертание",
+   "late": false
+  },
+  {
+   "p": "1cγ",
+   "lat": "gratia vel auctoritas qua quis valet apud aliquem ... παῤῥησίαν",
+   "ru": "благоволение, дерзновение (пред Богом)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "persona",
+   "ru": "личность, лицо; вероисповедный толк",
+   "late": false
+  },
+  {
+   "p": "2bβ",
+   "lat": "persona Christi ... personae SS. Trinitatis",
+   "ru": "Лицо, Ипостась (Христа, Святой Троицы)",
+   "late": true
+  },
+  {
+   "p": "3a",
+   "lat": "superficies",
+   "ru": "поверхность (земли, вод)",
+   "late": false
+  },
+  {
+   "p": "3cα",
+   "lat": "acies ferri",
+   "ru": "лезвие, остриё (железа)",
+   "late": false
+  },
+  {
+   "p": "3d",
+   "lat": "ratio, modus, respectus",
+   "ru": "способ, отношение, аспект",
+   "late": false
+  },
+  {
+   "p": "3f",
+   "lat": "locus, τόπος",
+   "ru": "место (в пространстве или в книге)",
+   "late": false
+  },
+  {
+   "p": "3g",
+   "lat": "pars (Teil), μέρος",
+   "ru": "часть",
+   "late": false
   }
  ]
 }

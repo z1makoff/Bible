@@ -1,45 +1,58 @@
 {
-  "key": "L5f5eca381f4941fbb8537c6d245dd24f",
-  "n": "4614",
-  "head": "ኆኅት",
-  "kind": "word",
-  "display": "khokhet",
-  "senses": [
-    {
-      "id": "door",
-      "ru": "дверь",
-      "stems": [
-        "двер"
-      ],
-      "gloss": "дверь (Дильман: ostium, janua)",
-      "evidence": [
-        "1En.14.12"
-      ]
-    },
-    {
-      "id": "heaven_door",
-      "ru": "дверь",
-      "stems": [
-        "двер"
-      ],
-      "gloss": "дверь неба (Дильман b: «ኀዋኅወ ሰማይ, ኆኅተ ሰማይ portae coeli, e quibus sidera, venti et alii coelorum exercitus exeunt et in quas intrant … Hen. 33; Hen. 34; Hen. 35; Hen. 36; Hen. 72 seq.»)",
-      "evidence": [
-        "1En.33.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не aneqats «ворота». 16.11.2026 (33–36, Р4 Opus): пункт b называет главы 33–36; стих не назван (только глава). Русское слово то же, что в 14:12 («дверь», пункт основной: ostium, janua; «ворота» занято አንቀጽ n=5732; у Дильмана ኆኅት и አንቀጽ употребляются вперемешку (promiscue), в переводе разведены). В тексте 33–36 — «двери○»: значок ○ ведёт к пункту b (врата неба, через которые выходят светила и ветры) и к основному значению. Новое значение heaven_door с evidence на 33:2.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-16",
-      "by": "claude",
-      "change": "добавлено значение heaven_door «дверь» (пункт b Дильмана: portae coeli), evidence 1En.33.2; прежнее door (14:12) не менялось (Р4 Opus)"
-    }
-  ]
+ "key": "L5f5eca381f4941fbb8537c6d245dd24f",
+ "n": "4614",
+ "head": "ኆኅት",
+ "kind": "word",
+ "display": "khokhet",
+ "senses": [
+  {
+   "id": "door",
+   "ru": "дверь",
+   "stems": [
+    "двер"
+   ],
+   "gloss": "дверь (Дильман: ostium, janua)",
+   "evidence": [
+    "1En.14.12"
+   ]
+  },
+  {
+   "id": "heaven_door",
+   "ru": "дверь",
+   "stems": [
+    "двер"
+   ],
+   "gloss": "дверь неба (Дильман b: «ኀዋኅወ ሰማይ, ኆኅተ ሰማይ portae coeli, e quibus sidera, venti et alii coelorum exercitus exeunt et in quas intrant … Hen. 33; Hen. 34; Hen. 35; Hen. 36; Hen. 72 seq.»)",
+   "evidence": [
+    "1En.33.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не aneqats «ворота». 16.11.2026 (33–36, Р4 Opus): пункт b называет главы 33–36; стих не назван (только глава). Русское слово то же, что в 14:12 («дверь», пункт основной: ostium, janua; «ворота» занято አንቀጽ n=5732; у Дильмана ኆኅት и አንቀጽ употребляются вперемешку (promiscue), в переводе разведены). В тексте 33–36 — «двери○»: значок ○ ведёт к пункту b (врата неба, через которые выходят светила и ветры) и к основному значению. Новое значение heaven_door с evidence на 33:2.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-16",
+   "by": "claude",
+   "change": "добавлено значение heaven_door «дверь» (пункт b Дильмана: portae coeli), evidence 1En.33.2; прежнее door (14:12) не менялось (Р4 Opus)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "duodecim zodiaci signa (ٱلْبُرُوجُ) ... eorumque singula ኆኅት፡",
+   "ru": "знак зодиака",
+   "late": true
+  }
+ ]
 }

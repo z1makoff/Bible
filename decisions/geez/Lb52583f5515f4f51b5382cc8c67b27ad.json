@@ -25,6 +25,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "создано по главам 56–60 (Р2 Opus 22.11.2026; значение — из пункта статьи Дильмана, где назван стих, иначе три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "deprimi, incurvari, humiliari, se submittere",
+   "ru": "согнуться, сгорбиться, смириться, склониться",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "consternari, terrore vel timore deprimi",
+   "ru": "прийти в ужас, оцепенеть от страха",
+   "late": false
   }
  ]
 }

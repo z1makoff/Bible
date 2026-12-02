@@ -24,6 +24,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "exhilarare, laetitia vel gaudio afficere, jucundare, laetificare",
+   "ru": "радовать, веселить",
+   "late": false
+  },
+  {
+   "p": "1e",
+   "lat": "laeto nuntio exhilarare ... εὐαγγελίσασθαι",
+   "ru": "благовествовать, радовать благой вестью",
+   "late": false
+  },
+  {
+   "p": "1g",
+   "lat": "salutare",
+   "ru": "приветствовать",
+   "late": false
+  },
+  {
+   "p": "1h",
+   "lat": "conciliare sibi, affabilitate allicere aliquem",
+   "ru": "располагать к себе, привлекать лаской",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "hilarem, laetum esse, gaudere",
+   "ru": "радоваться, веселиться",
+   "late": false
   }
  ]
 }

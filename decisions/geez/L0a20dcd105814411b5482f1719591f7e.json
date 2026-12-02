@@ -1,48 +1,115 @@
 {
-  "key": "L0a20dcd105814411b5482f1719591f7e",
-  "n": "4054",
-  "head": "ቦአ",
-  "kind": "word",
-  "display": "boa",
-  "senses": [
-    {
-      "id": "enter",
-      "ru": "войти",
-      "stems": [
-        "вход",
-        "войд",
-        "вош",
-        "войт"
-      ],
-      "gloss": "войти, войти к женщине (Дильман 1: intrare, ingredi; a: inire feminam — Hen. 7,1)",
-      "evidence": [
-        "1En.7.1"
-      ]
-    },
-    {
-      "id": "undergo",
-      "ru": "подвергнуться",
-      "stems": [
-        "подверг"
-      ],
-      "gloss": "подвергнуться (Дильман 4054 п.h: subire aliquid — Hen. 67,2)",
-      "evidence": [
-        "1En.67.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман a называет Hen. 7,1 (inire feminam, coire). В русском «войти» покрывает и обычный вход, и «войти к женщине».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "67:2: п.h «subire aliquid Hen. 67,2» — новое значение undergo «подвергнуться» (c. Acc.); enter «войти» (п.1 intrare) не тронуто"
-    }
-  ]
+ "key": "L0a20dcd105814411b5482f1719591f7e",
+ "n": "4054",
+ "head": "ቦአ",
+ "kind": "word",
+ "display": "boa",
+ "senses": [
+  {
+   "id": "enter",
+   "ru": "войти",
+   "stems": [
+    "вход",
+    "войд",
+    "вош",
+    "войт"
+   ],
+   "gloss": "войти, войти к женщине (Дильман 1: intrare, ingredi; a: inire feminam — Hen. 7,1)",
+   "evidence": [
+    "1En.7.1"
+   ]
+  },
+  {
+   "id": "undergo",
+   "ru": "подвергнуться",
+   "stems": [
+    "подверг"
+   ],
+   "gloss": "подвергнуться (Дильман 4054 п.h: subire aliquid — Hen. 67,2)",
+   "evidence": [
+    "1En.67.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман a называет Hen. 7,1 (inire feminam, coire). В русском «войти» покрывает и обычный вход, и «войти к женщине».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "67:2: п.h «subire aliquid Hen. 67,2» — новое значение undergo «подвергнуться» (c. Acc.); enter «войти» (п.1 intrare) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 10 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "inire feminam, coire",
+   "ru": "войти к женщине, вступить в близость",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "admitti, recipi, adscisci; participem fieri rei",
+   "ru": "быть принятым (в общину, церковь), стать причастным",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "in judicium intrare cum aliquo i.e. eum in jus vocare",
+   "ru": "призвать на суд",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "frequentare",
+   "ru": "посещать (часто)",
+   "late": false
+  },
+  {
+   "p": "g",
+   "lat": "inire foedus",
+   "ru": "заключить (союз)",
+   "late": false
+  },
+  {
+   "p": "i",
+   "lat": "se immittere, immisceri; ne interrumpas sermonem",
+   "ru": "вмешаться, прервать (речь)",
+   "late": false
+  },
+  {
+   "p": "l",
+   "lat": "offerri (de collationibus)",
+   "ru": "вноситься (о пожертвованиях)",
+   "late": false
+  },
+  {
+   "p": "m",
+   "lat": "penetrare",
+   "ru": "проникать, вонзаться",
+   "late": false
+  },
+  {
+   "p": "n",
+   "lat": "venire in mentem alicui",
+   "ru": "прийти на ум",
+   "late": false
+  },
+  {
+   "p": "o",
+   "lat": "supervenire, invadere aliquem",
+   "ru": "напасть, охватить (о скорби)",
+   "late": false
+  }
+ ]
 }

@@ -1,47 +1,108 @@
 {
-  "key": "L264252cd3dd8422bbc2ba0526217d3c7",
-  "n": "2239",
-  "head": "ርእየ",
-  "kind": "word",
-  "display": "reeya",
-  "senses": [
-    {
-      "id": "see",
-      "ru": "видеть",
-      "stems": [
-        "вид",
-        "виж"
-      ],
-      "gloss": "видеть",
-      "evidence": [
-        "1En.1.2"
-      ]
-    },
-    {
-      "id": "look",
-      "ru": "смотреть",
-      "stems": [
-        "смотр"
-      ],
-      "gloss": "смотреть",
-      "evidence": [
-        "1En.2.3",
-        "1En.5.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Один глагол, как raah (7200): «видеть» и «смотреть». Повелительное ርእዩ (2:2, 2:3, 5:3) — «смотрите»: Дильман 2 spectare, adspicere, intueri, называет Hen. 2,3; «видьте» по-русски не говорят. Отдельное слово tayaqa — «всматриваться».",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "добавлено значение «смотреть» (повелительное, Дильман 2, Hen. 2,3), по рецензии Opus"
-    }
-  ]
+ "key": "L264252cd3dd8422bbc2ba0526217d3c7",
+ "n": "2239",
+ "head": "ርእየ",
+ "kind": "word",
+ "display": "reeya",
+ "senses": [
+  {
+   "id": "see",
+   "ru": "видеть",
+   "stems": [
+    "вид",
+    "виж"
+   ],
+   "gloss": "видеть",
+   "evidence": [
+    "1En.1.2"
+   ]
+  },
+  {
+   "id": "look",
+   "ru": "смотреть",
+   "stems": [
+    "смотр"
+   ],
+   "gloss": "смотреть",
+   "evidence": [
+    "1En.2.3",
+    "1En.5.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Один глагол, как raah (7200): «видеть» и «смотреть». Повелительное ርእዩ (2:2, 2:3, 5:3) — «смотрите»: Дильман 2 spectare, adspicere, intueri, называет Hen. 2,3; «видьте» по-русски не говорят. Отдельное слово tayaqa — «всматриваться».",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "добавлено значение «смотреть» (повелительное, Дильман 2, Hen. 2,3), по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "visum recuperare",
+   "ru": "прозреть",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "speculari",
+   "ru": "высматривать, выведывать, сторожить",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "respicere",
+   "ru": "призреть, обратить милостивый взор",
+   "late": false
+  },
+  {
+   "p": "2.e",
+   "lat": "sibi vel alii providere vel eligere aliquid",
+   "ru": "усмотреть, выбрать, подыскать",
+   "late": false
+  },
+  {
+   "p": "2.f",
+   "lat": "habere aliquid pro aliquo (ansehen für etwas)",
+   "ru": "считать кем-либо, почитать за",
+   "late": false
+  },
+  {
+   "p": "2.g",
+   "lat": "visere, visitare",
+   "ru": "навестить, повидать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "animadvertere, cognoscere, intelligere; considerare",
+   "ru": "замечать, понимать, познавать, обдумывать",
+   "late": false
+  },
+  {
+   "p": "4.a",
+   "lat": "casus futuros; vivum et superstitem esse",
+   "ru": "дожить (до чего-либо)",
+   "late": false
+  },
+  {
+   "p": "4.b",
+   "lat": "experiri, sentire, gustare",
+   "ru": "испытать, изведать",
+   "late": false
+  }
+ ]
 }

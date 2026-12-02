@@ -26,6 +26,43 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "funis mensorius; σχοινισμός",
+   "ru": "мерная вервь, надел",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "laqueus, vinculum, lorum; scutica; cingulum",
+   "ru": "силок, путы, ремень, бич, пояс",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "id quod laqueo capitur, i.e. praeda",
+   "ru": "добыча, плен",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "fibra (radicis)",
+   "ru": "волокно (корня)",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "laqueus vel catena, transtillum, quibus lacunar contabulatur",
+   "ru": "балка, перекладина перекрытия",
+   "late": false
   }
  ]
 }

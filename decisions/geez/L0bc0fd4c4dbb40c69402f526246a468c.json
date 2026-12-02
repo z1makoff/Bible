@@ -1,29 +1,48 @@
 {
-  "key": "L0bc0fd4c4dbb40c69402f526246a468c",
-  "n": "5463",
-  "head": "አምኀ",
-  "kind": "word",
-  "display": "amekha",
-  "senses": [
-    {
-      "id": "greet",
-      "ru": "приветствовать",
-      "stems": [
-        "приветств"
-      ],
-      "gloss": "приветствовать (Дильман 5463 I,2 п.2.a: salutare familiares, amicos … ἀσπάζεσθαι Luc. 1,40; Hen. 71,14)",
-      "evidence": [
-        "1En.71.14"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Три пробы (ФУНДАМЕНТ §2). Не добавляет: «приветствовать» сказано и о людях между собой, без обряда («он приветствовал её»); п.2 «dilectionis et venerationis significationem dare» — оттенок почтения в «приветствовать» не навязан; не теряет: п.2.a (ἀσпάζεσθαι Luc. 1,40; Hen. 71,14) читается; не выбирает: п.1 osculari («целовать», ተአምኅ ሊተ አእዳዊሁ — в письме) и п.3 salutationis causa munus offerre («приветствовать подарком») — другие значения, в ○; «поклониться» (п.2.b alios reverentiae causa) — не нужно. Стих назван в п.2.a.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L0bc0fd4c4dbb40c69402f526246a468c",
+ "n": "5463",
+ "head": "አምኀ",
+ "kind": "word",
+ "display": "amekha",
+ "senses": [
+  {
+   "id": "greet",
+   "ru": "приветствовать",
+   "stems": [
+    "приветств"
+   ],
+   "gloss": "приветствовать (Дильман 5463 I,2 п.2.a: salutare familiares, amicos … ἀσπάζεσθαι Luc. 1,40; Hen. 71,14)",
+   "evidence": [
+    "1En.71.14"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Три пробы (ФУНДАМЕНТ §2). Не добавляет: «приветствовать» сказано и о людях между собой, без обряда («он приветствовал её»); п.2 «dilectionis et venerationis significationem dare» — оттенок почтения в «приветствовать» не навязан; не теряет: п.2.a (ἀσпάζεσθαι Luc. 1,40; Hen. 71,14) читается; не выбирает: п.1 osculari («целовать», ተአምኅ ሊተ አእዳዊሁ — в письме) и п.3 salutationis causa munus offerre («приветствовать подарком») — другие значения, в ○; «поклониться» (п.2.b alios reverentiae causa) — не нужно. Стих назван в п.2.a.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "osculari (sicut φιλεῖν)",
+   "ru": "целовать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "salutationis causa munus offerre alicui",
+   "ru": "подносить дар (в знак почтения)",
+   "late": false
+  }
+ ]
 }

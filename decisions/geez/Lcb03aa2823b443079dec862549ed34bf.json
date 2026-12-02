@@ -1,29 +1,54 @@
 {
-  "key": "Lcb03aa2823b443079dec862549ed34bf",
-  "n": "7621",
-  "head": "ዝናም",
-  "kind": "word",
-  "display": "zenam",
-  "senses": [
-    {
-      "id": "rain",
-      "ru": "дождь",
-      "stems": [
-        "дожд"
-      ],
-      "gloss": "дождь",
-      "evidence": [
-        "1En.2.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lcb03aa2823b443079dec862549ed34bf",
+ "n": "7621",
+ "head": "ዝናም",
+ "kind": "word",
+ "display": "zenam",
+ "senses": [
+  {
+   "id": "rain",
+   "ru": "дождь",
+   "stems": [
+    "дожд"
+   ],
+   "gloss": "дождь",
+   "evidence": [
+    "1En.2.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "tempus pluvium (hiems)",
+   "ru": "сезон дождей, зима",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "casus nivis, ningor",
+   "ru": "снегопад",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "ros, δρόσος",
+   "ru": "роса",
+   "late": false
+  }
+ ]
 }

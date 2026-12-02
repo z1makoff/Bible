@@ -1,38 +1,93 @@
 {
-  "key": "Lceb06f9b6a874cda8fa7066cc3148a07",
-  "n": "6290",
-  "head": "ኮነ",
-  "kind": "word",
-  "display": "kona",
-  "senses": [
-    {
-      "id": "be",
-      "ru": "быть",
-      "stems": [
-        "быть",
-        "был",
-        "буд",
-        "быва",
-        "есть"
-      ],
-      "gloss": "быть",
-      "evidence": [
-        "1En.1.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Связка и «быть»: «будет», «был», «есть». Значение «стать, случиться» (Дильман 1–2: accidere, fieri) отдельным значением не вводится; где оно возможно, это записано в g (5:4 Дильман ставит Hen. 5,4 в «достаться»: obtingere).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «быть», «случиться» убрано (в g), по рецензии Opus"
-    }
-  ]
+ "key": "Lceb06f9b6a874cda8fa7066cc3148a07",
+ "n": "6290",
+ "head": "ኮነ",
+ "kind": "word",
+ "display": "kona",
+ "senses": [
+  {
+   "id": "be",
+   "ru": "быть",
+   "stems": [
+    "быть",
+    "был",
+    "буд",
+    "быва",
+    "есть"
+   ],
+   "gloss": "быть",
+   "evidence": [
+    "1En.1.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Связка и «быть»: «будет», «был», «есть». Значение «стать, случиться» (Дильман 1–2: accidere, fieri) отдельным значением не вводится; где оно возможно, это записано в g (5:4 Дильман ставит Hen. 5,4 в «достаться»: obtingere).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «быть», «случиться» убрано (в g), по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "accidere, evenire, fieri (geschehen)",
+   "ru": "происходить, случаться",
+   "late": false
+  },
+  {
+   "p": "1a",
+   "lat": "evadere, ratum fieri, impleri, de votis, promissis, vaticiniis",
+   "ru": "сбываться, исполняться",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "contingere i.e. succedere alicui (e voto)",
+   "ru": "удаваться",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "fieri (werden): exsistere, oriri, converti in aliquid",
+   "ru": "становиться, возникать, превращаться",
+   "late": false
+  },
+  {
+   "p": "3eβ",
+   "lat": "constare de pretio",
+   "ru": "стоить (о цене)",
+   "late": false
+  },
+  {
+   "p": "4a",
+   "lat": "satis est, sufficit",
+   "ru": "быть достаточным, хватать",
+   "late": false
+  },
+  {
+   "p": "4c",
+   "lat": "est alicujus, decet aliquem",
+   "ru": "подобать, быть чьим-либо делом",
+   "late": false
+  },
+  {
+   "p": "4d",
+   "lat": "permissum est, licet (ἔξεστι, ἔστι)",
+   "ru": "быть позволительным, дозволенным",
+   "late": false
+  }
+ ]
 }

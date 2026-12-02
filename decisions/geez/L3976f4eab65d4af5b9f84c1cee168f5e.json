@@ -1,29 +1,42 @@
 {
-  "key": "L3976f4eab65d4af5b9f84c1cee168f5e",
-  "n": "69",
-  "head": "ሀውክ",
-  "kind": "word",
-  "display": "hawk",
-  "senses": [
-    {
-      "id": "commotion",
-      "ru": "волнение",
-      "stems": [
-        "волнен"
-      ],
-      "gloss": "волнение (Дильман 69.2: perturbatio, commotio — Hen. 39,2)",
-      "evidence": [
-        "1En.39.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "П.1 «motus, fluctuatio» (Hen. 60,4), п.3 «inconstantia, turbae» (Jac. 3,16) — другие значения. Не «тревога» (ጕጕኣ n=8716).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "L3976f4eab65d4af5b9f84c1cee168f5e",
+ "n": "69",
+ "head": "ሀውክ",
+ "kind": "word",
+ "display": "hawk",
+ "senses": [
+  {
+   "id": "commotion",
+   "ru": "волнение",
+   "stems": [
+    "волнен"
+   ],
+   "gloss": "волнение (Дильман 69.2: perturbatio, commotio — Hen. 39,2)",
+   "evidence": [
+    "1En.39.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "П.1 «motus, fluctuatio» (Hen. 60,4), п.3 «inconstantia, turbae» (Jac. 3,16) — другие значения. Не «тревога» (ጕጕኣ n=8716).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "3",
+   "lat": "inconstantia, turbae",
+   "ru": "непостоянство, беспорядки, смятение",
+   "late": false
+  }
+ ]
 }

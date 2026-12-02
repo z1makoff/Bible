@@ -1,48 +1,54 @@
 {
-  "key": "L84f9ba4acda94998b5c370b13d4b312f",
-  "n": "6725",
-  "head": "አውዐየ",
-  "kind": "word",
-  "display": "aweaya",
-  "senses": [
-    {
-      "id": "scorch",
-      "ru": "палить",
-      "stems": [
-        "пал"
-      ],
-      "gloss": "палить (Дильман 6725 አውዐየ п.2: urere, adurere, inurere; ፀሓይ ኢያውዒከ Ps. 120,6; Hen. 72,4)",
-      "evidence": [
-        "1En.72.4"
-      ]
-    },
-    {
-      "id": "burn-up",
-      "ru": "сжечь",
-      "stems": [
-        "сжеч",
-        "сожг",
-        "сжёг"
-      ],
-      "gloss": "сжечь (Дильман 6725 п.1: comburere, concremare)",
-      "evidence": [
-        "1En.89.66",
-        "Dillmann: 1 Reg. 30,14"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6725 አውዐየ II,1 п.2 называет Hen. 72,4. «Палить» (о солнце: «солнце палит») — urere, adurere; п.1 comburere, concremare («сжигать, сжечь») — другое, в ○. 01.12.2026: 89:66 (башня) — п.1; «палить» (п.2) о солнце сюда не подходит.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-12-01",
-      "by": "claude",
-      "change": "значение burn-up «сжечь» (замечание Gemini 115)"
-    }
-  ]
+ "key": "L84f9ba4acda94998b5c370b13d4b312f",
+ "n": "6725",
+ "head": "አውዐየ",
+ "kind": "word",
+ "display": "aweaya",
+ "senses": [
+  {
+   "id": "scorch",
+   "ru": "палить",
+   "stems": [
+    "пал"
+   ],
+   "gloss": "палить (Дильман 6725 አውዐየ п.2: urere, adurere, inurere; ፀሓይ ኢያውዒከ Ps. 120,6; Hen. 72,4)",
+   "evidence": [
+    "1En.72.4"
+   ]
+  },
+  {
+   "id": "burn-up",
+   "ru": "сжечь",
+   "stems": [
+    "сжеч",
+    "сожг",
+    "сжёг"
+   ],
+   "gloss": "сжечь (Дильман 6725 п.1: comburere, concremare)",
+   "evidence": [
+    "1En.89.66",
+    "Dillmann: 1 Reg. 30,14"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6725 አውዐየ II,1 п.2 называет Hen. 72,4. «Палить» (о солнце: «солнце палит») — urere, adurere; п.1 comburere, concremare («сжигать, сжечь») — другое, в ○. 01.12.2026: 89:66 (башня) — п.1; «палить» (п.2) о солнце сюда не подходит.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "claude",
+   "change": "значение burn-up «сжечь» (замечание Gemini 115)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

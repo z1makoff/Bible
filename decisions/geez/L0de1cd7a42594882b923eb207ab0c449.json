@@ -1,34 +1,59 @@
 {
-  "key": "L0de1cd7a42594882b923eb207ab0c449",
-  "n": "7559",
-  "head": "ዘረወ",
-  "kind": "word",
-  "display": "zarawa",
-  "senses": [
-    {
-      "id": "strew",
-      "ru": "разбросать",
-      "stems": [
-        "разброс"
-      ],
-      "gloss": "разбросать, рассеять (Дильман 7559 п.1: spargere, dispergere, dissipare — Matth. 25,24; Ex. 9,10)",
-      "evidence": [
-        "Dillmann: Matth. 25,24"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 7559 п.1 spargere, dispergere, dissipare; п.2 dissipare opes (prodigere / effundere); п.3 ventilare. Hen. 67,3 не назван: п.1 — единственный пункт с «по лицу»/«ውስተ» (ዘረዎ ለሐመድ ውስተ ሰማይ Ex. 9,10 «бросил в небо»). «Рассеять» занято близким ተፈልጠ n=9845 («рассеиваться»), поэтому «разбросать». п.2 и п.3 — ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 67:3 ወእዘርኦሙ — «разбросаю их»"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "Opus по аудиту Gemini 01 (25.11): 67:3 — глагол ዘርአ n=7547, свидетельство 1En.67.3 снято"
-    }
-  ]
+ "key": "L0de1cd7a42594882b923eb207ab0c449",
+ "n": "7559",
+ "head": "ዘረወ",
+ "kind": "word",
+ "display": "zarawa",
+ "senses": [
+  {
+   "id": "strew",
+   "ru": "разбросать",
+   "stems": [
+    "разброс"
+   ],
+   "gloss": "разбросать, рассеять (Дильман 7559 п.1: spargere, dispergere, dissipare — Matth. 25,24; Ex. 9,10)",
+   "evidence": [
+    "Dillmann: Matth. 25,24"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 7559 п.1 spargere, dispergere, dissipare; п.2 dissipare opes (prodigere / effundere); п.3 ventilare. Hen. 67,3 не назван: п.1 — единственный пункт с «по лицу»/«ውስተ» (ዘረዎ ለሐመድ ውስተ ሰማይ Ex. 9,10 «бросил в небо»). «Рассеять» занято близким ተፈልጠ n=9845 («рассеиваться»), поэтому «разбросать». п.2 и п.3 — ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 67:3 ወእዘርኦሙ — «разбросаю их»"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "Opus по аудиту Gemini 01 (25.11): 67:3 — глагол ዘርአ n=7547, свидетельство 1En.67.3 снято"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2a",
+   "lat": "dissipare opes, in malam partem: prodigere, disperdere",
+   "ru": "расточать (имущество)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "in bonam partem: effundere, liberaliter erogare, dilargiri",
+   "ru": "щедро раздавать (бедным)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ventilare, ventilando segregare",
+   "ru": "провеивать, отсеивать",
+   "late": false
+  }
+ ]
 }

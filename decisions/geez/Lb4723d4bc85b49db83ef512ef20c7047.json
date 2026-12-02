@@ -1,35 +1,108 @@
 {
-  "key": "Lb4723d4bc85b49db83ef512ef20c7047",
-  "n": "2262",
-  "head": "ረከበ",
-  "kind": "word",
-  "display": "rakaba",
-  "senses": [
-    {
-      "id": "find",
-      "ru": "найти",
-      "stems": [
-        "найд",
-        "нашл",
-        "нашё",
-        "наход",
-        "найт"
-      ],
-      "gloss": "найти (Дильман 2262.2: invenire, reperire — ረከበ፡ ሞገሰ፡ Gen. 33,8; Gen. 11,2)",
-      "evidence": [
-        "1En.42.1",
-        "1En.42.2",
-        "1En.42.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2262: п.1 adipisci, nancisci, assequi, obtinere, potiri (c.c. Acc.), п.2 invenire, reperire, deprehendere. В 42:1–3 ኢረከበት መካነ / ማኅደረ — «не нашла»: п.2 (поиск без выбора «получить, приобрести»), п.1 — в ○.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Lb4723d4bc85b49db83ef512ef20c7047",
+ "n": "2262",
+ "head": "ረከበ",
+ "kind": "word",
+ "display": "rakaba",
+ "senses": [
+  {
+   "id": "find",
+   "ru": "найти",
+   "stems": [
+    "найд",
+    "нашл",
+    "нашё",
+    "наход",
+    "найт"
+   ],
+   "gloss": "найти (Дильман 2262.2: invenire, reperire — ረከበ፡ ሞገሰ፡ Gen. 33,8; Gen. 11,2)",
+   "evidence": [
+    "1En.42.1",
+    "1En.42.2",
+    "1En.42.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2262: п.1 adipisci, nancisci, assequi, obtinere, potiri (c.c. Acc.), п.2 invenire, reperire, deprehendere. В 42:1–3 ኢረከበት መካነ / ማኅደረ — «не нашла»: п.2 (поиск без выбора «получить, приобрести»), п.1 — в ○.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 11 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "adipisci, nancisci, assequi, obtinere, potiri",
+   "ru": "обрести, достичь, получить, овладеть",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "acquirere et possidere, habere",
+   "ru": "приобрести, иметь, владеть",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "capere, occupare urbem, terram",
+   "ru": "захватить, занять (город, землю)",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "ferire jaculando (treffen)",
+   "ru": "попасть (в цель, броском)",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "assequi mente rem arduam; aenigma (recte solvere)",
+   "ru": "постичь умом, отгадать загадку",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "videre, percipere; ἰδού",
+   "ru": "увидеть, заметить (в т. ч. «вот»)",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "censere, existimare",
+   "ru": "считать, признавать",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "incidere alicui vel in aliquem, improviso; temere",
+   "ru": "встретить случайно, настичь врасплох",
+   "late": false
+  },
+  {
+   "p": "2.d.α",
+   "lat": "contigere, accidere, obvenire alicui, invadere aliquem",
+   "ru": "случиться с, постигнуть (о беде, жребии)",
+   "late": false
+  },
+  {
+   "p": "2.d.β",
+   "lat": "incidere in casum i.e. eo attingi",
+   "ru": "испытать, претерпеть",
+   "late": false
+  },
+  {
+   "p": "2.e",
+   "lat": "cadere in aliquem, ei convenire",
+   "ru": "причитаться, выпадать на долю",
+   "late": false
+  }
+ ]
 }

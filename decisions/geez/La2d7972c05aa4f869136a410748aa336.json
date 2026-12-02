@@ -1,50 +1,63 @@
 {
-  "key": "La2d7972c05aa4f869136a410748aa336",
-  "n": "1555",
-  "head": "ማይ",
-  "kind": "word",
-  "display": "may",
-  "senses": [
-    {
-      "id": "water",
-      "ru": "вода",
-      "stems": [
-        "вод"
-      ],
-      "gloss": "вода",
-      "evidence": [
-        "1En.2.3"
-      ]
-    },
-    {
-      "id": "resin",
-      "ru": "смола",
-      "stems": [
-        "смол"
-      ],
-      "gloss": "смола (Дильман 2: de resina e plantis profluente, Hen. 31,1; там же соки растений)",
-      "evidence": [
-        "Dillmann: Hen. 31,1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "15.11.2026 (27–32): 31:1 ወይወፅእ ማይ ወይወፅእ እምኔሁ ከመ ኔቄጥሮ — п.2 «usurpatur de variis liquoribus … de resina e plantis profluente Hen. 31,1» называет стих (жидкость, смола, вытекающая из растений), п.1 aqua — «вода». Греч. 31:1: ὕδωρ нет (одно причастие ἐκπορευόμενον νέκταρ; Флемминг: «es kam Wasser hervor» — только группа II). Названный пункт 2 и основное значение «вода» расходятся — живы оба → латиница may (ФУНДАМЕНТ, проба «не выбирает»). 28:2, 28:2, 30:1 — «вода» (п.1). Значение water не менялось.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "31:1: латиница may (Дильман называет п.2 «de resina e plantis profluente», п.1 aqua)"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "значение resin «смола» (Дильман 2, Hen. 31,1); 31:1 остаётся латиницей"
-    }
-  ]
+ "key": "La2d7972c05aa4f869136a410748aa336",
+ "n": "1555",
+ "head": "ማይ",
+ "kind": "word",
+ "display": "may",
+ "senses": [
+  {
+   "id": "water",
+   "ru": "вода",
+   "stems": [
+    "вод"
+   ],
+   "gloss": "вода",
+   "evidence": [
+    "1En.2.3"
+   ]
+  },
+  {
+   "id": "resin",
+   "ru": "смола",
+   "stems": [
+    "смол"
+   ],
+   "gloss": "смола (Дильман 2: de resina e plantis profluente, Hen. 31,1; там же соки растений)",
+   "evidence": [
+    "Dillmann: Hen. 31,1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "15.11.2026 (27–32): 31:1 ወይወፅእ ማይ ወይወፅእ እምኔሁ ከመ ኔቄጥሮ — п.2 «usurpatur de variis liquoribus … de resina e plantis profluente Hen. 31,1» называет стих (жидкость, смола, вытекающая из растений), п.1 aqua — «вода». Греч. 31:1: ὕδωρ нет (одно причастие ἐκπορευόμενον νέκταρ; Флемминг: «es kam Wasser hervor» — только группа II). Названный пункт 2 и основное значение «вода» расходятся — живы оба → латиница may (ФУНДАМЕНТ, проба «не выбирает»). 28:2, 28:2, 30:1 — «вода» (п.1). Значение water не менялось.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "31:1: латиница may (Дильман называет п.2 «de resina e plantis profluente», п.1 aqua)"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "значение resin «смола» (Дильман 2, Hen. 31,1); 31:1 остаётся латиницей"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "usurpatur de variis liquoribus; de succis; serum; de lotio",
+   "ru": "жидкость, сок, сыворотка, яичный белок, моча",
+   "late": false
+  }
+ ]
 }

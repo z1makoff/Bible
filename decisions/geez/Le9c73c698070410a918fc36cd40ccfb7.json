@@ -1,29 +1,42 @@
 {
-  "key": "Le9c73c698070410a918fc36cd40ccfb7",
-  "n": "9385",
-  "head": "ጸነ",
-  "kind": "word",
-  "display": "tsana",
-  "senses": [
-    {
-      "id": "deviate",
-      "ru": "отклоняться",
-      "stems": [
-        "отклон"
-      ],
-      "gloss": "отклоняться (Дильман 9385 ጸነነ I,1: vergere, devergere, se inclinare; ይጸንን እምሥራቀ ፀሓይ Hen. 73,8)",
-      "evidence": [
-        "1En.73.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9385 ጸነ (ጸነነ): vergere, devergere, se inclinare, labare; ይጸንን እምሥራቀ ፀሓይ Hen. 73,8 — стих назван (в статье один пункт). «Отклоняться» — devergere, vergere; «шататься» (labare) — другое.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "Le9c73c698070410a918fc36cd40ccfb7",
+ "n": "9385",
+ "head": "ጸነ",
+ "kind": "word",
+ "display": "tsana",
+ "senses": [
+  {
+   "id": "deviate",
+   "ru": "отклоняться",
+   "stems": [
+    "отклон"
+   ],
+   "gloss": "отклоняться (Дильман 9385 ጸነነ I,1: vergere, devergere, se inclinare; ይጸንን እምሥራቀ ፀሓይ Hen. 73,8)",
+   "evidence": [
+    "1En.73.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9385 ጸነ (ጸነነ): vergere, devergere, se inclinare, labare; ይጸንን እምሥራቀ ፀሓይ Hen. 73,8 — стих назван (в статье один пункт). «Отклоняться» — devergere, vergere; «шататься» (labare) — другое.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "se inclinare, labare",
+   "ru": "крениться, наклоняться, шататься",
+   "late": false
+  }
+ ]
 }

@@ -1,46 +1,101 @@
 {
-  "key": "L20eba0e35a2143f184c35e7b79870bf8",
-  "n": "6871",
-  "head": "አውፅአ",
-  "kind": "word",
-  "display": "awetsea",
-  "senses": [
-    {
-      "id": "lead-out",
-      "ru": "вывести",
-      "stems": [
-        "выве",
-        "вывод"
-      ],
-      "gloss": "вывести (Дильман II,1: exire facere; a: educere)",
-      "evidence": [
-        "1En.10.9"
-      ]
-    },
-    {
-      "id": "exsert",
-      "ru": "высунуть",
-      "stems": [
-        "высун"
-      ],
-      "gloss": "высунуть (Дильман 6871: exserere, linguam; penem Hen. 86,4)",
-      "evidence": [
-        "1En.86.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман a.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение exsert «высунуть» (высунуть (Дильман 6871: exserere, linguam; penem Hen. 86,4); главы 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L20eba0e35a2143f184c35e7b79870bf8",
+ "n": "6871",
+ "head": "አውፅአ",
+ "kind": "word",
+ "display": "awetsea",
+ "senses": [
+  {
+   "id": "lead-out",
+   "ru": "вывести",
+   "stems": [
+    "выве",
+    "вывод"
+   ],
+   "gloss": "вывести (Дильман II,1: exire facere; a: educere)",
+   "evidence": [
+    "1En.10.9"
+   ]
+  },
+  {
+   "id": "exsert",
+   "ru": "высунуть",
+   "stems": [
+    "высун"
+   ],
+   "gloss": "высунуть (Дильман 6871: exserere, linguam; penem Hen. 86,4)",
+   "evidence": [
+    "1En.86.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман a.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение exsert «высунуть» (высунуть (Дильман 6871: exserere, linguam; penem Hen. 86,4); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "ejicere, expellere ... daemones ... uxorem matrimonio",
+   "ru": "изгнать, выгнать (бесов, жену)",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "eripere aliquem ... liberare",
+   "ru": "избавить, освободить",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "producere ... plantas, animalia ... folia, fructus",
+   "ru": "произвести, произрастить (плоды, листья)",
+   "late": false
+  },
+  {
+   "p": "g",
+   "lat": "extrahere ... expromere ... exuere, deponere vestes",
+   "ru": "вытащить, извлечь; снять (одежду)",
+   "late": false
+  },
+  {
+   "p": "h",
+   "lat": "eruere oculos",
+   "ru": "выколоть глаза",
+   "late": false
+  },
+  {
+   "p": "iβ",
+   "lat": "in vulgus efferre, evulgare",
+   "ru": "разгласить, распустить молву",
+   "late": false
+  },
+  {
+   "p": "k",
+   "lat": "edere, emittere librum",
+   "ru": "издать, обнародовать (книгу)",
+   "late": true
+  },
+  {
+   "p": "o",
+   "lat": "expendere, erogare",
+   "ru": "потратить, израсходовать",
+   "late": false
+  }
+ ]
 }

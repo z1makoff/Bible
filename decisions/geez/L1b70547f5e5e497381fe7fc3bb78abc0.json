@@ -1,30 +1,97 @@
 {
-  "key": "L1b70547f5e5e497381fe7fc3bb78abc0",
-  "n": "5471",
-  "head": "ተአምነ",
-  "kind": "word",
-  "display": "taamena",
-  "displayForms": [],
-  "senses": [
-    {
-      "id": "confess",
-      "ru": "признавать",
-      "stems": [
-        "призна"
-      ],
-      "gloss": "признавать, исповедовать (вину) (Дильман 5471 п.4: fateri, profiteri, confiteri c. Acc. — እንዘ፡ ይትአመኑ፡ ኀጣውኢሆሙ፡ Matth. 3,6)",
-      "evidence": [
-        "1En.63.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5471 ተአምነ III,1 — отдельная статья от አምነ n=5469: п.1 fidum se praebere, п.2 fidere, п.3 credere, п.4 fateri, confiteri c. Acc., п.5 praedicare, п.6 concredere. 63:1 ወይትአመኑ ኀጣውኢሆሙ — то же сочетание, что Дильман печатает в п.4 (Matth. 3,6: ይትአመኑ ኀጣውኢሆሙ); при винительном «грехи их» значения «доверять/верить» (c. በ) не подходят → confess «признавать». «Исповедовать» — церковное, три пробы не проходит.",
-  "history": [
-    {
-      "date": "2026-11-26",
-      "by": "opus",
-      "change": "Opus по 2-й проверке разметки Gemini (26.11): карточка создана (63:1; 2-я проверка разметки Gemini, 23_/21_разметка)"
-    }
-  ]
+ "key": "L1b70547f5e5e497381fe7fc3bb78abc0",
+ "n": "5471",
+ "head": "ተአምነ",
+ "kind": "word",
+ "display": "taamena",
+ "displayForms": [],
+ "senses": [
+  {
+   "id": "confess",
+   "ru": "признавать",
+   "stems": [
+    "призна"
+   ],
+   "gloss": "признавать, исповедовать (вину) (Дильман 5471 п.4: fateri, profiteri, confiteri c. Acc. — እንዘ፡ ይትአመኑ፡ ኀጣውኢሆሙ፡ Matth. 3,6)",
+   "evidence": [
+    "1En.63.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5471 ተአምነ III,1 — отдельная статья от አምነ n=5469: п.1 fidum se praebere, п.2 fidere, п.3 credere, п.4 fateri, confiteri c. Acc., п.5 praedicare, п.6 concredere. 63:1 ወይትአመኑ ኀጣውኢሆሙ — то же сочетание, что Дильман печатает в п.4 (Matth. 3,6: ይትአመኑ ኀጣውኢሆሙ); при винительном «грехи их» значения «доверять/верить» (c. በ) не подходят → confess «признавать». «Исповедовать» — церковное, три пробы не проходит.",
+ "history": [
+  {
+   "date": "2026-11-26",
+   "by": "opus",
+   "change": "Opus по 2-й проверке разметки Gemini (26.11): карточка создана (63:1; 2-я проверка разметки Gemini, 23_/21_разметка)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 10 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A1",
+   "lat": "fidum vel verum se praebere",
+   "ru": "оказаться верным, истинным",
+   "late": false
+  },
+  {
+   "p": "A2",
+   "lat": "fidere, confidere, fiduciam vel spem ponere, sperare",
+   "ru": "доверять, полагаться, уповать",
+   "late": false
+  },
+  {
+   "p": "A3",
+   "lat": "credere",
+   "ru": "верить, веровать",
+   "late": false
+  },
+  {
+   "p": "A4",
+   "lat": "sibi persuadere, persuasum habere",
+   "ru": "быть убеждённым, уверенным",
+   "late": false
+  },
+  {
+   "p": "A5",
+   "lat": "bono et confidenti animo esse, nihil sibi timere, securum esse",
+   "ru": "быть смелым, ободряться, быть в безопасности",
+   "late": false
+  },
+  {
+   "p": "A6a",
+   "lat": "ዘይትአመኑ፡ confessores (distincti a martyribus)",
+   "ru": "исповедники (церк.)",
+   "late": true
+  },
+  {
+   "p": "A6b",
+   "lat": "praedicare, celebrare, ἐξομολογοῦμαι",
+   "ru": "прославлять, восхвалять",
+   "late": false
+  },
+  {
+   "p": "A6c",
+   "lat": "professione facta tradere vel donare alicui aliquid (vox forensis)",
+   "ru": "передавать по судебному признанию",
+   "late": true
+  },
+  {
+   "p": "A7",
+   "lat": "fidei alicujus concredere vel committere",
+   "ru": "вверять, поручать",
+   "late": false
+  },
+  {
+   "p": "B5",
+   "lat": "concreditum accipere, fidei vel arbitrio commissum habere",
+   "ru": "получить в доверие, быть уполномоченным",
+   "late": false
+  }
+ ]
 }

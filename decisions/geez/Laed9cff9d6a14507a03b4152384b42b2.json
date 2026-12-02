@@ -1,34 +1,53 @@
 {
-  "key": "Laed9cff9d6a14507a03b4152384b42b2",
-  "n": "778",
-  "head": "ሐቢ",
-  "kind": "word",
-  "display": "habi",
-  "senses": [
-    {
-      "id": "leader",
-      "ru": "предводитель",
-      "stems": [
-        "предводител"
-      ],
-      "gloss": "предводитель (Дильман 778.1: duces Hen. 6,8; в начале статьи procurator, administrator, praefectus; греч. ἀρχαί, δεκαδάρχαι)",
-      "evidence": [
-        "1En.6.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 778.1 начинает с procurator, administrator, praefectus; Hen. 6,8 стоит под duces. Поэтому «предводитель», не «управитель». Это не malak «начальник»: другое слово.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-09",
-      "by": "claude",
-      "change": "П7: leader «управитель» → «предводитель» (Дильман 778.1: duces, Hen. 6,8)"
-    }
-  ]
+ "key": "Laed9cff9d6a14507a03b4152384b42b2",
+ "n": "778",
+ "head": "ሐቢ",
+ "kind": "word",
+ "display": "habi",
+ "senses": [
+  {
+   "id": "leader",
+   "ru": "предводитель",
+   "stems": [
+    "предводител"
+   ],
+   "gloss": "предводитель (Дильман 778.1: duces Hen. 6,8; в начале статьи procurator, administrator, praefectus; греч. ἀρχαί, δεκαδάρχαι)",
+   "evidence": [
+    "1En.6.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 778.1 начинает с procurator, administrator, praefectus; Hen. 6,8 стоит под duces. Поэтому «предводитель», не «управитель». Это не malak «начальник»: другое слово.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-09",
+   "by": "claude",
+   "change": "П7: leader «управитель» → «предводитель» (Дильман 778.1: duces, Hen. 6,8)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "procurator, administrator, praefectus; centurio, tribunus",
+   "ru": "управитель, надзиратель, сотник",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "fidejussor, sponsor, praes, vas",
+   "ru": "поручитель",
+   "late": false
+  }
+ ]
 }

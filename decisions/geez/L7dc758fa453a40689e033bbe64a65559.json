@@ -24,6 +24,19 @@
    "date": "2026-11-08",
    "by": "grok",
    "change": "черновик по главам 12–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "clamare, vociferari, plorare, ejulare",
+   "ru": "вопить, кричать, взывать (о помощи)",
+   "late": false
   }
  ]
 }

@@ -1,35 +1,48 @@
 {
-  "key": "L49f57850c7a4458f9a315c717f81054f",
-  "n": "4458",
-  "head": "ኀምሳ",
-  "kind": "word",
-  "display": "khamesa",
-  "senses": [
-    {
-      "id": "fifty",
-      "ru": "пятьдесят",
-      "stems": [
-        "пятьдесят",
-        "пятидесят"
-      ],
-      "gloss": "пятьдесят (nom. num., quinquaginta; ejus character ፶ (Дильман 4458))",
-      "evidence": [
-        "1En.69.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). nom. num., quinquaginta; ejus character ፶ (Дильман 4458).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «пятьдесят»"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 1 Opus 66–70: основа для родительного (69:3 «makwanen пятидесяти/десяти», ለ при числе)"
-    }
-  ]
+ "key": "L49f57850c7a4458f9a315c717f81054f",
+ "n": "4458",
+ "head": "ኀምሳ",
+ "kind": "word",
+ "display": "khamesa",
+ "senses": [
+  {
+   "id": "fifty",
+   "ru": "пятьдесят",
+   "stems": [
+    "пятьдесят",
+    "пятидесят"
+   ],
+   "gloss": "пятьдесят (nom. num., quinquaginta; ejus character ፶ (Дильман 4458))",
+   "evidence": [
+    "1En.69.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). nom. num., quinquaginta; ejus character ፶ (Дильман 4458).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «пятьдесят»"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 1 Opus 66–70: основа для родительного (69:3 «makwanen пятидесяти/десяти», ለ при числе)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "በዓለ፡ ኀምሳ፡ vel በዓለ፡ ፶ pentecoste",
+   "ru": "Пятидесятница (в соч. «праздник пятидесяти»)",
+   "late": true
+  }
+ ]
 }

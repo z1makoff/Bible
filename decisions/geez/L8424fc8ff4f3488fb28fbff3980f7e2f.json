@@ -1,35 +1,48 @@
 {
-  "key": "L8424fc8ff4f3488fb28fbff3980f7e2f",
-  "n": "6940",
-  "head": "ዓመት",
-  "kind": "word",
-  "display": "amat",
-  "senses": [
-    {
-      "id": "year",
-      "ru": "год",
-      "stems": [
-        "год",
-        "лет"
-      ],
-      "gloss": "год",
-      "evidence": [
-        "1En.5.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Отдельное слово от keramt, у которого тоже есть «год».",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "основа «лет» (75:3 «для лет»: мн. ч. «год» — «лет», супплетивно)"
-    }
-  ]
+ "key": "L8424fc8ff4f3488fb28fbff3980f7e2f",
+ "n": "6940",
+ "head": "ዓመት",
+ "kind": "word",
+ "display": "amat",
+ "senses": [
+  {
+   "id": "year",
+   "ru": "год",
+   "stems": [
+    "год",
+    "лет"
+   ],
+   "gloss": "год",
+   "evidence": [
+    "1En.5.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Отдельное слово от keramt, у которого тоже есть «год».",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "основа «лет» (75:3 «для лет»: мн. ч. «год» — «лет», супплетивно)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "b",
+   "lat": "in chronologia: aera, epocha",
+   "ru": "эра, летосчисление",
+   "late": true
+  }
+ ]
 }

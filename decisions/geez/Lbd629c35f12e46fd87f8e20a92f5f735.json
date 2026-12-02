@@ -1,29 +1,84 @@
 {
-  "key": "Lbd629c35f12e46fd87f8e20a92f5f735",
-  "n": "7328",
-  "head": "ተዐደወ",
-  "kind": "word",
-  "display": "taadawa",
-  "senses": [
-    {
-      "id": "transgress",
-      "ru": "преступать",
-      "stems": [
-        "преступ"
-      ],
-      "gloss": "преступать предел или повеление",
-      "evidence": [
-        "1En.2.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lbd629c35f12e46fd87f8e20a92f5f735",
+ "n": "7328",
+ "head": "ተዐደወ",
+ "kind": "word",
+ "display": "taadawa",
+ "senses": [
+  {
+   "id": "transgress",
+   "ru": "преступать",
+   "stems": [
+    "преступ"
+   ],
+   "gloss": "преступать предел или повеление",
+   "evidence": [
+    "1En.2.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "transire, transgredi, transscendere, transilire",
+   "ru": "переходить, перебираться, перепрыгивать",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "litora transire, redundare, de mari",
+   "ru": "выходить из берегов (о море)",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "superare (übertreffen)",
+   "ru": "превосходить",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "transgredi vel superare vivendo annum",
+   "ru": "пережить (год), перешагнуть (возраст)",
+   "late": false
+  },
+  {
+   "p": "1f",
+   "lat": "inique tractare, injuriam facere, offendere",
+   "ru": "обижать, оскорблять",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "praeterire, praetergredi",
+   "ru": "проходить мимо",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "impune transmittere, remittere peccatum",
+   "ru": "прощать, отпускать (грех)",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "currendo praetergredi i.e. antevenire aliquem",
+   "ru": "обгонять",
+   "late": false
+  }
+ ]
 }

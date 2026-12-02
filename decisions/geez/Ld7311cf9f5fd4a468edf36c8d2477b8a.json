@@ -1,29 +1,42 @@
 {
-  "key": "Ld7311cf9f5fd4a468edf36c8d2477b8a",
-  "n": "421",
-  "head": "ልዕልና",
-  "kind": "word",
-  "display": "leelena",
-  "senses": [
-    {
-      "id": "height",
-      "ru": "вышина",
-      "stems": [
-        "вышин"
-      ],
-      "gloss": "вышина (Дильман 1: altitudo, celsitudo; ኀይለ ልዕልና ሰማያት Sir. 17,32; Hen. 18,3)",
-      "evidence": [
-        "1En.18.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 421.1: altitudo, celsitudo; Hen. 18,3 назван. «Высота» занято መልዕልት 429, поэтому «вышина». Пункт 2 fastus, superbia («высокомерие») — другой.",
-  "history": [
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "создано по главам 17–19"
-    }
-  ]
+ "key": "Ld7311cf9f5fd4a468edf36c8d2477b8a",
+ "n": "421",
+ "head": "ልዕልና",
+ "kind": "word",
+ "display": "leelena",
+ "senses": [
+  {
+   "id": "height",
+   "ru": "вышина",
+   "stems": [
+    "вышин"
+   ],
+   "gloss": "вышина (Дильман 1: altitudo, celsitudo; ኀይለ ልዕልና ሰማያት Sir. 17,32; Hen. 18,3)",
+   "evidence": [
+    "1En.18.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 421.1: altitudo, celsitudo; Hen. 18,3 назван. «Высота» занято መልዕልት 429, поэтому «вышина». Пункт 2 fastus, superbia («высокомерие») — другой.",
+ "history": [
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "создано по главам 17–19"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "fastus, superbia",
+   "ru": "высокомерие, гордость, надменность",
+   "late": false
+  }
+ ]
 }

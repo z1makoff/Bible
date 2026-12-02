@@ -1,36 +1,67 @@
 {
-  "key": "Lbde5a52089154f60b7a9c92dd8cd8495",
-  "n": "9419",
-  "head": "ጽንፍ",
-  "kind": "word",
-  "display": "senef",
-  "senses": [
-    {
-      "id": "edge",
-      "ru": "край",
-      "stems": [
-        "кра"
-      ],
-      "gloss": "край, конец",
-      "evidence": [
-        "1En.1.5",
-        "1En.23.1",
-        "1En.26.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "evidence: 23:1 «до краёв земли», 26:4 «край»"
-    }
-  ]
+ "key": "Lbde5a52089154f60b7a9c92dd8cd8495",
+ "n": "9419",
+ "head": "ጽንፍ",
+ "kind": "word",
+ "display": "senef",
+ "senses": [
+  {
+   "id": "edge",
+   "ru": "край",
+   "stems": [
+    "кра"
+   ],
+   "gloss": "край, конец",
+   "evidence": [
+    "1En.1.5",
+    "1En.23.1",
+    "1En.26.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "evidence: 23:1 «до краёв земли», 26:4 «край»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1aβ",
+   "lat": "fimbria, limbus, κράσπεδον",
+   "ru": "бахрома, кайма, пола одежды",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "litus",
+   "ru": "берег (реки, моря)",
+   "late": false
+  },
+  {
+   "p": "2a",
+   "lat": "passim finis i.e. limes",
+   "ru": "граница, рубеж",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "errore interpretum, pro ἡ ἄκρα, acropolis, arx",
+   "ru": "крепость, акрополь (по ошибке переводчика)",
+   "late": false
+  }
+ ]
 }

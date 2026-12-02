@@ -1,63 +1,94 @@
 {
-  "key": "L2d09e7f32b424ad9a9cafdcad1dc9d51",
-  "n": "6378",
-  "head": "ክፍል",
-  "kind": "word",
-  "display": "kefl",
-  "senses": [
-    {
-      "id": "portion",
-      "ru": "доля",
-      "stems": [
-        "дол"
-      ],
-      "gloss": "доля (Дильман 6378.3: pars rata, portio, quae alicui obtigit, μερίς — ክፍልየ፡ እግዚአብሔር፡ Thren. 3,24)",
-      "evidence": [
-        "1En.37.4",
-        "1En.39.8"
-      ]
-    },
-    {
-      "id": "part",
-      "ru": "часть",
-      "stems": [
-        "част"
-      ],
-      "gloss": "часть (Дильман 6378 п.2: pars — ክፍል et ክፍላት Hen. 60,12)",
-      "evidence": [
-        "1En.60.12",
-        "1En.60.13"
-      ]
-    },
-    {
-      "id": "lot",
-      "ru": "жребий",
-      "stems": [
-        "жреб"
-      ],
-      "gloss": "жребий (Дильман 6378 п.3: passim sors — Hen. 103,3; Hen. 67,1)",
-      "evidence": [
-        "1En.67.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "ክፍለ ሕይወት (37:4) и ክፍልየ (39:8): п.3 portio (форма с суффиксом ክፍልየ напечатана), п.2 pars («часть»), п.4 sectio — в ○. «Доля» не «жребий» (слово Смирнова).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    },
-    {
-      "date": "2026-11-23",
-      "by": "opus",
-      "change": "раунд 1 Opus 56–60: «часть» — стих назван в п.2 pars; portion «доля» (п.3) не тронуто"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "67:1: п.3 «passim sors: Hen. 103,3; Hen. 67,1» называет стих — новое значение lot «жребий»; portion/part (п.2 pars) не тронуты"
-    }
-  ]
+ "key": "L2d09e7f32b424ad9a9cafdcad1dc9d51",
+ "n": "6378",
+ "head": "ክፍል",
+ "kind": "word",
+ "display": "kefl",
+ "senses": [
+  {
+   "id": "portion",
+   "ru": "доля",
+   "stems": [
+    "дол"
+   ],
+   "gloss": "доля (Дильман 6378.3: pars rata, portio, quae alicui obtigit, μερίς — ክፍልየ፡ እግዚአብሔር፡ Thren. 3,24)",
+   "evidence": [
+    "1En.37.4",
+    "1En.39.8"
+   ]
+  },
+  {
+   "id": "part",
+   "ru": "часть",
+   "stems": [
+    "част"
+   ],
+   "gloss": "часть (Дильман 6378 п.2: pars — ክፍል et ክፍላት Hen. 60,12)",
+   "evidence": [
+    "1En.60.12",
+    "1En.60.13"
+   ]
+  },
+  {
+   "id": "lot",
+   "ru": "жребий",
+   "stems": [
+    "жреб"
+   ],
+   "gloss": "жребий (Дильман 6378 п.3: passim sors — Hen. 103,3; Hen. 67,1)",
+   "evidence": [
+    "1En.67.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "ክፍለ ሕይወት (37:4) и ክፍልየ (39:8): п.3 portio (форма с суффиксом ክፍልየ напечатана), п.2 pars («часть»), п.4 sectio — в ○. «Доля» не «жребий» (слово Смирнова).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-11-23",
+   "by": "opus",
+   "change": "раунд 1 Opus 56–60: «часть» — стих назван в п.2 pars; portion «доля» (п.3) не тронуто"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "67:1: п.3 «passim sors: Hen. 103,3; Hen. 67,1» называет стих — новое значение lot «жребий»; portion/part (п.2 pars) не тронуты"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "divisio, vox technica arithmeticae",
+   "ru": "деление (арифметическое)",
+   "late": true
+  },
+  {
+   "p": "2",
+   "lat": "de partibus i.e. sectis populi Judaeorum",
+   "ru": "толк, секта, партия",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sectio, classis, ordo, διαιρέσεις",
+   "ru": "разряд, класс, разновидность",
+   "late": false
+  },
+  {
+   "p": "4a",
+   "lat": "sectio libri, caput, capitulum, lectio",
+   "ru": "раздел книги, глава, чтение",
+   "late": false
+  }
+ ]
 }

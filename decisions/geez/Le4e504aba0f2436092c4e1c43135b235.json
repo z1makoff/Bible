@@ -1,29 +1,66 @@
 {
-  "key": "Le4e504aba0f2436092c4e1c43135b235",
-  "n": "2003",
-  "head": "ሥጋ",
-  "kind": "word",
-  "display": "sega",
-  "senses": [
-    {
-      "id": "flesh",
-      "ru": "плоть",
-      "stems": [
-        "плот"
-      ],
-      "gloss": "плоть",
-      "evidence": [
-        "1En.1.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Le4e504aba0f2436092c4e1c43135b235",
+ "n": "2003",
+ "head": "ሥጋ",
+ "kind": "word",
+ "display": "sega",
+ "senses": [
+  {
+   "id": "flesh",
+   "ru": "плоть",
+   "stems": [
+    "плот"
+   ],
+   "gloss": "плоть",
+   "evidence": [
+    "1En.1.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.β",
+   "lat": "pecudis, quae comeditur, κρέας, κρέατα",
+   "ru": "мясо",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "nonnumquam consanguineos significat",
+   "ru": "родственники, родня",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "verecundiae causa usurpatur pro pudendis",
+   "ru": "срамные части, детородные органы",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "corpus σῶμα vivum",
+   "ru": "тело",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "mortuum, cadaver; truncus decollati",
+   "ru": "труп, мёртвое тело",
+   "late": false
+  }
+ ]
 }

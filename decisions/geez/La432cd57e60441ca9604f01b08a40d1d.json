@@ -1,34 +1,53 @@
 {
-  "key": "La432cd57e60441ca9604f01b08a40d1d",
-  "n": "7672",
-  "head": "ዘውግ",
-  "kind": "word",
-  "display": "zaweg",
-  "senses": [
-    {
-      "id": "equal",
-      "ru": "равный",
-      "stems": [
-        "равн"
-      ],
-      "gloss": "равный (Дильман 7672 ዘውግ п.2.a: aequalis; ዘውግ aequales Hen. 72,37)",
-      "evidence": [
-        "1En.72.37"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 7672 ዘውግ [ζεῦγος] п.1 par, jugum i.e. duo vel bini («пара»), п.2.a aequalis («равный»; Hen. 72,37 назван), п.2.b socius, collega — другие значения. «Равный» занято? ዕሩይ n=7031 (equal «ровный») — см. notes: ዕሩይ — «ровный». Исправление 25.11.2026: ссылка на ዕሩይ n=7031 в первой версии примечания не подтверждена (карточки ዕሩይ нет в decisions/geez) — «равный» на других лемм не занято; ዕሩየ n=? «поровну» — equally (73:… 72:20).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "исправлено примечание: ዕሩይ в decisions/geez нет"
-    }
-  ]
+ "key": "La432cd57e60441ca9604f01b08a40d1d",
+ "n": "7672",
+ "head": "ዘውግ",
+ "kind": "word",
+ "display": "zaweg",
+ "senses": [
+  {
+   "id": "equal",
+   "ru": "равный",
+   "stems": [
+    "равн"
+   ],
+   "gloss": "равный (Дильман 7672 ዘውግ п.2.a: aequalis; ዘውግ aequales Hen. 72,37)",
+   "evidence": [
+    "1En.72.37"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 7672 ዘውግ [ζεῦγος] п.1 par, jugum i.e. duo vel bini («пара»), п.2.a aequalis («равный»; Hen. 72,37 назван), п.2.b socius, collega — другие значения. «Равный» занято? ዕሩይ n=7031 (equal «ровный») — см. notes: ዕሩይ — «ровный». Исправление 25.11.2026: ссылка на ዕሩይ n=7031 в первой версии примечания не подтверждена (карточки ዕሩይ нет в decisions/geez) — «равный» на других лемм не занято; ዕሩየ n=? «поровну» — equally (73:… 72:20).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "исправлено примечание: ዕሩይ в decisions/geez нет"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "par, (jugum) i.e. duo vel bini",
+   "ru": "пара, чета",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "socius, collega",
+   "ru": "товарищ, собрат",
+   "late": false
+  }
+ ]
 }

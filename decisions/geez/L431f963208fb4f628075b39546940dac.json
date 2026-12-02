@@ -47,6 +47,43 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "основа взгляну- для перфекта «взглянул» (54:1)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1aβ",
+   "lat": "speculari",
+   "ru": "высматривать, наблюдать (как страж)",
+   "late": false
+  },
+  {
+   "p": "1bμ",
+   "lat": "de rebus inanimatis: spectare regionem",
+   "ru": "быть обращённым (в какую-либо сторону)",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "respicere, curare, rationem habere",
+   "ru": "принимать во внимание, считаться с чем-либо",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "animum attendere vel advertere ad aliquid, προσέχειν",
+   "ru": "внимать, прислушиваться",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "considerare, deliberare",
+   "ru": "рассматривать, обсуждать",
+   "late": false
   }
  ]
 }

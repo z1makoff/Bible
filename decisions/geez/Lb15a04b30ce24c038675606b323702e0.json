@@ -1,29 +1,35 @@
 {
-  "key": "Lb15a04b30ce24c038675606b323702e0",
-  "n": "9582",
-  "head": "አጽገበ",
-  "kind": "word",
-  "display": "atsegeba",
-  "senses": [
-    {
-      "id": "satiate",
-      "ru": "насытить",
-      "stems": [
-        "насыт"
-      ],
-      "gloss": "насытить (Дильман 9582.II,1: saturare, satiare, c. Acc. pers.)",
-      "evidence": [
-        "1En.45.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9582, II,1 (каузатив ጸግበ): «saturare, satiare, c. Acc. pers.: ዘበላዕኩ፡ ያጸግበኒ፡ 4 Esr. 9,28; Ps. 106,9; … c. dupl. Acc.: ከመ፡ ያጽግብ፡ ነፍሶ፡ Prov. 6,30; አጽገበኒ፡ ሕምዘ፡ Job 9,18». 45:6 ወአጽገብክዎሙ በሰላም — «насытил их». Стих 45:6 Дильман не называет.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Lb15a04b30ce24c038675606b323702e0",
+ "n": "9582",
+ "head": "አጽገበ",
+ "kind": "word",
+ "display": "atsegeba",
+ "senses": [
+  {
+   "id": "satiate",
+   "ru": "насытить",
+   "stems": [
+    "насыт"
+   ],
+   "gloss": "насытить (Дильман 9582.II,1: saturare, satiare, c. Acc. pers.)",
+   "evidence": [
+    "1En.45.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9582, II,1 (каузатив ጸግበ): «saturare, satiare, c. Acc. pers.: ዘበላዕኩ፡ ያጸግበኒ፡ 4 Esr. 9,28; Ps. 106,9; … c. dupl. Acc.: ከመ፡ ያጽግብ፡ ነፍሶ፡ Prov. 6,30; አጽገበኒ፡ ሕምዘ፡ Job 9,18». 45:6 ወአጽገብክዎሙ በሰላም — «насытил их». Стих 45:6 Дильман не называет.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

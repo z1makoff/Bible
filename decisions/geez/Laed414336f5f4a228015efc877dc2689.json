@@ -1,30 +1,36 @@
 {
-  "key": "Laed414336f5f4a228015efc877dc2689",
-  "n": "9596",
-  "head": "ጸገየ",
-  "kind": "word",
-  "display": "tsagaya",
-  "senses": [
-    {
-      "id": "blossom",
-      "ru": "цвести",
-      "stems": [
-        "цвет",
-        "цвест"
-      ],
-      "gloss": "цвести (Дильман 9596 I,1: florere, flores producere; de floribus ipsis — Hen. 82,16)",
-      "evidence": [
-        "1En.82.16"
-      ]
-    }
-  ],
-  "notes": "Дильман 9596 ጸገየ: florere, flores producere, о растениях и о самих цветах (Hen. 82,16 назван). Три пробы: не добавляет; не теряет (Num. 17,23; Cant. 1,14); не выбирает. «Цвести» стоит и вариантом у farya n=9917 (ፈርየ, карточка keep — в тексте латиница); «цветок» — tsege n=9599 (тот же корень).",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "Laed414336f5f4a228015efc877dc2689",
+ "n": "9596",
+ "head": "ጸገየ",
+ "kind": "word",
+ "display": "tsagaya",
+ "senses": [
+  {
+   "id": "blossom",
+   "ru": "цвести",
+   "stems": [
+    "цвет",
+    "цвест"
+   ],
+   "gloss": "цвести (Дильман 9596 I,1: florere, flores producere; de floribus ipsis — Hen. 82,16)",
+   "evidence": [
+    "1En.82.16"
+   ]
+  }
+ ],
+ "notes": "Дильман 9596 ጸገየ: florere, flores producere, о растениях и о самих цветах (Hen. 82,16 назван). Три пробы: не добавляет; не теряет (Num. 17,23; Cant. 1,14); не выбирает. «Цвести» стоит и вариантом у farya n=9917 (ፈርየ, карточка keep — в тексте латиница); «цветок» — tsege n=9599 (тот же корень).",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

@@ -1,29 +1,35 @@
 {
-  "key": "L00489047d55048ed9e726dfa1f5302b7",
-  "n": "6978",
-  "head": "ዕሥራ",
-  "kind": "word",
-  "display": "esera",
-  "senses": [
-    {
-      "id": "twenty",
-      "ru": "двадцать",
-      "stems": [
-        "двадцат"
-      ],
-      "gloss": "двадцать (n. num., viginti; ejus character est ፳ (Дильман 6978))",
-      "evidence": [
-        "1En.69.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. num., viginti; ejus character est ፳ (Дильман 6978).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «двадцать»"
-    }
-  ]
+ "key": "L00489047d55048ed9e726dfa1f5302b7",
+ "n": "6978",
+ "head": "ዕሥራ",
+ "kind": "word",
+ "display": "esera",
+ "senses": [
+  {
+   "id": "twenty",
+   "ru": "двадцать",
+   "stems": [
+    "двадцат"
+   ],
+   "gloss": "двадцать (n. num., viginti; ejus character est ፳ (Дильман 6978))",
+   "evidence": [
+    "1En.69.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. num., viginti; ejus character est ፳ (Дильман 6978).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «двадцать»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

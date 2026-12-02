@@ -1,61 +1,74 @@
 {
-  "key": "Le6488fae56d046ed838f8db0f6033ad9",
-  "n": "429",
-  "head": "መልዕልት",
-  "kind": "word",
-  "display": "maleelet",
-  "senses": [
-    {
-      "id": "height",
-      "ru": "высота",
-      "stems": [
-        "высот"
-      ],
-      "gloss": "высота, верхнее место (Дильман: altitudo)",
-      "evidence": [
-        "1En.15.9"
-      ]
-    },
-    {
-      "id": "above",
-      "ru": "над",
-      "stems": [
-        "над"
-      ],
-      "gloss": "над (Дильман 429 п.2: praep.)",
-      "evidence": [
-        "1En.71.8"
-      ]
-    },
-    {
-      "id": "on-high",
-      "ru": "вверху",
-      "stems": [
-        "вверх"
-      ],
-      "gloss": "вверху, на высоте — винительный места без дополнения (Дильман 429 п.1: in acc. loci, Bar. 5,5)",
-      "evidence": [
-        "1En.18.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не предлог maleeleta.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение above «над» (71:8 መልዕልተ ሰማያት; Дильман п.2 praep.); height п.1 не тронуто"
-    },
-    {
-      "date": "2026-11-27",
-      "by": "opus",
-      "change": "смысл on-high «вверху» (acc. loci, 1En 18:5) — довод Sonnet по статье 429"
-    }
-  ]
+ "key": "Le6488fae56d046ed838f8db0f6033ad9",
+ "n": "429",
+ "head": "መልዕልት",
+ "kind": "word",
+ "display": "maleelet",
+ "senses": [
+  {
+   "id": "height",
+   "ru": "высота",
+   "stems": [
+    "высот"
+   ],
+   "gloss": "высота, верхнее место (Дильман: altitudo)",
+   "evidence": [
+    "1En.15.9"
+   ]
+  },
+  {
+   "id": "above",
+   "ru": "над",
+   "stems": [
+    "над"
+   ],
+   "gloss": "над (Дильман 429 п.2: praep.)",
+   "evidence": [
+    "1En.71.8"
+   ]
+  },
+  {
+   "id": "on-high",
+   "ru": "вверху",
+   "stems": [
+    "вверх"
+   ],
+   "gloss": "вверху, на высоте — винительный места без дополнения (Дильман 429 п.1: in acc. loci, Bar. 5,5)",
+   "evidence": [
+    "1En.18.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не предлог maleeleta.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение above «над» (71:8 መልዕልተ ሰማያት; Дильман п.2 praep.); height п.1 не тронуто"
+  },
+  {
+   "date": "2026-11-27",
+   "by": "opus",
+   "change": "смысл on-high «вверху» (acc. loci, 1En 18:5) — довод Sonnet по статье 429"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "locus editus, altus; cacumen, fastigium",
+   "ru": "возвышенность, вершина, верх",
+   "late": false
+  }
+ ]
 }

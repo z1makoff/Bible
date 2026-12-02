@@ -25,6 +25,25 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "rumpere, disrumpere (chordam, rete vel funem)",
+   "ru": "разорвать (верёвку, сеть)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "conterere, contundere, comminuere; clade; exstirpare",
+   "ru": "сокрушить, растереть в прах, разгромить, истребить",
+   "late": false
   }
  ]
 }

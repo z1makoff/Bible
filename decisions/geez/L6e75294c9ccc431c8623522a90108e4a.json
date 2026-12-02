@@ -1,29 +1,42 @@
 {
-  "key": "L6e75294c9ccc431c8623522a90108e4a",
-  "n": "1134",
-  "head": "መሐለ",
-  "kind": "word",
-  "display": "mahala",
-  "senses": [
-    {
-      "id": "swear",
-      "ru": "поклясться",
-      "stems": [
-        "кля"
-      ],
-      "gloss": "поклясться (Дильман 1: jurare)",
-      "evidence": [
-        "1En.6.4"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как shava (7650) «поклясться». Греч. ὀμόσωμεν.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L6e75294c9ccc431c8623522a90108e4a",
+ "n": "1134",
+ "head": "መሐለ",
+ "kind": "word",
+ "display": "mahala",
+ "senses": [
+  {
+   "id": "swear",
+   "ru": "поклясться",
+   "stems": [
+    "кля"
+   ],
+   "gloss": "поклясться (Дильман 1: jurare)",
+   "evidence": [
+    "1En.6.4"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как shava (7650) «поклясться». Греч. ὀμόσωμεν.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "jurejurando promittere alicui aliquid",
+   "ru": "клятвенно обещать",
+   "late": false
+  }
+ ]
 }

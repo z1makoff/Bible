@@ -47,6 +47,25 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основа «сотряс» (60:1 «сотряслись»): совершенный вид к «сотрясаться»; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "de variis corporis et animi motibus, affectionibus, perturbationibus",
+   "ru": "волноваться, смущаться, приходить в смятение",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "tumultu, concursu, turbis, confusione excitari",
+   "ru": "приходить в сумятицу, шуметь, мятежничать",
+   "late": false
   }
  ]
 }

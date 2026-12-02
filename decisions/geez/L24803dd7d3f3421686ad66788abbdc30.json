@@ -1,29 +1,42 @@
 {
-  "key": "L24803dd7d3f3421686ad66788abbdc30",
-  "n": "8846",
-  "head": "ጥቅም",
-  "kind": "word",
-  "display": "teqem",
-  "senses": [
-    {
-      "id": "fence",
-      "ru": "ограда",
-      "stems": [
-        "оград"
-      ],
-      "gloss": "ограда (Дильман называет Hen. 14,9 ጥቅም)",
-      "evidence": [
-        "1En.14.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не arafet «стена». Греч. 14:9 τεῖχος.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L24803dd7d3f3421686ad66788abbdc30",
+ "n": "8846",
+ "head": "ጥቅም",
+ "kind": "word",
+ "display": "teqem",
+ "senses": [
+  {
+   "id": "fence",
+   "ru": "ограда",
+   "stems": [
+    "оград"
+   ],
+   "gloss": "ограда (Дильман называет Hen. 14,9 ጥቅም)",
+   "evidence": [
+    "1En.14.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не arafet «стена». Греч. 14:9 τεῖχος.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "moenia, murus ambiens vel muri",
+   "ru": "городская стена, крепостная стена, укрепления",
+   "late": false
+  }
+ ]
 }

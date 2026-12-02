@@ -1,29 +1,54 @@
 {
-  "key": "Le83c059c7f624571a0a1df93709da274",
-  "n": "10131",
-  "head": "ተፍጻሜት",
-  "kind": "word",
-  "display": "tafesamet",
-  "senses": [
-    {
-      "id": "end",
-      "ru": "завершение",
-      "stems": [
-        "заверш"
-      ],
-      "gloss": "завершение, конец",
-      "evidence": [
-        "1En.2.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Le83c059c7f624571a0a1df93709da274",
+ "n": "10131",
+ "head": "ተፍጻሜት",
+ "kind": "word",
+ "display": "tafesamet",
+ "senses": [
+  {
+   "id": "end",
+   "ru": "завершение",
+   "stems": [
+    "заверш"
+   ],
+   "gloss": "завершение, конец",
+   "evidence": [
+    "1En.2.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "plenitudo, πλήρωμα",
+   "ru": "полнота",
+   "late": false
+  },
+  {
+   "p": "1a",
+   "lat": "perfectio, τελειότης",
+   "ru": "совершенство",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "initiatio, τελείωσις",
+   "ru": "посвящение (священников)",
+   "late": false
+  }
+ ]
 }

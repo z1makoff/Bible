@@ -40,6 +40,43 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "новое значение judge «судить» (49:4; Дильман п.1 judicare c. Acc. causae); значение rule (п.2) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "(jus alicujus tueri et) vindicare aliquem ab aliquo",
+   "ru": "защитить на суде, вступиться за кого-либо",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "condemnare, damnare",
+   "ru": "осудить, приговорить",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "punire",
+   "ru": "наказать",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "in specie: tormentis vel supplicio afficere, torquere, excruciare, martyres",
+   "ru": "пытать, мучить (мучеников)",
+   "late": true
+  },
+  {
+   "p": "2d",
+   "lat": "possessionem habere rei, occupare, tenere",
+   "ru": "владеть, завладеть",
+   "late": false
   }
  ]
 }

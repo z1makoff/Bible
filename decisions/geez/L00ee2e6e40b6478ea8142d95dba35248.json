@@ -1,71 +1,107 @@
 {
-  "key": "L00ee2e6e40b6478ea8142d95dba35248",
-  "n": "3901",
-  "head": "ባረከ",
-  "kind": "word",
-  "display": "baraka",
-  "senses": [
-    {
-      "id": "bless",
-      "ru": "благословить",
-      "stems": [
-        "благослов"
-      ],
-      "gloss": "благословить кого-то",
-      "evidence": [
-        "1En.1.1"
-      ]
-    },
-    {
-      "id": "praise",
-      "ru": "славить",
-      "stems": [
-        "слав"
-      ],
-      "gloss": "славить Бога (Дильман 3901.1: laudare Deum, c. ለ; Hen. 12,3)",
-      "evidence": [
-        "1En.12.3",
-        "1En.22.14",
-        "1En.25.7",
-        "1En.39.10",
-        "1En.39.12",
-        "1En.40.4",
-        "1En.40.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3901.1 laudare Deum c. ለ — praise «славить» (Hen. 12,3). Дильман 3901.2 benedicere — bless «благословить» (Hen. 1,1), объект там избранные. 25.11.2026 (раунд 1 Opus 61–65): 61:7, 61:9, 61:11, 61:12, 63:2 — п.1 laudare Deum называет стихи: praise «славить»; 62:6, 63:4, 63:5 — не названы, объект хвалы — Egzia / властвующий: praise, п.2 в ○.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-13",
-      "by": "grok",
-      "change": "Правка 2, 13.11.2026: добавлен смысл praise «славить» (Дильман 3901.1 laudare Deum, c. ለ, Hen. 12,3). bless «благословить» оставлен для 1:1."
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "evidence: 22.14 — ባረክዎ ለእግዚአ ስብሐት: laudare Deum c. ለ (3901.1)"
-    },
-    {
-      "date": "2026-11-15",
-      "by": "claude",
-      "change": "25:7 ባረክዎ ለእግዚአ ስብሐት — «славить» (3901.1 laudare Deum c. ለ; решение Opus О13); греч. ηὐλόγησα «благословил»"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "evidence praise + 39.10, 39.12, 40.4, 40.5 (Дильман 3901.1: laudare Deum, c. ለ፡ … Hen. 39,12)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 1 Opus 61–65: ባረከ 61–63 → praise"
-    }
-  ]
+ "key": "L00ee2e6e40b6478ea8142d95dba35248",
+ "n": "3901",
+ "head": "ባረከ",
+ "kind": "keep",
+ "display": "baraka",
+ "senses": [
+  {
+   "id": "bless",
+   "ru": "благословить",
+   "stems": [
+    "благослов"
+   ],
+   "gloss": "благословить кого-то",
+   "evidence": [
+    "1En.1.1"
+   ]
+  },
+  {
+   "id": "praise",
+   "ru": "славить",
+   "stems": [
+    "слав"
+   ],
+   "gloss": "славить Бога (Дильман 3901.1: laudare Deum, c. ለ; Hen. 12,3)",
+   "evidence": [
+    "1En.12.3",
+    "1En.22.14",
+    "1En.25.7",
+    "1En.39.10",
+    "1En.39.12",
+    "1En.40.4",
+    "1En.40.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3901.1 laudare Deum c. ለ — praise «славить» (Hen. 12,3). Дильман 3901.2 benedicere — bless «благословить» (Hen. 1,1), объект там избранные. 25.11.2026 (раунд 1 Opus 61–65): 61:7, 61:9, 61:11, 61:12, 63:2 — п.1 laudare Deum называет стихи: praise «славить»; 62:6, 63:4, 63:5 — не названы, объект хвалы — Egzia / властвующий: praise, п.2 в ○. 01.12.2026: латиница (решение пользователя 01.12, церковные слова): «славить» — церковное; laudare и benedicere одного корня, как barakh в Торе (решение 26.11).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-13",
+   "by": "grok",
+   "change": "Правка 2, 13.11.2026: добавлен смысл praise «славить» (Дильман 3901.1 laudare Deum, c. ለ, Hen. 12,3). bless «благословить» оставлен для 1:1."
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "evidence: 22.14 — ባረክዎ ለእግዚአ ስብሐት: laudare Deum c. ለ (3901.1)"
+  },
+  {
+   "date": "2026-11-15",
+   "by": "claude",
+   "change": "25:7 ባረክዎ ለእግዚአ ስብሐት — «славить» (3901.1 laudare Deum c. ለ; решение Opus О13); греч. ηὐλόγησα «благословил»"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "evidence praise + 39.10, 39.12, 40.4, 40.5 (Дильман 3901.1: laudare Deum, c. ለ፡ … Hen. 39,12)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 1 Opus 61–65: ባረከ 61–63 → praise"
+  },
+  {
+   "date": "2026-12-01",
+   "by": "claude",
+   "change": "word → keep (Gemini 116 А, решение пользователя 01.12)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "hymnum celebrare vel cantare",
+   "ru": "воспеть (песнь)",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "benedictione consecrare aliquid vel aliquem",
+   "ru": "освятить (благословением)",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "salutem precando salutare, valedicere",
+   "ru": "приветствовать, прощаться",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "ei renuntiare; maledicere, exsecrari",
+   "ru": "отречься, проклинать (эвфемизм)",
+   "late": false
+  }
+ ]
 }

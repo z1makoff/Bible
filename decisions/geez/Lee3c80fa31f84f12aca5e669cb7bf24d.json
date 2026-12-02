@@ -40,6 +40,43 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "новое значение in-vain «напрасно» (55:1: በከ — наречие; Дильман 4043 п.2.a, стих назван); значение empty «пустой» (п.1, 49:4) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "orbitas, solitudo; orbus, solus, ἄγαμος",
+   "ru": "одиночество, безбрачный, одинокий",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "merus, nudus, solus",
+   "ru": "простой, один лишь",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "temere, fortuito, αὐτοσχεδίως",
+   "ru": "случайно, без причины, наугад",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "solum, tantummodo",
+   "ru": "только, лишь",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "gratis",
+   "ru": "даром, безвозмездно",
+   "late": false
   }
  ]
 }

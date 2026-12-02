@@ -1,29 +1,42 @@
 {
-  "key": "L39299e3a08f340f4ac980e9b8c6419c1",
-  "n": "1577",
-  "head": "ምዩጥ",
-  "kind": "word",
-  "display": "meyut",
-  "senses": [
-    {
-      "id": "averted",
-      "ru": "отвернувшийся",
-      "stems": [
-        "отвернувш"
-      ],
-      "gloss": "отвернувшийся (Дильман 1577 п.b: aversus — ምዩጣን ገጾሙ Herm. p. 17; sensu ethico (defectores) Hen. 81,8)",
-      "evidence": [
-        "1En.81.8"
-      ]
-    }
-  ],
-  "notes": "Дильман 1577 ምዩጥ part.: п.a adversus, conversus ad aliquem (Hebr. 10,39; с ኀበ); п.b aversus — Hen. 81,8 назван («sensu ethico: (defectores)»). Три пробы для «отвернувшийся»: не добавляет (о людях: ምዩጠ ገጽ እምስእለትየ «отвернувший лицо от просьбы моей» Org. 3; «отступник» — церковное — добавляло бы); не теряет (Herm. p. 17 «отвернувшиеся лица их»); не выбирает — п.a требует ኀበ, в стихе его нет.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 81 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L39299e3a08f340f4ac980e9b8c6419c1",
+ "n": "1577",
+ "head": "ምዩጥ",
+ "kind": "word",
+ "display": "meyut",
+ "senses": [
+  {
+   "id": "averted",
+   "ru": "отвернувшийся",
+   "stems": [
+    "отвернувш"
+   ],
+   "gloss": "отвернувшийся (Дильман 1577 п.b: aversus — ምዩጣን ገጾሙ Herm. p. 17; sensu ethico (defectores) Hen. 81,8)",
+   "evidence": [
+    "1En.81.8"
+   ]
+  }
+ ],
+ "notes": "Дильман 1577 ምዩጥ part.: п.a adversus, conversus ad aliquem (Hebr. 10,39; с ኀበ); п.b aversus — Hen. 81,8 назван («sensu ethico: (defectores)»). Три пробы для «отвернувшийся»: не добавляет (о людях: ምዩጠ ገጽ እምስእለትየ «отвернувший лицо от просьбы моей» Org. 3; «отступник» — церковное — добавляло бы); не теряет (Herm. p. 17 «отвернувшиеся лица их»); не выбирает — п.a требует ኀበ, в стихе его нет.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 81 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "adversus, conversus ad aliquem; addicti, devoti",
+   "ru": "обращённый к, преданный, приверженный",
+   "late": false
+  }
+ ]
 }

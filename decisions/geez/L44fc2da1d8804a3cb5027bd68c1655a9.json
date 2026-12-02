@@ -1,52 +1,77 @@
 {
-  "key": "L44fc2da1d8804a3cb5027bd68c1655a9",
-  "n": "1297",
-  "head": "አማሰነ",
-  "kind": "word",
-  "display": "amasana",
-  "senses": [
-    {
-      "id": "corrupt",
-      "ru": "испортить",
-      "stems": [
-        "испорт"
-      ],
-      "gloss": "испортить, развратить (Дильман II,1: 4 corrumpere, depravare — Hen. 10,7; греч. ἠφάνισαν)",
-      "evidence": [
-        "1En.10.7",
-        "1En.69.5"
-      ]
-    },
-    {
-      "id": "annihilate",
-      "ru": "изничтожить",
-      "stems": [
-        "изничтож"
-      ],
-      "gloss": "изничтожить (Дильман 1297 п.2: perdere, delere, conficere, consumere; e conspectu tollere, exstinguere, exstirpare — ሞት ዘኵሎ ያማስን Hen. 69,11; Hen. 69,27)",
-      "evidence": [
-        "1En.69.11",
-        "1En.69.27"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4 называет Hen. 10,7. Каузатив к ማሰነ n=1296 «испортиться».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:11, 69:27: п.2 называет оба стиха — новое значение annihilate «изничтожить»; corrupt (п.1/п.4) не тронуто; «погубить», «истребить», «уничтожить», «разрушить» заняты другими статьями или близки к ним"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:5: Дильман 1297 п.1 «corrumpere, vitiare, deformare … ያማስና ሦክ Jes. 7,25; Hen. 69,5» называет стих — evidence на существующее значение corrupt"
-    }
-  ]
+ "key": "L44fc2da1d8804a3cb5027bd68c1655a9",
+ "n": "1297",
+ "head": "አማሰነ",
+ "kind": "word",
+ "display": "amasana",
+ "senses": [
+  {
+   "id": "corrupt",
+   "ru": "испортить",
+   "stems": [
+    "испорт"
+   ],
+   "gloss": "испортить, развратить (Дильман II,1: 4 corrumpere, depravare — Hen. 10,7; греч. ἠφάνισαν)",
+   "evidence": [
+    "1En.10.7",
+    "1En.69.5"
+   ]
+  },
+  {
+   "id": "annihilate",
+   "ru": "изничтожить",
+   "stems": [
+    "изничтож"
+   ],
+   "gloss": "изничтожить (Дильман 1297 п.2: perdere, delere, conficere, consumere; e conspectu tollere, exstinguere, exstirpare — ሞት ዘኵሎ ያማስን Hen. 69,11; Hen. 69,27)",
+   "evidence": [
+    "1En.69.11",
+    "1En.69.27"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4 называет Hen. 10,7. Каузатив к ማሰነ n=1296 «испортиться».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:11, 69:27: п.2 называет оба стиха — новое значение annihilate «изничтожить»; corrupt (п.1/п.4) не тронуто; «погубить», «истребить», «уничтожить», «разрушить» заняты другими статьями или близки к ним"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:5: Дильман 1297 п.1 «corrumpere, vitiare, deformare … ያማስና ሦክ Jes. 7,25; Hen. 69,5» называет стих — evidence на существующее значение corrupt"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "prodigere, disperdere pecuniam",
+   "ru": "расточать (деньги)",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "vastare, desolare agros, urbes al.",
+   "ru": "опустошать, разорять (земли, города)",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sensu ethico: corrumpere, depravare",
+   "ru": "развращать",
+   "late": false
+  }
+ ]
 }

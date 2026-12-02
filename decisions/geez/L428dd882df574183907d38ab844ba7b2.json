@@ -1,29 +1,60 @@
 {
-  "key": "L428dd882df574183907d38ab844ba7b2",
-  "n": "8520",
-  "head": "ጕንዱይ",
-  "kind": "word",
-  "display": "gunduy",
-  "senses": [
-    {
-      "id": "long",
-      "ru": "долго",
-      "stems": [
-        "долго"
-      ],
-      "gloss": "долго (Дильман 8520.3.a: diu, longum tempus — Ex. 14,13; Hen. 39,10)",
-      "evidence": [
-        "1En.39.10"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "ጒንዱየ ← ጕንዱየ (ጒ/ጕ, Р2). П.1 cunctabundus, tardus, п.2 serus — другие значения.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    }
-  ]
+ "key": "L428dd882df574183907d38ab844ba7b2",
+ "n": "8520",
+ "head": "ጕንዱይ",
+ "kind": "word",
+ "display": "gunduy",
+ "senses": [
+  {
+   "id": "long",
+   "ru": "долго",
+   "stems": [
+    "долго"
+   ],
+   "gloss": "долго (Дильман 8520.3.a: diu, longum tempus — Ex. 14,13; Hen. 39,10)",
+   "evidence": [
+    "1En.39.10"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "ጒንዱየ ← ጕንዱየ (ጒ/ጕ, Р2). П.1 cunctabundus, tardus, п.2 serus — другие значения.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "cunctabundus, tardus",
+   "ru": "медлительный, косный",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "serus",
+   "ru": "поздний",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "diuturnus, longus, longinquus",
+   "ru": "долгий, продолжительный, давний",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "longo tempore interjecto i.e. raro",
+   "ru": "редко",
+   "late": false
+  }
+ ]
 }

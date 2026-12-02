@@ -1,50 +1,75 @@
 {
-  "key": "L2af2bd7cb15f42c8966bb892fe04aade",
-  "n": "6007",
-  "head": "ከልአ",
-  "kind": "word",
-  "display": "kalea",
-  "senses": [
-    {
-      "id": "hinder",
-      "ru": "препятствовать",
-      "stems": [
-        "препятств"
-      ],
-      "gloss": "препятствовать, мешать (Дильман 6007.3.a: prohibere — impedire, avertere Hen. 41,9)",
-      "evidence": [
-        "1En.41.9"
-      ]
-    },
-    {
-      "id": "restrain",
-      "ru": "сдержать",
-      "stems": [
-        "сдерж"
-      ],
-      "gloss": "сдержать, удержать (Дильман 6007 п.2: cohibere, retinere — Hen. 100,2)",
-      "evidence": [
-        "1En.100.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 6007 ከልአ: п.2 «cohibere, retinere, c. Acc. et እምነ» (удерживать), п.3.b «recusare, denegare alicui aliquid, c. dupl. Acc.» (отказывать), п.3.a impedire, п.4 vetare. В 37:3 «ኢንከልእ ርእሳ ለጥበብ» (ደኃርያንሂ — объект или тема): п.2 и п.3.b подходят оба, русское слово выбрало бы пункт → латиница (проба 3 «не выбирает»). Стих Дильман не называет. 18.11.2026 (41–45): 41:9 ኢይከልእ … ኢይክል ከሊአ — п.3.a «prohibere, impedire, avertere Hen. 41,9» называет стих → «препятствовать» (глоссы impedire, avertere — одно понятие «не допускать»); пункты 2 «cohibere, retinere» и 3.b «recusare, denegare» — другие значения (в ○). В 37:3 стих не назван, живы п.2 и п.3.b — там латиница kalea.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (глава 37–40)"
-    },
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "новое значение hinder «препятствовать» (41:9): Дильман 6007.3.a «impedire, avertere Hen. 41,9» называет стих; kind keep → word (латиница kalea в 37:3 не менялась)"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "значение restrain «сдержать» (сдержать, удержать (Дильман 6007 п.2: cohibere, retinere — Hen. 100,2); главы 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L2af2bd7cb15f42c8966bb892fe04aade",
+ "n": "6007",
+ "head": "ከልአ",
+ "kind": "word",
+ "display": "kalea",
+ "senses": [
+  {
+   "id": "hinder",
+   "ru": "препятствовать",
+   "stems": [
+    "препятств"
+   ],
+   "gloss": "препятствовать, мешать (Дильман 6007.3.a: prohibere — impedire, avertere Hen. 41,9)",
+   "evidence": [
+    "1En.41.9"
+   ]
+  },
+  {
+   "id": "restrain",
+   "ru": "сдержать",
+   "stems": [
+    "сдерж"
+   ],
+   "gloss": "сдержать, удержать (Дильман 6007 п.2: cohibere, retinere — Hen. 100,2)",
+   "evidence": [
+    "1En.100.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 6007 ከልአ: п.2 «cohibere, retinere, c. Acc. et እምነ» (удерживать), п.3.b «recusare, denegare alicui aliquid, c. dupl. Acc.» (отказывать), п.3.a impedire, п.4 vetare. В 37:3 «ኢንከልእ ርእሳ ለጥበብ» (ደኃርያንሂ — объект или тема): п.2 и п.3.b подходят оба, русское слово выбрало бы пункт → латиница (проба 3 «не выбирает»). Стих Дильман не называет. 18.11.2026 (41–45): 41:9 ኢይከልእ … ኢይክል ከሊአ — п.3.a «prohibere, impedire, avertere Hen. 41,9» называет стих → «препятствовать» (глоссы impedire, avertere — одно понятие «не допускать»); пункты 2 «cohibere, retinere» и 3.b «recusare, denegare» — другие значения (в ○). В 37:3 стих не назван, живы п.2 и п.3.b — там латиница kalea.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (глава 37–40)"
+  },
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "новое значение hinder «препятствовать» (41:9): Дильман 6007.3.a «impedire, avertere Hen. 41,9» называет стих; kind keep → word (латиница kalea в 37:3 не менялась)"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "значение restrain «сдержать» (сдержать, удержать (Дильман 6007 п.2: cohibere, retinere — Hen. 100,2); главы 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "arcere",
+   "ru": "отгонять, не подпускать",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "recusare, denegare alicui aliquid",
+   "ru": "отказывать (кому-либо в чём-либо), лишать",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "vetare",
+   "ru": "запрещать",
+   "late": false
+  }
+ ]
 }

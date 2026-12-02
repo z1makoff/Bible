@@ -24,6 +24,37 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A1d",
+   "lat": "vitare, evitare, fugere aliquem vel aliquid",
+   "ru": "избегать, сторониться",
+   "late": false
+  },
+  {
+   "p": "A2",
+   "lat": "devertere apud aliquem",
+   "ru": "свернуть, зайти (к кому-либо в пути)",
+   "late": false
+  },
+  {
+   "p": "A3b",
+   "lat": "secedere in desertum i.e. anachoretam fieri",
+   "ru": "уйти в пустыню, стать отшельником",
+   "late": true
+  },
+  {
+   "p": "B",
+   "lat": "Pass. removeri, semoveri",
+   "ru": "быть удалённым, вынесенным, отлучённым",
+   "late": false
   }
  ]
 }

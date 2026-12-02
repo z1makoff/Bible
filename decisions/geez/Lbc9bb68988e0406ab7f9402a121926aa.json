@@ -1,73 +1,86 @@
 {
-  "key": "Lbc9bb68988e0406ab7f9402a121926aa",
-  "n": "5074",
-  "head": "ኖኀ",
-  "kind": "word",
-  "display": "nokha",
-  "senses": [
-    {
-      "id": "extend",
-      "ru": "протягиваться",
-      "stems": [
-        "протяг"
-      ],
-      "gloss": "протягиваться, простираться (Дильман 1: extendi, protendi)",
-      "evidence": [
-        "Dillmann: Sir. 24,16"
-      ]
-    },
-    {
-      "id": "last",
-      "ru": "длиться",
-      "stems": [
-        "дли"
-      ],
-      "gloss": "быть долгим, длиться (Дильман 2: longum esse, diuturnum esse)",
-      "evidence": [
-        "Dillmann: Koh. 8,13"
-      ]
-    },
-    {
-      "id": "be_tall",
-      "ru": "возвышаться",
-      "stems": [
-        "возвыш"
-      ],
-      "gloss": "быть высоким, возвышаться (Дильман 3: procerum, altum vel altiorem esse, eminere)",
-      "evidence": [
-        "1En.26.3",
-        "Dillmann: Sir. 24,14"
-      ]
-    },
-    {
-      "id": "become-long",
-      "ru": "удлиняться",
-      "stems": [
-        "удлин"
-      ],
-      "gloss": "удлиняться (Дильман 5074 ኖኀ п.2: longum vel longiorem esse vel fieri, diuturnum esse; de tempore Hen. 72,9)",
-      "evidence": [
-        "1En.72.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5074, I,1 (первоначально «простираться»): (1) extendi, protendi «протягиваться»: ኖኃ አዕጹቅየ ἐξέτεινα κλάδους μου Sir. 24,16; (2) longum vel longiorem esse, diuturnum esse «быть долгим, длиться»: ይነውኅ መዋዕለ ሕይወቱ Koh. 8,13; Deut. 4,40; (3) procerum, altum vel altiorem esse, eminere «быть высоким, возвышаться»: ኖኅኩ ከመ በቀልት Sir. 24,14; ወኖኀ ቆማ Hez. 19,11; Hen. 26,3; c. እምነ при сравнении: 1 Reg. 10,23; (4) residere, requiescere «покоиться» (ይንበር ይኅድር ወይኑኅ Lit. Joh.; в русском «покоиться» занято у aerafa, значение не взято). 26.3 ደብረ ካልአ ዘይነውኅ ከመዝ — «другая гора, высокая так же» (Смирнов «такой же вышины»; греч. ὄρος ὑψηλότερον τούτου «выше этой»): 'be_tall' (Дильман называет Hen. 26,3 под пунктом 3); значения 'extend' и 'last' для горы не подходят. Старое evidence 26.3 было у 'extend' — неверно. 72.15 (ወትኑኅ) unsure.",
-  "history": [
-    {
-      "date": "2026-11-14",
-      "by": "opencode",
-      "change": "создано по главам 20–36"
-    },
-    {
-      "date": "2026-11-14",
-      "by": "claude",
-      "change": "рецензия: смыслов 1→3, ru уточнено, notes написаны; evidence 26.3 перенесено с extend на новый смысл be_tall (пункт 3); добавлен last (пункт 2)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение become-long «удлиняться» (72:9, 72:10 и др.; п.2 называет Hen. 72,9); extend «протягиваться», last «длиться», be_tall «возвышаться» не тронуты"
-    }
-  ]
+ "key": "Lbc9bb68988e0406ab7f9402a121926aa",
+ "n": "5074",
+ "head": "ኖኀ",
+ "kind": "word",
+ "display": "nokha",
+ "senses": [
+  {
+   "id": "extend",
+   "ru": "протягиваться",
+   "stems": [
+    "протяг"
+   ],
+   "gloss": "протягиваться, простираться (Дильман 1: extendi, protendi)",
+   "evidence": [
+    "Dillmann: Sir. 24,16"
+   ]
+  },
+  {
+   "id": "last",
+   "ru": "длиться",
+   "stems": [
+    "дли"
+   ],
+   "gloss": "быть долгим, длиться (Дильман 2: longum esse, diuturnum esse)",
+   "evidence": [
+    "Dillmann: Koh. 8,13"
+   ]
+  },
+  {
+   "id": "be_tall",
+   "ru": "возвышаться",
+   "stems": [
+    "возвыш"
+   ],
+   "gloss": "быть высоким, возвышаться (Дильман 3: procerum, altum vel altiorem esse, eminere)",
+   "evidence": [
+    "1En.26.3",
+    "Dillmann: Sir. 24,14"
+   ]
+  },
+  {
+   "id": "become-long",
+   "ru": "удлиняться",
+   "stems": [
+    "удлин"
+   ],
+   "gloss": "удлиняться (Дильман 5074 ኖኀ п.2: longum vel longiorem esse vel fieri, diuturnum esse; de tempore Hen. 72,9)",
+   "evidence": [
+    "1En.72.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5074, I,1 (первоначально «простираться»): (1) extendi, protendi «протягиваться»: ኖኃ አዕጹቅየ ἐξέτεινα κλάδους μου Sir. 24,16; (2) longum vel longiorem esse, diuturnum esse «быть долгим, длиться»: ይነውኅ መዋዕለ ሕይወቱ Koh. 8,13; Deut. 4,40; (3) procerum, altum vel altiorem esse, eminere «быть высоким, возвышаться»: ኖኅኩ ከመ በቀልት Sir. 24,14; ወኖኀ ቆማ Hez. 19,11; Hen. 26,3; c. እምነ при сравнении: 1 Reg. 10,23; (4) residere, requiescere «покоиться» (ይንበር ይኅድር ወይኑኅ Lit. Joh.; в русском «покоиться» занято у aerafa, значение не взято). 26.3 ደብረ ካልአ ዘይነውኅ ከመዝ — «другая гора, высокая так же» (Смирнов «такой же вышины»; греч. ὄρος ὑψηλότερον τούτου «выше этой»): 'be_tall' (Дильман называет Hen. 26,3 под пунктом 3); значения 'extend' и 'last' для горы не подходят. Старое evidence 26.3 было у 'extend' — неверно. 72.15 (ወትኑኅ) unsure.",
+ "history": [
+  {
+   "date": "2026-11-14",
+   "by": "opencode",
+   "change": "создано по главам 20–36"
+  },
+  {
+   "date": "2026-11-14",
+   "by": "claude",
+   "change": "рецензия: смыслов 1→3, ru уточнено, notes написаны; evidence 26.3 перенесено с extend на новый смысл be_tall (пункт 3); добавлен last (пункт 2)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение become-long «удлиняться» (72:9, 72:10 и др.; п.2 называет Hen. 72,9); extend «протягиваться», last «длиться», be_tall «возвышаться» не тронуты"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "4",
+   "lat": "residere, requiescere (sicut נוּחַ)",
+   "ru": "покоиться, пребывать в покое",
+   "late": false
+  }
+ ]
 }

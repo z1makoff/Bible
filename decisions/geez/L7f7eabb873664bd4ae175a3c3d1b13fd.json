@@ -1,34 +1,53 @@
 {
-  "key": "L7f7eabb873664bd4ae175a3c3d1b13fd",
-  "n": "9841",
-  "head": "ፈለግ",
-  "kind": "word",
-  "display": "falag",
-  "senses": [
-    {
-      "id": "river",
-      "ru": "река",
-      "stems": [
-        "рек"
-      ],
-      "gloss": "река",
-      "evidence": [
-        "1En.5.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "«Река» рядом с морями: Дильман 2–3 rivus, torrens, flumen, fluvius (ποταμός); как nahar (5104). «Долина» (1 vallis) к «морям и рекам» не подходит.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «река», «долина» убрано, по рецензии Opus"
-    }
-  ]
+ "key": "L7f7eabb873664bd4ae175a3c3d1b13fd",
+ "n": "9841",
+ "head": "ፈለግ",
+ "kind": "word",
+ "display": "falag",
+ "senses": [
+  {
+   "id": "river",
+   "ru": "река",
+   "stems": [
+    "рек"
+   ],
+   "gloss": "река",
+   "evidence": [
+    "1En.5.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "«Река» рядом с морями: Дильман 2–3 rivus, torrens, flumen, fluvius (ποταμός); как nahar (5104). «Долина» (1 vallis) к «морям и рекам» не подходит.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «река», «долина» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "vallis: φάραγξ ... κοιλάς",
+   "ru": "долина, ущелье, лощина",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "rivus, torrens, canalis, χειμάρρους",
+   "ru": "ручей, поток, канал",
+   "late": false
+  }
+ ]
 }

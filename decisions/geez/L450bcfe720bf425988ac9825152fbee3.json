@@ -1,54 +1,73 @@
 {
-  "key": "L450bcfe720bf425988ac9825152fbee3",
-  "n": "9509",
-  "head": "ተጽዕነ",
-  "kind": "word",
-  "display": "tatsena",
-  "senses": [
-    {
-      "id": "ride",
-      "ru": "ехать",
-      "stems": [
-        "ед",
-        "езд",
-        "еха",
-        "ехал"
-      ],
-      "gloss": "ехать верхом, ехать (Дильман 9509.1–2: conscendere jumentum; vehi, equitare, invehi curru)",
-      "evidence": [
-        "1En.73.2"
-      ]
-    },
-    {
-      "id": "sit_upon",
-      "ru": "восседать",
-      "stems": [
-        "воседа",
-        "восседа"
-      ],
-      "gloss": "восседать, сидеть на (Дильман 9509.d.α: insidere — ይጼዐን፡ ቀመረ፡ Lit. Orth.)",
-      "evidence": [
-        "Dillmann: Jer. 6,23"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9509, III,2: п.1 «conscendere jumentum, vehiculum, c. Acc.», п.2 vehi: a equitare, b invehi curru, c vehi in nave; d transl.: α insidere, β obsidere. В 42:2 ወተፅዕነት ማእከለ መላእክት (ed1 ፅ, статья ጽ; EOTC ተጸዕነት) «… среди ангелов» — Дильман стих не называет; ни «ехать», ни «восседать» не подтверждено местом, Смирнов «заняла своё положение» — его выбор → латиница tatsena (проба 3). 25.11.2026 (раунд 2 Opus): 73:2 ሰረገላ በኀበ ይጼዐን — Дильман п.2.b invehi curru называет стих: ride «ехать» (Grok №7); kind keep → word; 42:2 (стих не назван) — по-прежнему латиница tatsena.",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "opus",
-      "change": "раунд 2 Opus 71–75: kind keep → word, 73:2 «едет» (ride)"
-    },
-    {
-      "date": "2026-11-26",
-      "by": "grok",
-      "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
-    }
-  ]
+ "key": "L450bcfe720bf425988ac9825152fbee3",
+ "n": "9509",
+ "head": "ተጽዕነ",
+ "kind": "word",
+ "display": "tatsena",
+ "senses": [
+  {
+   "id": "ride",
+   "ru": "ехать",
+   "stems": [
+    "ед",
+    "езд",
+    "еха",
+    "ехал"
+   ],
+   "gloss": "ехать верхом, ехать (Дильман 9509.1–2: conscendere jumentum; vehi, equitare, invehi curru)",
+   "evidence": [
+    "1En.73.2"
+   ]
+  },
+  {
+   "id": "sit_upon",
+   "ru": "восседать",
+   "stems": [
+    "воседа",
+    "восседа"
+   ],
+   "gloss": "восседать, сидеть на (Дильман 9509.d.α: insidere — ይጼዐን፡ ቀመረ፡ Lit. Orth.)",
+   "evidence": [
+    "Dillmann: Jer. 6,23"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9509, III,2: п.1 «conscendere jumentum, vehiculum, c. Acc.», п.2 vehi: a equitare, b invehi curru, c vehi in nave; d transl.: α insidere, β obsidere. В 42:2 ወተፅዕነት ማእከለ መላእክት (ed1 ፅ, статья ጽ; EOTC ተጸዕነት) «… среди ангелов» — Дильман стих не называет; ни «ехать», ни «восседать» не подтверждено местом, Смирнов «заняла своё положение» — его выбор → латиница tatsena (проба 3). 25.11.2026 (раунд 2 Opus): 73:2 ሰረገላ በኀበ ይጼዐን — Дильман п.2.b invehi curru называет стих: ride «ехать» (Grok №7); kind keep → word; 42:2 (стих не назван) — по-прежнему латиница tatsena.",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "opus",
+   "change": "раунд 2 Opus 71–75: kind keep → word, 73:2 «едет» (ride)"
+  },
+  {
+   "date": "2026-11-26",
+   "by": "grok",
+   "change": "свидетельства 1En, где в стихе нет этого значения, сняты; пустое значение закрыто ссылкой Дильмана"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2c",
+   "lat": "vehi in nave, navigare",
+   "ru": "плыть (на корабле)",
+   "late": false
+  },
+  {
+   "p": "2dβ",
+   "lat": "obsidere: ተጽዕነ፡ ላዕሌሁ፡ ሰይጣን፡",
+   "ru": "овладеть, вселиться (о бесе)",
+   "late": false
+  }
+ ]
 }

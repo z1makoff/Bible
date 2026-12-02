@@ -1,29 +1,54 @@
 {
-  "key": "L06b090c67076461bba93dcacfd192cc2",
-  "n": "6360",
-  "head": "ተከድነ",
-  "kind": "word",
-  "display": "takadena",
-  "senses": [
-    {
-      "id": "cover",
-      "ru": "покрываться",
-      "stems": [
-        "покры"
-      ],
-      "gloss": "покрываться",
-      "evidence": [
-        "1En.5.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L06b090c67076461bba93dcacfd192cc2",
+ "n": "6360",
+ "head": "ተከድነ",
+ "kind": "word",
+ "display": "takadena",
+ "senses": [
+  {
+   "id": "cover",
+   "ru": "покрываться",
+   "stems": [
+    "покры"
+   ],
+   "gloss": "покрываться",
+   "evidence": [
+    "1En.5.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "se tegere, se vestire, indui",
+   "ru": "одеваться, облачаться",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "protegi, occultari",
+   "ru": "укрываться, быть защищённым",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "operiri i.e. obcaecari, de oculis",
+   "ru": "слабеть, слепнуть (о глазах)",
+   "late": false
+  }
+ ]
 }

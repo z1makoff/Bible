@@ -26,6 +26,61 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 8 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "acquiri, comparari, se assequendum praebere",
+   "ru": "приобретаться, быть доступным",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "acquisitum possideri, haberi",
+   "ru": "иметься во владении",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "mente attingi",
+   "ru": "постигаться умом",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "deprehendi (delinquentem) in re",
+   "ru": "быть застигнутым (на месте проступка)",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "inveniri vel deprehendi (i.e. percipi, videri)",
+   "ru": "оказаться (каким-либо)",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "inveniri vel reperiri i.e. exstare, exsistere",
+   "ru": "существовать, быть, иметься",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "fortuitus, in casu positus, accidens",
+   "ru": "случайный, привходящий",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "vacare rei",
+   "ru": "предаваться чему-либо, заниматься",
+   "late": false
   }
  ]
 }

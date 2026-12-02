@@ -1,30 +1,67 @@
 {
-  "key": "L93963ce0b24f413cbec343418acd1064",
-  "n": "1793",
-  "head": "ሥርው",
-  "kind": "word",
-  "display": "serew",
-  "senses": [
-    {
-      "id": "root",
-      "ru": "корень",
-      "stems": [
-        "корн",
-        "корен"
-      ],
-      "gloss": "корень (Дильман 2: radix plantarum; в 7:1 — ሥርው ወዕፀው «корни и деревья»; греч. ῥιζοτομίαι)",
-      "evidence": [
-        "1En.7.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман: 1 — nervus, musculus; 2 — radix plantarum. В 7:1 «корни» (греч. ῥιζο-). «Жила» (1) к 7:1 не подходит рядом с «деревьями». Hen. 8,3 назван в заголовке статьи (ሥርዋት).",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L93963ce0b24f413cbec343418acd1064",
+ "n": "1793",
+ "head": "ሥርው",
+ "kind": "word",
+ "display": "serew",
+ "senses": [
+  {
+   "id": "root",
+   "ru": "корень",
+   "stems": [
+    "корн",
+    "корен"
+   ],
+   "gloss": "корень (Дильман 2: radix plantarum; в 7:1 — ሥርው ወዕፀው «корни и деревья»; греч. ῥιζοτομίαι)",
+   "evidence": [
+    "1En.7.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман: 1 — nervus, musculus; 2 — radix plantarum. В 7:1 «корни» (греч. ῥιζο-). «Жила» (1) к 7:1 не подходит рядом с «деревьями». Hen. 8,3 назван в заголовке статьи (ሥርዋት).",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "nervus, musculus, νεῦρον; commissura",
+   "ru": "жила, сухожилие, мышца, сустав",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "principium, fundamentum, origo",
+   "ru": "начало, основание, исток",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "stirps, genus",
+   "ru": "род, племя, происхождение",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "causa",
+   "ru": "причина",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "exemplar libri originarium",
+   "ru": "подлинник, оригинал (книги)",
+   "late": false
+  }
+ ]
 }

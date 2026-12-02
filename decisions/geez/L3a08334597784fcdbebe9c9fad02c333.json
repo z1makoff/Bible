@@ -1,45 +1,118 @@
 {
-  "key": "L3a08334597784fcdbebe9c9fad02c333",
-  "n": "911",
-  "head": "ሕዝብ",
-  "kind": "word",
-  "display": "hezeb",
-  "senses": [
-    {
-      "id": "people",
-      "ru": "народ",
-      "stems": [
-        "народ"
-      ],
-      "gloss": "народ, племя (Дильман 1: populus, natio; ሕዝብ ዐቢይ Gen. 12,2; мн. ч. አሕዛብ)",
-      "evidence": [
-        "1En.10.21"
-      ]
-    },
-    {
-      "id": "class",
-      "ru": "разряд",
-      "stems": [
-        "разряд"
-      ],
-      "gloss": "разряд, род (Дильман 911 ሕዝብ п.3: etiam ad gentes i.e. genera rerum inanimatarum haec vox transfertur, ut astrorum Hen. 72,1)",
-      "evidence": [
-        "1En.72.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Как am (5971a) «народ». В 10:21 አሕዛብ — мн. ч.: «народы».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "новое значение class «разряд» (72:1; п.3 называет стих); people «народ» не тронуто"
-    }
-  ]
+ "key": "L3a08334597784fcdbebe9c9fad02c333",
+ "n": "911",
+ "head": "ሕዝብ",
+ "kind": "word",
+ "display": "hezeb",
+ "senses": [
+  {
+   "id": "people",
+   "ru": "народ",
+   "stems": [
+    "народ"
+   ],
+   "gloss": "народ, племя (Дильман 1: populus, natio; ሕዝብ ዐቢይ Gen. 12,2; мн. ч. አሕዛብ)",
+   "evidence": [
+    "1En.10.21"
+   ]
+  },
+  {
+   "id": "class",
+   "ru": "разряд",
+   "stems": [
+    "разряд"
+   ],
+   "gloss": "разряд, род (Дильман 911 ሕዝብ п.3: etiam ad gentes i.e. genera rerum inanimatarum haec vox transfertur, ut astrorum Hen. 72,1)",
+   "evidence": [
+    "1En.72.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Как am (5971a) «народ». В 10:21 አሕዛብ — мн. ч.: «народы».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "новое значение class «разряд» (72:1; п.3 называет стих); people «народ» не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 11 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b.γ",
+   "lat": "populos i.e. ethnicos, paganos",
+   "ru": "язычники",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "tribus, gens, stirps (δῆμος, φυλή)",
+   "ru": "колено, племя, род",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "ad sectas philosophorum et theologorum (αἵρεσις)",
+   "ru": "учение, секта, толк",
+   "late": false
+  },
+  {
+   "p": "4.a",
+   "lat": "homines",
+   "ru": "люди",
+   "late": false
+  },
+  {
+   "p": "4.b",
+   "lat": "turba, multitudo",
+   "ru": "толпа, множество",
+   "late": false
+  },
+  {
+   "p": "4.c",
+   "lat": "plebs, vulgus",
+   "ru": "простонародье, чернь",
+   "late": false
+  },
+  {
+   "p": "4.d",
+   "lat": "concio, coetus",
+   "ru": "собрание",
+   "late": false
+  },
+  {
+   "p": "4.e",
+   "lat": "turba militaris, vulgus militum",
+   "ru": "войско, воины",
+   "late": false
+  },
+  {
+   "p": "4.f",
+   "lat": "incolae terrae, urbis",
+   "ru": "жители (земли, города)",
+   "late": false
+  },
+  {
+   "p": "4.g",
+   "lat": "populares",
+   "ru": "соплеменники, земляки",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "Ubi sacerdotibus et clericis opponitur: laicos, gregem",
+   "ru": "миряне, паства",
+   "late": true
+  }
+ ]
 }

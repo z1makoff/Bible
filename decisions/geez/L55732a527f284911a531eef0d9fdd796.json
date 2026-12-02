@@ -24,6 +24,55 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 7 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.a",
+   "lat": "momentum vel ictus temporis",
+   "ru": "мгновение, миг",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "subito, repente; πρὸς ὀλίγον",
+   "ru": "внезапно, на короткое время",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "χρόνον paululum temporis",
+   "ru": "немного времени, недолго",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "jam, modo, parumper, paulisper, prius",
+   "ru": "сперва, пока, ненадолго",
+   "late": false
+  },
+  {
+   "p": "2.a.α",
+   "lat": "modo – modo",
+   "ru": "то — то",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "uno ictu, uno eodemque tempore",
+   "ru": "разом, одновременно",
+   "late": false
+  },
+  {
+   "p": "2.d",
+   "lat": "identidem, iterum iterumque",
+   "ru": "вновь и вновь, неоднократно",
+   "late": false
   }
  ]
 }

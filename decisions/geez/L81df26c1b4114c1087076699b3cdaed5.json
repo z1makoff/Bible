@@ -1,34 +1,71 @@
 {
-  "key": "L81df26c1b4114c1087076699b3cdaed5",
-  "n": "4018",
-  "head": "ብእሲ",
-  "kind": "word",
-  "display": "beesi",
-  "senses": [
-    {
-      "id": "man",
-      "ru": "мужчина",
-      "stems": [
-        "мужчин"
-      ],
-      "gloss": "мужчина",
-      "evidence": [
-        "1En.1.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "68:5, 69:29, 71:14, 78:17: живы «мужчина» и «человек» — латиница (А9 Opus 29.11, решения-opus-76-85-29-11.md).",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-29",
-      "by": "sonnet",
-      "change": "заметка о местах с латиницей beesi (А9 Opus 29.11, решения-opus-76-85-29-11.md)"
-    }
-  ]
+ "key": "L81df26c1b4114c1087076699b3cdaed5",
+ "n": "4018",
+ "head": "ብእሲ",
+ "kind": "word",
+ "display": "beesi",
+ "senses": [
+  {
+   "id": "man",
+   "ru": "мужчина",
+   "stems": [
+    "мужчин"
+   ],
+   "gloss": "мужчина",
+   "evidence": [
+    "1En.1.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "68:5, 69:29, 71:14, 78:17: живы «мужчина» и «человек» — латиница (А9 Opus 29.11, решения-opus-76-85-29-11.md).",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-29",
+   "by": "sonnet",
+   "change": "заметка о местах с латиницей beesi (А9 Opus 29.11, решения-opus-76-85-29-11.md)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.c",
+   "lat": "crebro opp. uxori: maritus",
+   "ru": "муж, супруг",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "homo, ἄνθρωπος",
+   "ru": "человек",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "aliquis",
+   "ru": "некто, кто-либо",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "quisque, quilibet; singuli",
+   "ru": "каждый, всякий",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "alter",
+   "ru": "другой",
+   "late": false
+  }
+ ]
 }

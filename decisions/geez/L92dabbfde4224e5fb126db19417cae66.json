@@ -1,29 +1,42 @@
 {
-  "key": "L92dabbfde4224e5fb126db19417cae66",
-  "n": "1759",
-  "head": "ተሣረረ",
-  "kind": "word",
-  "display": "tasarara",
-  "senses": [
-    {
-      "id": "be-founded",
-      "ru": "быть_основанным",
-      "stems": [
-        "основан"
-      ],
-      "gloss": "быть основанным (Дильман 1759 III,3 pass.: fundari — 3 Reg. 7,47; Hen. 69,17; Matth. 7,25)",
-      "evidence": [
-        "1En.69.17"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1759 ተሣረረ III,3 pass.: «fundari 3 Reg. 7,47; 2 Esr. 3,6; 4 Esr. 4,7; Hen. 69,17». Единственное значение.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): 69:17 ተሳረረት — «основана»"
-    }
-  ]
+ "key": "L92dabbfde4224e5fb126db19417cae66",
+ "n": "1759",
+ "head": "ተሣረረ",
+ "kind": "word",
+ "display": "tasarara",
+ "senses": [
+  {
+   "id": "be-founded",
+   "ru": "быть_основанным",
+   "stems": [
+    "основан"
+   ],
+   "gloss": "быть основанным (Дильман 1759 III,3 pass.: fundari — 3 Reg. 7,47; Hen. 69,17; Matth. 7,25)",
+   "evidence": [
+    "1En.69.17"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1759 ተሣረረ III,3 pass.: «fundari 3 Reg. 7,47; 2 Esr. 3,6; 4 Esr. 4,7; Hen. 69,17». Единственное значение.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): 69:17 ተሳረረት — «основана»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "confirmari in doctrina vel sententia aliqua",
+   "ru": "утвердиться (в учении, мнении)",
+   "late": false
+  }
+ ]
 }

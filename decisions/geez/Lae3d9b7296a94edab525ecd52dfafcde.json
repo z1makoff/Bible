@@ -1,29 +1,90 @@
 {
-  "key": "Lae3d9b7296a94edab525ecd52dfafcde",
-  "n": "3544",
-  "head": "አቀመ",
-  "kind": "word",
-  "display": "aqama",
-  "senses": [
-    {
-      "id": "hold-back",
-      "ru": "задерживать",
-      "stems": [
-        "задерж"
-      ],
-      "gloss": "задерживать, удерживать, останавливать (Дильман 3544 п.g: sistere, cohibere, inhibere, detinere — ታቀውም ዝናመ ሰማይ Hagg. 1,10; п.α morari — Hen. 80,2)",
-      "evidence": [
-        "1En.80.2"
-      ]
-    }
-  ],
-  "notes": "Дильман 3544 አቀመ II,1: stare facere, sistere; п.a erigere, statuere «воздвигать»; п.b collocare, ponere «ставить»; п.c stabilire; п.d excitare, suscitare «восставлять» (Hen. 84,6); п.e instituere, constituere (завет); п.f confirmare, exsequi (Hen. 84,5); п.g sistere, cohibere, inhibere, detinere — «задержать колесницу» (Act. 8,38), «ታቀውም ዝናመ ሰማይ» (Hagg. 1,10 — небо задержит дождь); α morari «медлить, задерживать» (Hen. 80,2 назван); β desistere. Три пробы для «задерживать» (п.g / α): не добавляет; не теряет — Act. 8,38, Hagg. 1,10, Luc. 4,42 («удерживали его»), M.M. («нельзя ни задерживать, ни откладывать обрезание») читаются; не выбирает — в 80:2 (ወሰማይ ታቀውም после «дождь будет сдерживаться») п.a–f не живы. «Сдерживаться» занято ተከልአ n=6008 (be-restrained) — другой корень, «задерживать» — другое слово. Смирнов «небо удержит его», Флемминг «der Himmel wird (ihn) festhalten».",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-28",
-      "by": "sonnet",
-      "change": "создано по главе 80 (Sonnet 5.5, задание перевод 76–80)"
-    }
-  ]
+ "key": "Lae3d9b7296a94edab525ecd52dfafcde",
+ "n": "3544",
+ "head": "አቀመ",
+ "kind": "word",
+ "display": "aqama",
+ "senses": [
+  {
+   "id": "hold-back",
+   "ru": "задерживать",
+   "stems": [
+    "задерж"
+   ],
+   "gloss": "задерживать, удерживать, останавливать (Дильман 3544 п.g: sistere, cohibere, inhibere, detinere — ታቀውም ዝናመ ሰማይ Hagg. 1,10; п.α morari — Hen. 80,2)",
+   "evidence": [
+    "1En.80.2"
+   ]
+  }
+ ],
+ "notes": "Дильман 3544 አቀመ II,1: stare facere, sistere; п.a erigere, statuere «воздвигать»; п.b collocare, ponere «ставить»; п.c stabilire; п.d excitare, suscitare «восставлять» (Hen. 84,6); п.e instituere, constituere (завет); п.f confirmare, exsequi (Hen. 84,5); п.g sistere, cohibere, inhibere, detinere — «задержать колесницу» (Act. 8,38), «ታቀውም ዝናመ ሰማይ» (Hagg. 1,10 — небо задержит дождь); α morari «медлить, задерживать» (Hen. 80,2 назван); β desistere. Три пробы для «задерживать» (п.g / α): не добавляет; не теряет — Act. 8,38, Hagg. 1,10, Luc. 4,42 («удерживали его»), M.M. («нельзя ни задерживать, ни откладывать обрезание») читаются; не выбирает — в 80:2 (ወሰማይ ታቀውም после «дождь будет сдерживаться») п.a–f не живы. «Сдерживаться» занято ተከልአ n=6008 (be-restrained) — другой корень, «задерживать» — другое слово. Смирнов «небо удержит его», Флемминг «der Himmel wird (ihn) festhalten».",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-28",
+   "by": "sonnet",
+   "change": "создано по главе 80 (Sonnet 5.5, задание перевод 76–80)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "stare facere, sistere",
+   "ru": "поставить (на ноги), велеть стоять",
+   "late": false
+  },
+  {
+   "p": "a",
+   "lat": "erigere, statuere",
+   "ru": "воздвигнуть, поставить (строение, столб)",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "collocare, ponere",
+   "ru": "поместить, расставить",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "stabilire",
+   "ru": "утвердить, укрепить",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "surgere vel prodire facere, excitare, suscitare",
+   "ru": "воздвигнуть (пророков, потомство, врагов)",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "instituere, constituere",
+   "ru": "установить (завет, закон, праздник), поставить в чин",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "stabilire i.e. confirmare, ratum facere, exsequi",
+   "ru": "подтвердить, исполнить (клятву, слово)",
+   "late": false
+  },
+  {
+   "p": "g.β",
+   "lat": "desistere, absistere i.e. cessare",
+   "ru": "перестать, прекратить",
+   "late": false
+  },
+  {
+   "p": "g.γ",
+   "lat": "desistere vel desciscere facere",
+   "ru": "отвратить от, заставить отступить",
+   "late": false
+  }
+ ]
 }

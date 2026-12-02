@@ -1,29 +1,54 @@
 {
-  "key": "Lc784361c443c49eeb284367dd60a0575",
-  "n": "7520",
-  "head": "ዘመን",
-  "kind": "word",
-  "display": "zaman",
-  "senses": [
-    {
-      "id": "time",
-      "ru": "время",
-      "stems": [
-        "врем"
-      ],
-      "gloss": "время, срок",
-      "evidence": [
-        "1En.2.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Отдельное слово от elat, у которого тоже есть «время».",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "Lc784361c443c49eeb284367dd60a0575",
+ "n": "7520",
+ "head": "ዘመን",
+ "kind": "word",
+ "display": "zaman",
+ "senses": [
+  {
+   "id": "time",
+   "ru": "время",
+   "stems": [
+    "врем"
+   ],
+   "gloss": "время, срок",
+   "evidence": [
+    "1En.2.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Отдельное слово от elat, у которого тоже есть «время».",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "vices: ሠለስተ፡ ዘመነ፡ τρεῖς καιρούς",
+   "ru": "раз (кратность)",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "tempora anni: ዘመናት",
+   "ru": "времена года",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "tempestas",
+   "ru": "буря, непогода",
+   "late": false
+  }
+ ]
 }

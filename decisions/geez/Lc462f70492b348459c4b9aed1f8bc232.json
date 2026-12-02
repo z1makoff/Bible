@@ -30,6 +30,31 @@
    "date": "2026-11-21",
    "by": "claude",
    "change": "исправлена ссылка Дильмана: Jer. 28,58 (не 51,58)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "0",
+   "lat": "laborare, labore defatigari, operam impendere",
+   "ru": "трудиться, утомляться трудом",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "molestiam, labores, aerumnam subire vel suscipere",
+   "ru": "терпеть тяготы, подвизаться",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "vexari",
+   "ru": "беспокоиться, терзаться",
+   "late": false
   }
  ]
 }

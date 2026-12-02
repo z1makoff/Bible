@@ -1,29 +1,48 @@
 {
-  "key": "L89f9d251158d4d4ebbf77498a4f32b93",
-  "n": "5774",
-  "head": "እክል",
-  "kind": "word",
-  "display": "ekel",
-  "senses": [
-    {
-      "id": "food",
-      "ru": "пища",
-      "stems": [
-        "пищ"
-      ],
-      "gloss": "пища (Дильман: cibus)",
-      "evidence": [
-        "1En.15.11"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L89f9d251158d4d4ebbf77498a4f32b93",
+ "n": "5774",
+ "head": "እክል",
+ "kind": "word",
+ "display": "ekel",
+ "senses": [
+  {
+   "id": "food",
+   "ru": "пища",
+   "stems": [
+    "пищ"
+   ],
+   "gloss": "пища (Дильман: cibus)",
+   "evidence": [
+    "1En.15.11"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "bestiarum, pabulum, χορτάσματα",
+   "ru": "корм (для скота)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "in specie: frumentum, fruges, far, proventus agrorum, σῖτος",
+   "ru": "зерно, хлеб (на корню/в зерне), урожай",
+   "late": false
+  }
+ ]
 }

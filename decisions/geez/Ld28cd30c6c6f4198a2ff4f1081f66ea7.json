@@ -1,30 +1,43 @@
 {
-  "key": "Ld28cd30c6c6f4198a2ff4f1081f66ea7",
-  "n": "9581",
-  "head": "ጸግበ",
-  "kind": "word",
-  "display": "tsageba",
-  "senses": [
-    {
-      "id": "be_satiated",
-      "ru": "насыщаться",
-      "stems": [
-        "насыща",
-        "насыт"
-      ],
-      "gloss": "насыщаться, быть сытым (Дильман 9581.1: satiari, saturari; c.c. Acc. rei)",
-      "evidence": [
-        "1En.41.3"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 9581, I,1: п.1 «satiari, saturari, satiatum vel saturum esse, cibo … c.c. Acc.: ጽገብ፡ ኅብስተ፡ Prov. 20,13; ይጸግብ፡ ትፍሥሕተ፡ Sir. 4,12; c. እምነ፡; ወእምህየ ይጸግቡ ጸበለ ምድር (41:3) — по Acc. вещи, которой насыщаются, и по образцу ይጸግብ፡ ምሕረተ፡ Ps. 89,16; Hen. 63,10 — «насыщаться чем-то»; не አጽገበ n=9582 (каузатив «насытить»).",
-  "history": [
-    {
-      "date": "2026-11-18",
-      "by": "claude",
-      "change": "создано (главы 41–45)"
-    }
-  ]
+ "key": "Ld28cd30c6c6f4198a2ff4f1081f66ea7",
+ "n": "9581",
+ "head": "ጸግበ",
+ "kind": "word",
+ "display": "tsageba",
+ "senses": [
+  {
+   "id": "be_satiated",
+   "ru": "насыщаться",
+   "stems": [
+    "насыща",
+    "насыт"
+   ],
+   "gloss": "насыщаться, быть сытым (Дильман 9581.1: satiari, saturari; c.c. Acc. rei)",
+   "evidence": [
+    "1En.41.3"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 9581, I,1: п.1 «satiari, saturari, satiatum vel saturum esse, cibo … c.c. Acc.: ጽገብ፡ ኅብስተ፡ Prov. 20,13; ይጸግብ፡ ትፍሥሕተ፡ Sir. 4,12; c. እምነ፡; ወእምህየ ይጸግቡ ጸበለ ምድር (41:3) — по Acc. вещи, которой насыщаются, и по образцу ይጸግብ፡ ምሕረተ፡ Ps. 89,16; Hen. 63,10 — «насыщаться чем-то»; не አጽገበ n=9582 (каузатив «насытить»).",
+ "history": [
+  {
+   "date": "2026-11-18",
+   "by": "claude",
+   "change": "создано (главы 41–45)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "satiatum i.e. nausea vel taedio captum esse, fastidire",
+   "ru": "пресытиться, почувствовать отвращение, гнушаться",
+   "late": false
+  }
+ ]
 }

@@ -24,6 +24,37 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "virga; κλῶνες ἀγροῦ",
+   "ru": "прут, ветвь, росток",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "sceptrum; fustis, ῥόπαλον",
+   "ru": "скипетр, жезл, дубина, цеп",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "virga, baculus, scipio i.e. castigandi instrumenta",
+   "ru": "розга, орудие наказания",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "tribus, stirps populi",
+   "ru": "колено, племя (народа)",
+   "late": false
   }
  ]
 }

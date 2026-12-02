@@ -24,6 +24,31 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "De horis nocturnis vel vigiliis: φυλακαί",
+   "ru": "ночная стража",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "momentum temporis, pars temporis, etiam minutissima",
+   "ru": "мгновение, миг, короткий срок",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "tempus in genere; tempus statutum, certum, festum",
+   "ru": "время, назначенный срок, праздник",
+   "late": false
   }
  ]
 }

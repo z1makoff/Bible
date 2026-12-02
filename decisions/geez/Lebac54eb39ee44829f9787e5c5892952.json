@@ -24,6 +24,31 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "efficacitas",
+   "ru": "действенность, назидательность",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "gratificatio, beneficium",
+   "ru": "благодеяние, милость",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "sensu forensi: ususfructus",
+   "ru": "право пользования (узуфрукт)",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,42 @@
 {
-  "key": "L21fd2dc52e3a472fa28aba68f0285dd8",
-  "n": "686",
-  "head": "ተሐሰበ",
-  "kind": "word",
-  "display": "tahasaba",
-  "senses": [
-    {
-      "id": "be-computed",
-      "ru": "вычисляться",
-      "stems": [
-        "вычисл"
-      ],
-      "gloss": "вычисляться (Дильман 686 п.1: computari, supputari … እለ ኢይትሐሰቡ በሐሳበ ዓመት Hen. 75,1)",
-      "evidence": [
-        "1En.75.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 686 ተሐሰበ п.1 называет Hen. 75,1. «Исчисляться» занято ተኈለቈ n=4416 (be-counted), «считаться» — его be-reckoned; «вычисляться» — от «вычислять» (computare) — свободно. Другие пункты (reputari, aestimari) — в ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "L21fd2dc52e3a472fa28aba68f0285dd8",
+ "n": "686",
+ "head": "ተሐሰበ",
+ "kind": "word",
+ "display": "tahasaba",
+ "senses": [
+  {
+   "id": "be-computed",
+   "ru": "вычисляться",
+   "stems": [
+    "вычисл"
+   ],
+   "gloss": "вычисляться (Дильман 686 п.1: computari, supputari … እለ ኢይትሐሰቡ በሐሳበ ዓመት Hen. 75,1)",
+   "evidence": [
+    "1En.75.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 686 ተሐሰበ п.1 называет Hen. 75,1. «Исчисляться» занято ተኈለቈ n=4416 (be-counted), «считаться» — его be-reckoned; «вычисляться» — от «вычислять» (computare) — свободно. Другие пункты (reputari, aestimari) — в ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "imputari, annumerari",
+   "ru": "вменяться, причисляться, засчитываться",
+   "late": false
+  }
+ ]
 }

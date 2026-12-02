@@ -1,29 +1,72 @@
 {
-  "key": "L05942e42840441d08c41372f136a2983",
-  "n": "6250",
-  "head": "ኵነኔ",
-  "kind": "word",
-  "display": "kwenane",
-  "senses": [
-    {
-      "id": "sentence",
-      "ru": "приговор",
-      "stems": [
-        "приговор"
-      ],
-      "gloss": "приговор, суд-решение (Дильман 1: judicium)",
-      "evidence": [
-        "1En.10.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 1: judicium. «Суд» занято ፍትሕ n=9977; поэтому «приговор». Греч. κρίσις. Корень ኰነነ: judicare, condemnare.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L05942e42840441d08c41372f136a2983",
+ "n": "6250",
+ "head": "ኵነኔ",
+ "kind": "word",
+ "display": "kwenane",
+ "senses": [
+  {
+   "id": "sentence",
+   "ru": "приговор",
+   "stems": [
+    "приговор"
+   ],
+   "gloss": "приговор, суд-решение (Дильман 1: judicium)",
+   "evidence": [
+    "1En.10.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 1: judicium. «Суд» занято ፍትሕ n=9977; поэтому «приговор». Греч. κρίσις. Корень ኰነነ: judicare, condemnare.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "judicium",
+   "ru": "суд",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "poena, supplicium",
+   "ru": "наказание, казнь, мучение",
+   "late": false
+  },
+  {
+   "p": "1c",
+   "lat": "causa (forensis)",
+   "ru": "судебное дело, тяжба",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "crimen, culpa",
+   "ru": "вина, преступление",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "id quod justum vel legitimum est, jus, δικαίωμα",
+   "ru": "право, устав, постановление",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "potestas, ἐξουσία",
+   "ru": "власть",
+   "late": false
+  }
+ ]
 }

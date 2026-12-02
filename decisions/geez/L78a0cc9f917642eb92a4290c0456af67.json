@@ -1,30 +1,43 @@
 {
-  "key": "L78a0cc9f917642eb92a4290c0456af67",
-  "n": "4078",
-  "head": "በዓል",
-  "kind": "word",
-  "display": "baal",
-  "senses": [
-    {
-      "id": "feast",
-      "ru": "праздник",
-      "stems": [
-        "праздник"
-      ],
-      "gloss": "праздник (Дильман 4078: festum, dies festus; п.b — ዕለተ በዓል Bar. 1,14; Ex. 34,22)",
-      "evidence": [
-        "1En.82.7",
-        "Dillmann: Bar. 1,14"
-      ]
-    }
-  ],
-  "notes": "Дильман 4078 በዓል: festum, dies festus; п.a solemnia laeta, convivium, epulum (пир, свадебный пир), п.b dies festus (праздничный день). 82:7, 82:9 не названы: в ряду «светила, месяцы, годы, дни» — счёт времени, п.a (пир) не жив. Три пробы для «праздник»: не добавляет (о людях; в ВЗ тем же словом передан chag, decisions/lexicon/2282); не теряет (Ex. 34,22; Lev. 23,1; Bar. 1,14); не выбирает — см. выше.",
-  "status": "draft",
-  "history": [
-    {
-      "date": "2026-11-29",
-      "by": "opus-делегат",
-      "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
-    }
-  ]
+ "key": "L78a0cc9f917642eb92a4290c0456af67",
+ "n": "4078",
+ "head": "በዓል",
+ "kind": "word",
+ "display": "baal",
+ "senses": [
+  {
+   "id": "feast",
+   "ru": "праздник",
+   "stems": [
+    "праздник"
+   ],
+   "gloss": "праздник (Дильман 4078: festum, dies festus; п.b — ዕለተ በዓል Bar. 1,14; Ex. 34,22)",
+   "evidence": [
+    "1En.82.7",
+    "Dillmann: Bar. 1,14"
+   ]
+  }
+ ],
+ "notes": "Дильман 4078 በዓል: festum, dies festus; п.a solemnia laeta, convivium, epulum (пир, свадебный пир), п.b dies festus (праздничный день). 82:7, 82:9 не названы: в ряду «светила, месяцы, годы, дни» — счёт времени, п.a (пир) не жив. Три пробы для «праздник»: не добавляет (о людях; в ВЗ тем же словом передан chag, decisions/lexicon/2282); не теряет (Ex. 34,22; Lev. 23,1; Bar. 1,14); не выбирает — см. выше.",
+ "status": "draft",
+ "history": [
+  {
+   "date": "2026-11-29",
+   "by": "opus-делегат",
+   "change": "создано по главе 82 (Opus 5.5, задание-opus-перевод-81-85)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "convivium, epulum, in specie nuptiale; πότος, δεῖπνον, γάμος, χορός",
+   "ru": "пир, угощение, свадебный пир, хоровод",
+   "late": false
+  }
+ ]
 }

@@ -1,30 +1,67 @@
 {
-  "key": "L0b80b46f05d743bca8454714a017e6ac",
-  "n": "2945",
-  "head": "አንሶሰወ",
-  "kind": "word",
-  "display": "anesosawa",
-  "senses": [
-    {
-      "id": "walk",
-      "ru": "ходить",
-      "stems": [
-        "ходи",
-        "ходя"
-      ],
-      "gloss": "ходить (Дильман 1.a: ambulare, incedere, περιπατεῖν; Hen. 17,6)",
-      "evidence": [
-        "1En.17.6"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 2945.1.a: ambulare, incedere, περιπατεῖν; Hen. 17,6 назван. «Ходить» отличается от ሖረ «идти» (другой корень). Греч. 17:6 οὐ περιπατεῖ (с отрицанием); в ed1 отрицания нет.",
-  "history": [
-    {
-      "date": "2026-11-13",
-      "by": "claude",
-      "change": "создано по главам 17–19"
-    }
-  ]
+ "key": "L0b80b46f05d743bca8454714a017e6ac",
+ "n": "2945",
+ "head": "አንሶሰወ",
+ "kind": "word",
+ "display": "anesosawa",
+ "senses": [
+  {
+   "id": "walk",
+   "ru": "ходить",
+   "stems": [
+    "ходи",
+    "ходя"
+   ],
+   "gloss": "ходить (Дильман 1.a: ambulare, incedere, περιπατεῖν; Hen. 17,6)",
+   "evidence": [
+    "1En.17.6"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 2945.1.a: ambulare, incedere, περιπατεῖν; Hen. 17,6 назван. «Ходить» отличается от ሖረ «идти» (другой корень). Греч. 17:6 οὐ περιπατεῖ (с отрицанием); в ed1 отрицания нет.",
+ "history": [
+  {
+   "date": "2026-11-13",
+   "by": "claude",
+   "change": "создано по главам 17–19"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "deambulatum prodire, foras exire",
+   "ru": "выходить прогуляться, выходить наружу",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "peragrare",
+   "ru": "обходить, странствовать по",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "obire, ambire, circuire; qui deses vagatur",
+   "ru": "обходить кругом, праздно слоняться",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "transl.: vitam degere, se gerere",
+   "ru": "жить, поступать, вести себя",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "trans. ire facere i.e. loco movere, adigere, impellere",
+   "ru": "приводить в движение, гнать, понуждать",
+   "late": false
+  }
+ ]
 }

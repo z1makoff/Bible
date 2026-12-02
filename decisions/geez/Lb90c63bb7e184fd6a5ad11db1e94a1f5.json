@@ -36,6 +36,49 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "основа «скаж» добавлена (форма «скажи мне», 65:3; ንግረኒ); значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "indicare, nuntiare, (referre, narrare, enarrare)",
+   "ru": "сообщать, возвещать, рассказывать",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "fateri, confiteri",
+   "ru": "признаваться, исповедовать (грехи)",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "deferre, prodere",
+   "ru": "доносить, выдавать",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "testari contra aliquem",
+   "ru": "свидетельствовать против кого-либо",
+   "late": false
+  },
+  {
+   "p": "2f",
+   "lat": "annuntiare (revelando), praenuntiare, praedicere",
+   "ru": "предсказывать, предвозвещать",
+   "late": false
+  },
+  {
+   "p": "2g",
+   "lat": "raro: dicere i.e. jubere",
+   "ru": "велеть, приказывать",
+   "late": false
   }
  ]
 }

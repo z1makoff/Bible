@@ -29,6 +29,19 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "латиница → «дар» по В10 Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "tributum, vectigal",
+   "ru": "дань, подать",
+   "late": false
   }
  ]
 }

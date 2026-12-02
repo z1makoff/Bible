@@ -24,6 +24,43 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "etiam laevis i.e. nitidus",
+   "ru": "гладкий (о скале)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "immaculatus, integer, incorruptus, immunis a vitio",
+   "ru": "непорочный, безупречный",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "castus, sanctus, ἁγνός, σεμνός",
+   "ru": "целомудренный, святой",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "insons, innocens",
+   "ru": "невиновный, невинный",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "nitidus i.e. hilaris, serenus",
+   "ru": "светлый, радостный (о лице)",
+   "late": false
   }
  ]
 }

@@ -1,29 +1,60 @@
 {
-  "key": "L64a8f144ee37445e956f9074e27cf5f0",
-  "n": "3861",
-  "head": "አብርሀ",
-  "kind": "word",
-  "display": "abereha",
-  "senses": [
-    {
-      "id": "glow",
-      "ru": "сиять",
-      "stems": [
-        "сия"
-      ],
-      "gloss": "сиять (Дильман 5: lucere, intrans.)",
-      "evidence": [
-        "1En.14.18"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не bareha «светить»: это каузатив, здесь светило само сияет.",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L64a8f144ee37445e956f9074e27cf5f0",
+ "n": "3861",
+ "head": "አብርሀ",
+ "kind": "word",
+ "display": "abereha",
+ "senses": [
+  {
+   "id": "glow",
+   "ru": "сиять",
+   "stems": [
+    "сия"
+   ],
+   "gloss": "сиять (Дильман 5: lucere, intrans.)",
+   "evidence": [
+    "1En.14.18"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не bareha «светить»: это каузатив, здесь светило само сияет.",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "trans.: lucere facere, collustrare, illuminare; accendere; visum reddere",
+   "ru": "освещать, зажигать, возвращать зрение, прояснять лицо",
+   "late": false
+  },
+  {
+   "p": "1.a",
+   "lat": "in lucem proferre, manifestum facere",
+   "ru": "вывести на свет, сделать явным",
+   "late": false
+  },
+  {
+   "p": "1.b",
+   "lat": "illustrare i.e. explanare alicui aliquid",
+   "ru": "разъяснять, истолковывать",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "illuminare animos",
+   "ru": "просвещать (умом, верой)",
+   "late": false
+  }
+ ]
 }

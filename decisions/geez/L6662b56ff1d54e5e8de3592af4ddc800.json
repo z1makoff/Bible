@@ -24,6 +24,49 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "A.2",
+   "lat": "vicinus, γείτονες",
+   "ru": "соседний, сосед",
+   "late": false
+  },
+  {
+   "p": "A.3",
+   "lat": "de cognatione et affinitate",
+   "ru": "родной, родственник",
+   "late": false
+  },
+  {
+   "p": "A.4.b",
+   "lat": "proximus antea, nuperus",
+   "ru": "недавний",
+   "late": false
+  },
+  {
+   "p": "A.4.c",
+   "lat": "brevis",
+   "ru": "краткий, недолгий",
+   "late": false
+  },
+  {
+   "p": "B.1.b",
+   "lat": "nuper, proximo",
+   "ru": "недавно",
+   "late": false
+  },
+  {
+   "p": "B.2.b",
+   "lat": "prope, paene",
+   "ru": "почти, около",
+   "late": false
   }
  ]
 }

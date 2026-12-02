@@ -1,34 +1,131 @@
 {
-  "key": "L9f89a626df3640bea98e416571edcf62",
-  "n": "8427",
-  "head": "ግብር",
-  "kind": "word",
-  "display": "gebr",
-  "senses": [
-    {
-      "id": "work",
-      "ru": "дело",
-      "stems": [
-        "дел"
-      ],
-      "gloss": "дело",
-      "evidence": [
-        "1En.2.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "«Дело», как maaseh (4639): в его заметке «дело» покрывает и поступок, и изделие. Дильман 3.a ставит Hen. 2,1 в opus Dei, creatura: то же русское слово. Действие — megbar.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-03",
-      "by": "claude",
-      "change": "одно значение «дело», «творение» убрано, по рецензии Opus"
-    }
-  ]
+ "key": "L9f89a626df3640bea98e416571edcf62",
+ "n": "8427",
+ "head": "ግብር",
+ "kind": "word",
+ "display": "gebr",
+ "senses": [
+  {
+   "id": "work",
+   "ru": "дело",
+   "stems": [
+    "дел"
+   ],
+   "gloss": "дело",
+   "evidence": [
+    "1En.2.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "«Дело», как maaseh (4639): в его заметке «дело» покрывает и поступок, и изделие. Дильман 3.a ставит Hen. 2,1 в opus Dei, creatura: то же русское слово. Действие — megbar.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-03",
+   "by": "claude",
+   "change": "одно значение «дело», «творение» убрано, по рецензии Opus"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 15 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2",
+   "lat": "labor, operatio, opera, opus (Arbeit)",
+   "ru": "труд, работа",
+   "late": false
+  },
+  {
+   "p": "2b",
+   "lat": "officium, munus",
+   "ru": "должность, обязанность, служение",
+   "late": false
+  },
+  {
+   "p": "2c",
+   "lat": "opus vel ministerium sacrum",
+   "ru": "богослужение, священнослужение",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "opificium, ars",
+   "ru": "ремесло, искусство",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "creatura, res creata",
+   "ru": "творение, создание",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "artificium, opificium ... figmentum ... idola",
+   "ru": "изделие, произведение, идол",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "merces ... fructus",
+   "ru": "награда (за труд), плод",
+   "late": false
+  },
+  {
+   "p": "5",
+   "lat": "res",
+   "ru": "вещь, предмет",
+   "late": false
+  },
+  {
+   "p": "5a",
+   "lat": "causa",
+   "ru": "причина",
+   "late": false
+  },
+  {
+   "p": "5b",
+   "lat": "ratio, modus",
+   "ru": "способ, порядок, уклад",
+   "late": false
+  },
+  {
+   "p": "6",
+   "lat": "necessitas",
+   "ru": "необходимость, нужда",
+   "late": false
+  },
+  {
+   "p": "6aα",
+   "lat": "per vim vel per necessitatem",
+   "ru": "поневоле, по принуждению, насильно",
+   "late": false
+  },
+  {
+   "p": "6bα",
+   "lat": "necessario vel ad significandum oportet, necesse est",
+   "ru": "неизбежно, должно, необходимо",
+   "late": false
+  },
+  {
+   "p": "7a",
+   "lat": "tributum, vectigal",
+   "ru": "дань, подать, налог",
+   "late": false
+  },
+  {
+   "p": "7b",
+   "lat": "opera serva, angaria",
+   "ru": "барщина, принудительная работа",
+   "late": false
+  }
+ ]
 }

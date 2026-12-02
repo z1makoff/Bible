@@ -1,29 +1,54 @@
 {
-  "key": "L89332c7b4bd54bbcaa35ce5b1d287a4b",
-  "n": "1800",
-  "head": "ሠርዐ",
-  "kind": "word",
-  "display": "sarea",
-  "senses": [
-    {
-      "id": "set",
-      "ru": "установить",
-      "stems": [
-        "установ"
-      ],
-      "gloss": "установить, устроить",
-      "evidence": [
-        "1En.5.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L89332c7b4bd54bbcaa35ce5b1d287a4b",
+ "n": "1800",
+ "head": "ሠርዐ",
+ "kind": "word",
+ "display": "sarea",
+ "senses": [
+  {
+   "id": "set",
+   "ru": "установить",
+   "stems": [
+    "установ"
+   ],
+   "gloss": "установить, устроить",
+   "evidence": [
+    "1En.5.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "disponere, struere, instruere, ordinare, ornare; mensam sternere",
+   "ru": "расставить, выстроить, накрыть стол, составить книгу, украсить",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "praedestinare; ሠርዐ፡ ጸባሕተ፡",
+   "ru": "предопределить, предписать, наложить подать",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "administrare, dispensare, διοικεῖν",
+   "ru": "управлять, распоряжаться",
+   "late": false
+  }
+ ]
 }

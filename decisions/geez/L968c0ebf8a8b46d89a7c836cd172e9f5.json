@@ -24,6 +24,37 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "clades, caedes",
+   "ru": "поражение, мор, избиение",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "nomen morbi, παραπληξία (an apoplexia?)",
+   "ru": "удар, паралич (болезнь)",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "casus i.e. res fortuita, subita",
+   "ru": "случайность, неожиданность",
+   "late": false
+  },
+  {
+   "p": "e",
+   "lat": "casus, i.e. eventum",
+   "ru": "случай, событие",
+   "late": false
   }
  ]
 }

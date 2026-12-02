@@ -1,35 +1,54 @@
 {
-  "key": "L189ce777709341bc835fa8d10f465852",
-  "n": "3860",
-  "head": "በርሀ",
-  "kind": "word",
-  "display": "bareha",
-  "senses": [
-    {
-      "id": "shine",
-      "ru": "светить",
-      "stems": [
-        "свети",
-        "светят"
-      ],
-      "gloss": "светить",
-      "evidence": [
-        "1En.1.8"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Лемма በርሀ назначена при статусе unsure: в ed1 нет በ.",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы светят к значению shine (формы глав 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "L189ce777709341bc835fa8d10f465852",
+ "n": "3860",
+ "head": "በርሀ",
+ "kind": "word",
+ "display": "bareha",
+ "senses": [
+  {
+   "id": "shine",
+   "ru": "светить",
+   "stems": [
+    "свети",
+    "светят"
+   ],
+   "gloss": "светить",
+   "evidence": [
+    "1En.1.8"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Лемма በርሀ назначена при статусе unsure: в ed1 нет በ.",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы светят к значению shine (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "de metallo (nitere); de vultu sereno et hilari",
+   "ru": "блестеть, быть радостным (о лице)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "illuminari (tamquam pass. ab አብርሀ፡)",
+   "ru": "освещаться, просвещаться",
+   "late": false
+  }
+ ]
 }

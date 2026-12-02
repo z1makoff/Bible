@@ -1,29 +1,42 @@
 {
-  "key": "L51881cfbb7914537928959ac1526c501",
-  "n": "2635",
-  "head": "አሰሰለ",
-  "kind": "word",
-  "display": "asasala",
-  "senses": [
-    {
-      "id": "remove",
-      "ru": "удалить",
-      "stems": [
-        "удал"
-      ],
-      "gloss": "удалить",
-      "evidence": [
-        "1En.1.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L51881cfbb7914537928959ac1526c501",
+ "n": "2635",
+ "head": "አሰሰለ",
+ "kind": "word",
+ "display": "asasala",
+ "senses": [
+  {
+   "id": "remove",
+   "ru": "удалить",
+   "stems": [
+    "удал"
+   ],
+   "gloss": "удалить",
+   "evidence": [
+    "1En.1.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "exuere, deponere (vestes); expellere",
+   "ru": "снять (одежду), отложить, изгнать",
+   "late": false
+  }
+ ]
 }

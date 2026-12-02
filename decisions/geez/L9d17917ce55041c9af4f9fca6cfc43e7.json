@@ -1,29 +1,60 @@
 {
-  "key": "L9d17917ce55041c9af4f9fca6cfc43e7",
-  "n": "4406",
-  "head": "ኀልቀ",
-  "kind": "word",
-  "display": "khaleqa",
-  "senses": [
-    {
-      "id": "cease",
-      "ru": "прекратиться",
-      "stems": [
-        "прекра"
-      ],
-      "gloss": "прекратиться, исчезнуть (Дильман I,1 intransit.: deficere, consumi, ἐκλείπειν; Hen. 10,16)",
-      "evidence": [
-        "1En.10.16"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман называет Hen. 10,16. Греч. ἐκλειπέτω.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "L9d17917ce55041c9af4f9fca6cfc43e7",
+ "n": "4406",
+ "head": "ኀልቀ",
+ "kind": "word",
+ "display": "khaleqa",
+ "senses": [
+  {
+   "id": "cease",
+   "ru": "прекратиться",
+   "stems": [
+    "прекра"
+   ],
+   "gloss": "прекратиться, исчезнуть (Дильман I,1 intransit.: deficere, consumi, ἐκλείπειν; Hen. 10,16)",
+   "evidence": [
+    "1En.10.16"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман называет Hen. 10,16. Греч. ἐκλειπέτω.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "deficere, evanescere, minui, exhaustum esse",
+   "ru": "иссякнуть, истощиться",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "consumi, perire, interire, deficere, de animantibus",
+   "ru": "погибнуть, исчезнуть",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "elabi, abire, praeterire, ad finem perduci, consummari",
+   "ru": "пройти, истечь, завершиться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "confici, expediri, transigi de negotiis, controversiis",
+   "ru": "быть решённым, улаженным (о деле)",
+   "late": false
+  }
+ ]
 }

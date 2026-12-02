@@ -1,72 +1,97 @@
 {
-  "key": "L16e03588a0ef457c91ec30ffbc32e418",
-  "n": "4805",
-  "head": "ተንሥአ",
-  "kind": "word",
-  "display": "tanesea",
-  "senses": [
-    {
-      "id": "rise",
-      "ru": "восстать",
-      "stems": [
-        "восста"
-      ],
-      "gloss": "восстать, подняться (Дильман: surgere)",
-      "evidence": [
-        "1En.15.12"
-      ]
-    },
-    {
-      "id": "arise",
-      "ru": "встать",
-      "stems": [
-        "встан",
-        "встат",
-        "встал",
-        "встав",
-        "встан",
-        "вста"
-      ],
-      "gloss": "встать (Дильман 4805 п.1: surgere, assurgere, exsurgere, de eo qui sederat, cubuerat — Matth. 9,6; Hen. 62,14)",
-      "evidence": [
-        "1En.46.6",
-        "1En.48.10"
-      ]
-    },
-    {
-      "id": "emerge",
-      "ru": "появиться",
-      "stems": [
-        "появ"
-      ],
-      "gloss": "появиться (Дильман 4805 п.d: surgere i.e. prodire, exsistere — Koh. 4,15; Ex. 1,8; Jud. 2,10; Dan. 7,24; Matth. 11,11; Hen. 51,5)",
-      "evidence": [
-        "1En.51.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Не anesea «поднять»: здесь они сами восстают. «Восстать» — п.b (insurgere contra), к «вставать с лож» не подходит. п.d «surgere i.e. prodire, exsistere» называет Hen. 51,5 («появиться, выступить»): не «восстать» (п.b insurgere contra), не «встать» (п.a/п.e).",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-20",
-      "by": "claude",
-      "change": "новое значение arise «встать» (46:6 с лож, 48:10 «не встанут»; Дильман п.1 surgere de cubantibus); rise «восстать» (п.b против) не тронуто"
-    },
-    {
-      "date": "2026-11-21",
-      "by": "claude",
-      "change": "новое значение emerge «появиться» (51:5: ኅሩይ ተንሥአ; Дильман 4805 п.d, стих назван); значения rise «восстать» и arise «встать» не тронуты"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "основа «вста» (72:15 «встаёт»: форма не покрывалась основами «встан», «встат»)"
-    }
-  ]
+ "key": "L16e03588a0ef457c91ec30ffbc32e418",
+ "n": "4805",
+ "head": "ተንሥአ",
+ "kind": "word",
+ "display": "tanesea",
+ "senses": [
+  {
+   "id": "rise",
+   "ru": "восстать",
+   "stems": [
+    "восста"
+   ],
+   "gloss": "восстать, подняться (Дильман: surgere)",
+   "evidence": [
+    "1En.15.12"
+   ]
+  },
+  {
+   "id": "arise",
+   "ru": "встать",
+   "stems": [
+    "встан",
+    "встат",
+    "встал",
+    "встав",
+    "встан",
+    "вста"
+   ],
+   "gloss": "встать (Дильман 4805 п.1: surgere, assurgere, exsurgere, de eo qui sederat, cubuerat — Matth. 9,6; Hen. 62,14)",
+   "evidence": [
+    "1En.46.6",
+    "1En.48.10"
+   ]
+  },
+  {
+   "id": "emerge",
+   "ru": "появиться",
+   "stems": [
+    "появ"
+   ],
+   "gloss": "появиться (Дильман 4805 п.d: surgere i.e. prodire, exsistere — Koh. 4,15; Ex. 1,8; Jud. 2,10; Dan. 7,24; Matth. 11,11; Hen. 51,5)",
+   "evidence": [
+    "1En.51.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Не anesea «поднять»: здесь они сами восстают. «Восстать» — п.b (insurgere contra), к «вставать с лож» не подходит. п.d «surgere i.e. prodire, exsistere» называет Hen. 51,5 («появиться, выступить»): не «восстать» (п.b insurgere contra), не «встать» (п.a/п.e).",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-20",
+   "by": "claude",
+   "change": "новое значение arise «встать» (46:6 с лож, 48:10 «не встанут»; Дильман п.1 surgere de cubantibus); rise «восстать» (п.b против) не тронуто"
+  },
+  {
+   "date": "2026-11-21",
+   "by": "claude",
+   "change": "новое значение emerge «появиться» (51:5: ኅሩይ ተንሥአ; Дильман 4805 п.d, стих назван); значения rise «восстать» и arise «встать» не тронуты"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "основа «вста» (72:15 «встаёт»: форма не покрывалась основами «встан», «встат»)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "castra movere, se movere ad iter faciendum, in viam se dare",
+   "ru": "сняться с места, пуститься в путь",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "erigi",
+   "ru": "воздвигаться, выстраиваться",
+   "late": false
+  },
+  {
+   "p": "f",
+   "lat": "resurgere, resuscitari de mortuis",
+   "ru": "воскреснуть (из мёртвых)",
+   "late": false
+  }
+ ]
 }

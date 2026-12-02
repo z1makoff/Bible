@@ -1,29 +1,42 @@
 {
-  "key": "Lc406a9aa900e479db888f787188de234",
-  "n": "4705",
-  "head": "ኀጸረ",
-  "kind": "word",
-  "display": "khatsara",
-  "senses": [
-    {
-      "id": "shorten",
-      "ru": "укорачиваться",
-      "stems": [
-        "укорач"
-      ],
-      "gloss": "укорачиваться (Дильман 4705 ኀጸረ I,1: brevis fuit, contrahi, breviorem fieri; de tempore Hen. 72,9; Hen. 72,15)",
-      "evidence": [
-        "1En.72.9"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 4705 ኀጸረ I,1 «crescere (longitudine), contrahi, breviorem fieri, brevem esse, de tempore: Matth. 24,22; Hen. 72,9; Hen. 72,15; Hen. 80,…» — стих назван. «Укорачиваться» (о времени: «день укорачивается») не добавляет; ○ нет (в статье одно значение).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "Lc406a9aa900e479db888f787188de234",
+ "n": "4705",
+ "head": "ኀጸረ",
+ "kind": "word",
+ "display": "khatsara",
+ "senses": [
+  {
+   "id": "shorten",
+   "ru": "укорачиваться",
+   "stems": [
+    "укорач"
+   ],
+   "gloss": "укорачиваться (Дильман 4705 ኀጸረ I,1: brevis fuit, contrahi, breviorem fieri; de tempore Hen. 72,9; Hen. 72,15)",
+   "evidence": [
+    "1En.72.9"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 4705 ኀጸረ I,1 «crescere (longitudine), contrahi, breviorem fieri, brevem esse, de tempore: Matth. 24,22; Hen. 72,9; Hen. 72,15; Hen. 80,…» — стих назван. «Укорачиваться» (о времени: «день укорачивается») не добавляет; ○ нет (в статье одно значение).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "deficere, imminui",
+   "ru": "убывать, оскудевать",
+   "late": false
+  }
+ ]
 }

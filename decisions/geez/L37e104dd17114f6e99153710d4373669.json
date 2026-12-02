@@ -1,29 +1,54 @@
 {
-  "key": "L37e104dd17114f6e99153710d4373669",
-  "n": "943",
-  "head": "ሕያው",
-  "kind": "word",
-  "display": "heyaw",
-  "senses": [
-    {
-      "id": "living",
-      "ru": "живой",
-      "stems": [
-        "жив"
-      ],
-      "gloss": "живой",
-      "evidence": [
-        "1En.5.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    }
-  ]
+ "key": "L37e104dd17114f6e99153710d4373669",
+ "n": "943",
+ "head": "ሕያው",
+ "kind": "word",
+ "display": "heyaw",
+ "senses": [
+  {
+   "id": "living",
+   "ru": "живой",
+   "stems": [
+    "жив"
+   ],
+   "gloss": "живой",
+   "evidence": [
+    "1En.5.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2.a",
+   "lat": "sanus, validus, salvus, incolumis (de hominibus)",
+   "ru": "здоровый, невредимый",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "de verbo: λόγος ὑγιής",
+   "ru": "здравый (о речи)",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "de vasis, vestibus: incolumes, pars vestis sana",
+   "ru": "целый, неповреждённый",
+   "late": false
+  }
+ ]
 }

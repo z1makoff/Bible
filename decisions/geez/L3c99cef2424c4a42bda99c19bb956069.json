@@ -1,48 +1,91 @@
 {
-  "key": "L3c99cef2424c4a42bda99c19bb956069",
-  "n": "6755",
-  "head": "ወድቀ",
-  "kind": "word",
-  "display": "wadeqa",
-  "senses": [
-    {
-      "id": "fall",
-      "ru": "пасть",
-      "stems": [
-        "пал",
-        "пад",
-        "паст"
-      ],
-      "gloss": "пасть (Дильман: cadere)",
-      "evidence": [
-        "1En.13.8"
-      ]
-    },
-    {
-      "id": "fall-out",
-      "ru": "выпасть",
-      "stems": [
-        "выпа",
-        "выпад"
-      ],
-      "gloss": "выпасть (Дильман 6755 п.c: excidere, elabi, de abortu — Hen. 69,12)",
-      "evidence": [
-        "1En.69.12"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    },
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "69:12: п.c «excidere, elabi: de abortu Hen. 69,12» называет стих — новое значение fall-out «выпасть»; fall «пасть» не тронуто"
-    }
-  ]
+ "key": "L3c99cef2424c4a42bda99c19bb956069",
+ "n": "6755",
+ "head": "ወድቀ",
+ "kind": "word",
+ "display": "wadeqa",
+ "senses": [
+  {
+   "id": "fall",
+   "ru": "пасть",
+   "stems": [
+    "пал",
+    "пад",
+    "паст"
+   ],
+   "gloss": "пасть (Дильман: cadere)",
+   "evidence": [
+    "1En.13.8"
+   ]
+  },
+  {
+   "id": "fall-out",
+   "ru": "выпасть",
+   "stems": [
+    "выпа",
+    "выпад"
+   ],
+   "gloss": "выпасть (Дильман 6755 п.c: excidere, elabi, de abortu — Hen. 69,12)",
+   "evidence": [
+    "1En.69.12"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "69:12: п.c «excidere, elabi: de abortu Hen. 69,12» называет стих — новое значение fall-out «выпасть»; fall «пасть» не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 6 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1b",
+   "lat": "incidere ... impingi in rupem ... ውስተ፡ እዴሁ፡",
+   "ru": "попасть (в яму, в руки, на мель)",
+   "late": false
+  },
+  {
+   "p": "1d",
+   "lat": "incidere in aliquem i.e. eum invadere, ei supervenire",
+   "ru": "напасть, обрушиться (о страхе, беде)",
+   "late": false
+  },
+  {
+   "p": "1e",
+   "lat": "intercidere, irritum cadere",
+   "ru": "не сбыться, оказаться тщетным",
+   "late": false
+  },
+  {
+   "p": "1f",
+   "lat": "concidere, collabi, corruere",
+   "ru": "рухнуть, обрушиться",
+   "late": false
+  },
+  {
+   "p": "1i",
+   "lat": "concumbere, concubare c. ምስለ፡, ላዕለ፡, በ፡",
+   "ru": "совокупиться, вступить в половую связь",
+   "late": false
+  },
+  {
+   "p": "2d",
+   "lat": "privari, removeri, (deponi): ይደቅ፡ እመዓርጊሁ፡",
+   "ru": "быть низложенным, лишённым сана",
+   "late": true
+  }
+ ]
 }

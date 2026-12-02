@@ -1,29 +1,60 @@
 {
-  "key": "L8972dc5a781142c28bc565ea02d0ecb6",
-  "n": "2036",
-  "head": "ርሕቀ",
-  "kind": "word",
-  "display": "reheqa",
-  "senses": [
-    {
-      "id": "withdraw",
-      "ru": "удаляться",
-      "stems": [
-        "удаля"
-      ],
-      "gloss": "удаляться (Дильман 2: longe recedere; называет Hen. 14,23)",
-      "evidence": [
-        "1En.14.23"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "L8972dc5a781142c28bc565ea02d0ecb6",
+ "n": "2036",
+ "head": "ርሕቀ",
+ "kind": "word",
+ "display": "reheqa",
+ "senses": [
+  {
+   "id": "withdraw",
+   "ru": "удаляться",
+   "stems": [
+    "удаля"
+   ],
+   "gloss": "удаляться (Дильман 2: longe recedere; называет Hen. 14,23)",
+   "evidence": [
+    "1En.14.23"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "procul abesse, remotum esse, distare; de tempore",
+   "ru": "быть далёким, отстоять, медлить",
+   "late": false
+  },
+  {
+   "p": "2.a",
+   "lat": "recedere ab aliquo i.e. eum missum facere",
+   "ru": "оставить в покое, отступиться от",
+   "late": false
+  },
+  {
+   "p": "2.b",
+   "lat": "deficere ab aliquo",
+   "ru": "отпасть, отложиться от",
+   "late": false
+  },
+  {
+   "p": "2.c",
+   "lat": "abstinere, desistere a consuetudine",
+   "ru": "воздерживаться, отстать от",
+   "late": false
+  }
+ ]
 }

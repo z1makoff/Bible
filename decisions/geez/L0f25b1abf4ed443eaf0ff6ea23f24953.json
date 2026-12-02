@@ -1,29 +1,35 @@
 {
-  "key": "L0f25b1abf4ed443eaf0ff6ea23f24953",
-  "n": "4279",
-  "head": "ተስዑ",
-  "kind": "word",
-  "display": "taseu",
-  "senses": [
-    {
-      "id": "nine",
-      "ru": "девять",
-      "stems": [
-        "девят"
-      ],
-      "gloss": "девять (n. numerale, novem; ejus character est ፱ (Дильман 4279))",
-      "evidence": [
-        "1En.69.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. numerale, novem; ejus character est ፱ (Дильман 4279).",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано 25.11.2026 (66–70): числительное — «девять»"
-    }
-  ]
+ "key": "L0f25b1abf4ed443eaf0ff6ea23f24953",
+ "n": "4279",
+ "head": "ተስዑ",
+ "kind": "word",
+ "display": "taseu",
+ "senses": [
+  {
+   "id": "nine",
+   "ru": "девять",
+   "stems": [
+    "девят"
+   ],
+   "gloss": "девять (n. numerale, novem; ejus character est ፱ (Дильман 4279))",
+   "evidence": [
+    "1En.69.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Знак числа внутри токена 69:2/69:3 — отдельный сегмент (Р1 Opus 25.11.2026). n. numerale, novem; ejus character est ፱ (Дильман 4279).",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано 25.11.2026 (66–70): числительное — «девять»"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

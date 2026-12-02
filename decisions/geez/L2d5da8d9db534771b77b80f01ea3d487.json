@@ -30,6 +30,25 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "добавлена основа погруж- («погружаются», 48:9); значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "demergi, submergi, aquis hauriri vel obrui",
+   "ru": "утонуть, затонуть, быть поглощённым",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "sidere (paene mergi), de navi",
+   "ru": "оседать в воду, идти ко дну (о лодке)",
+   "late": false
   }
  ]
 }

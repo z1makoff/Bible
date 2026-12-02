@@ -1,29 +1,42 @@
 {
-  "key": "Lb33bf524c6f74ecb893666f2c9809734",
-  "n": "3798",
-  "head": "ተባልዐ",
-  "kind": "word",
-  "display": "tabalea",
-  "senses": [
-    {
-      "id": "eat-each",
-      "ru": "поедать",
-      "stems": [
-        "поеда"
-      ],
-      "gloss": "поедать друг друга (Дильман III,3: se invicem comedere vel devorare; Hen. 7,5)",
-      "evidence": [
-        "1En.7.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман III,3 называет Hen. 7,5. Взаимный залог к በልዐ.",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    }
-  ]
+ "key": "Lb33bf524c6f74ecb893666f2c9809734",
+ "n": "3798",
+ "head": "ተባልዐ",
+ "kind": "word",
+ "display": "tabalea",
+ "senses": [
+  {
+   "id": "eat-each",
+   "ru": "поедать",
+   "stems": [
+    "поеда"
+   ],
+   "gloss": "поедать друг друга (Дильман III,3: se invicem comedere vel devorare; Hen. 7,5)",
+   "evidence": [
+    "1En.7.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман III,3 называет Hen. 7,5. Взаимный залог к በልዐ.",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "se invicem comedere vel devorare",
+   "ru": "пожирать друг друга",
+   "late": false
+  }
+ ]
 }

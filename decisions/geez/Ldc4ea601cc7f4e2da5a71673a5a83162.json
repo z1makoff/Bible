@@ -1,29 +1,48 @@
 {
-  "key": "Ldc4ea601cc7f4e2da5a71673a5a83162",
-  "n": "2460",
-  "head": "ሰሊዳ",
-  "kind": "word",
-  "display": "salida",
-  "senses": [
-    {
-      "id": "slab",
-      "ru": "плита",
-      "stems": [
-        "плит"
-      ],
-      "gloss": "плита, доска (Дильман 2: lamina, tabula)",
-      "evidence": [
-        "1En.14.10"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Также tabella для письма. В 14:10 плита камня (греч. λιθόπλακες).",
-  "history": [
-    {
-      "date": "2026-11-09",
-      "by": "grok",
-      "change": "черновик по главам 13–16"
-    }
-  ]
+ "key": "Ldc4ea601cc7f4e2da5a71673a5a83162",
+ "n": "2460",
+ "head": "ሰሊዳ",
+ "kind": "word",
+ "display": "salida",
+ "senses": [
+  {
+   "id": "slab",
+   "ru": "плита",
+   "stems": [
+    "плит"
+   ],
+   "gloss": "плита, доска (Дильман 2: lamina, tabula)",
+   "evidence": [
+    "1En.14.10"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Также tabella для письма. В 14:10 плита камня (греч. λιθόπλακες).",
+ "history": [
+  {
+   "date": "2026-11-09",
+   "by": "grok",
+   "change": "черновик по главам 13–16"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "tabula scriptoria vel pictoria, tabella; pagina vel columna",
+   "ru": "табличка (для письма/живописи), столбец, страница",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "lamina, bractea, tabula, assis",
+   "ru": "доска, пластина, лист металла",
+   "late": false
+  }
+ ]
 }

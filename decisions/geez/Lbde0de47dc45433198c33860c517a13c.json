@@ -1,35 +1,96 @@
 {
-  "key": "Lbde0de47dc45433198c33860c517a13c",
-  "n": "1345",
-  "head": "መተረ",
-  "kind": "word",
-  "display": "matara",
-  "senses": [
-    {
-      "id": "cut",
-      "ru": "срезать",
-      "stems": [
-        "срез",
-        "среж"
-      ],
-      "gloss": "срезать (Дильман 1: desecare, resecare, praecidere; Hen. 7,1: መቲረ ሥርው)",
-      "evidence": [
-        "1En.7.1"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 3 называет Hen. 7,1 (መቲረ ሥርው). Греч. ῥιζοτομίαι «срезание корней».",
-  "history": [
-    {
-      "date": "2026-11-08",
-      "by": "claude",
-      "change": "создано по главам 6–11"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы среж к значению cut (формы глав 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "Lbde0de47dc45433198c33860c517a13c",
+ "n": "1345",
+ "head": "መተረ",
+ "kind": "word",
+ "display": "matara",
+ "senses": [
+  {
+   "id": "cut",
+   "ru": "срезать",
+   "stems": [
+    "срез",
+    "среж"
+   ],
+   "gloss": "срезать (Дильман 1: desecare, resecare, praecidere; Hen. 7,1: መቲረ ሥርው)",
+   "evidence": [
+    "1En.7.1"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 3 называет Hen. 7,1 (መቲረ ሥርው). Греч. ῥιζοτομίαι «срезание корней».",
+ "history": [
+  {
+   "date": "2026-11-08",
+   "by": "claude",
+   "change": "создано по главам 6–11"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы среж к значению cut (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 9 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1",
+   "lat": "abscidere, amputare; collum decidere (decollare)",
+   "ru": "отсекать, отрубать, обезглавливать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "exsecare, excidere, exscindere",
+   "ru": "истреблять, искоренять",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "dissecare, discindere",
+   "ru": "разрубать, рассекать на части",
+   "late": false
+  },
+  {
+   "p": "4",
+   "lat": "concidere; concidendo et cudendo transformare",
+   "ru": "изрубить, перековывать",
+   "late": false
+  },
+  {
+   "p": "5.a",
+   "lat": "excommunicare; abscidere aliquem a munere i.e. deponere",
+   "ru": "отлучать от церкви, низлагать с должности",
+   "late": true
+  },
+  {
+   "p": "5.b.α",
+   "lat": "intermittere et interrumpere",
+   "ru": "прерывать, прекращать",
+   "late": false
+  },
+  {
+   "p": "5.b.β",
+   "lat": "intercludere",
+   "ru": "перекрывать, преграждать",
+   "late": false
+  },
+  {
+   "p": "5.c",
+   "lat": "discindere i.e. dirimere, decernere",
+   "ru": "разрешать (спор), решать, постановлять",
+   "late": false
+  },
+  {
+   "p": "5.d",
+   "lat": "praecidere, spem",
+   "ru": "обрывать (надежду)",
+   "late": false
+  }
+ ]
 }

@@ -1,30 +1,36 @@
 {
-  "key": "Lea8a66b17f3b4d29b446940000147d30",
-  "n": "5136",
-  "head": "ተነድቀ",
-  "kind": "word",
-  "display": "tanadeqa",
-  "senses": [
-    {
-      "id": "be-built",
-      "ru": "строиться",
-      "stems": [
-        "строи",
-        "строя"
-      ],
-      "gloss": "строиться из чего-либо (Дильман 5136 III,1: strui, exstrui, aedificari … c. እምነ materiae Hen. 71,5)",
-      "evidence": [
-        "1En.71.5"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "Дильман 5136 ተነድቀ III,1 называет Hen. 71,5 («c. እምነ materiae»). «Построенный» занято ሕኑጽ n=828 (прилагательное); здесь возвратно-страдательный глагол: «строиться из камней». Одно значение (strui = exstrui = aedificari) в статье; reaedificari (Deut. 13,17) — в ○.",
-  "history": [
-    {
-      "date": "2026-11-25",
-      "by": "claude",
-      "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
-    }
-  ]
+ "key": "Lea8a66b17f3b4d29b446940000147d30",
+ "n": "5136",
+ "head": "ተነድቀ",
+ "kind": "word",
+ "display": "tanadeqa",
+ "senses": [
+  {
+   "id": "be-built",
+   "ru": "строиться",
+   "stems": [
+    "строи",
+    "строя"
+   ],
+   "gloss": "строиться из чего-либо (Дильман 5136 III,1: strui, exstrui, aedificari … c. እምነ materiae Hen. 71,5)",
+   "evidence": [
+    "1En.71.5"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "Дильман 5136 ተነድቀ III,1 называет Hen. 71,5 («c. እምነ materiae»). «Построенный» занято ሕኑጽ n=828 (прилагательное); здесь возвратно-страдательный глагол: «строиться из камней». Одно значение (strui = exstrui = aedificari) в статье; reaedificari (Deut. 13,17) — в ○.",
+ "history": [
+  {
+   "date": "2026-11-25",
+   "by": "claude",
+   "change": "создано по главам 71–75 (Sonnet, решения Opus Р1–Р4)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": []
 }

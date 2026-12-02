@@ -24,6 +24,31 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "ad aures alicujus pervenire, nuntiari",
+   "ru": "дойти до слуха, стать известным",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "palam fieri, percrebescere, in vulgus emanare, divulgari",
+   "ru": "разнестись (о молве), огласиться",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "nominis famam adipisci, celebrari",
+   "ru": "прославиться, стать знаменитым",
+   "late": false
   }
  ]
 }

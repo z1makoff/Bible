@@ -64,6 +64,37 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "основа «собер» (56:5 «соберутся», п.e Hen. 56,5): русская форма не покрывалась основами; значение не менялось"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "coire, claudi, de rebus apertis",
+   "ru": "сходиться, смыкаться, закрываться",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "comprehendi",
+   "ru": "быть вмещённым, охватываться",
+   "late": true
+  },
+  {
+   "p": "f",
+   "lat": "se recipere (e medio tolli)",
+   "ru": "уйти из жизни, быть взятым",
+   "late": false
+  },
+  {
+   "p": "g",
+   "lat": "in arithmetica: colligi in unam summam",
+   "ru": "складываться, составлять сумму",
+   "late": true
   }
  ]
 }

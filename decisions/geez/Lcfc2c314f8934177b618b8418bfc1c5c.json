@@ -40,6 +40,37 @@
    "date": "2026-11-22",
    "by": "claude",
    "change": "новое значение trampled «попрание» (56:6; п.1 называет Hen. 56,6); значение press «давильня» (п.2) не тронуто"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2a",
+   "lat": "locus in quo trituratur frumentum, area, ἅλων",
+   "ru": "гумно, ток",
+   "late": false
+  },
+  {
+   "p": "3a",
+   "lat": "pes vel basis rei",
+   "ru": "основание, подножие",
+   "late": false
+  },
+  {
+   "p": "3b",
+   "lat": "vestigium, planta",
+   "ru": "след, ступня",
+   "late": false
+  },
+  {
+   "p": "3c",
+   "lat": "pes, quatenus est mensura",
+   "ru": "фут, стопа (мера длины)",
+   "late": false
   }
  ]
 }

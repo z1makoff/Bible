@@ -25,6 +25,37 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 4 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "a",
+   "lat": "in re bellica: congredi, concurrere, signa conferre",
+   "ru": "сойтись в битве, сразиться",
+   "late": false
+  },
+  {
+   "p": "b",
+   "lat": "coire, concumbere c. muliere",
+   "ru": "сойтись (вступить в половую близость)",
+   "late": false
+  },
+  {
+   "p": "c",
+   "lat": "accidere, obvenire, contingere alicui, assequi aliquem",
+   "ru": "постигнуть, настигнуть",
+   "late": false
+  },
+  {
+   "p": "d",
+   "lat": "se alicui assequendum vel inveniendum praebere",
+   "ru": "открыться, дать себя найти",
+   "late": false
   }
  ]
 }

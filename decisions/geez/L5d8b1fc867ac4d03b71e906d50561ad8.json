@@ -26,6 +26,25 @@
    "date": "2026-11-20",
    "by": "claude",
    "change": "создано по главам 46–50 (Р3 Opus; значение — из пункта статьи Дильмана, где назван стих, или три пробы)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 2 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "2a",
+   "lat": "liberum vel immunem esse a culpa et poena",
+   "ru": "быть свободным от вины и наказания",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "incolumem vel salvum esse vel manere",
+   "ru": "уцелеть, остаться невредимым",
+   "late": false
   }
  ]
 }

@@ -1,35 +1,84 @@
 {
-  "key": "Lb42c0eb5dfd84352b0b9ce08627d65fe",
-  "n": "2545",
-  "head": "ሰምዐ",
-  "kind": "word",
-  "display": "samea",
-  "senses": [
-    {
-      "id": "hear",
-      "ru": "слышать",
-      "stems": [
-        "слыш",
-        "слуша"
-      ],
-      "gloss": "слышать",
-      "evidence": [
-        "1En.1.2"
-      ]
-    }
-  ],
-  "status": "draft",
-  "notes": "",
-  "history": [
-    {
-      "date": "2026-11-03",
-      "by": "grok",
-      "change": "черновик по главам 1–5"
-    },
-    {
-      "date": "2026-11-30",
-      "by": "claude",
-      "change": "основы слуша к значению hear (формы глав 86–108, Opus, черновик)"
-    }
-  ]
+ "key": "Lb42c0eb5dfd84352b0b9ce08627d65fe",
+ "n": "2545",
+ "head": "ሰምዐ",
+ "kind": "word",
+ "display": "samea",
+ "senses": [
+  {
+   "id": "hear",
+   "ru": "слышать",
+   "stems": [
+    "слыш",
+    "слуша"
+   ],
+   "gloss": "слышать",
+   "evidence": [
+    "1En.1.2"
+   ]
+  }
+ ],
+ "status": "draft",
+ "notes": "",
+ "history": [
+  {
+   "date": "2026-11-03",
+   "by": "grok",
+   "change": "черновик по главам 1–5"
+  },
+  {
+   "date": "2026-11-30",
+   "by": "claude",
+   "change": "основы слуша к значению hear (формы глав 86–108, Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 7 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "auribus percipere, accipere, comperire, cognoscere",
+   "ru": "узнавать (по слухам)",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "auscultare, aures dare, attendere; διακούειν",
+   "ru": "слушать, внимать, разбирать дело",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "exaudire",
+   "ru": "услышать, внять (молитве)",
+   "late": false
+  },
+  {
+   "p": "1.e",
+   "lat": "oboedire, obtemperare, morem gerere",
+   "ru": "слушаться, повиноваться",
+   "late": false
+  },
+  {
+   "p": "1.f",
+   "lat": "accipere, admittere, (assentire, probare)",
+   "ru": "принимать (совет, обвинение), соглашаться",
+   "late": false
+  },
+  {
+   "p": "1.g",
+   "lat": "audita intelligere",
+   "ru": "понимать (язык, речь)",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "testem esse, testari",
+   "ru": "свидетельствовать",
+   "late": false
+  }
+ ]
 }

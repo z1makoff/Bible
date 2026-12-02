@@ -24,6 +24,31 @@
    "date": "2026-11-24",
    "by": "claude",
    "change": "создано по главам 61–65 (Sonnet 5.5; значение — из пункта статьи Дильмана, где назван стих; проверено по Дильману)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 3 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1a",
+   "lat": "sapientiam ostentare",
+   "ru": "умничать, выставлять мудрость напоказ",
+   "late": false
+  },
+  {
+   "p": "1b",
+   "lat": "peritum fieri",
+   "ru": "становиться искусным",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "callidum esse ... callide decipere, artibus circumvenire aliquem",
+   "ru": "хитрить, перехитрить, обмануть хитростью",
+   "late": false
   }
  ]
 }

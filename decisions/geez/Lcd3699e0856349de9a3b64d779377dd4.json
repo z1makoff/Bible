@@ -25,6 +25,43 @@
    "date": "2026-11-30",
    "by": "claude",
    "change": "создано по главам 86–108 (Opus, черновик)"
+  },
+  {
+   "date": "2026-12-02",
+   "by": "claude",
+   "change": "dillmannOther: 5 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  }
+ ],
+ "dillmannOther": [
+  {
+   "p": "1.b",
+   "lat": "superstruere, inaedificare vel obstruere locum aedificio, muro",
+   "ru": "застроить, заградить стеной",
+   "late": false
+  },
+  {
+   "p": "1.c",
+   "lat": "restituere, reparare",
+   "ru": "восстановить, отстроить заново",
+   "late": false
+  },
+  {
+   "p": "1.d",
+   "lat": "superaedificare",
+   "ru": "надстроить, назидать",
+   "late": false
+  },
+  {
+   "p": "2",
+   "lat": "domum alicui aedificare; c. Acc. prolis",
+   "ru": "устроить дом, создать потомство",
+   "late": false
+  },
+  {
+   "p": "3",
+   "lat": "struere, statuere, stabilire",
+   "ru": "установить, утвердить, учредить",
+   "late": false
   }
  ]
 }
