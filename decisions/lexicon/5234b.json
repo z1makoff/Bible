@@ -1,7 +1,7 @@
 {
   "key": "5234b",
   "kind": "word",
-  "display": "hitnakker",
+  "display": "nakar",
   "senses": [
     {
       "id": "feign-stranger",
@@ -18,12 +18,17 @@
     }
   ],
   "status": "draft",
-  "notes": "",
+  "notes": "Латинская форма — корень nakar: в тексте он стоит латиницей только во Втор 32:27, где порода Piel (yenakkeru, «не узнать, принять за иное»), не Hithpael. Значение Piel в карточке не записано (03.12.2026, аудит Gemini 126).",
   "history": [
     {
       "date": "2026-10-19",
       "by": "claude",
       "change": "создано при подготовке Быт 40–42"
+    },
+    {
+      "date": "2026-12-03",
+      "by": "claude",
+      "change": "display hitnakker → nakar (Втор 32:27 — Piel; аудит Gemini 126)"
     }
   ]
 }

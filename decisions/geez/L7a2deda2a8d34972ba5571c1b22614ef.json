@@ -7,9 +7,9 @@
  "senses": [
   {
    "id": "strong",
-   "ru": "сильный",
+   "ru": "крепкий",
    "stems": [
-    "сильн"
+    "крепк"
    ],
    "gloss": "сильный (Дильман 7283.1: validus, fortis, potens, strenuus — ዐዚዛን፡ Hen. 38,4; ነገሥት፡ ዐዚዛን፡ Hen. 38,5)",
    "evidence": [
@@ -19,7 +19,7 @@
   }
  ],
  "status": "draft",
- "notes": "ed1 አዚዛነ, አዚዛን (አ/ዐ, Р2). П.2 «carus, summe venerandus, eximius» (Luc. 1,3) — другое значение.",
+ "notes": "ed1 አዚዛነ, አዚዛን (አ/ዐ, Р2). П.2 «carus, summe venerandus, eximius» (Luc. 1,3) — другое значение. «Крепкий» — чтобы не совпадать с khayal 4629 («сильный»; «цари и сильные» 53–55, 89–108 / «цари и крепкие» 62–67). Дильман 7283.1: validus, fortis, potens, strenuus. Решение Opus 03.12.2026 (Gemini 129, № 30).",
  "history": [
   {
    "date": "2026-11-18",
@@ -30,6 +30,16 @@
    "date": "2026-12-02",
    "by": "claude",
    "change": "dillmannOther: 1 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-03",
+   "by": "claude",
+   "change": "Gemini 129 (№ 30): «сильный» → «крепкий» (11 мест), «сильный» оставлено за khayal"
+  },
+  {
+   "date": "2026-12-03",
+   "by": "claude",
+   "change": "Gemini 129: записка о совпадении русского слова (§3)"
   }
  ],
  "dillmannOther": [

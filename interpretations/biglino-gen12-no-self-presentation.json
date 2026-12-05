@@ -1,0 +1,61 @@
+{
+ "id": "biglino-gen12-no-self-presentation",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.12.1",
+  "Gen.15.7",
+  "Gen.17.1"
+ ],
+ "claim": "Бильино (вслед за исследовательницей L. bat Adam) пишет: в Быт 12 YHWH обращается к Авраму и сразу переходит к сути: приказывает уйти от родни, семьи, дома отца в новую землю, которую он покажет. «Anche qui nessuna presentazione, nessuna autocertificazione come essere supremo. E così avviene ogni volta che si rende presente ad Abramo e ai suoi diretti discendenti.» В Исх 3, по его словам, YHWH, чтобы назваться, предъявляет «curriculum vitae» из исключительно земных дел и «ещё раз не упоминает о творческой силе».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-non-ce-creazione",
+  "section": "Cosa dice Yahweh di se stesso, строки 4358–4364",
+  "quote": "Anche qui nessuna presentazione, nessuna autocertificazione come essere supremo",
+  "quoteRu": "И здесь никакого представления, никакого самоудостоверения как верховное существо",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Быт 12:1 YHWH сразу приказывает: «Иди себе из земли твоей… в землю, которую я покажу тебе»; о себе ничего не говорит.",
+   "grade": "entailed",
+   "for": [
+    "Gen.12.1"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Во всех явлениях Аврааму и потомкам он не называет себя верховным существом или творцом вселенной.",
+   "grade": "supported",
+   "for": [
+    "Gen.12.1",
+    "Gen.15.7",
+    "Gen.17.1",
+    "Gen.26.24",
+    "Gen.28.13",
+    "Gen.35.11"
+   ],
+   "against": [
+    "Gen.14.22"
+   ],
+   "note": "Самопредставления есть: «Я — YHWH, который вывел тебя из Ur Kasdim» (15:7), «Я — El Shaddai» (17:1, 35:11), «Я — Elohim Avraham» (26:24), «Я — YHWH, Elohim Avraham» (28:13) — но ни одно не говорит «творец». Против: в 14:22 Avram клянётся «YHWH El Elyon, qoneh небес и земли» — слова Avram, не самого YHWH. Все явления (16, 18, 22, 31) мной не просмотрены."
+  },
+  {
+   "claim": "Значит, YHWH знал, что он не то, чем его сделало религиозное осмысление.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Gen.14.22"
+   ],
+   "note": "Вывод от умолчания (опора 7) и приписывание знания YHWH; в 12:1 слова «я — творец» не нужны и не запрещены."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

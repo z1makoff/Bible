@@ -1,0 +1,53 @@
+{
+ "id": "biglino-eridu-irad",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.4.17",
+  "Gen.4.18",
+  "Gen.10.10"
+ ],
+ "claim": "В глоссарии («Eridu», «Uruk») Бильино пишет: шумерский город Eridu «может напоминать» библейского Irad («тот, кто спустился»: переселение с гор на равнину или «спустившиеся свыше»). В Быт 4:17 он рассказывает «о поселении на равнине и об основании города, который, как сказано, построил Chanokh и назвал именем сына, Irad»; шумерский Uruk (Быт 10:10 — Erek) «кажется, означает „город Unuki“», то есть «город Chanokh», «вероятно, строителя Eridu».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "глоссарий, статьи «Eridu» и «Uruk», строки 3475–3482, 3709–3713",
+  "quote": "Il suo nome potrebbe richiamare il biblico Irad/Iaràd, figlio di Enoch",
+  "quoteRu": "Его имя может напоминать библейского Irad, сына Chanokh",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Irad — сын Chanokh (4:18); Erek (10:10) — город в земле Shinar.",
+   "grade": "entailed",
+   "for": [
+    "Gen.4.18",
+    "Gen.10.10"
+   ],
+   "against": []
+  },
+  {
+   "claim": "В Быт 4:17 город построил Chanokh и назвал именем сына Irad.",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "Gen.4.17"
+   ],
+   "note": "В 4:17 город строит Qayin и называет его именем сына своего Chanokh (Qayin родил Chanokh; Irad — сын Chanokh, 4:18). Бильино переставил роли; это его пересказ, а не стих."
+  },
+  {
+   "claim": "Eridu соответствует Irad, а Uruk — «городу Chanokh».",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское этимологическое сопоставление; в проекте нет шумерских и аккадских источников, не проверено. Бильино: «potrebbe richiamare», «pare derivare», «parrebbe»."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "biglino-exod20-7-other-names",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.20.7",
+  "Exod.20.3",
+  "Exod.23.13"
+ ],
+ "claim": "Приводя заповеди, Бильино отмечает формулу Исх 20:7 «Non userai invano il nome di Yahweh, Elohim tuo» и делает вывод: «dunque vi erano altri Elohim, con altri nomi». В том же перечне: «Non avrai altri — plurale nel testo!! — Elohim» (20:3) и «Non servirai altri Elohim perché io sono geloso» (20:5) — «evidentemente esistevano altri Elohim che attraevano l’attenzione del popolo».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "section": "Decalogo (Elohim del Decalogo), строки 2326–2334",
+  "quote": "il nome di Yahweh, Elohìm tuo»: dunque vi erano altri Elohìm, con altri nomi",
+  "quoteRu": "имя Yahweh, Elohim твоего»: значит, были другие Elohim, с другими именами",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Исх 20:7 запрещено произносить напрасно имя YHWH, Elohim твоего.",
+   "grade": "entailed",
+   "for": [
+    "Exod.20.7"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Уточнение «Elohim твой» подразумевает других Elohim с другими именами.",
+   "grade": "plausible",
+   "for": [
+    "Exod.20.3",
+    "Exod.23.13"
+   ],
+   "against": [
+    "Deut.4.35",
+    "Deut.4.39"
+   ],
+   "note": "Из одного 20:7 это не следует: «Elohim твой» — притяжательная форма, возможная и там, где других Elohim нет. В 20:3 («не будет у тебя Elohim других») и 23:13 («имени Elohim других не будете поминать») другие названы прямо. Против: Втор 4:35 («YHWH — он Elohim; нет ещё отдельно от него») и 4:39 («нет ещё») говорят, что иного Elohim нет."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

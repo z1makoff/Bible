@@ -1,0 +1,46 @@
+{
+ "id": "biglino-exodus-mostly-egyptians",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.12.37",
+  "Exod.12.38"
+ ],
+ "claim": "В попутном замечании Бильино пишет: «Per inciso: ho scritto volutamente „lasciar partire quella gente“, perché se si legge la Bibbia scritta in aramaico pare di capire che al seguito di Mosè siano usciti dall’Egitto sostanzialmente solo egizi» — со ссылкой (по пометке сноски) на ту же работу братьев Саббах. Это замечание, а не отдельный разбор стиха.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-bibbia-non-parla",
+  "section": "Exod 3:13 и вопрос Моисея, строка 812",
+  "quote": "pare di capire che al seguito di Mosè siano usciti dall'Egitto",
+  "quoteRu": "похоже, что вслед за Mosè из Египта вышли",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Из Египта вышли сыны Yisrael около шестисот тысяч мужчин, и вместе с ними «смесь многочисленная».",
+   "grade": "entailed",
+   "for": [
+    "Exod.12.37",
+    "Exod.12.38"
+   ],
+   "against": []
+  },
+  {
+   "claim": "В арамейском тексте с Mosè вышли в основном только египтяне.",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "Exod.12.37",
+    "Exod.12.38"
+   ],
+   "note": "Стихи говорят о сынах Yisrael, и «также смесь многочисленная» (erev rav) поднялась с ними — как добавка, а не основа. Текст арамейской Библии в проекте отсутствует, не проверено; пересказ Саббах — по книге Бильино. У автора «pare di capire»."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

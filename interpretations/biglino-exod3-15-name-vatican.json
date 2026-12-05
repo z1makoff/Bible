@@ -1,0 +1,48 @@
+{
+ "id": "biglino-exod3-15-name-vatican",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.3.15"
+ ],
+ "claim": "Бильино приводит директиву Конгрегации богослужения от 29 июня 2008 г. (о непроизнесении тетраграмматона в литургии) и пишет: «Non desta un certo stupore il fatto che il nome stesso che Dio ha indicato per farsi ricordare non debba essere pronunciato?» — и ссылается на Исх 3:15 («это имя моё навеки, и это память обо мне из рода в род»). Затем он спрашивает: «Non ci troviamo forse di fronte a una indicazione che… tende a far dimenticare il nome di un individuo…» (разве мы не имеем указания, которое склонно заставить забыть имя индивида, который по своим выборам, поведению и приказам не имел и не имеет качеств христианского Бога).",
+ "source": {
+  "kind": "book",
+  "book": "biglino-bibbia-non-parla",
+  "section": "Il nome di Yahweh e la Chiesa, строки 786–815",
+  "quote": "il nome stesso che Dio ha indicato per farsi ricordare non debba essere pronunciato",
+  "quoteRu": "само имя, которое Бог указал, чтобы его помнили, не должно произноситься",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Исх 3:15 Elohim говорит Moshe: «YHWH… послал меня к вам. Это — имя моё на olam, и это — память моя для рода и рода».",
+   "grade": "entailed",
+   "for": [
+    "Exod.3.15"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Директива Ватикана 2008 года запрещает произносить тетраграмматон в литургии (оговорка автора: «ufficialmente addotta»).",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейский документ (директива от 29.06.2008); текст приводит сам Бильино (стр. 780–785); проектом не проверен."
+  },
+  {
+   "claim": "Директива, возможно, имеет скрытую цель — заставить забыть имя индивида, не похожего на христианского Бога.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Приписывание мотива без доказательства; в ПРАВИЛА §6 нельзя приписывать мотив без отдельного доказательства. Автор ставит это вопросом."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "biglino-exod20-4-no-images",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.20.4",
+  "Deut.5.8"
+ ],
+ "claim": "После разбора мумифицированного тела, которое он называет, возможно, телом одного из Elohim (в условном наклонении: «è d’obbligo il condizionale»), Бильино пишет: «Possiamo anche ipotizzare allora la spiegazione di uno dei precetti del giudaismo: l’Elohìm che si faceva chiamare Yahweh vietava ogni forma di immagine che lo rappresentasse. Il suo aspetto era riservato solo a colui con il quale aveva rapporto diretto e non doveva essere diffuso in alcun modo.» Он спрашивает: как бы отреагировал народ Израиля, если бы увидел настоящее лицо вождя; не был бы потрясён? «Era forse meglio non correre rischi»; легче было верить в неопределённого бога, чем в человека из плоти и крови, чей облик смутил бы блуждающий по пустыне народ.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "section": "гл. 7 (запрет изображений), строки 3654–3662",
+  "quote": "l’Elohìm che si faceva chiamare Yahweh vietava ogni forma di immagine che lo rappresentasse",
+  "quoteRu": "Elohim, называвший себя Yahweh, запрещал всякое изображение, которое его представляло",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Закон запрещает делать себе резное изображение (pesel), подобие и т. п.",
+   "grade": "entailed",
+   "for": [
+    "Exod.20.4",
+    "Deut.5.8"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Причина запрета — скрыть внешний, возможно нечеловеческий (инопланетный) облик YHWH, известный только тем, кто общался с ним лично.",
+   "grade": "speculative",
+   "for": [
+    "Exod.33.20"
+   ],
+   "against": [
+    "Deut.4.12",
+    "Deut.4.15",
+    "Deut.4.16"
+   ],
+   "note": "В Втор 4:12, 4:15–16 запрет объяснён тем, что народ «не видел никакого очертания» на Хориве: поэтому нельзя делать pesel, форму мужского или женского. Это названная в тексте причина; она не исключает гипотезу автора, но и не поддерживает её. Бильино пишет «possiamo ipotizzare», «forse»."
+  },
+  {
+   "claim": "Мумифицированное тело — тело Elohim.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское утверждение (рисунок 8), автор сам говорит «condizionale… molto controversa»; не проверено."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

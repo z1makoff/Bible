@@ -1,0 +1,61 @@
+{
+ "id": "biglino-qayin-sumerians",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.4.17",
+  "Gen.4.20",
+  "Gen.4.21",
+  "Gen.4.22"
+ ],
+ "claim": "Бильино разбирает потомство Qayin: Chanokh — строитель городов (4:17), Yaval — отец обитающих в шатре (4:20), Tuval-Qayin — кузнец (4:22); в именах Yaval, Yuval, Tuval он видит корень YBL — «вести»; в этом клане есть знания разных областей. Резюме: внезапное появление шумерской цивилизации; клан, ставший народом; народ получил знания от «формирователей», созданный генной инженерией, — и вопрос: «è così irrealistico pensare che i Sumeri altro non siano che i diretti discendenti di quella razza speciale che gli Elohim si sono appositamente fabbricata?». Он называет это гипотезой и надеется, что учёные ею займутся.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-non-e-sacro",
+  "section": "Происхождение шумеров, строки 960–974",
+  "quote": "è così irrealistico pensare che i Sumeri altro non siano che i diretti discendenti",
+  "quoteRu": "так ли нереалистично думать, что шумеры — не более чем прямые потомки",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Потомкам Qayin приписаны строительство города (4:17), жизнь в шатре и при стаде (4:20), kinnor и ugav (4:21), обработка меди и железа (4:22).",
+   "grade": "entailed",
+   "for": [
+    "Gen.4.17",
+    "Gen.4.20",
+    "Gen.4.21",
+    "Gen.4.22"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Имена Yaval, Yuval и Tuval восходят к корню YBL «вести».",
+   "grade": "plausible",
+   "for": [
+    "Gen.4.20",
+    "Gen.4.21",
+    "Gen.4.22"
+   ],
+   "against": [],
+   "note": "Внутри текста связь имён не пояснена; корень YBL — словарное сопоставление, в проекте не проверено. Для Tuval-Qayin см. biglino-qayin-smith."
+  },
+  {
+   "claim": "Шумеры — прямые потомки адамитской «особой расы», созданной Elohim.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Gen.7.21",
+    "Gen.7.23"
+   ],
+   "note": "В Быт 7:21, 7:23 погибла всякая плоть и всякое существо, кроме Noach и бывших с ним в ковчеге, поэтому линия Qayin по тексту прервалась; это вопрос Бильино («è così irrealistico…?»), он сам называет его гипотезой."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

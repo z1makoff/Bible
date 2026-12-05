@@ -1,0 +1,53 @@
+{
+ "id": "biglino-asarluhi-ashur-mizraim",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.10.22",
+  "Gen.10.6"
+ ],
+ "claim": "В глоссарии («Asarluhi») Бильино пишет: Asarluhi, сын Enki, известный вавилонянам как Marduk, ассирийцам как Ashur, «corrisponde forse al biblico Ashur, figlio di Sem e nipote di Noè»; этот потомок библейских патриархов «sarebbe dunque» основатель ассирийского царства. Он соответствует Осирису (Asar); Horus, по египетской мифологии сын Осириса, «происходит от Asar», то есть «M-Asr»: «il biblico Mizraim» (в сноске 132: Mizraim — эпитет от M-Asar, «последователь Asar», командир шумерского племени сокола, «re-Horus»).",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "глоссарий, статья «Asarluhi», строки 3274–3279; сноска 132 (строка 3749)",
+  "quote": "corrisponde forse al biblico Ashur, figlio di Sem e nipote di Noè",
+  "quoteRu": "соответствует, возможно, библейскому Ashur, сыну Shem и внуку Noach",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Ashur — сын Shem (10:22), Mitsrayim — сын Cham (10:6), то есть внук Noach.",
+   "grade": "entailed",
+   "for": [
+    "Gen.10.22",
+    "Gen.10.6"
+   ],
+   "against": [],
+   "note": "Автор говорит об Ashur «figlio di Sem e nipote di Noè» — это верно; Mitsrayim он называет «nipote di Noè» — тоже верно (внук)."
+  },
+  {
+   "claim": "Шумерский Asarluhi (Marduk, Ashur) — библейский Ashur, сын Shem.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Gen.10.22"
+   ],
+   "note": "Внебиблейское отождествление бога с эпонимом; в Быт 10 Ashur — потомок Shem, не бог; шумерские и аккадские тексты в проекте отсутствуют, не проверено. Автор пишет «forse», «sarebbe»."
+  },
+  {
+   "claim": "Mizraim происходит от «M-Asr» («последователь Asar», царь-Horus).",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Этимология автора; в Быт 10:6 Mitsrayim — один из сыновей Cham; египетские и шумерские источники в проекте не проверялись, не проверено."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

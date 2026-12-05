@@ -1,0 +1,55 @@
+{
+ "id": "biglino-melchizedek-sabei-shasu",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.14.13",
+  "Gen.14.14",
+  "Gen.14.18"
+ ],
+ "claim": "В главе «E se i Sumeri…?» Бильино говорит о событиях времени Авраама: народы той эпохи — группы «Ebrei» или Apiru; были и горные кочевники Shasu под командованием элиты, члены которой звались Sabei, «к которой, быть может, принадлежал библейский царь Melchisedek, по поручению которого Abramo сражался и победил коалицию царей с Востока (Быт 14)». Он оговаривает: «La formulazione in forma ipotetica è d’obbligo».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "E se i Sumeri…?, строки 1259–1261",
+  "quote": "forse poteva appartenere il biblico re Melchisedek per conto del quale Abramo combatté",
+  "quoteRu": "возможно, к ней мог принадлежать библейский царь Melchisedek, по поручению которого Abramo сражался",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Avram победил коалицию восточных царей, после чего его встретил Malki-Tsedeq, царь Shalem, и вынес хлеб и вино.",
+   "grade": "entailed",
+   "for": [
+    "Gen.14.14",
+    "Gen.14.15",
+    "Gen.14.18"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Avram сражался по поручению Malki-Tsedeq.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Gen.14.12",
+    "Gen.14.14"
+   ],
+   "note": "В 14:12–14 повод — пленение Lot, брата Avram; в 14:13 Avram — союзник Mamre, Eshkol и Aner («хозяева договора Avram»). Malki-Tsedeq появляется после победы (14:18); о его поручении текст не говорит. Автор пишет «forse», «pare» и называет это гипотезой."
+  },
+  {
+   "claim": "Malki-Tsedeq принадлежал к «сабеям» — элите горных кочевников shasu.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское допущение; египетские и аккадские источники о shasu/Apiru в проекте отсутствуют, не проверено. В 14:18 Malki-Tsedeq — «царь Shalem» и «жрец El Elyon»."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

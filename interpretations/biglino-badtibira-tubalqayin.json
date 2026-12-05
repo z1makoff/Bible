@@ -1,0 +1,41 @@
+{
+ "id": "biglino-badtibira-tubalqayin",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.4.22"
+ ],
+ "claim": "В глоссарии («Badtibira») Бильино пишет: имя шумерского допотопного города Badtibira означает также «поселение того, кто обрабатывает металлы» и, по его словам, «pare rimandare» (через переход t-b-r → t-b-l) к библейскому каиниту Tuval-Qayin, «кузнецу»; поэтому это «был бы» город Tuval, город кузнеца.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "глоссарий, статья «Badtibira», строки 3284–3290",
+  "quote": "pare rimandare (da “t-b-r” a “t-b-l”) al biblico cainita Tubal-cain",
+  "quoteRu": "по-видимому, отсылает (от t-b-r к t-b-l) к библейскому каиниту Tubal-cain",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Tuval-Qayin — ковач всякого орудия из меди и железа.",
+   "grade": "entailed",
+   "for": [
+    "Gen.4.22"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Имя Badtibira (t-b-r) отсылает к имени Tuval (t-b-l), так что это «город кузнеца».",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское фонетическое сопоставление (смена r/l); шумерские и аккадские источники в проекте отсутствуют, не проверено. У автора «pare», «sarebbe quindi». В тексте Быт 4:22 города Badtibira нет."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "biglino-ur-uru-kharran",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.11.28",
+  "Gen.11.31"
+ ],
+ "claim": "В Приложении 1 («Хронология») Бильино пишет: Uruk (Erek) и Ur — шумерские города, упомянутые в Библии; Ur Kasdim, но «Ur Авраама должен был быть тем, что находится (Uru) на севере, в Kharran, на родине Terach, отца Авраама, и столицей Шумера в этот период». В глоссарии (строки 5243–5251) об «Ur Халдейском» (Быт 11:28, 31) он пишет иначе: это нынешний Tell al-Mukayyar, в 300 км юго-восточнее Багдада, на юге.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "section": "Приложение 1, Cronologia (≈2123 до н. э.), строка 4830",
+  "quote": "la Ur di Abramo doveva essere quella situata (Uru) a nord, in Kharran",
+  "quoteRu": "Ур Авраама должен был быть тем, что на севере (Uru), в Kharran",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Terach, Avram и Lot вышли из Ur Kasdim «чтобы идти в землю Kenaan» и дошли до Charan; в 11:28 Haran умер «в земле рождения своего, в Ur Kasdim».",
+   "grade": "entailed",
+   "for": [
+    "Gen.11.28",
+    "Gen.11.31"
+   ],
+   "against": [],
+   "note": "Проверено по переводу проекта."
+  },
+  {
+   "claim": "Ur Авраама находился на севере, в самом Kharran.",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "Gen.11.31",
+    "Gen.11.28"
+   ],
+   "note": "В 11:31 Ur Kasdim и Charan названы как два места: «вышли из Ur Kasdim… и пришли до Charan и поселились там». В 11:28 Ur Kasdim — «земля рождения» Haran; о «Uru в Kharran» и «родине Terach» в Харране текст не говорит. Расхождение внутри книги автора: север (строка 4830) и юг, Tell al-Mukayyar (строки 5243–5251)."
+  },
+  {
+   "claim": "Ur в Быт — шумерский город, столица Шумера.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское отождествление; шумерские источники и Tell al-Mukayyar в проекте не проверялись."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

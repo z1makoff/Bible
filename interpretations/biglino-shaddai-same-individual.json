@@ -1,0 +1,53 @@
+{
+ "id": "biglino-shaddai-same-individual",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.17.1",
+  "Exod.6.3"
+ ],
+ "claim": "Отметив, что Аврааму YHWH был известен как El-Shaddai, а Моисею — под именем YHWH, Бильино пишет: «два разных имени и некоторые другие обстоятельства, которые я здесь не разбираю, позволяют даже выразить сомнение в том, что это был один и тот же индивид». Тут же: «Ma voglio supporre che lo fosse» — и дальше он продолжает, приняв, что это один и тот же. Он упрекает перевод Х. А. Аддисона («Возвышенный горы») за то, что тот не учитывает корни SHD, SHDD со значением насилия и опустошения.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-non-e-sacro",
+  "section": "Ancora su Yahweh, il presunto Dio, строки 354–355",
+  "quote": "consentono persino di avanzare dubbi sul fatto che si trattasse dello stesso individuo",
+  "quoteRu": "позволяют даже усомниться, что это был один и тот же индивид",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Быт 17:1 Аврааму показывается YHWH и говорит «Я — El Shaddai»; в Исх 6:3 говорящий Elohim: «показался я Avraham, Yitschaq и Yaaqov как El Shaddai, и именем моим YHWH не дал себя знать я им».",
+   "grade": "entailed",
+   "for": [
+    "Gen.17.1",
+    "Exod.6.3"
+   ],
+   "against": []
+  },
+  {
+   "claim": "El Shaddai и YHWH — возможно, разные индивиды.",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "Gen.17.1",
+    "Exod.6.3"
+   ],
+   "note": "В 17:1 говорящий YHWH называет себя El Shaddai, в 6:3 говорящий — тот же, кто «показался» патриархам; оба стиха отождествляют, а не разделяют. Автор лишь допускает сомнение и тут же принимает единство («voglio supporre»), поэтому в claim это сомнение, а не вывод."
+  },
+  {
+   "claim": "Корни SHD и SHDD («насилие, опустошение») относятся к слову Shaddai.",
+   "grade": "plausible",
+   "for": [],
+   "against": [],
+   "note": "См. biglino-shaddai (значение слова не установлено). Перевод Addison'а я не проверял."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

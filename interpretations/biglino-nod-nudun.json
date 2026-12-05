@@ -1,0 +1,41 @@
+{
+ "id": "biglino-nod-nudun",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.4.16"
+ ],
+ "claim": "В статье глоссария «Nudun» («земля вырытого покоя») Бильино пишет: «forse» место, названное в Библии (Быт 4:16) «землёй Nod», куда отправился Qayin, соответствует Ashurenduni и Ashur bel Ka’ini ассирийцев, «считавших одним и тем же народ Dun и народ Qayin» (см. также статью «Edin»).",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "глоссарий, статья «Nudun», строки 3643–3645",
+  "quote": "Forse il luogo chiamato nella Bibbia ( Gen 4,16) «Terra di Nod»",
+  "quoteRu": "Возможно, место, названное в Библии (Быт 4:16) «землёй Nod»",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Qayin поселился в земле Nod, qidmat Eden.",
+   "grade": "entailed",
+   "for": [
+    "Gen.4.16"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Nod соответствует шумерскому Nudun и ассирийским Ashurenduni / Ashur bel Ka’ini.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское этимологическое сопоставление; ассирийские источники в проекте отсутствуют, не проверено. Бильино пишет «forse»."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

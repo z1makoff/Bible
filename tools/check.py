@@ -516,7 +516,11 @@ def check_chapter(path, lex, rep, version):
         rep.error(where0, f"неизвестный статус «{tr.get('status')}»")
     if book == "1En" and tr.get("status") in ("ready", "reviewed"):
         # ФУНДАМЕНТ §6, 25.11.2026: готово — только после двух пословных проверок разметки
-        unchecked = sorted(wid for wid, w in enoch_morph(chapter).items() if w.get("status") != "checked")
+        # Решение пользователя 05.12.2026: слово «unsure» допускается в готовой главе, если оба чтения
+        # остались и показаны читателю в разборе места (`places`) этого слова.
+        shown = {wid for v in tr.get("verses", []) for wid in v.get("places", {})}
+        unchecked = sorted(wid for wid, w in enoch_morph(chapter).items()
+                           if w.get("status") != "checked" and not (w.get("status") == "unsure" and wid in shown))
         if unchecked:
             rep.error(where0, f"глава отмечена готовой, но разметка {len(unchecked)} слов не проверена "
                               f"дважды (первые: {', '.join(unchecked[:5])})")
@@ -648,7 +652,7 @@ def check_chapter(path, lex, rep, version):
                 if wid not in touched:
                     continue
                 status = w.get("status")
-                if status != "checked":
+                if status != "checked" and not (status == "unsure" and wid in v.get("places", {})):
                     rep.warn(where, f"слово {w.get('tr')} ({wid}): разметка «{status or 'нет'}», не checked")
             gray_name_warnings(v, words, rep, where)
             digit_warnings(v, words, lex, rep, where)
@@ -757,12 +761,22 @@ def check_shared_ru(lex, rep):
     def text(e):
         return " ".join([e.get("notes", "")] + [s.get("gloss", "") for s in e.get("senses", [])]).lower()
 
+    def names(e):
+        # Как записка может назвать другую статью: по display, а у геэза ещё по заголовку
+        # Дильмана (head) или по номеру статьи в виде «n=1234».
+        out = [e["display"].lower()]
+        if e.get("head"):
+            out.append(e["head"].lower())
+        if e.get("n"):
+            out.append(f"n={e['n']}")
+        return out
+
     for ru, keys in sorted(by_ru.items()):
         keys = sorted(keys)
         for i, a in enumerate(keys):
             for b in keys[i + 1:]:
                 ea, eb = lex[a], lex[b]
-                if eb["display"].lower() not in text(ea) and ea["display"].lower() not in text(eb):
+                if not any(nm in text(ea) for nm in names(eb)) and not any(nm in text(eb) for nm in names(ea)):
                     rep.warn(f"словарь/{a}, {b}", f"«{ru}» — и у {ea['display']}, и у {eb['display']}: "
                                                   "развести или записать причину в notes (правила, раздел 3)")
 

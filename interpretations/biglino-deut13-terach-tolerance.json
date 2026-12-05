@@ -1,0 +1,46 @@
+{
+ "id": "biglino-deut13-terach-tolerance",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Deut.13.7",
+  "Deut.13.8"
+ ],
+ "claim": "К разбору Втор 13:7–12 Бильино добавляет: здесь речь даже о «новых» Elohim, которых не знали и отцы, потому что они, по его словам, «evidentemente» не действовали в землях, откуда пришёл Avraham со своей семьёй. «Pare anche di cogliere» — кажется, можно уловить — некую скромную терпимость к проступкам с Elohim семьи Terach: угроза смерти, по его словам, «sembra» касаться культов Elohim, неизвестных в семье Terach, «ma la sostanza non muta».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-bibbia-non-parla",
+  "section": "Deuteronomio 13, строки 1938–1939",
+  "quote": "Elohim che non erano conosciuti all'interno della famiglia di Terach",
+  "quoteRu": "Elohim, которые не были известны в семье Terach",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Втор 13:7 говорит о других Elohim, «которых не знал ты и отцы твои».",
+   "grade": "entailed",
+   "for": [
+    "Deut.13.7"
+   ],
+   "against": [],
+   "note": "О происхождении этих Elohim из земель, откуда пришёл Avraham, в стихе ничего нет — это вывод Бильино («evidentemente»)."
+  },
+  {
+   "claim": "Угроза смерти не касается Elohim семьи Terach: к ним допускается терпимость.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Deut.13.8",
+    "Deut.6.14"
+   ],
+   "note": "Втор 13:7–8 называет «Elohim народов, которые вокруг вас, близких или далёких»; исключения для Elohim семьи Terach нет, 6:14 говорит так же. Terach в этих главах не назван. У Бильино это только «pare» и «sembra»."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

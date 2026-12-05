@@ -1,0 +1,55 @@
+{
+ "id": "biglino-joktan-east",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.10.29",
+  "Gen.10.30"
+ ],
+ "claim": "В разделе о происхождении евреев и шумеров Бильино пишет: «ancora una volta è la Bibbia a venirci in soccorso» — перечисление сынов Yoqtan (Быт 10:29–30). Сыны Yoqtan занимали Mesha, «probabilmente» территорию нынешней Аравии, тянувшуюся по Аравийскому полуострову до Sefar, нынешней горной цепи Zufar на Аравийском море. «Non sappiamo con certezza», стоит ли в конце стиха, что Sefar — гора на востоке, или сыны Yoqtan дошли до ещё одной неопределённой восточной цепи, «ma la Bibbia ci dice comunque con chiarezza che una porzione della discendenza di Shem si è spostata a est». Yoqtan — сын Ever и формально «еврей», как и дети Avraham, потомка Peleg.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "7. Popolo di proprietà (происхождение шумеров), строки 1303–1310",
+  "quote": "una porzione della discendenza di Shem si è spostata a est",
+  "quoteRu": "часть потомства Shem переместилась на восток",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В 10:30 поселение сынов Yoqtan — «от Mesha в сторону Sefar, горы востока»; Yoqtan — сын Ever из потомков Shem (10:21, 10:25).",
+   "grade": "entailed",
+   "for": [
+    "Gen.10.21",
+    "Gen.10.25",
+    "Gen.10.29",
+    "Gen.10.30"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Mesha — Аравия, Sefar — горы Zufar на Аравийском море.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское географическое отождествление; автор говорит «probabilmente» и признаёт неуверенность; не проверено."
+  },
+  {
+   "claim": "Это укладывается в картину, что юг Месопотамии (страна шумеров, «a est della Palestina») заселён потомками Shem.",
+   "grade": "compatible",
+   "for": [
+    "Gen.10.10",
+    "Gen.11.2"
+   ],
+   "against": [],
+   "note": "В 11:2 люди «отправились с востока и нашли долину в земле Shinar»; 10:10 — Shinar в царстве Nimrod (потомок Kush, 10:8). Связь поселения Yoqtan с происхождением шумеров в стихах не названа; автор такой связи прямо не утверждает, а выбирает стих как доказательство движения потомков Shem на восток."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

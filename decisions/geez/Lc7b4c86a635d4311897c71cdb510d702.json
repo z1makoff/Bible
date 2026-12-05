@@ -19,7 +19,7 @@
   }
  ],
  "status": "draft",
- "notes": "Дильман 8648 ጐየ I,1 [timidus recessit, pavidus fuit, fugit]: «fugere, aufugere» (Gen. 39,12; Jud. 4,15; Marc. 14,50; Infin. ጐይይ Hen. 52,7). Одно значение; «бежать» не добавляет и не теряет.",
+ "notes": "Дильман 8648 ጐየ I,1 [timidus recessit, pavidus fuit, fugit]: «fugere, aufugere» (Gen. 39,12; Jud. 4,15; Marc. 14,50; Infin. ጐይይ Hen. 52,7). Одно значение; «бежать» не добавляет и не теряет. Совпадает с roza 2299 («бежать»): gwaya — fugere, aufugere («бежать от опасности»), roza — currere («бежать быстро, мчаться»). Развести глаголом «убегать» нельзя: «убегать» занято wataga 6652, «убежать» — nafetsa. Решение Opus 03.12.2026 (Gemini 129, № 30, вариант (З)).",
  "history": [
   {
    "date": "2026-11-21",
@@ -30,6 +30,11 @@
    "date": "2026-12-02",
    "by": "claude",
    "change": "dillmannOther: 0 других значений по Дильману (аудит Gemini 118, цитаты сверены)"
+  },
+  {
+   "date": "2026-12-03",
+   "by": "claude",
+   "change": "Gemini 129: записка о совпадении русского слова (§3)"
   }
  ],
  "dillmannOther": []

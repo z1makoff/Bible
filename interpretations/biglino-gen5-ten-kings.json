@@ -1,0 +1,55 @@
+{
+ "id": "biglino-gen5-ten-kings",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.5.3",
+  "Gen.5.5",
+  "Gen.5.27",
+  "Gen.5.29"
+ ],
+ "claim": "В глоссарии («Ziusudra») Бильино пишет: Ziusudra соответствует Xisutros Бероса, «десятому и последнему шумерскому царю до потопа»; «в Быт 5:3–29 приведён список из 10 патриархов, от Адама до Ноя, с очень долгими сроками жизни (царствования — regno)». В статьях «Diluvio» и «Berosso» — те же десять допотопных царей (список греческих имён: Aloro… Xisutro, «lo Ziusudra sumero, il Noè biblico?») и «десять патриархов» рядом. Он называет это соседство, а не заимствование; знак вопроса при «il Noè biblico?» — его.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-dio-alieno",
+  "section": "глоссарий, статьи «Ziusudra», «Diluvio», «Berosso», строки 3738–3739",
+  "quote": "In Genesi 5, 3-29, è riportato un elenco di 10 patriarchi",
+  "quoteRu": "В Быт 5:3–29 приведён список из 10 патриархов",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Быт 5:3–29 перечислены десять поколений от Adam до Noach (Adam, Shet, Enosh, Qenan, Mahalalel, Yered, Chanokh, Metushelach, Lemekh, Noach) с очень большими годами жизни.",
+   "grade": "entailed",
+   "for": [
+    "Gen.5.3",
+    "Gen.5.5",
+    "Gen.5.27",
+    "Gen.5.29"
+   ],
+   "against": [],
+   "note": "Число десять — пересчёт по списку Быт 5."
+  },
+  {
+   "claim": "Список Berosso: десять допотопных царей, десятый — Xisutros = Ziusudra = «библейский Ной?».",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Внебиблейское: Берос, Ziusudra и шумерский список царей в проекте отсутствуют, не проверено. Бильино ставит знак вопроса; числа и имена в Быт 5 и в мессопотамских списках различны."
+  },
+  {
+   "claim": "Жизнь патриархов Быт 5 равна «царствованию» (regno).",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "В Быт 5 глагол — «жил» (vayechi), слова «царствовал» нет; «(regno)» — вставка Бильино."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

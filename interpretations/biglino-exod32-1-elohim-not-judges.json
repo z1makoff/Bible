@@ -1,0 +1,66 @@
+{
+ "id": "biglino-exod32-1-elohim-not-judges",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.32.1",
+  "Exod.32.4",
+  "Exod.32.8"
+ ],
+ "claim": "Разбирая Исх 32:1 («Сделай нам Elohim, которые пойдут перед нами»), Бильино пишет: народ, опасаясь, что Moshe не вернётся, хочет «быть уверенным, что его не покинут могущественные», нуждается в других проводниках («evidentemente Mosè non aveva dei sostituti… senza Mosè l’Elohim di riferimento — il presunto Dio universale — veniva meno»); беглецы просят Aharon найти заместителей их Yahweh «через сигнал, который напоминает других Elohim». И: глагол при Elohim — во множественном числе, так что по правилам, выработанным экзегетами, «dovremmo pensare che il popolo ha chiesto ad Aronne di fabbricare immagini di „giudici“, которые должны были заменить Mosè и его Elohim, о котором не было вестей: una vera assurdità dal punto di vista logico».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libri-senza-dio",
+  "section": "Esodo 32 («La vicenda del vitello d’oro è paradigmatica»), строки 1448–1489",
+  "quote": "il popolo ha chiesto ad Aronne di fabbricare immagini di “giudici”",
+  "quoteRu": "народ попросил Aharon сделать изображения «судей»",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Исх 32:1 народ говорит Aharon: «сделай нам Elohim, которые пойдут перед лицом нашим» (глагол во множественном числе), «ибо этот Moshe… не знаем, что с ним».",
+   "grade": "entailed",
+   "for": [
+    "Exod.32.1"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Перевод Elohim как «судьи» в 32:1 нелеп: речь идёт о культовых образах.",
+   "grade": "supported",
+   "for": [
+    "Exod.32.4",
+    "Exod.32.5",
+    "Exod.32.8"
+   ],
+   "against": [],
+   "note": "В 32:4 тельца провозглашают «Elohim твои, Yisrael, которые подняли тебя из Mitsrayim», в 32:5 Aharon объявляет «праздник для YHWH», в 32:8 YHWH говорит: «поклонились ему, и zavach ему». Различение Elohim и «судей» (shofetim) в Исх 18:21–22 автор даёт строками выше (строки 1440–1444, см. biglino-elohim-not-judges)."
+  },
+  {
+   "claim": "Без Moshe у народа пропадала связь с его Elohim: «универсальный Бог» зависел от посредника.",
+   "grade": "plausible",
+   "for": [
+    "Exod.32.1"
+   ],
+   "against": [],
+   "note": "В 32:1 народ просит новых вожатых потому, что не знает, что с Moshe; прямо о потере связи с Elohim сказано только косвенно. «Универсальный Бог» — оценка автора."
+  },
+  {
+   "claim": "Телец — сигнал для вызова других Elohim.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Exod.32.4",
+    "Exod.32.5"
+   ],
+   "note": "В 32:4–5 тельца называют Elohim, вывшим народ из Mitsrayim, а Aharon объявляет праздник YHWH; о «вызове других Elohim» текст не говорит."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

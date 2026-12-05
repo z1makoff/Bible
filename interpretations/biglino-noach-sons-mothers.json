@@ -1,0 +1,48 @@
+{
+ "id": "biglino-noach-sons-mothers",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.5.32",
+  "Gen.9.18",
+  "Gen.10.1"
+ ],
+ "claim": "В Приложении 1 («Хронология», гипотетическая реконструкция) после слов о решении Enlil уничтожить род людской Бильино пишет: «Рождаются три сына Ноя — Sem, Cam и Jafet, матери которых принадлежат к разным этническим группам».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "section": "Приложение 1, Cronologia, строка 4624",
+  "quote": "le cui madri appartengono a diversi gruppi etnici",
+  "quoteRu": "чьи матери принадлежат к разным этническим группам",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "У Noach три сына: Shem, Cham и Yefet.",
+   "grade": "entailed",
+   "for": [
+    "Gen.5.32",
+    "Gen.9.18",
+    "Gen.10.1"
+   ],
+   "against": []
+  },
+  {
+   "claim": "У них были разные матери, из разных этнических групп.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Gen.6.18",
+    "Gen.7.7"
+   ],
+   "note": "Текст не называет ни матери Shem, Cham и Yefet, ни числа жён Noach: 5:32 говорит лишь «родил Noach Shem, Cham и Yefet»; в 6:18, 7:7 в tevah входят «жена твоя / жена его» (ед. ч.). Это не исключает других жён до потопа, но и не говорит о них: текст молчит."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

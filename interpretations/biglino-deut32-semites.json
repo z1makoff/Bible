@@ -1,0 +1,79 @@
+{
+ "id": "biglino-deut32-semites",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Deut.32.8",
+  "Deut.32.9",
+  "Deut.2.9",
+  "Deut.25.19"
+ ],
+ "claim": "Бильино пишет: YHWH получает в удел от Elyon Yaaqov и его потомков (Втор 32:8 и далее), то есть «одну» из тысяч семей потомков Ever; Avraham ему не отдан. Moav и Ammon — потомки Lot, Amaleq и Edom — потомки Esav, Midyan — потомки Avraham; все они потомки Ever и потому семиты. «Ситуация такова: в Библии семиты истребляют других семитов по приказу несемита». Он ставит вопросы: можно ли сказать, что YHWH — первый засвидетельствованный антисемит, и что это подтверждает та же книга, которая рассказывает о его деяниях; по его словам, это «не абсолютные истины, а констатации, вытекающие из чтения текста».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libri-senza-dio",
+  "section": "Yahweh era un antisemita?, строки 4268–4323",
+  "quote": "nella Bibbia dei semiti sterminano altri semiti per ordine di un non semita",
+  "quoteRu": "в Библии семиты истребляют других семитов по приказу несемита",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Moav, Ammon, Edom, Amaleq и Midyan — родичи Yaaqov, потомки Lot, Esav и Avraham.",
+   "grade": "entailed",
+   "for": [
+    "Gen.19.37",
+    "Gen.19.38",
+    "Gen.36.12",
+    "Gen.25.2",
+    "Gen.11.26",
+    "Gen.11.27"
+   ],
+   "against": [],
+   "note": "Avraham и Lot — потомки Ever через Peleg и Terach (Gen 11:14–27); Midyan — сын Avraham (Gen 25:2); Amaleq — сын Elifaz, сына Esav (Gen 36:12); Moav и Ammon — сыновья Lot (Gen 19:37–38). «Дети Ever» как «семиты» — слово Бильино; в тексте Gen 10:21 Ever — потомок Shem."
+  },
+  {
+   "claim": "YHWH получил в удел Yaaqov при разделе, а не Avraham или его братьев.",
+   "grade": "plausible",
+   "for": [
+    "Deut.32.8",
+    "Deut.32.9"
+   ],
+   "against": [],
+   "note": "Как и в biglino-deut32-allotment: 32:9 — «доля YHWH — народ его, Yaaqov». «Не отдан Avraham» — вывод; «forse in assegnazione» — его оговорка, строка 4276."
+  },
+  {
+   "claim": "Приказы истребить: об Amaleq (Втор 25:19) и Midyan (Чис 31); моавитян, аммонитян и эдомитян нельзя трогать.",
+   "grade": "supported",
+   "for": [
+    "Deut.25.19",
+    "Num.31.2"
+   ],
+   "against": [
+    "Deut.2.4",
+    "Deut.2.9",
+    "Deut.2.19"
+   ],
+   "note": "Бильино перечисляет Moav, Ammon, Edom, Amaleq, Midyan вместе как народы, «ставшие объектом резни». Втор 2:4, 2:9, 2:19 запрещают нападать на Edom, Moav и Ammon; запрет браков (Втор 23:4) не равен приказу истребить."
+  },
+  {
+   "claim": "YHWH — несемит, действовавший по «антисемитизму».",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Exod.17.8",
+    "Num.25.17",
+    "Deut.23.4",
+    "Deut.23.5"
+   ],
+   "note": "У Бильино это вопросы, а не утверждение («si può dire?»). Текст объясняет конфликты враждебными действиями этих народов (Exod 17:8, Num 25:17, Deut 23:4–5). О «несемите» текст не говорит: Yaaqov и YHWH названы в тексте независимо от этого."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

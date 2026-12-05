@@ -1,0 +1,62 @@
+{
+ "id": "biglino-akedah-iphigenia",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Gen.22.1",
+  "Gen.22.2",
+  "Gen.22.11",
+  "Gen.22.13"
+ ],
+ "claim": "В параллели к замене Ифигении ланью Бильино пишет: случай замены в последний момент есть и в Библии: «l’Elohim di nome El-Shaddai, che si era presentato ad Abramo per condurlo fuori dalla terra dei padri», подверг его испытанию верности, потребовав принести в жертву сына Isaac; Abramo согласился, но Elohim «через посланника» велел заменить мальчика овном. И добавляет: «Elohim/theoi» «не отказывались легко от удовольствия жареного мяса».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-bibbia-non-parla",
+  "section": "Yahweh, uno dei tanti, строка 1655",
+  "quote": "fece sostituire il ragazzo con un ariete",
+  "quoteRu": "велел заменить мальчика овном",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В Быт 22:1–2 Elohim испытывает Avraham, требуя принести в olah Yitschaq; в 22:11 посланник YHWH останавливает его; в 22:13 Avraham приносит барана вместо сына.",
+   "grade": "entailed",
+   "for": [
+    "Gen.22.1",
+    "Gen.22.2",
+    "Gen.22.11",
+    "Gen.22.13"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Испытывавший — тот Elohim, который назвался El Shaddai и вывел Avraham из земли отцов.",
+   "grade": "plausible",
+   "for": [
+    "Gen.17.1",
+    "Gen.12.1",
+    "Gen.15.7",
+    "Gen.22.11",
+    "Gen.22.16"
+   ],
+   "against": [],
+   "note": "В Быт 22 имя El Shaddai не стоит: испытывает ha-Elohim (22:1), посланник говорит от имени YHWH (22:11, 22:16). Отождествление идёт по цепочке: в 12:1 и 15:7 Avraham уводит YHWH, в 17:1 говорящий YHWH называет себя El Shaddai. Цепочка — вывод, прямо в Быт 22 не сказано."
+  },
+  {
+   "claim": "Это замена жертвы в последний момент, параллельная замене Ифигении ланью Артемидой.",
+   "grade": "compatible",
+   "for": [
+    "Gen.22.13"
+   ],
+   "against": [],
+   "note": "Параллель с греческим мифом внебиблейская; текст Быт 22 сходства не называет; Эврипид и Гомер в проекте отсутствуют, не проверено."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

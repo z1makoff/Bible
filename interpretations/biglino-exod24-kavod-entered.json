@@ -1,0 +1,55 @@
+{
+ "id": "biglino-exod24-kavod-entered",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Exod.24.10",
+  "Exod.24.11",
+  "Exod.24.16",
+  "Exod.24.17"
+ ],
+ "claim": "Разбирая Исх 24:10, Бильино пишет, что Moshe, Aharon, Nadav, Avihu и семьдесят старейшин «entrano da lui» (входят к нему), оказываются в помещении с полом из плит sappir; YHWH «не простирает руки» на сыновей Yisrael, и те в спокойной обстановке видят Elohim, едят и пьют. И далее: «Ci pare di capire che tutte queste persone sono entrate nel [kavod] e non hanno subito conseguenze: quando era fermo (spento?) non costituiva un pericolo?» — как потенциально опасные мощные средства транспорта; «non ci stupiamo».",
+ "source": {
+  "kind": "book",
+  "book": "biglino-non-ce-creazione",
+  "section": "Esodo 24, строки 780–794",
+  "quote": "Ci pare di capire che tutte queste persone sono entrate nel [kavod]",
+  "quoteRu": "Нам кажется, что все эти люди вошли в kavod",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "В 24:10–11 они увидели Elohim Yisrael, «под ногами его — как дело livnat sappir», и «ели они, и пили они»; на знатных сынов Yisrael он не протянул руки.",
+   "grade": "entailed",
+   "for": [
+    "Exod.24.10",
+    "Exod.24.11"
+   ],
+   "against": []
+  },
+  {
+   "claim": "Они вошли внутрь kavod.",
+   "grade": "speculative",
+   "for": [],
+   "against": [
+    "Exod.24.16",
+    "Exod.24.17"
+   ],
+   "note": "Стихи 24:9–11 не называют kavod: он появляется в 24:16–17 на вершине горы («поселился kavod YHWH на горе Sinai», «вид kavod — как огонь поедающий»), когда Moshe поднимается. Автор пишет «ci pare di capire»."
+  },
+  {
+   "claim": "Kavod в покое («выключен») не опасен — потому они не пострадали.",
+   "grade": "speculative",
+   "for": [],
+   "against": [],
+   "note": "Автор ставит это вопросом («spento?»); в 24:17 kavod на вершине — «как огонь поедающий», но к этой части народа он не обращён. Текст о состоянии «выключен» не говорит."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}

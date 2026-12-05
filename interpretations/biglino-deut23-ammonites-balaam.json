@@ -1,0 +1,45 @@
+{
+ "id": "biglino-deut23-ammonites-balaam",
+ "tradition": "Мауро Бильино",
+ "lemmas": [],
+ "places": [
+  "Deut.23.4",
+  "Deut.23.5"
+ ],
+ "claim": "В статье глоссария «Ammoniti» Бильино пишет, что аммонитяне были исключены из израильской общины, потому что предались культу Balaam. Ни стиха, ни причины исключения по тексту он в статье не называет.",
+ "source": {
+  "kind": "book",
+  "book": "biglino-libro-cambiera",
+  "section": "глоссарий, статья «Ammoniti», строка 5111",
+  "quote": "Furono esclusi dalla comunità israelitica perché si erano dedicati al culto di Balaam.",
+  "quoteRu": "Они были исключены из израильской общины, потому что предались культу Balaam.",
+  "checked": "2026-12-04"
+ },
+ "support": [
+  {
+   "claim": "Ammoni исключены из собрания YHWH.",
+   "grade": "entailed",
+   "for": [
+    "Deut.23.4"
+   ],
+   "against": [],
+   "note": "Стих 23:4: «Не войдёт Ammoni и Moavi в собрание YHWH… до olam»."
+  },
+  {
+   "claim": "Причина исключения — культ Balaam.",
+   "grade": "contradicted",
+   "for": [],
+   "against": [
+    "Deut.23.5"
+   ],
+   "note": "23:5 называет причины: они не вышли навстречу с хлебом и водой при выходе из Mitsrayim, и Bilam (по тексту — Bilam, сын Beor) был нанят против Israel. Культа Balaam в этом стихе нет. Ссылки на стих в статье нет: возможно, он смешивает с другими событиями, но об этом он не пишет — это не утверждается."
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "by": "claude",
+   "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  }
+ ]
+}
