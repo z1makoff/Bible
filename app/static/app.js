@@ -530,10 +530,27 @@ function placeExplanation(v, w, lex) {
   return html;
 }
 
+// Кто работал над статьёй словаря (поле history). Решение пользователя 06.12.2026 (З8):
+// статьи не утверждаются человеком по одной; читатель видит, что статью составили модели.
+const AUTHORS = { claude: "Claude", opus: "Claude Opus", "opus-делегат": "Claude Opus", sonnet: "Claude Sonnet",
+  grok: "Grok", gemini: "Gemini", qwen: "Qwen", deepseek: "DeepSeek", opencode: "OpenCode" };
+function provenanceHtml(d) {
+  const hist = d.history || [];
+  const models = [...new Set(hist.filter((h) => h.by && h.by !== "user").map((h) => AUTHORS[h.by] || h.by))];
+  const byUser = d.status === "approved" || hist.some((h) => h.by === "user");
+  const last = hist.map((h) => h.date).filter(Boolean).sort().pop();
+  if (!models.length && !byUser) return "";
+  let s = models.length ? `Статью составили и правили модели: ${esc(models.join(", "))}` : "";
+  if (last) s += `${s ? "; " : ""}последняя правка ${esc(last)}`;
+  s += byUser ? ". Есть решение пользователя." : ". Человеком не проверено.";
+  return `<p class="muted"><small>${s}</small></p>`;
+}
+
 function decisionBlock(lex) {
   const d = lex.decision;
   if (!d) return `<p class="muted">Решения в словаре пока нет.</p>`;
   let html = `<p>${esc(KIND[d.kind] || d.kind)} · в тексте: <i>${esc(d.display)}</i>${d.status === "approved" ? " · подтверждено вами" : " · черновик"}</p>`;
+  html += provenanceHtml(d);
   if (d.notes) html += `<p>${esc(d.notes)}</p>`;
   if (d.senses?.length) {
     html += `<ul class="senses">` + d.senses.map((s) =>

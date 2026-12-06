@@ -11,7 +11,7 @@
    "stems": [
     "больш"
    ],
-   "gloss": "быть больше, превосходить размером (Дильман 7158 п.3: major esse alicui, c. ለ — Hen. 75,9; п.1 majorem fieri)",
+   "gloss": "быть больше, превосходить размером (Дильман 7158 п.3: majorem vel maximum esse vel fieri, seq. እምነ — Hen. 14,15; vel Acc. — Hen. 75,9)",
    "evidence": [
     "1En.14.15"
    ]
@@ -29,7 +29,7 @@
   }
  ],
  "status": "draft",
- "notes": "Не abiy «большой»: это глагол. §3 (05.12.2026): exceed — «быть больше» (14:15, 75:9), потому что «превосходить» у badara n=4146 (praecellere, 65:8); п.3 major esse alicui — «больше» без прибавки.",
+ "notes": "Не abiy «большой»: это глагол. §3 (05.12.2026): exceed — «быть больше» (14:15, 75:9), потому что «превосходить» у badara n=4146 (praecellere, 65:8); п.3 majorem vel maximum esse — «больше» без прибавки.",
  "history": [
   {
    "date": "2026-11-09",
@@ -55,6 +55,11 @@
    "date": "2026-12-05",
    "by": "opus",
    "change": "exceed: «превосходить» → «быть больше» (§3, badara); 1 Ен 75:9"
+  },
+  {
+   "date": "2026-12-05",
+   "by": "opus",
+   "change": "gloss и notes: латынь п.3 дословно по статье; Hen. 75,9 — vel Acc., Hen. 14,15 — seq. እምነ (проверка Qwen 15)"
   }
  ],
  "dillmannOther": [
