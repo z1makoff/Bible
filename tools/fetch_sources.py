@@ -123,6 +123,22 @@ CATALOG = [
         },
     },
     {
+        "id": "jubilees-hacohen",
+        "title": "Ran HaCohen — эфиопская Книга Юбилеев по изданию VanderKam 1989 (сайт tau.ac.il/~hacohen)",
+        "role": "Базовый текст Книги Юбилеев — решение пользователя 06.12.2026 (основа — VanderKam 1989)",
+        "language": "gez, en",
+        "witness": "James C. VanderKam, The Book of Jubilees (CSCO 510–511), Leuven 1989: эфиопский критический текст без аппарата и английский перевод, набор Ran HaCohen, по главе на страницу",
+        "license": "InformationVdK.html: «The digital version (without the extensive apparatus and notes) was posted by The Open Siddur Project … under Fair Use Right …, and it is placed here with Prof. VanderKam's blessing.» (подпись Ran HaCohen, October 2022). Отдельной открытой лицензии на сайте нет.",
+        "attribution": "Набор: Ran HaCohen (Tel Aviv University); издание: James C. VanderKam, The Book of Jubilees (CSCO 510–511), Leuven 1989.",
+        "origin": "https://www.tau.ac.il/~hacohen/Biblia.html",
+        "version": "страницы скачаны 2026-12-06; сверка — по sha256 в паспорте",
+        "note": "Заменяет Beta maṣāḥǝft LIT1697Jubilees (редакция Ran): там с 1:20 от многих стихов осталась только первая строка, ~5800 слов из 25 600 потеряны (найдено Gemini 138, проверено Opus 06.12).",
+        "files": {
+            "InformationVdK.html": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+            **{f"jubil-{c:02d}.html": f"https://www.tau.ac.il/~hacohen/Jubil/Jubil%20{c}.html" for c in range(1, 51)},
+        },
+    },
+    {
         "id": "dillmann-lexicon",
         "title": "Дильман, Lexicon linguae aethiopicae (1865), TEI TraCES / Beta maṣāḥǝft",
         "role": "Словарь геэза: латинские значения, английский слой TraCES, ссылки на места; аннотация, не доказательство",

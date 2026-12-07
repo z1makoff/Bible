@@ -25,6 +25,7 @@ CORPUS = ROOT / "corpus"
 MORPH = ROOT / "morph" / "enoch"
 VERSES_PATH = ROOT / "corpus-input" / "enoch-verses.json"
 VARIANTS_PATH = ROOT / "corpus-input" / "enoch-variants.json"
+ARAMAIC_VERSES_PATH = ROOT / "corpus-input" / "enoch-aramaic-verses.json"
 EXTRA_PATH = ROOT / "corpus-input" / "enoch-extra.json"
 SCAN_CORRECTIONS_PATH = SOURCES / "enoch-bm" / "ed1-scan-corrections.json"
 ZIP_NAME = "DillmannData-4b1cf257e7a51e72f509d8cb2d61d7d823e4ed3e.zip"
@@ -550,6 +551,28 @@ def strip_german(text):
     return out, removed
 
 
+def load_aramaic():
+    """Арамейские строки Кумрана по стихам (кнопка «Первоисточник», решение 06.12.2026).
+    Привязка — corpus-input/enoch-aramaic-verses.json, текст строки — sources/dss-enoch (поле full;
+    [ ] — восстановлено издателем)."""
+    src = SOURCES / "dss-enoch" / "enoch-aramaic.json"
+    if not ARAMAIC_VERSES_PATH.exists() or not src.exists():
+        return {}
+    lines = {}
+    for w in json.loads(src.read_text(encoding="utf-8"))["words"]:
+        lines.setdefault((w["scroll"], w["fragment"], w["line"]), []).append(w)
+    by_ref = {}
+    for item in json.loads(ARAMAIC_VERSES_PATH.read_text(encoding="utf-8"))["lines"]:
+        ws = sorted(lines.get((item["scroll"], item["fragment"], item["line"]), []), key=lambda w: w["pos_in_line"])
+        if not ws:
+            raise SystemExit(f"арамейская строка не найдена: {item}")
+        by_ref.setdefault(item["ref"], []).append({
+            "scroll": item["scroll"], "fragment": item["fragment"], "line": item["line"],
+            "confidence": item["confidence"], "text": " ".join(w["full"] for w in ws),
+        })
+    return by_ref
+
+
 def load_variants():
     """Список разночтений. Ключ — ref стиха."""
     if not VARIANTS_PATH.exists():
@@ -983,6 +1006,7 @@ def main():
     latin_map, latin_broken, latin_chapters = load_greek(latin_path, "flemming1901-lat")
     override = load_verse_override()
     variants_by = load_variants()
+    aramaic_by = load_aramaic()
     german_removed = []
     german_errors = []
     auto_map = {}
@@ -1134,6 +1158,8 @@ def main():
             attached = variants_by.get(item["ref"])
             if attached:
                 item["variants"] = attached
+            if aramaic_by.get(item["ref"]):
+                item["arc"] = aramaic_by[item["ref"]]
             verses_out.append(item)
         stops = [r["stop"] for r in records]
         bounds = boundary_report(

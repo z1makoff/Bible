@@ -37,10 +37,10 @@
   },
   {
    "claim": "Корни SHD и SHDD («насилие, опустошение») относятся к слову Shaddai.",
-   "grade": "plausible",
+   "grade": "compatible",
    "for": [],
    "against": [],
-   "note": "См. biglino-shaddai (значение слова не установлено). Перевод Addison'а я не проверял."
+   "note": "См. biglino-shaddai (значение слова не установлено). В BDB проекта у שַׁדַּי (лемма 7706): «etym. dub.», варианты — «(self-)sufficient» и «Almighty»; корни שׁדד («violently destroy», лемма 7703) и שֹׁד («violence, havoc», 7701) в проекте есть, но связь с Shaddai словарь не называет. Перевод Addison’а не проверялся: не проверено."
   }
  ],
  "history": [
@@ -48,6 +48,11 @@
    "date": "2026-12-04",
    "by": "claude",
    "change": "создано по аудиту Gemini 132 (Sonnet); цитата сверена с файлом книги"
+  },
+  {
+   "date": "2026-12-06",
+   "by": "claude",
+   "change": "«Корни SHD и SHDD…»: оценка plausible → compatible — в словаре проекта этимология Shaddai (лемма 7706) помечена «dub.», корни שׁדד (7703) и שֹׁד (7701) есть, но связи со словом Shaddai словарь не называет (замечание Gemini 136)"
   }
  ]
 }

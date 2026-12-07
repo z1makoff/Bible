@@ -24,6 +24,8 @@ CORPUS = ROOT / "corpus"
 USER = Path(os.environ.get("READER_USER_DIR") or ROOT / "user")  # другая папка — только для проверок
 HOST, PORT = "127.0.0.1", int(os.environ.get("PORT", 8795))
 LOCK = threading.Lock()
+# Книги, целиком дошедшие только на геэзе: корпус в corpus/<папка>/<id>/, перевод в translations/<id>/.
+GEEZ_BOOKS = {"1En": "enoch", "Jub": "jubilees"}
 
 RULE_GRADES = {
     "entailed": "Следует из текста", "strong": "Сильно подтверждается", "supported": "Подтверждается",
@@ -53,7 +55,8 @@ class Data:
             subprocess.run([sys.executable, str(ROOT / "tools" / "build_corpus.py")], check=True)
         self.books = read_json(CORPUS / "ot" / "books.json")
         self.enoch_books = read_json(CORPUS / "enoch" / "books.json", [])
-        self.book_ids = {b["id"] for b in self.books} | {b["id"] for b in self.enoch_books}
+        self.jubilees_books = read_json(CORPUS / "jubilees" / "books.json", [])
+        self.book_ids = {b["id"] for b in self.books + self.enoch_books + self.jubilees_books}
         self.lexemes = read_json(CORPUS / "lexemes.json")
         self.occurrences = read_json(CORPUS / "occurrences.json")
         self._geez_lexemes = None
@@ -65,15 +68,15 @@ class Data:
             self.syn_only.setdefault(s["after"], []).append(s)
 
     def chapter(self, book, n):
-        if book == "1En":
-            src = read_json(CORPUS / "enoch" / "1En" / f"{n:03d}.json")
-            tr = read_json(ROOT / "translations" / "1En" / f"{n:03d}.json")
+        if book in GEEZ_BOOKS:
+            src = read_json(CORPUS / GEEZ_BOOKS[book] / book / f"{n:03d}.json")
+            tr = read_json(ROOT / "translations" / book / f"{n:03d}.json")
         else:
             src = read_json(CORPUS / "ot" / book / f"{n:03d}.json")
             tr = read_json(ROOT / "translations" / "ot" / book / f"{n:03d}.json")
         if src is None:
             return None
-        if book != "1En":
+        if book not in GEEZ_BOOKS:
             for v in src["verses"]:
                 v["synOnly"] = self.syn_only.get(v["ref"], [])
         decisions = read_json(USER / "decisions.json", {})
@@ -244,16 +247,17 @@ def read_history():
 
 
 def prepared_chapters():
-    """Статусы подготовленных глав: ВЗ по книге, 1 Енох — ключ «1En»."""
+    """Статусы подготовленных глав: ВЗ по книге, 1 Енох и Юбилеи — ключи «1En», «Jub»."""
     done = {}
     ot = ROOT / "translations" / "ot"
     if ot.exists():
         for path in ot.glob("*/*.json"):
             done.setdefault(path.parent.name, {})[int(path.stem)] = read_json(path, {}).get("status", "draft")
-    enoch = ROOT / "translations" / "1En"
-    if enoch.exists():
-        for path in enoch.glob("*.json"):
-            done.setdefault("1En", {})[int(path.stem)] = read_json(path, {}).get("status", "draft")
+    for book in GEEZ_BOOKS:
+        folder = ROOT / "translations" / book
+        if folder.exists():
+            for path in folder.glob("*.json"):
+                done.setdefault(book, {})[int(path.stem)] = read_json(path, {}).get("status", "draft")
     return done
 
 
@@ -330,8 +334,8 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/books":
             state = read_json(USER / "state.json", {})
             progress = read_json(USER / "progress.json", {})
-            return self.send_json({"books": d.books, "enoch": d.enoch_books, "prepared": prepared_chapters(),
-                                   "state": state, "progress": progress})
+            return self.send_json({"books": d.books, "enoch": d.enoch_books, "jubilees": d.jubilees_books,
+                                   "prepared": prepared_chapters(), "state": state, "progress": progress})
         m = re.fullmatch(r"/api/chapter/([1-3]?[A-Za-z]+)/(\d+)", path)
         if m and m.group(1) in d.book_ids:
             ch = d.chapter(m.group(1), int(m.group(2)))
@@ -389,7 +393,7 @@ class Handler(SimpleHTTPRequestHandler):
                 state = read_json(USER / "state.json", {})
                 if re.fullmatch(r"[1-3]?[A-Za-z]+\.\d+(\.\d+)?", str(body.get("last", ""))):
                     state["last"] = body["last"]
-                for k in ("showHebrew", "showSynodal", "showGeez", "showSmirnov", "showGreek"):
+                for k in ("showHebrew", "showSynodal", "showGeez", "showSmirnov", "showGreek", "showSources"):
                     if isinstance(body.get(k), bool):
                         state[k] = body[k]
                 if "returnTo" in body:

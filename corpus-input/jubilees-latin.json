@@ -1,0 +1,3142 @@
+{
+ "source": "Латинский перевод Юбилеев (палимпсест Ambrosianus, фрагменты; ed. Ceriani 1861) в критическом тексте R. H. Charles, «The Ethiopic Version of the Hebrew Book of Jubilees», Oxford 1895 (латинский текст под эфиопским; archive.org, экземпляр EthiopicBookOfJubilees, стр. 45–173 печатной нумерации; второй OCR — экземпляр CharlesEthiopicJubilees). Сверка OCR: латинский текст Rönsch, «Das Buch der Jubiläen», Leipzig 1874 (3 экземпляра archive.org), выборочно — по изображениям страниц.",
+ "license": "общественное достояние",
+ "numbering": "Нумерация стихов — Charles 1895. Совпадает с нумерацией основы (VanderKam 1989, набор Ran HaCohen) во всех 438 стихах: проверка по длине стиха (латынь к эфиопскому и к английскому VanderKam — сдвиг 0 во всех главах, 3 выброса из-за обрывов), по смыслу — главы 21, 28, 31, 40, 46 и все 40 неоднозначных разрезов строки. Единственное найденное расхождение границы: у Charles 46:13 начинается словами «Et [in illo tempore] dixit Aegyptiis», у VanderKam они в конце 46:12 — граница сдвинута. Имена и ссылки — как у Charles (Istrahel, Isac, Leuui, Judas…).",
+ "text": "Слова латыни не менялись: исправлены только ошибки распознавания (OCR) — слияние двух OCR, словарь надёжных слов по Rönsch, ручная сверка около 75 мест по изображению страницы (из них 24 случайные строки) (подготовка/юбилеи/латынь-сверка.md). Сняты знаки сносок (цифры); сноски вынесены в note. Переносы слов склеены, пробелы перед знаками убраны. Знаки издателя сохранены как напечатаны: *слово — исправленное чтение, [слово] — слово рукописи, которое издатель считает лишним (в сносках: «Eth. omit»; значение знаков в предисловии Charles не объяснено — выведено из сносок, не проверено), (слово) — слово, добавленное или восстановленное издателем; угловые скобки ⟨ ⟩ из печати OCR не отличает от круглых, они переданы как ( ). Многоточие «…» — пропуск или обрыв рукописи.",
+ "fields": {
+  "la": "латинский текст стиха (Charles 1895)",
+  "conf": "точно — номер стиха прочитан на поле скана, начало стиха определено однозначно; вероятно — номер стиха или место начала внутри строки определены вручную/по порядку, либо граница сдвинута по английской колонке",
+  "note": "сноски Charles (чтение рукописи, сравнение с эфиопским), пометки о пропусках и границах",
+  "scan": "где в скане"
+ },
+ "verses": {
+  "Jub.13.10": {
+   "la": "… et inhabitavit illic annis duobus, et promovit inde in austrum usque Bahalot, et facta est famis super terram.",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 45 (archive.org EthiopicBookOfJubilees, n70)"
+  },
+  "Jub.13.11": {
+   "la": "Et abiit Abram in Aegyptum anno tertio septimanae et inhabitavit in [terram] Aegypti quinque annis, priusquam raperetur uxor ipsius ab eo.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «septimanae»: MS. septimani. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 45 (archive.org EthiopicBookOfJubilees, n70)"
+  },
+  "Jub.13.12": {
+   "la": "Et Taneos [civitas] Aegypti tunc aedificata est annis septem post Cebron.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «civitas»: Eth. and Num. xiii. 22 omit.",
+   "scan": "Charles 1895, с. 45 (archive.org EthiopicBookOfJubilees, n70)"
+  },
+  "Jub.13.13": {
+   "la": "Et factum est cum rapuisset Farao Saram uxorem Abram, quaestionavit Dominus Faraonem et domum ejus quaestionibus magnis propter Saram uxorem Abram.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 45 (archive.org EthiopicBookOfJubilees, n70)"
+  },
+  "Jub.13.14": {
+   "la": "Et tunc Abram glorificatus divitiis valde [omnibus] ovibus et bubus et asinis et camelis et equis et servis et ancillis argento et auro valde; etenim et Loth filio fratris sui erant divitiae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «glorificatus»: MS. glorificavil. | к «auro»: MS. aro.",
+   "scan": "Charles 1895, с. 45–47 (archive.org EthiopicBookOfJubilees, n70–n72)"
+  },
+  "Jub.13.15": {
+   "la": "Et reddidit Farao Saram uxorem Abram et ejecit eum de terra Aegypti, et pervenit in locum ubi fixerat tabernaculum suum in primis, in locum altarii Agge ad orientis partem et Betel a mare, et benedixit Dominum Deum suum qui revocavit eum in pace.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Abram»: MS. adds viro suo.",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.16": {
+   "la": "Et factum est in quadragensimo et primo jubeleo, anno tertio *ebdomadae primae reversus est in locum hunc et obtulit (super eo) olocaustomata et invocavit in nomine Domini (et dixit): ‘Tu es Deus excelsus, Deus meus in saecula saeculorum.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «primae»: MS. ebdomadarum primi.",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.17": {
+   "la": "Et in anno quarto septimanae hujus separatus Loth ab ipso et inhabitavit Sodomis: et homines Sodomitae erant valde et iniqui … in cordibus suis,",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «anno»: MS. no. | к «septimanae»: MS. septimanarum. | к «suis»: Defective and corrupt; see note 20 on Eth. text. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.18": {
+   "la": "propter quod separatus est [Loth] filius fratris sui ab eo, eo quod non erant illi filii.",
+   "conf": "вероятно",
+   "note": "место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.19": {
+   "la": "*In quarto autem anno septimanae hujus jubelei ipsius, quo captivatus est Loth, dixit Deus ad Abram (postquam separatus est Loth ab ipso): Eleva oculos tuos de loco, ubi sedes, ad occasum et Africum et orientem et septentrionem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ipso»: In MS. confused and defective as follows : captivatus est Loth ab ipso. In quarto autem anno septimani hujus jubelei ipsius dixit deus ad Abram ab ipso.",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.20": {
+   "la": "Quoniam omnem terram quam tu vides, tibi et semini tuo dabo eam in saecula, et ponam semen tuum sicut harenam maris (si poterit homo enumerare harenam terrae), attamen semen tuum non enumerabitur.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quam»: MS. quan. | к «harenam»: MS. harena. | к «attamen»: MS. etenim.",
+   "scan": "Charles 1895, с. 47 (archive.org EthiopicBookOfJubilees, n72)"
+  },
+  "Jub.13.21": {
+   "la": "[Et tu] exsurgens perambula (terram in longitudine et) latitudine ejus et vide universa, quia semini tuo dabo eam. Et abiit Abram in Cebron et inhabitavit …",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «tu»: Eth. and Gen. xiii. 17 omit. | к «et»: See note 33 on Eth. text. | к «latitudine»: MS. latitudinem. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 47–53 (archive.org EthiopicBookOfJubilees, n72–n78)"
+  },
+  "Jub.15.20": {
+   "la": "… illum et multiplicabo eum et adaugam eum valde, nam duodecim principes generabit, et ponam eum in gentem magnam.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «generabit»: MS. generavit. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.21": {
+   "la": "Et testamentum meum statuam cum Isac, quem pariet tibi Sarra secundum tempus hoc in anno veniente.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.22": {
+   "la": "Et consummavit loquens cum ipso et ascendit Deus ab Abraham.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.23": {
+   "la": "Et fecit Abraham, quemammodum dixit illi Deus, et accepit Ismael filium suum et omnes dominatos suos et empticios, omnem masculum in domo sua, (et) circumcidit carnem praeputii ipsorum *in illo tempore.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «omnem»: MS. adds ergo. | к «tempore»: This double phrase is due to a misunderstanding and mistranslation of iv r<5 «at/><5 rr/s Tjpipas eWv/jj; see note 41 Eth. text.",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.24": {
+   "la": "Et circumcidit se Abraham *in illa die et domesticos suos *et dominatos suos et empticios etiam de filiis alienis *circumcidit omneis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «die»: This double phrase is due to a misunderstanding and mistranslation of iv r<5 «at/><5 rr/s Tjpipas eWv/jj; see note 41 Eth. text. | к «suos»: I have trans, with Gen. xvii. 27 from before et domesticos; see note 43 Eth. text. | к «omneis»: Eth. = circumcisi cum eo.",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.25": {
+   "la": "Haec lex in omnibus generationibus saeculi (et non est circumcisio temporis), et non est praeterire diem unum ex (octo) diebus, quia praeceptum est aeternum, mandatum et scriptum est in tabulis caeli.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quia»: MS. quibus.",
+   "scan": "Charles 1895, с. 53 (archive.org EthiopicBookOfJubilees, n78)"
+  },
+  "Jub.15.26": {
+   "la": "Et omnis natus cujuscumque non fuerit circumcisa caro praeputii ejus *in die octava, non est de (filiis) testamenti quod testatus est Deus ad Abraham, quia de filiis exterminationis est, et amplius non est super eum signum ut sit Deo, sed exterminii et perditionis a terra, quoniam testamentum Domini Dei nostri dissipavit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Et»: MS. ut. | к «octava»: Emended from usque in diem octavam; see note 3 Eth. text. | к «testamenti»: MS. testamento. | к «exterminationis»: MS. exterminationes.",
+   "scan": "Charles 1895, с. 53–55 (archive.org EthiopicBookOfJubilees, n78–n80)"
+  },
+  "Jub.15.27": {
+   "la": "Quoniam omnes angeli vultuus et omnes archangeli benedictionis (talis creatio eorum) a diebus creaturae ipsorum, (et) coram angelorum vultuus et angelorum sanctificationis sanctificavit Istrahel, ut esset simul cum ipso et cum angelis sanctorum ipsius.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «omnes»: MS. omnis. | к «vultuus»: MS. vultuum. c Emended with Ethiopic from testamentum signi.",
+   "scan": "Charles 1895, с. 55 (archive.org EthiopicBookOfJubilees, n80)"
+  },
+  "Jub.15.28": {
+   "la": "Et tu demanda filiis Istrahel, ut custodiant * signum testamenti hujus in generationibus suis in testamentum aeternum, et non* exterminabuntur a terra.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 55 (archive.org EthiopicBookOfJubilees, n80)"
+  },
+  "Jub.15.29": {
+   "la": "Quoniam decrevit in decreto testamenti ut custodiatur in aeternum super omnes filios Istrahel.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 55 (archive.org EthiopicBookOfJubilees, n80)"
+  },
+  "Jub.15.30": {
+   "la": "Quoniam Ismael et filios ejus et fratres ejus et Esau non adplicavit ad se Deus et non elegit ex ipsis, quoniam et ipsi ex filiis sunt Abraham, sicut cognovit eos, sed in Istrahel elegit, ut sint ei in populum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «adplicavit»: MS. adplicabit.",
+   "scan": "Charles 1895, с. 55 (archive.org EthiopicBookOfJubilees, n80)"
+  },
+  "Jub.15.31": {
+   "la": "Et sanctificavit eum et prae …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 55 (archive.org EthiopicBookOfJubilees, n80)"
+  },
+  "Jub.16.5": {
+   "la": "… universa opera ipsorum, quemammodum erant iniqui et peccatores valde et immundi, spurcitias exercentes in carnibus suis et facientes abominationes super terram.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 55–57 (archive.org EthiopicBookOfJubilees, n80–n82)"
+  },
+  "Jub.16.6": {
+   "la": "Ita enim faciet Deus judicium in locis, ubicumque fecerint abominationis Sodomorum, *sicut judicavit illos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Sodomorum»: MS. Sodomum. | к «judicavit»: MS. sic judicabit.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.7": {
+   "la": "Et Loth liberavimus inde, propter quod memor fuit Deus Abrahae, ut liberaret eum de medio eversionis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «liberavimus»: MS. liberabimus. | к «liberaret»: MS. eliberaret.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.8": {
+   "la": "Etenim fecit ipse et filiae ejus iniquitatem super terram, qualis non est facta in [tota] terra a diebus Adam usque ipsum, ut dormiret homo cum filiabus suis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «filiae»: MS. filii. 6 MS. abraham. | к «Adam»: MS. filii. 6 MS. abraham. | к «ipsum»: Eth. = tempus ipsius.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.9": {
+   "la": "Etenim ecce demandatum est et scriptum in omne semen in tabulis caeli, ut auferantur et exterminentur tales et ut fiat judicium ipsorum secundum judicium Sodomorum, ut non derelinquatur *in ipsis omne semen hominis in terra in die judicii.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «scriptum»: Eth. = incisum. 8 MS. talis. | к «Sodomorum»: MS. Sodomum. | к «ipsis»: Eth. = ei.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.10": {
+   "la": "Et in mense hoc exivit Abraham a Cebron et abiit et inhabitavit inter medium Cades et Sur in finibus Gerarorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Gerarorum»: MS. gerarum.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.11": {
+   "la": "Et in medio mensis quinti transtulit se inde et habitavit secus puteum jurationis.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.12": {
+   "la": "Et in medio mensis sexti visitavit Deus Sarram et fecit illi sicut dixit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Deus»: We should read Dominus, as in Eth. and Gen. xxi. 1.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.13": {
+   "la": "Et concepit et peperit filium in mense tertio et in dimidio mensis, secundum tempus quod dixit Deus ad Abraham, in diem festum primitivorum natus est Isac.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «tertio»: MS. septimo. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.14": {
+   "la": "Et circumcidit Abraham filium suum octavo die: hic primus circumcisus est secundum testamentum dispositum in saecula.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.15": {
+   "la": "Et in anno sexto septimanae quartae adfuimus ad Abraham secus puteum jurationis et visi sumus illi, sicut dixeramus Sarrae quoniam reverti haberemus ad eam et ipsa conceptum haberet filium [suum].",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «septimanae»: MS. septimanarum. | к «quartae»: MS. quarti. | к «ipsa»: MS. adds in.",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.16": {
+   "la": "Et reversi sumus in mense septimo et invenimus Sarram conceptum habentem in conspectu nostro: et benediximus eum et indicavimus illi quaecumque decreta sunt ei (et) quomodo (non) esset moriturus quoad generaret adhuc sex filios, et videbit (eos omnes) priusquam moriatur; sed in Isac vocabitur nomen (ejus et semen).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quoad»: Emended from et quod of MS. | к «Isac»: MS. adds multiplicabitur et. I [II. 8.]",
+   "scan": "Charles 1895, с. 57 (archive.org EthiopicBookOfJubilees, n82)"
+  },
+  "Jub.16.17": {
+   "la": "Et omne semen filiorum ejus gentes erunt et cum gentibus deputabuntur, et ex filiis Isac unus erit in semen sanctum, qui cum gentibus non conputabitur,",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 57–59 (archive.org EthiopicBookOfJubilees, n82–n84)"
+  },
+  "Jub.16.18": {
+   "la": "quoniam in sorte excelsi erit; quoniam in possessionem Dei cecidit omne semen ejus, esse Deo in populum sanctificatum ex omnibus gentibus [ejus] et ut sit regnum sacerdotale et populus sanctus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «possessionem»: MS. possesionem. | к «sanctificatum»: Due to confusion of ovalas and ouios; should be peculiarem; see note 4 on Eth. text. // место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.19": {
+   "la": "Et abivimus viam nostram et indicavimus Sarrae quaecumque indicavimus ei, et gavisi sunt utrique gaudio magno.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «abivimus»: MS. abibimus.",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.20": {
+   "la": "Et aedificavit illic altarium Domino, qui liberavit eum, et * gratiae ejus in terram commorationis suae; et fecit diem festum laetitiae in mense hoc septem dies secus altarium (quod aedificaverat secus puteum jurationis).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ejus»: Corrupt; Eth. = gaudio afficiebat eum.",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.21": {
+   "la": "Et aedificavit tabernacula sibi et servis suis in die festo hoc: et hic primus fecit diem festum tabernaculorum super terram.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.22": {
+   "la": "Et in (his) diebus (septem) erat offerens per singulos dies super altare fructum Domino vitulos duos et arietes duos, (et) oves septem; (et) hircum caprarum unum pro peccatis, propitiari in ipso pro se et pro semine suo.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.23": {
+   "la": "Et in sacrificium salutare arietes septem, hedos septem, oves septem et hircos septem, et sacrificia ipsorum et vinum ipsorum, et universam adipem eorum erat incendens super altari (electam Domino) ostiam in odorem suavitatis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Domino»: The lacuna in the MS. which I have filled up from the Eth. amounts to thirteen or fourteen letters.",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.24": {
+   "la": "Et mane et vespera erat incendens *incensum compositionis, libanum et galbanum et stacten et nardum et myrram et spicam et costum, septem has species mundas erat incendens concisas et aequaliter mixtas.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vespera»: MS. vesperam. | к «compositionis»: Eth.=odoramenta.",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.25": {
+   "la": "Et fecit diem festum hunc per septem dies, aepulans in toto corde suo et in omni anima sua, ipse et universi domestici sui, et omnis alienus non erat cum ipsis et omnis (qui non) circumcisus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.26": {
+   "la": "Et benedixit creatorem suum, qui creavit illum (in familia ipsius, quia in beneplacito suo creavit eum): quia cognovit et scivit quia ex ipso erit plantatio veritatis in generationibus aeternis et ex ipso semen sanctum, ut sit secundum hunc qui creavit universa.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «hunc»: MS. hoc.",
+   "scan": "Charles 1895, с. 59 (archive.org EthiopicBookOfJubilees, n84)"
+  },
+  "Jub.16.27": {
+   "la": "Et benedixit et gavisus et vocavit nomen [diei] festi hujus dies festos Domini, jucunditatis acceptabilis Deo excelso.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «festos»: MS. festus. | к «Domini»: Em. with Eth. from dies.",
+   "scan": "Charles 1895, с. 59–61 (archive.org EthiopicBookOfJubilees, n84–n86)"
+  },
+  "Jub.16.28": {
+   "la": "Et benediximus eum in saecula et semen ejus *cum ipso in omnes generationes [totius] terrae, quia fecit diem festum hunc in tempore suo secundum testimonium tabularum caeli.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «saecula»: MS. saeculo. | к «ipso»: Read post ipsum with Ethiopic.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.16.29": {
+   "la": "Propter quod decretum est in tabulis caeli super Istrahel ut sit dies festus tabernaculorum septem dies in laetitia in mense septimo, acceptabiles in conspectu Domini, legitimum sempiternum in generationibus ipsorum per singulos annos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dies»: MS. adds toti. * MS. denos.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.16.30": {
+   "la": "Et non erit finis temporum, quoniam in sempiternum est praeceptum Istrahel, facere eum et sedere in tabernaculis et ut ponant coronas super capita sua, accipere ramos densos et *salicem de torrente.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «torrente»: Em. with Eth. from decore; see note 16 Eth. text. | к «torrente»: MS. calicem de torrentem.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.16.31": {
+   "la": "Et accepit Abraham de corde palmarum et fructus ligni speciosi, et omnibus diebus erat circumiens altarium in ramis septies mane, laudans et confitens Deo suo omnia in laetitia.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «altarium»: MS. adds meum. | к «suo»: MS. adds secundum.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.1": {
+   "la": "Et in anno primo *ebdomadae quintae ablactatus est Isac jubileo hoc, et fecit Abraham convivium magnum, in mense tertio in die qua ablactatus est filius ejus Isac.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «in»: MS. et in. | к «ebdomadae»: MS. ebdomadarum quinti. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.2": {
+   "la": "Et Ismael, filius Agar [ancillae] Aegyptiae, loco erat in conspectu Abraham patris sui: et gavisus est Abraham et benedixit Deum, quia vidit sibi filios et non est defunctus sine filiis.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.3": {
+   "la": "Et memor fuit sermones quos locutus est ei in die qua segregavit se Loth ab ipso, et gavisus est, quia dedit Deus illi semen super terram, ut hereditet eam, et benedixit toto ore suo qui creavit universa.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.4": {
+   "la": "Et vidit Sarra Ismael ludentem *cum Isac et Abraham gaudentem gaudio magno et zelavit Ismael et dixit ad Abraham: Eice ancillam istam et filium ejus, quia non hereditabit filius ancillae hujus cum filio meo Isac.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Isac»: See note 30 Eth. text.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.5": {
+   "la": "Et pessimus [visus] est sermo in oculis Abraham propter ancillam et propter filium ejus, ut eiciat illos ab se.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «»: See note 33 Eth. text.",
+   "scan": "Charles 1895, с. 61 (archive.org EthiopicBookOfJubilees, n86)"
+  },
+  "Jub.17.6": {
+   "la": "Et dixit Deus ad Abraham …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 61–65 (archive.org EthiopicBookOfJubilees, n86–n90)"
+  },
+  "Jub.18.10": {
+   "la": "… et conturbatus est et dixit: Ecce ego.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.11": {
+   "la": "Et dixi ad eum: Noli inicere manum tuam super puerum et non facias ei quidquam, quod nunc manifestavi quia times Deum [tuum] et non pepercisti filio tuo primogenito a me.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «quod»: MS. quo. // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.12": {
+   "la": "Et confusus est princeps Mastima. Et elevans Abraham oculos suos vidit, et ecce aries unus tenebatur (inter vepres) cornibus suis et abiit Abraham et accepit arietem et obtulit eum (in holocaustum) pro [Isac] filio suo.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «vepres»: See note 10 Eth. text. 9 Seems corrupt; see note 19 Eth. text. // место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.13": {
+   "la": "Et vocavit Abraham nomen loci illius ‘Dominus vidit,’ ut dicatur ‘(in monte) Dominus visus est.’ hic est mons Sion.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.14": {
+   "la": "Et vocavit (Dominus) Abraham nomine suo secundo de caelo, quia fuimus ut loquamur illi nomine Domini.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.15": {
+   "la": "Et dixit: Per me ipsum juravi, dicit Dominus, propter quod fecisti sermonem istum et non pepercisti filio tuo * unigenito propter me quem dilexisti, quoniam benedicens benedicam te et multiplicans multiplicabo semen tuum (ut) stellas caeli et sicut harenam quae est circa litora maris, et hereditabit semen tuum civitates adversariorum ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «me»: Due to Vulg. xxii. 16 ; \\ve should have primogenito a me, as in ver. 10. | к «harenam»: MS. harena. | к «hereditabit»: MS. hereditavit.",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.16": {
+   "la": "Et benedicentur in semine tuo omnes gentes terrae, propter quod obaudisti voci meae, et ego manifestavi omnibus quoniam fidelis es mihi in omnibus quae dixi tibi. Ambula in pace.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Ambula»: MS. ambulare.",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.17": {
+   "la": "Et abiit Abraham ad pueros suos, et exurgentes abierunt in Bersabe, et habitavit Abraham secus puteum jurationis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «habitavit»: MS. habitabit.",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.18": {
+   "la": "Et faciebat diem festum per singulos annos septem dies in laetitia, *et vocavit eum festum Domini secundum septem dies quibus abiit et reversus est (in pace).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «festum»: MS. adds ter. | к «annos»: MS. adds nam et istos. | к «festum»: MS. faciebat et vocavit eum in diem festum.",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.18.19": {
+   "la": "Et (secundum hoc) erat decretum et scriptum in tabulis caeli super Istrahel et super semen ejus, ut faciant diem festum septem diebus in laetitia gaudentes.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «gaudentes»: See note 28 Eth. text.",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.19.1": {
+   "la": "Et in anno (primo) * septimanae primae secundo et quadragensimo jubeleo convertit Abraham et inhabitavit contra faciem Chebron, haec est Cariath Arbee, duas septimanas annorum.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «primae»: MS. septimanarum primi. | к «inhabitavit»: MS. inabitavit. 19 MS. duo. | к «septimanas»: MS. septimanarum. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 65 (archive.org EthiopicBookOfJubilees, n90)"
+  },
+  "Jub.19.2": {
+   "la": "Et in anno (primo) *septimanae tertiae jubilei hujus conpleti sunt dies vitae Sarrae et mortua est in Chebron.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «tertiae»: MS. septimanarum hujus tertii.",
+   "scan": "Charles 1895, с. 65–67 (archive.org EthiopicBookOfJubilees, n90–n92)"
+  },
+  "Jub.19.3": {
+   "la": "Et advenit Abraham ut plangeret eam (et sepeliret eam): et temptavimus eum, si patiens esset spiritus ejus et non indignans in verbis oris sui: et inventus est et in hoc patientissimus et non est conturbatus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «indignans»: Em. with Eth. from pusillianimus; see note",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.4": {
+   "la": "Quoniam in longanimitate spiritus locutus est cum filiis Geth, ut dent illi locum, ubi sepelliat mortuum suum in eum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.5": {
+   "la": "Et dedit Deus gratiam ei in conspectu omnium videntium eum, et depraecatus est in mansuetudine a filiis Geth, et dederunt ei agrum spelei duplicis, quod est contra faciem Mambre, haec est Chebron, quadringentis denariis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «duplicis»: Eth. text. 3 MS. duplicem.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.6": {
+   "la": "Et (hoc) postulaverunt ab eo dicentes: Dabimus tibi gratis: et non accepit de manibus eorum gratis, quoniam dedit praetium loci, pecuniam conplentem, et adoravit eos bis et post haec sepellivit mortuum suum in speleo duplici.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «conplentem»: MS. conplens.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.7": {
+   "la": "Et facti sunt dies omnes vitae Sarrae septem et viginti et centum anni, id est, duos jubeleos septimanas quattuor et [minus] unum annum: hii sunt dies vitae Sarrae.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.8": {
+   "la": "Haec temptatio decima, in qua (tentatus est) * in ipsa Abraham et inventus est fidelis *(et) longanimis spiritu.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «longanimis»: Em. with Eth. from inventus est et in ipsa abraham. 6 MS. et et longanimus.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.9": {
+   "la": "Et (non) dixit sermonem pro sermone terrae, sicut dixit Deus dare illi eam et semini ejus post eum, et locum petiit *ab eis, ut sepelliret mortuum suum: quoniam inventus est fidelis et scriptus est amicus Dei in tabulis caeli.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dixit»: MS. adds illi dare. | к «petiit»: MS. petit. | к «eis»: Eth. = ibi. | к «scriptus»: MS. scriptum.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.10": {
+   "la": "Et in anno quarto ipsius accepit Abraham Isac filio suo mulierem—et nomen ejus Rebecca, filia Bathuel, filii Nachor fratris Abraham —sororem Labae, filiam Bathuel, et Bathuel filius erat Malce, mulieris Nachor fratris Abraham.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.11": {
+   "la": "Et Abraham accepit sibi mulierem tertiam, et nomen ei Cetturra, de filiabus domesticorum suorum, eo quod mortua esset Agar prius quam Sarra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «mortua»: MS. murtua.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.12": {
+   "la": "Et peperit illi sex filios, Jebram et Jectam et Madan et Madiam et Sobec et Oe, in duabus septimanis annorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «duabus»: MS. duos. | к «septimanis»: MS. septimanarum.",
+   "scan": "Charles 1895, с. 67 (archive.org EthiopicBookOfJubilees, n92)"
+  },
+  "Jub.19.13": {
+   "la": "Et in sexta septimana anni ipsius secundi peperit Rebecca Isac duos filios, Esau et Jacob. Et erat Jacob levis et rectus, et Esau erat durus et vir rusticanus et pilosus, et Jacob habitans in tabernaculis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sexta»: MS. sexto. | к «septimana»: MS. septimanarum. | к «levis»: MS. lenis; see note 33, p. 66, Eth. text.",
+   "scan": "Charles 1895, с. 67–69 (archive.org EthiopicBookOfJubilees, n92–n94)"
+  },
+  "Jub.19.14": {
+   "la": "*Et creverunt juvenes; et didicit Jacob litteras et Esau non didicit, quoniam homo erat agrestis et venator, sed didicit bellum, et universa opera ejus erant dura.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «juvenes»: MS. et creverunt et jubenes facti sunt ambo. This MS. reading agrees with Eth.Vers. Gen. xxv. 27 (D\\*k (Di- H\"I*: against ali other authorities save that it adds ambo. | к «venator»: MS. benator.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.15": {
+   "la": "Et diligebat Abraham Jacobum, et Isac diligebat Esau.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.16": {
+   "la": "Et videbat Abraham opera Esau et sciebat quoniam in Jacob vocabitur illi semen et nomen, et vocavit Rebeccam et mandavit (illi) pro Jacob, quoniam (cognovit quod) ipsa diligebat Jacob plusquam Esau.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vocavit»: MS. vocabit.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.17": {
+   "la": "Et dixit illi: filia, custodi [in nomine] filii mei Jacob, quoniam hic mihi erit praesentatio super terram et in benedictione super filios hominum et universi seminis Sem gloria.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «praesentatio»: So restored by Ronsch from ... nitatio; Eth. = loco meo. | к «Sem»: Em. with Eth. from mei.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.18": {
+   "la": "Quia scio quod hunc elegit Deus sibi in populum sanctum ex omnibus (populis) qui sunt super faciem [totius] terrae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sanctum»: Corrupt; see note 18 Eth. text.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.19": {
+   "la": "Et ecce Isac (filius meus) diligit Esau super Jacob, et ego video te diligentem in veritate Jacob.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.20": {
+   "la": "Adice adhuc amplius ut parcas illi, et sint oculi tui super eum in dilectione, quoniam ipse erit nobis in benedictione super terram et ex hoc et usque in omni generatione terrae.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.21": {
+   "la": "Convalescant ergo manus tuae et gaudeat cor tuum in filio tuo Jacob, quoniam ipsum dilexi super omnes filios meos; [propter quod] in aeternum benedicetur et semen ejus et erit conplens omnem terram.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.22": {
+   "la": "Si poterit ergo homo numerare harenam terrae, et numerabile erit semen ejus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.23": {
+   "la": "Et universae benedictiones, quas benedixit me Deus et semen meum, Jacob et semini ejus erunt omnibus diebus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.24": {
+   "la": "Et in semine ejus benedicetur nomen meum et nomen patrum meorum Sem, Noe, Enoch, *Malalel, Henos, Set, Adam.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Set»: MS. malalee henos et.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.25": {
+   "la": "Et ipsi erunt fundamenta ponentes caeli et confirmantes terram, ut agnoscantur universa luminaria firmamenti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «agnoscantur»: Should be emended into renoventur with Eth.; corruption may be due tO Confusion of avavetadaxri and dvayvaadUxn.",
+   "scan": "Charles 1895, с. 69 (archive.org EthiopicBookOfJubilees, n94)"
+  },
+  "Jub.19.26": {
+   "la": "Et vocavit Abraham …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 69–71 (archive.org EthiopicBookOfJubilees, n94–n96)"
+  },
+  "Jub.20.5": {
+   "la": "… quemadmodum judicati sunt propter malitiam ipsorum, propter quod conmiscebant se cum fornicariis et inmunditiam exercebant et (omnem) abominationem faciebant [et praecepta neglegebant].",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «conmiscebant»: MS. conmisscebant. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 71 (archive.org EthiopicBookOfJubilees, n96)"
+  },
+  "Jub.20.6": {
+   "la": "Et (ideo) (custodite vos ab omni fornicatione et immunditia et ab omni pollutione peccati), ne forte et vos detis nomen vestrum in maledictionem et omnem vitam vestram in sibilationem et omnes filios vestros in exterminium *et in gladium, et eritis maledicti sicut Sodoma, et omnia derelicta vestra sicut filii Gomorrae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vestrum»: Eth.=nostrum. | к «gladium»: Eth.=gladii. | к «Gomorrae»: MS. gomorre.",
+   "scan": "Charles 1895, с. 71 (archive.org EthiopicBookOfJubilees, n96)"
+  },
+  "Jub.20.7": {
+   "la": "(Et ideo) ego testor super vos filii, diligite Deum caeli et adherete omnibus mandatis ejus et nolite ire post [omnes] abominationes ipsorum et post [omnes] immunditias (ipsorum).",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 71 (archive.org EthiopicBookOfJubilees, n96)"
+  },
+  "Jub.20.8": {
+   "la": "Et deos conflatiles non facietis vobis et sculptilia, quia vana sunt et omnis spiritus non erit in eis, quoniam opera manuum sunt, et omnes, qui confidunt in ea in nihilo confidunt. (Et ideo) nolite servire illis et nolite adorare ea.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «omnis»: MS. omnes. | к «ea»: MS. eam.",
+   "scan": "Charles 1895, с. 71 (archive.org EthiopicBookOfJubilees, n96)"
+  },
+  "Jub.20.9": {
+   "la": "Servite autem Deo excelso et adorate eum adorando et sustinendo vultum ejus in omni tempore et facite veritatem et justitiam in conspectu ejus, ut dirigat vos et det vobis misericordiam et deponat vobis pluvias matutinas et serotinas et benedicat omnia opera vestra, quaecunque operatis super terram, et benedicat panem tuum et aquam tuam et benedicat fructum uteri tui et fructum terrae tuae et armenta bovum tuorum et greges ovium tuarum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sustinendo»: Here=expectando, sperando. | к «pluvias»: MS. plubias. | к «operatis»: MS. operati. | к «benedicat»: MS. benedicet. | к «et»: MS. ut. | к «greges»: MS. egreges.",
+   "scan": "Charles 1895, с. 71–73 (archive.org EthiopicBookOfJubilees, n96–n98)"
+  },
+  "Jub.20.10": {
+   "la": "Et eritis in benedictione super terra, et desiderabunt vos omnes gentes terrae et benedicent in nomine meo filios vestros, ut sint in benedictionem, quemadmodum (et) ego.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.20.11": {
+   "la": "Et dedit Ismael (et) filiis ejus et filiis Cetturae munera et emisit eos ab Isac filio suo (et dedit omnia Isac filio suo.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.20.12": {
+   "la": "Et abiit Ismael) et filii ejus et filii Cetturae et filii sui et inhabitaverunt a Faramon usque ad introitum Babyloniae in omni terra orientali super faciem deserti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Ismael»: Lacuna filled up from Eth. 6 MS. Ismaelite.",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.20.13": {
+   "la": "Et conmixti sunt isti illis, et adhesit nomen ipsorum Arabiis, et Ismaelitae (usque in diem hanc).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Ismaelitae»: Lacuna filled up from Eth. 6 MS. Ismaelite.",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.1": {
+   "la": "Et in anno sexto *septimanae septimae jubelei hujus *vocavit Abraham Isac filium suum et demandavit illi dicens: ‘Ego senui et nescio diem mortis meae et repletus sum diebus meis.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «septimae»: MS. septimanarum septimi. | к «Abraham»: MS. vocabit habraham. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.2": {
+   "la": "Et ecce ego filius quinque et septuaginta et centum annorum sum, in (omnibus) diebus vitae meae Deum in memoria habens (semper) et exquirens [eum] in omni virtute mea ut facerem (omnem) volumtatem ejus et ut dirigerem (gressus) in omnibus viis ejus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «filius»: MS. filii. | к «Deum»: MS. adds nostrum. | к «dirigerem»: See note 16 on Eth. text. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.3": {
+   "la": "(Et ideo) simulacra odivit anima mea, (et servientes eis eram spernens, et dedi cor meum et spiritum) ut custodiam et faciam volumtatem ejus qui me creavit.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.4": {
+   "la": "Quia Deus vivens est et sanctus et fidelis et justus ex omnibus; et non est apud eum accipere personam, ut accipiat munera, quoniam Deus justus est et judicium ex(ercens in) omnibus qui transgrediuntur sermones ejus et qui contemnunt testimonium ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «et»: MS. trans, this ‘et’ before ex.",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.5": {
+   "la": "Et tu fili custodi praecepta ejus et mandata ejus et judicia ejus, et noli abire post abominationes (et post sculptiles) et post fusiles.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «fili»: MS. filii.",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.6": {
+   "la": "Et nolite manducare omnem sanguinem * omnis carnis sive de his quae in terris sunt, sive quae volant in aere.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «volant»: Eth.=.bestiae et pecudis et omnis avis quae volat; see note 25 on ver. 6 of Eth. text.",
+   "scan": "Charles 1895, с. 73 (archive.org EthiopicBookOfJubilees, n98)"
+  },
+  "Jub.21.7": {
+   "la": "Et si occidas ostiam fructuum pacis (acceptabilem), *occidetis eam, sanguinem autem ejus effundetis super altarium, et omnem adipem olocausti super altarium cum similagine confecta in oleo cum vino ipsius offeres omnia ea super altarium fructuum; odor suavitatis est in conspectu Dei.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eam»: MS. occiditis eum. | к «adipem»: Emended with Eth. from sanguinem. * MS. et confectum. | к «ea»: Eth.=una.",
+   "scan": "Charles 1895, с. 73–75 (archive.org EthiopicBookOfJubilees, n98–n100)"
+  },
+  "Jub.21.8": {
+   "la": "Et adipem sacrificii salutaris offeres super ignem super altare et adipem quae est super ventrem, et omnem adipem quae est super interanea, et duos renes et omnem adipem quae est super illos et quae est super femus, et jecur [quod est super pulmonem] cum renibus separa.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «adipem»: MS. ad ipsum.",
+   "scan": "Charles 1895, с. 75 (archive.org EthiopicBookOfJubilees, n100)"
+  },
+  "Jub.21.9": {
+   "la": "Et sic offers universa in odorem suavitatis, acceptabile in conspectu Domini, cum sacrificiis ipsorum et cum vino ejus in odorem suavitatis panem fructuum Domino.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 75 (archive.org EthiopicBookOfJubilees, n100)"
+  },
+  "Jub.21.10": {
+   "la": "Et carnem (ejus) manducabitis in illa die et in crastina, et non occidet …’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «crastina»: MS. crastino. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 75–77 (archive.org EthiopicBookOfJubilees, n100–n102)"
+  },
+  "Jub.22.2": {
+   "la": "(Nam) erant multae divitiae Isac in Bersabee, et erat Isac abiens et considerans adhuc quae possidebat, et reversus est ad patrem suum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.3": {
+   "la": "(Et) in tempore hoc advenit Ismael, videre patrem suum, et convenerunt utrique simul, et immolavit Isac hostiam fructuum et optulit super altarium patris sui, quod fecit in Cebron.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.4": {
+   "la": "Et fecit sacrificium salutare et fecit convivium laetitiae in conspectu Ismael fratris sui; et fecit Rebecca collyridam novam de frumento novo, et dedit eam Jacob filio suo, ut inferret Abrahae patri suo de primos fructus terrae, ut manducaret et benediceret creatorem omnium, priusquam moreretur.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.5": {
+   "la": "Et Isac et transmisit per manus Jacob optima sacrificiorum salutarium (ipsius et vinum patri suo) Abraham ut manducet et ibat.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «et»: Lacuna of three letters filled up from Eth.",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.6": {
+   "la": "Et manducavit et bibit [Abraham] et benedixit Dominum excelsum, qui creavit caelum et terram, qui fecit universa pinguedinis terrae et dedit ea filiis hominum, ut manducent et bibant et benedicant creatorem ipsorum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.7": {
+   "la": "‘Et nunc confiteor ego, Deus meus, quoniam ostendisti mihi diem hunc: (et) ecce ego sum filius quinque et septuaginta et centum annorum, senior et plenus dierum, et omnes dies mei fuerunt mihi pacis.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.8": {
+   "la": "(Et) gladius inimici non (do)minatus est mei in omnibus quibus dedisti mihi et in filios [istos] meos omnibus diebus vitae meae usque in hunc diem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «inimici»: MS. inimihi. | к «omnibus»: MS. adds diebus. | к «et»: MS. hos.",
+   "scan": "Charles 1895, с. 77 (archive.org EthiopicBookOfJubilees, n102)"
+  },
+  "Jub.22.9": {
+   "la": "(Sit) nunc misericordia tua et pax tua super puerum istum, Domine, et super semen (filiorum) ejus, ut sint tibi in populum acceptabilem et hereditas ex omnibus populis terrae ex hoc nunc et usque in omnibus diebus generationum terrae in universa saecula.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Sit»: Lacuna of three letters filled up from Eth.",
+   "scan": "Charles 1895, с. 77–79 (archive.org EthiopicBookOfJubilees, n102–n104)"
+  },
+  "Jub.22.10": {
+   "la": "Et vocavit [Abraham filium suum et] Jacob et dixit: ‘Nate Jacob, benedicat te Deus omnium et confortabit te, facere veritatem et voluntatem suam in conspectu ejus, et eligere in te et in semine tuo, esse illi populum [et] in volumtatem ejus in omnibus diebus. Et tu, nate Jacob, adproxima te ad me et osculare me.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «populum»: Eth. adds hereditatis ejus.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.11": {
+   "la": "Et adproximans Jacob osculatus est eum, et dixit: ‘Benedictus filius meus Jacob et omnes filii ejus Deo excelso in omnibus (saeculis). Deus det tibi semen veritatis et de filiis tuis sanctificet in medio totius terrae: servient tibi gentes, et adorabunt in conspectu seminis tui omnes populi.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sanctificet»: Em. with Eth. from sanctificabis. | к «seminis»: Em. villi Eth. from nominis.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.12": {
+   "la": "Efficere fortis in conspectu hominum et potestatem exerce in omne semen Set. Tunc justificabuntur viae tuae et viae filiorum tuorum, ut sint in populum sanctum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Set»: INIS. et.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.13": {
+   "la": "Det tibi Deus excelsus omnes benedictiones, quas benedixit me et benedixit Noe et Adam, (ut) requiescant in verticem sanctificationis seminis tui in omni generatione et generatione usque in saeculum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ut»: INIS. et.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.14": {
+   "la": "Et mundabit te ab omni inquinamento et injustitia, ut propitius sit omnibus injustitiis tuis et neglegentiae tuae, et confortabit te et benedicet te, et hereditabis omnem terram.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.15": {
+   "la": "Et renovabit testamentum ejus cum ipso, ut sis illi in plebem hereditatis (suae) in omnia saecula, et ipse erit tibi et semini tuo in Deum in veritate et justitia omnibus diebus terrae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «renovabit»: MS. renovavis.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.16": {
+   "la": "Et tu, nate Jacob, memento sermonum meorum et custodi praecepta patris tui Abraham: separare a gentibus et noli manducare cum ipsis nec facias secundum operas eorem et non sis illis in sodalem: quoniam opera ipsorum pollutio, et omnis via ipsorum immunditia et abominatio et spurcitia.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «facias»: MS. facies.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.17": {
+   "la": "Sacrificant enim (sacrificia sua) mortuis et daemonia adorant et super tumulos manducant, et universa opera ipsorum vana et nullius momenti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sua»: Lacuna filled up from Eth.",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.18": {
+   "la": "Et non est illis cor ut recogitent, et oculi eorum non’ videntes qualia sunt opera ipsorum et quomodo ipsi errent dicentes ligno: “Tu es Deus meus,” et lapidi: “Tu es Dominus meus et tu liberator (meus),” et non est (illis) cor.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 79 (archive.org EthiopicBookOfJubilees, n104)"
+  },
+  "Jub.22.19": {
+   "la": "Et tu, nate Jacob, Deus excelsus adjuvabit te et Deus Adae confortabit te et separabit te ab (omnibus) abominationibus ipsorum et ab om …’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «adjuvabit»: MS. adjubabit. | к «Adae»: Corrupt; Eth. = caeli. | к «confortabit»: Eth. = benedicat. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 79–81 (archive.org EthiopicBookOfJubilees, n104–n106)"
+  },
+  "Jub.23.8": {
+   "la": "… quinto et *septuagensimo et centesimo anno (et) conplevit dies vitae suae, senior et plenus dierum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «centesimo»: MS. centesimo et septuagensimo; cf. xxii. 7. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 81 (archive.org EthiopicBookOfJubilees, n106)"
+  },
+  "Jub.23.9": {
+   "la": "Propter quod dies antiquorum erant [vitae] * usque ad *nonodecimum jubeleum, (et) post diluvium coeperunt (dies) minui jubeleorum horum et senescere celerius et minui dies vitae ipsorum a facie * tribulationum multarum et malignari in viis suis, excepto Abraham.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «»: Seems a gloss though found also in Eth. | к «ad»: MS. ipsius et. | к «jubeleum»: MS. nonodecimo jubeleo. | к «diluvium»: MS. dilubium. | к «multarum»: MS. tribulationis multorum. _ | к «Abraham»: MS. abram. | к «horum»: We should read nonodecimorum with Eth.",
+   "scan": "Charles 1895, с. 81–83 (archive.org EthiopicBookOfJubilees, n106–n108)"
+  },
+  "Jub.23.10": {
+   "la": "Quia Abraham erat perfectus in omnibus operibus suis cum Deo et beneplacens in veritate omnibus diebus vitae suae: et ecce non conplevit quattuor jubeleos in vita sua, quousque senuit a facie malignorum et satiatus est diebus suis.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.11": {
+   "la": "Et (omnes) generationes, quae surrexerint ex hoc et usque in diem judicii magni, senescent cito, priusquam conpleant duos jubeleos, et erunt transeuntes ab ipsis spiritibus intellectus ipsorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «surrexerint»: MS. surrexerunt. | к «magni»: MS. adds sed. | к «spiritibus»: MS. spiritus; see note 8 on Eth. text.",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.12": {
+   "la": "Et in diebus illis, si vixerit homo jubeleum et dimidium annorum, dicent de ipso: ‘Abundavit vita sua, et plurimum dierum ipsius (dolor et maero) r et angustiae et non est pax:",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «jubeleum»: MS. jubeleos.",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.13": {
+   "la": "propter quod vulnus super vulnus et dolor super dolorem et tribulatio super tribulationem et auditus malus super auditum malum et infirmitas super infirmitatem, et universa judicia ejus(modi) maligna, secundum hoc illud, correptio et clades et nives et pruinae et glacies et febris et frigora et praefocatio et famis et mors et gladius et captivitas et universa plaga (et) planctus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «ejus(modi»: Lacuna filled up from Eth. | к «illud»: MS. ipsud. | к «correptio»: MS. cum corruptione; Eth.=infirmitas—too weak and general; correptio here = epilepsy. | к «praefocatio»: MS. provocatio. | к «universa»: MS. universae. // место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.14": {
+   "la": "Et omnia haec supervenient super generationem quae est iniqua, quae iniquitatem facit in terra, et immunditia et fornicationes et pollutiones (et) abominationes opera ipsorum.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «opera»: MS. operum.",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.15": {
+   "la": "Tunc dicent: ‘Antiquorum dies multi usque ad mille annos et [dies] boni: nam ecce dies vitae nostrae, si multum vixerit homo, anni septuaginta, et si valide, octoginta et isti maligni, et non est omnis pax in diebus generationis illius pessimae.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «Antiquorum»: MS. antiqui. | к «nam»: Read sed or et. | к «anni»: MS. annis. | к «valide»: MS. valde. | к «pessimae»: MS. pessimi. // место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 83 (archive.org EthiopicBookOfJubilees, n108)"
+  },
+  "Jub.23.16": {
+   "la": "Et in ipsa generatione erit ut pueri arguant patres suos et seniores suos propter iniquitatem et injustitias et propter sermonem oris ipsorum et propter malitias magnas, quas ipsi faciunt (et) propter quod derelinquunt testamentum, quod testatus est Deus inter manum sui et ipsorum, custodire et facere universa mandata ejus et praecepta ejus et omnia legitima ejus, *ut non sit qui praetereat ex dextra sive sinistra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sit»: MS. et non est.",
+   "scan": "Charles 1895, с. 83–85 (archive.org EthiopicBookOfJubilees, n108–n110)"
+  },
+  "Jub.23.17": {
+   "la": "Propter quod universi malignati sunt, et omne os loquitur maligna, et omnes operationes eorum immunditia et odium, et universae viae eorum pollution(es) et abominatio et exterminium.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «odium»: Eth. = abominatio.",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.18": {
+   "la": "Et ecce terra (p)erit propter omnia opera ipsorum, et non est semen *et vinum et oleum, propter quod universa m(align)ata sunt opera ipsorum, et universa (pe)reunt (una) bestiae et animalia et aves et omnes pisces maris *a malitia filiorum hominum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vinum»: Eth. = vini. | к «universa»: 1\\IS. universi. | к «malitia»: Eth. = prae.",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.19": {
+   "la": "Et litigabunt isti cum illis, *nempe juvenes cum senioribus et seniores cum junioribus, pauper cum divite, infimus cum magno et egenus cum eo qui potestatem exercet, in lege pro testamento, quoniam obliti sunt praeceptum et testamentum et diem festum et mensem et sabbatum et jubeleum et omnia judicia.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «juvenes»: MS. nam jubenes. | к «testamento»: MS. testamentom.",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.20": {
+   "la": "Et stabunt in arcu et in gladiis et in bello, ut convertant eos in viam, et non convertentur, usquequo effundatur sanguis multus in terra, isti in illis.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.21": {
+   "la": "Et qui servati sunt, in via veritatis a malitia sua non convertentur: quoniam universi ad fraudem et ad divitias se extollent, ut accipiant singuli universa quae sunt proximi sui, et nomen magnum nominabunt non in veritate et non in justitia, et sanctificationem sanctam polluent in abominationibus pravitatis et immunditiis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «veritatis»: MS. adds non abibunt. | к «pravitatis»: MS. veritatis.",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.22": {
+   "la": "Et erit ira magna super opera generationis illius a Domino, et dabit illos (in) gladium et judicium (et) in captivitatem et in direptionem et in devorationem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «illos»: MS. illis.",
+   "scan": "Charles 1895, с. 85 (archive.org EthiopicBookOfJubilees, n110)"
+  },
+  "Jub.23.23": {
+   "la": "Et *expergisci faciet super eos peccatores gentium quibus non …",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «faciet»: Emended from obdormire faciet. Error due probably to loss of «’£ in (£vnvu><rc. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 85–87 (archive.org EthiopicBookOfJubilees, n110–n112)"
+  },
+  "Jub.24.12": {
+   "la": "… annorum.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 87 (archive.org EthiopicBookOfJubilees, n112)"
+  },
+  "Jub.24.13": {
+   "la": "Et mandavit Abimelech de illo (et de omnibus quae ejus), dicens: ‘Omnis homo quicumque molestaverit eum aut aliquid ejus, morte morietur.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «mandavit»: MS. mandabit. // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 87 (archive.org EthiopicBookOfJubilees, n112)"
+  },
+  "Jub.24.14": {
+   "la": "Et crevit Isac in terra Filistin, et facta est illi substantia magna, boves et oves et cameli et asini et ministerium magnum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «et»: MS. reads before boves.",
+   "scan": "Charles 1895, с. 87 (archive.org EthiopicBookOfJubilees, n112)"
+  },
+  "Jub.24.15": {
+   "la": "Et seminavit in terra Filistin et collegit centuplum, et magnus factus est Isac valde, et zelaverunt eum Filistin.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 87 (archive.org EthiopicBookOfJubilees, n112)"
+  },
+  "Jub.24.16": {
+   "la": "Et omnes puteos, quos foderunt pueri Abraham in vita Abraham, obturaverunt eos Filistin post mortem Abraham et impleverunt eos terra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «obturaverunt»: MS. obduraverunt.",
+   "scan": "Charles 1895, с. 87–89 (archive.org EthiopicBookOfJubilees, n112–n114)"
+  },
+  "Jub.24.17": {
+   "la": "Et dixit Abimelech ad Isac: ‘Discede a nobis, quoniam magnus factus es super nos valde;’ et abiit Isac *anno primo septimanae septimae inde [cum suis] (et peregrinatus est in vallibus Geraron).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «primo»: MS. anni primi. | к «septimae»: MS. septimi.",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.18": {
+   "la": "Et convertentes [inde] foderunt puteos aquarum, quos foderunt pueri patris sui Abraham et impleverunt illos Filistin post mortem Abraham patris sui, et vocavit eos nomina secundum nomina quae vocaverat eos pater ipsius.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «convertentes»: See note 6 on Eth. text.",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.19": {
+   "la": "Et foderunt pueri Isac in torrente et invenerunt (ibi) aquam vivam, et litigaverunt pastores Gerarorum cum pastoribus Isac dicentes: ‘Nostra est aqua;’ et vocavit Isac nomen putei ‘Difficultatem’ propter quod difficiles fuerunt nobiscum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ibi»: So Gen. xxvi. 19 (Mass. and LXX), but Vulg., Eth.Vers., and Eth. omit. Text is doubtful, may be in. | к «Difficultatem»: MS. difficcultatem. | к «Gerarorum»: MS. gerarum.",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.20": {
+   "la": "Et foderunt puteum alterum et litigaverunt etiam pro ipso, et vocavit nomen ejus ‘Inimicitias.’ Et (surrexi inde et) foderunt puteum tertium et non litigaverunt pro eo, et vocavit nomen ejus ‘Capacitas,’ et dixit Isac: ‘(Quoniam) nunc amplicavit nos Dominus [Deus] et *multiplicavit nos super terram.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «etiam»: MS. adds et. | к «tertium»: We should read alterum with Eth. and Gen. xxvi. 21. | к «Quoniam»: See note 28 on Eth. text. | к «nos»: As Eth. agrees with Mass. Gen. xxvi. 22, multiplicavit nos seems due to influence of LXX = rjvfratv f/nas.",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.21": {
+   "la": "Et (adscendit inde ad puteum jurationis) in anno primo *septimanae primae (in quarto et quadragensimo jubeleo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «primae»: MS. septimanarum primi.",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.22": {
+   "la": "Et) visus est Dominus ad illum in nocte ipsa in prima die mensis primi et dixit ei: ‘Ego sum Deus Abraham patris tui; noli timere, quoniam tecum sum ego et benedicam te et multiplicabo semen tuum sicut harenam terrae propter Abraham puerum meum.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.23": {
+   "la": "Et aedificavit (altarem ibi) quem aedificavit pater ejus (prius), et invocavit in nomine Domini et mactavit hostias Deo Abraham patris sui.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.24": {
+   "la": "Et foderunt puteum et invenerunt aquam vivam.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 89 (archive.org EthiopicBookOfJubilees, n114)"
+  },
+  "Jub.24.25": {
+   "la": "Et foderunt [iterum] puteum alium pueri Isac et non invenerunt aquam et advenerunt et nuntiaverunt Isac, eo quod non invenissent aquam, et dixit Isac: ‘(Propter quod) juravi in die ista Filistin, factus est nobis sermo hic.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 89–91 (archive.org EthiopicBookOfJubilees, n114–n116)"
+  },
+  "Jub.24.26": {
+   "la": "Et vocavit nomen loci illius ‘Puteus jurationis;’ quoniam illic juravit Abimelech et Ocozia sodalis illius et Ficol princeps (exercitus) ipsius.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.27": {
+   "la": "Et cognovit Isac in die illa quoniam (in injuria) juravit illis facere cum ipsis pacem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «illis»: MS. ille. | к «ipsis»: MS. ipso.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.28": {
+   "la": "Et maledixit Isac in die illa Filistin et dixit: ‘Maledictus Filistin in die irae et indignationis a medio omnium gentium; det illum Deus in obprobrium et in maledictum et in indignatione irae in manum peccatoris populi et in manu Cettin.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «irae»: MS. ire.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.29": {
+   "la": "Et (qui effugerit e gladio adversarii et e Cettin) eradicet eum populus justus in judicio de sub caelo; quoniam inimici et contrarii sunt filiis meis in generationibus suis super terram.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «contrarii»: MS. contrari.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.30": {
+   "la": "Et non derelinquentur eis reliquiae et *salvus evadens in die irae judicii, sed in perditionem et exterminium, ut auferatur a facie terrae totum semen Filistinorum, et non erit illis (Caphthor) omne nomen et semen relictum super terram.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «evadens»: MS. salus sevadens.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.31": {
+   "la": "Et si ascendat usque ad caelum, inde deponetur; et ubi fugiens erit (in terra), inde auferetur; et si occultaverit se in medio gentium, (inde) eradicabitur; et si descendat in infernum, ibi abundabit judicium ejus et non erit ei illic omnis pax.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.32": {
+   "la": "Et si [vadens] abierit in captivitatem in manu [omnium] quaerentium animam ejus, (et) in medio itinere interiet et non erit ipsi semen et nomen in omni terra quoniam in maledictum aeternum abibit.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «animam»: MS. eum anima. | к «itinere»: Emended with Eth. from inferni.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.24.33": {
+   "la": "Quia sic scriptum est et consignatum adversus illum in tabulis caeli, ut fiat illi in die judicii ut eradicetur *a facie terrae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «facie»: Eth. = e.",
+   "scan": "Charles 1895, с. 91 (archive.org EthiopicBookOfJubilees, n116)"
+  },
+  "Jub.25.1": {
+   "la": "Et in anno secundo septimanae hujus jubelei (hujus) vocavit Rebecca filium suum Jacob et locuta est ad eum dicens: ‘Nate, noli sumere tibi … *",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «septimanae»: MS. septimanarum. | к «vocavit»: MS. vocabit. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 91–95 (archive.org EthiopicBookOfJubilees, n116–n120)"
+  },
+  "Jub.26.8": {
+   "la": "‘… consilii ejus, *et indignabitur adversus me, et inducam [ego] super me maledictum et non benedictionem.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «indignabitur»: Repeated in MS. | к «[ego]»: Eth. and Gen. xxvii. 12 omit. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.9": {
+   "la": "Et dixit illi Rebecca mater sua: ‘In me maledictum tuum, nate: tantum obaudi vocem meam.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.10": {
+   "la": "Et obaudivit Jacob vocem matris suae Rebeccae et abiit et accepit duos hedos caprarum teneros et bonos et adtulit eos matri suae, et fecit illos mater ejus (cibos), sicut desiderabat.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.11": {
+   "la": "Et accepit Rebecca vestes Esau filii sui senioris optimas, quae erant cum ipsa in domo, et induit eas Jacob filium suum juniorem, et pelles hedorum circumdedit super branchia ejus [et humeros] et super nudas cervices ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «senioris»: MS. seniores. | к «humeros»: Eth. and Gen. xxvii. 16 omit. | к «ejus»: MS. ei.",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.12": {
+   "la": "*Et dedit cibos *et panes, quos fecit in manibus Jacob filii sui.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dedit»: MS. obtendidit. | к «panes»: MS. trans, after fecit.",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.13": {
+   "la": "Et introivit Jacob ad patrem suum et dixit: ‘Ego sum filius tuus, feci quemammodum dixisti mihi: exurge et sede et manduca de venatione mea, pater, ut benedicat me anima tua.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.14": {
+   "la": "Et dixit Isac ad filium suum: ‘Quid est hoc quod adcelqrasti invenire, nate?’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.15": {
+   "la": "Et dixit Jacob: ‘Quod direxit (Dominus) Deus tuus in conspectu meo.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.16": {
+   "la": "Et dixit ad illum Isac: ‘Adproxima mihi et palpabo te, nate, si tu es filius meus Esau (an non sis).’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.17": {
+   "la": "Et adproximavit Jacob ad Isac patrem suum, et palpavit eum et dixit:",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 95 (archive.org EthiopicBookOfJubilees, n120)"
+  },
+  "Jub.26.18": {
+   "la": "‘Vox quidem vox Jacob, manus autem manus Esau;’ et non cognovit eum, quoniam aversio erat de caelo transferre spiritum ejus: et non cognovit, quoniam erant manus ejus sicut manus Esau fratris sui pilosae. Et benedixit eum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «aversio»: See note 1 on Eth. text. | к «pilosae»: MS. pilosa.",
+   "scan": "Charles 1895, с. 95–97 (archive.org EthiopicBookOfJubilees, n120–n122)"
+  },
+  "Jub.26.19": {
+   "la": "Et dixit: ‘Tu es filius meus Esau?’ et dixit [Jacob]: ‘Ego filius tuus sum.’ Et dixit [Isac]: ‘Offers mihi et manducabo de venatione tua, nate, ut benedicat te anima mea.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 97 (archive.org EthiopicBookOfJubilees, n122)"
+  },
+  "Jub.26.20": {
+   "la": "Et obtulit ei et manducavit et intulit illi vinum, et bibit.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 97 (archive.org EthiopicBookOfJubilees, n122)"
+  },
+  "Jub.26.21": {
+   "la": "Et dixit ad eum Isac pater ipsius: ‘Adproxima te mihi et osculare me, nate.’ Et adproximavit et osculatus est eum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 97 (archive.org EthiopicBookOfJubilees, n122)"
+  },
+  "Jub.26.22": {
+   "la": "Et odoratus est odorem vestimentorum ejus et benedixit eum et dixit: ‘Ecce odor filii mei sicut odor agri (pleni) quem benedixit Deus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 97 (archive.org EthiopicBookOfJubilees, n122)"
+  },
+  "Jub.26.23": {
+   "la": "Et det tibi …’",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 97–99 (archive.org EthiopicBookOfJubilees, n122–n124)"
+  },
+  "Jub.27.11": {
+   "la": "‘… et semini tuo post te, ut hereditate possideas terram peregrinationis tuae et omnem terram quam dedit Deus Abrahae: vade nate in pace!’",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.12": {
+   "la": "Et emisit Isac Jacob, et abiit in Mesopotamiam ad Laban filium Bathuel Syri, fratrem Rebeccae matris Jacob.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.13": {
+   "la": "Et factum est quando abiit in Mesopotamiam, contristratus est spiritus Rebeccae post Jacob filium suum, et flevit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «abiit»: Eth. = surrexit ut abiret. | к «Rebeccae»: MS. Rebecce.",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.14": {
+   "la": "Et dixit Isac ad Rebeccam: ‘Soror, noli flere Jacob filium meum, quoniam in pace ibit et in pace rediet.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.15": {
+   "la": "[Et] Deus excelsus custodiet eum ab omni malo et erit cum ipso et non derelinquet eum omnibus diebus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.16": {
+   "la": "Quoniam scio [ego] quod dirigentur [omnes] viae ejus in omnibus, in quibus iter faciet, quousque revertatur ad nos in pace, et videbimus eum cum pace.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.17": {
+   "la": "Noli (ergo) timere de illo, soror mea, quoniam in via recta est et erit perfectus vir (et) verax et non derelinquetur: noli flere’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «flere»: Eth. = surrexit ut abiret.",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.18": {
+   "la": "Et consolabatur Isac Rebeccam pro Jacob filio suo et benedixit eum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 99 (archive.org EthiopicBookOfJubilees, n124)"
+  },
+  "Jub.27.19": {
+   "la": "Et quadragensimo et quarto jubeleo in anno (primo) *septimanae secundae exivit Jacob a puteo jurationis ut iret in Charran, et advenit in Lydiam, quae est in monte, haec est Bethel, in primo die mensis primi septimanae hujus, et advenit in locum vespera et devertit a via ad occansum itineris in hac nocte (et) dormivit ibi, deciderat enim sol.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «secundae»: MS. septimanarum secundo. | к «septimanae»: MS. septimanarum.",
+   "scan": "Charles 1895, с. 99–101 (archive.org EthiopicBookOfJubilees, n124–n126)"
+  },
+  "Jub.27.20": {
+   "la": "Et accipiens de lapidibus loci illius supposuit (ad caput sibi) sub arbore, et ipse erat singularis iter faciens, et dormivit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dormivit»: Emended with Eth. from dormiens.",
+   "scan": "Charles 1895, с. 101 (archive.org EthiopicBookOfJubilees, n126)"
+  },
+  "Jub.27.21": {
+   "la": "(Et) sibi somniavit in nocte illa, et ecce scala erecta erat super terram et caput ejus perveniebat in caelum, et ecce angeli Dei ascendebant et descendebant per ipsam: et (ecce) Dominus incumbebat in ea.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 101 (archive.org EthiopicBookOfJubilees, n126)"
+  },
+  "Jub.27.22": {
+   "la": "Et locutus est cum Jacob et dixit: ‘Ego sum Dominus Deus Abraham patris tui et Deus Isac, terram autem in qua tu obdormis, ipsam tibi dabo et semini tuo post te.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «obdormis»: MS. ordormis.",
+   "scan": "Charles 1895, с. 101 (archive.org EthiopicBookOfJubilees, n126)"
+  },
+  "Jub.27.23": {
+   "la": "Et erit semen tuum sicut harena terrae et abundabit super mare et orientem et septentrionem et austrum, et benedicentur in te omnes tribus terrae et in semine tuo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «abundabit»: Eth.=multiplicaberis.",
+   "scan": "Charles 1895, с. 101 (archive.org EthiopicBookOfJubilees, n126)"
+  },
+  "Jub.27.24": {
+   "la": "Et ecce …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 101–103 (archive.org EthiopicBookOfJubilees, n126–n128)"
+  },
+  "Jub.28.16": {
+   "la": "‘… ventris tui aut dereliqui te?’",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 103 (archive.org EthiopicBookOfJubilees, n128)"
+  },
+  "Jub.28.17": {
+   "la": "Et quoniam vidit Rachel quia peperit Lia Jacob quattuor filios, Rubem, Symeon, Levi, Judam, dixit Rachel ad Jacob: ‘Intra ad Ballam ancillam meam, et concipiet et pariet mihi filium.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Judam»: MS, judas. | к «Jacob»: Eth. = eum. | к «Ballam»: MS. aliam.",
+   "scan": "Charles 1895, с. 103 (archive.org EthiopicBookOfJubilees, n128)"
+  },
+  "Jub.28.18": {
+   "la": "(Et dedit) (ei) Ballam ancillam suam in uxorem (et intravit ad eam), et concepit et peperit filium et vocavit nomen ejus Dan (die) nono *mensis sexti anni sexti septimanae tertiae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «tertiae»: MS. mense hujus sexti anni septimanarum.",
+   "scan": "Charles 1895, с. 103 (archive.org EthiopicBookOfJubilees, n128)"
+  },
+  "Jub.28.19": {
+   "la": "Et adjecit Jacob et introivit ad Ballam, et concepit et peperit filium secundum Jacob, et vocavit Rachel nomen ejus Neptalim in quinto mensis septimi anni *secundi septimanae quartae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «mensis»: MS. mense. | к «quartae»: MS. secunda septimanarum quarta.",
+   "scan": "Charles 1895, с. 103 (archive.org EthiopicBookOfJubilees, n128)"
+  },
+  "Jub.28.20": {
+   "la": "Et videns Lia quoniam detenta est et non est pariens, (cepit) et dedit Zelfam ancillam suam Jacob in mulierem, et concepit et peperit filium, et vocavit Lia nomen ejus Gad in duodecimo mensis octavi anni *tertii septimanae quartae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Gad»: MS. adds et. | к «mensis»: MS. mense. | к «quartae»: MS. tertio die septimanarum quinti.",
+   "scan": "Charles 1895, с. 103 (archive.org EthiopicBookOfJubilees, n128)"
+  },
+  "Jub.28.21": {
+   "la": "(Et adjecit et) introivit ad eam, et peperit illi filium (secundum) et vocavit (Lia) nomen ejus Aser in secundo mensis (un)decimi in quinto anno *septimanae quartae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «mensis»: MS. mense. | к «un)dccimi»: MS. adds diei. | к «quartae»: MS. septimanarum quarto.",
+   "scan": "Charles 1895, с. 103–105 (archive.org EthiopicBookOfJubilees, n128–n130)"
+  },
+  "Jub.28.22": {
+   "la": "(Et) introivit (Jacob) ad Liam, et concepit et peperit filium et vocavit nomen ejus Isachar in quarto mensis quinti anni *quarti septimanae quartae, (et) dedit illum nutrici.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «Liam»: MS. illam. s MS. isacahar et. | к «quartae»: MS. die septimanarum quarto. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 105 (archive.org EthiopicBookOfJubilees, n130)"
+  },
+  "Jub.28.23": {
+   "la": "Et introivit adhuc Jacob ad illam, et concepit et peperit duos, masculum et feminam, et vocavit nomen masculi Zabylon et nomen faeminae Dinam (in septimo) mensis septimi anni sexti *septimanae quartae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «illam»: Emended from liam. | к «septimo»: MS. septimi. | к «quartae»: MS. septimanarum quarti.",
+   "scan": "Charles 1895, с. 105 (archive.org EthiopicBookOfJubilees, n130)"
+  },
+  "Jub.28.24": {
+   "la": "(Et) misertus est Deus Rachel et aperuit matricem ejus, et concepit et peperit filium et vocavit nomen ejus Joseph in primo die mensis quarti *anni sexti septimanae quartae hujus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quartae»: MS. in sexto septimanarum quarto.",
+   "scan": "Charles 1895, с. 105 (archive.org EthiopicBookOfJubilees, n130)"
+  },
+  "Jub.28.25": {
+   "la": "(Et) in tempore, quo natus est Joseph, dixit Jacob ad Laban: ‘Da mihi mulieres meas et filios meos, et abibo ad patrem meum Isac et faciam mihi domum, quoniam conplevi annos, quibus servivi tibi pro duabus filiabus tuis, et ibo in domum patris mei.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «conplevi»: MS. conplebi.",
+   "scan": "Charles 1895, с. 105 (archive.org EthiopicBookOfJubilees, n130)"
+  },
+  "Jub.28.26": {
+   "la": "Et dixit Laban ad Jacob: ‘Expecta me in mercede et pasce iterum oves meas, et *dabo tibi mercedem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «mercede»: Eth.=mane apud me in mercede tua. 13 Eth. = accipe.",
+   "scan": "Charles 1895, с. 105 (archive.org EthiopicBookOfJubilees, n130)"
+  },
+  "Jub.28.27": {
+   "la": "Et placuerunt de mercede ut det illi …’",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 105–107 (archive.org EthiopicBookOfJubilees, n130–n132)"
+  },
+  "Jub.29.8": {
+   "la": "… (propter) quod vocatum est nomen loci illius ‘Congeries testis’ secundum collem istum.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.9": {
+   "la": "Antea enim vocabatur terra Galaad *terra Rafain, quoniam terra Rafain est, et illic nati sunt Rafain, [id est] gigantes, decem cubitorum et novem et octo cubitorum, etiam et septem cubitorum erat altitudo ipsorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Rafain»: MS. terrafain. | к «cubitorum»: MS. cubitis.",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.10": {
+   "la": "Et erat habitatio ipsorum a terra filiorum Ammon usque in montem Hermon, et domus regni ipsorum Carnain et Hastaroth et Draa *et Misor et Beon.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «Hermon»: MS. heremoth. | к «Hastaroth»: MS. mastoroth. s MS. et... msum ... et seo. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.11": {
+   "la": "Et perdidit illos Dominus de malitia studiorum, quoniam maligni erant valde, et habitare fecit pro illis Amorreos, malignos et peccatores sicut non est gens * hodie, qui conpleverunt omnia peccata sua, et non est illis amplius longitudo vitae super terram.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «qui»: MS. odio quia. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.12": {
+   "la": "Et emisit Jacob Laban et abiit in Mesopotamiam in terram orientis, et Jacob convertit se a(d) terram Galaad.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.13": {
+   "la": "Et in mense nono transivit Jaboc *die undecimo ipsius, et in (hoc) die advenit ad illum Esau frater suus et propitiatus (ei) et abiit ab ipso in terram Seir, et Jacob inhabitavit in tabernaculis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Jaboc»: MS. jacob. | к «undecimo»: Emended with Eth. from undecim filii. | к «frater»: MS. fraters.",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.14": {
+   "la": "Et in anno primo jubelei hujus *septimanae quintae transivit Jordanen et inhabitavit trans Jordanen et erat pascens oves suas a mare salso usque (Bethasan et usque Dothaim et usque) arborem Acrabin.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «transivit»: MS. septimanarum quinti transibit. | к «arborem»: Emended with Eth. from aggruum.",
+   "scan": "Charles 1895, с. 107 (archive.org EthiopicBookOfJubilees, n132)"
+  },
+  "Jub.29.15": {
+   "la": "Et tradidit patri suo Isac ex omnibus substantiis suis, vestes et escas et carnes et potum, lac, botyrum et caseum et dactilos de * convalle.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «botyrum»: MS. botyterum.",
+   "scan": "Charles 1895, с. 107–109 (archive.org EthiopicBookOfJubilees, n132–n134)"
+  },
+  "Jub.29.16": {
+   "la": "Et matri suae Rebeccae per singulos annos quater, in medio temporum mensuum et in medio arationis usque ad messem autumnum et in medio autumni pluviarum et in medio pluviarum veris (in) barin hujus Abrahae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «matri»: MS. convallae et matris. | к «arationis»: MS. area. | к «pluviarum»: MS. pluvias.",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.29.17": {
+   "la": "Quoniam reversus est Isac a puteo jurationis et ascendit in barin patris sui Abraham et inhabitavit ibi *in terra sua et filii sui.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sui»: MS. ejus.",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.29.18": {
+   "la": "Propter quod in tempore, quo abiit Jacob in Mesopotamiam, accepit sibi Esau mulierem Maellet filiam Ismael et (ad se recepit) *uxores suas (et) universos greges patris sui et ascendens inhabitavit in monte Seir, et derelinquit Isac patrem suum ad puteum jurationis (solitarium).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «derelinquit»: Corrupt, read with Eth. absque Esau filio suo. 7 MS. uxor ejus. 8 MS. dereliquid. 0 Emended with Eth. from erant.",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.29.19": {
+   "la": "Ascendit ergo Isac de puteo jurationis (et inhabitabat) in barin Abraham patris sui in monte Cebron.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.29.20": {
+   "la": "Illic erat Jacob transmittens quaecumque transmittebat patri suo sive matri suae per singula tempora, universa quae erant illis necessaria in omni usu suo, et erant benedicentes Jacob in omni corde ipsorum et in tota anima sua.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.30.1": {
+   "la": "Et in anno primo *septimanae sextae ascendit in Salem secundum orientem Sicimae in pace quarto mense.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «sextae»: MS. septi¬ manarum sexti. | к «Sicimae»: sicimam. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.30.2": {
+   "la": "Et illic rapuerunt Dinam filiam Jacob in dom(um) Sychem filii Emmor Euuei, principis terrae, et *polluit eam, quia dormivit cum ea, et ipsa adulescens erat filia duodecim annorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ea»: These words should be transposed and read as in Eth. and Gen. xxxiv. 2 dormivit cum ea et polluit eam.",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.30.3": {
+   "la": "Et petierat illam [postea] a patre suo et [omnibus] fratribus suis in mulierem. Et indignatus est Jacob et filii sui ad viros Sychemorum, quia polluerant Dinam sororem suam, et locuti sunt ad eos in simulationem et in dolo deriserunt eos [Symeon et Leuui]",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 109 (archive.org EthiopicBookOfJubilees, n134)"
+  },
+  "Jub.30.4": {
+   "la": "*et posuerunt in corde suo Symeon et Leuui *exterminare eos, et fecerunt judicium in viros Sychemorum (et interfecerunt omnem virum) quem invenerunt in ea, et non relinquerunt in ea usque unum: universos (enim) occiderunt in judicio, propter quod polluerant Dinam sororem suam.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «suo»: Eth.=et decepe¬ runt eos et intraverunt; see note 34 on Eth. text. | к «eos»: Eth. = sagimam de improviso. | к «judicio»: Eth.=cruciatu; see note 39 on Eth. text. // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 109–111 (archive.org EthiopicBookOfJubilees, n134–n136)"
+  },
+  "Jub.30.5": {
+   "la": "(Et ita) non erit amplius ut polluantur filiae Istrahel, propter quod in caelo sit judicatum super ipsos, ut pugnent in gladio adversus Sychem (univers)um, propter quod fecerunt ignominiam in Istrahel.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «judicatum»: MS. judicum. | к «pugnent»: Eth. better=delerent.",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.6": {
+   "la": "Et tradidit eos Dominus in manibus filiorum Jacob, ut eradicent eos in gladio et fiat in ipsis judicium, et non amplius erit *in Istrahel ut polluatur virgo Istrahel.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «Istrahel»: MS. in ... istrahel. * Eth.= mortem moriatur, lapident eum; this is correct, see ver. 9. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.7": {
+   "la": "Et homo quicumque [est] ex (filiis) Istrahel [et] placuerit ei dare filiam suam aut sororem suam omni viro ex semine gentium, periet et lapidabitur lapidibus, propter quod fecerit ignominiam in Istrahel, et mulier conburetur igni, propter quod contaminaverit domum patris sui, (et) eradicabitur ex Istrahel.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.8": {
+   "la": "Et non erit fornicaria et abomi natio in Istrahel omnibus diebus generationis terrae, propter quod sanctus est Istrahel Domino, et omnis homo quicumque polluerit (eum) *morietur in lapidibus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.9": {
+   "la": "Propter quod sic scriptum est et decretum est in tabulis caeli de omni semine Istrahel quoniam qui polluerit mortem morietur et lapidibus lapidabitur.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.10": {
+   "la": "Et non erit huic legi finis temporis et non erit illi remissio et omnis propitiatio: sed ut exterminetur homo quicumque polluerit filiam ipsius in medio omnis Istrahel, quoniam ab [omni] semine ejus dedit alienigenae et impie egit intaminare illud.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «omnis»: MS. hominis. | к «egit»: MS. egerunt. | к «alienigenae»: MS. alienigena; see note 22 on Eth. text.",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.11": {
+   "la": "Et tu Monses manda filiis Istrahel et testificare super eos, ut non dent ex filiabus suis gentibus et ut non accipiant filiis suis de filiabus eorum, quoniam abominatio est coram Domino.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.12": {
+   "la": "Propter hoc scripsi tibi in sermonibus legis omnis sermones operum Sychimorum quae fecerunt Dinae, et quemadmodum locuti sunt filii Jacob dicentes: ‘Non dabimus filiam nostram homini qui habet praeputium; obprobrium enim est nobis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «operum»: Eth.=omnia opera. | к «Dinae»: MS. dine.",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.13": {
+   "la": "Et obprobrium Istrahel qui dant sive accipiunt a filiabus gentium, propter quod abominatio est et immunditia in (omni) Istrahel.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.14": {
+   "la": "Et non mundabitur Istrahel ab abominatione ista, si fuerit illi mulier de gentibus, et *si dabimus de filiabus nostris omnibus gentibus.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «gentibus»: Eth.=filiabus gentium. | к «dabimus»: Emended from non mundabimus. Eth. = si dedit.",
+   "scan": "Charles 1895, с. 111 (archive.org EthiopicBookOfJubilees, n136)"
+  },
+  "Jub.30.15": {
+   "la": "Quoniam plaga super plagam est et maledictum super maledictum et omnia judicia plagarum et maledictio [maledictionum] advenient super illum (si) faciet sermonem istum, et si *praeterierit et despexerit facientes abominationis et (qui) polluunt sanctificationem Dei et qui polluunt nomen sanctum ejus judicabitur tota plebs simul de omnibus abominationibus (et contaminatione) hujus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «despexerit»: Eth. = conniverit. | к «facientes»: MS. faciens. | к «polluunt»: MS. polluerit.",
+   "scan": "Charles 1895, с. 111–113 (archive.org EthiopicBookOfJubilees, n136–n138)"
+  },
+  "Jub.30.16": {
+   "la": "Et non erit ut accipiat personam, et non accipiet sacrificium et olocaustomata neque *odorabitur odorem suavitatis, suscipere ipsud: et erit in Istrahel omnis homo sive mulier polluens sanctificationes.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «odorem»: MS. odoravitur odore. s MS. hominum.",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.17": {
+   "la": "Propter quod mandavi tibi dicens: ‘Testare testificatione ista in Istrahel [et] vide quid factum sit Sychimis et filiis ipsius, quomodo traditi sunt in manu duorum filiorum Jacob, et occiderunt illos in judicio, et conputatum est illis in veritate et conscriptum est illis in justitia.’",
+   "conf": "вероятно",
+   "note": "место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.18": {
+   "la": "Et adscriptum est semen Leuui (in) sacerdotium et Levitas, ut deserviant in conspectu Domini, sicuti [et] nos, omnibus diebus, et benedicitur Leuui et filii ejus in saecula, quoniam aemulatus est veritatem, ut faceret judicium et defensionem ab omnibus qui *positi sunt super Istrahel.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «sunt»: Eth.= exsurgunt. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.19": {
+   "la": "Et sic refertur illi in testimonium in tabulis caeli benedictio et justitia in conspectu Dei omnium.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.20": {
+   "la": "Et * memoramur justitiam quam fecit homo in vita sua, in omnibus temporibus anni, usque ad mille annos referetur et veniet illi et semini ejus post eum, et scriptus est amicus (et) justus in tabulis caeli.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «justitiam»: MS. memorabitur justitia. | к «fecit»: MS. faciet. | к «annos»: Eth.=generationes. “ MS. offeretur. | к «semini»: Eth. = generatione.",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.21": {
+   "la": "Scribsi tibi omnes sermones istos et mandavi, ut adnunties filiis Istrahel ut non faciant malignum et non praetereant praecepta, et non dissipent testamentum dispositum super ipsos, et facient ea, et adscribentur amici (Dei).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dissipent»: MS. dissipabunt.",
+   "scan": "Charles 1895, с. 113 (archive.org EthiopicBookOfJubilees, n138)"
+  },
+  "Jub.30.22": {
+   "la": "Si autem transgressi fuerint [testamentum] et fecerint ex omnibus viis abominationem scripti in tabulis caeli inimici (Dei) erunt et delebuntur de libro vitae et scribentur in libro *perditionum inter eos qui eradicentur a terra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «scripti»: MS. quaecumque scripta sunt. | к «eos»: Eth.=eorum qui perdentur et cum iis. For eradicentur MS. reads eradicantur.",
+   "scan": "Charles 1895, с. 113–115 (archive.org EthiopicBookOfJubilees, n138–n140)"
+  },
+  "Jub.30.23": {
+   "la": "Et in die, qua percusserunt filii Jacob Sycimam, ascendit illis scriptura in caelis, facientes veritatem et judicium et vindictam *in ipsis, et scripti sunt in benedictione.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sunt»: Eth. = contra peccatores, et scriptum est.",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.30.24": {
+   "la": "Et ejecerunt Dinam sororem suam de domo Sycem et captivaverunt universa quae erant in Sycimis, oves et boves ipsorum et asinos *et omnem armentam eorum, et omnem substantiam eorum, et adtulerunt universa ad Jacob patrem suum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eorum»: MS. reads et omnem terram eorum, and trans, after substantiam eorum.",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.30.25": {
+   "la": "Et locutus est ad illos, quare exterminaverunt civitatem, timuit enim ab his qui inhabitabant terram, a Cananeis et Ferezeis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «inhabitabant»: MS. inhabitant.",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.30.26": {
+   "la": "Et factus est timor Domini super omnes civitates quae erant in circuitu Sycimorum, et *non persecuti sunt post Jacob, ut nocerent cum, quoniam timor cecidit super ipsos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «cum»: See note 8 on Eth. text. c MS. similis.",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.31.1": {
+   "la": "Et in prima die mensis …",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.31.9": {
+   "la": "… nate, quoniam similes sunt tibi.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.31.10": {
+   "la": "Et indicavit illi [dicens]: ‘In veritate sunt filii mei et verum vidisti (pater), quoniam filii mei sunt.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «mei»: Eth. = ipsius.",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.31.11": {
+   "la": "Et proximaverunt illi, et conversus osculatus eos et amplexus est utrosque simul.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 115 (archive.org EthiopicBookOfJubilees, n140)"
+  },
+  "Jub.31.12": {
+   "la": "Et spiritus profetiae advenit in os Isac, et tenuit Leuui in manu dextera sua et Judam in sinistra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Isac»: Eth. = ejus.",
+   "scan": "Charles 1895, с. 115–117 (archive.org EthiopicBookOfJubilees, n140–n142)"
+  },
+  "Jub.31.13": {
+   "la": "Et conversus est ad Leuui in primis et coepit benedicere eum in primis, et [benedixit Leuui] dicens: ‘Benedicat te Deus cunctorum [et] ipse Dominus saeculorum (te) et filios tuos in omnia saecula.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «in»: MS. et. | к «dicens»: Elh. = dixit ei.",
+   "scan": "Charles 1895, с. 117 (archive.org EthiopicBookOfJubilees, n142)"
+  },
+  "Jub.31.14": {
+   "la": "Et det Dominus tibi et semini tuo magnam *intelligentiam gloriae ejus, et (te et) semen tuum adplicabit ad se ex omni carne, ut serviatis illi in sanctificationibus ipsius secundum angelos vultus et secundum sanctos, [et] secundum ipsos erit (et) semen filiorum tuorum in gloriam et magnitudinem et sanctificationem, et sanctificabit illos in omnia saecula.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «magnam»: Em. with Eth. from magno. | к «gloriae»: MS. intel¬ legere gloriam. | к «serviatis»: Eth. = servient. | к «sanctificabit»: MS. sanctificavit. Eth. = magnificet.",
+   "scan": "Charles 1895, с. 117 (archive.org EthiopicBookOfJubilees, n142)"
+  },
+  "Jub.31.15": {
+   "la": "Et principes et judices (et duces) erunt omni semini Jacob: sermonis Dei in veritatem indicabunt et omnia judicia ejus in justitia examinabunt et indicabunt vias meas huic Jacob et semitas meas huic Istrael. Benedictio Dei dabitur *in os eorum ut benedicant omne semen dilecti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eorum»: Restored with Eth. from MS. semini ejus. | к «dilecti»: MS. dilectum.",
+   "scan": "Charles 1895, с. 117 (archive.org EthiopicBookOfJubilees, n142)"
+  },
+  "Jub.31.16": {
+   "la": "Vocavit mater tua nomen tuum Leuui, et in veritate vocavit nomen tuum: *ad decorem Dei eris et socius omnium filiorum Jacob: mensa sua tibi erit, et tu et filii tui manducabitis eam, et in omnia saecula mensa tua erit plena, et non deficiet esca tua in omnia saecula.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sua»: MS. tua. | к «Dei»: Eth.=addictus Deo.",
+   "scan": "Charles 1895, с. 117 (archive.org EthiopicBookOfJubilees, n142)"
+  },
+  "Jub.31.17": {
+   "la": "Et omnes odientes te in conspectu tuo cadent et omnes inimici tui exterminabuntur et perient: *et qui benedixit te, erit benedictus, et si gens erit aliqua quae maledixerit te, maledicta erit.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «inimici»: MS. inimi. | к «qui»: MS. quia ut ille.",
+   "scan": "Charles 1895, с. 117 (archive.org EthiopicBookOfJubilees, n142)"
+  },
+  "Jub.31.18": {
+   "la": "Et Judae dixit: ‘Dabit tibi Deus fortitudinem et virtutem, ut (tu) conculces omnes odientes te: princeps eris tu et unus filiorum tuorum (filiis Jacob: nomen tuum et nomen filiorum tuorum) erit abiens et optinens universam terram et regiones: tunc timebunt populi a facie tua et conturbabuntur universae gentes et",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «optinens»: See note 23 on Eth. text. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 117–119 (archive.org EthiopicBookOfJubilees, n142–n144)"
+  },
+  "Jub.31.29": {
+   "la": "omnes … … creans cuncta, cui *orasti orationem.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «orationem»: See note 14 on Eth. text. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.31.30": {
+   "la": "Et dixit Rebeccae: ‘Vade cum filio tuo.’ Et ivit Rebecca cum filio suo Jacob et Debborra [nutrix sua] cum ea. et advenerunt in Bethel.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «ivit»: MS. ibit. // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.31.31": {
+   "la": "Et memor fuit benedictionis, qua benedixit eum pater suus et duos filios ejus Leuui et Judam, et gavisus est et benedixit Deum patrum suorum Abraham et Isac.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «benedictionis»: Eth.=orationis. * Eth. = omnium. ' a Seems corrupt. Eth.=referunt iis.",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.31.32": {
+   "la": "(Et dixit): ‘Nunc cognovi quoniam spes mihi est eterna et filiis meis in conspectu Dei omnipotentis, et sic erat deputatum super duos, et *portio ipsorum in testimoniis saeculi in tabulis caeli, quemadmodum benedixit eos Isac.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ipsorum»: MS. adds et.",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.32.1": {
+   "la": "Et dormierunt in nocte illa in Bethel, et somniavit Leuui quasi ordinatus sit in sacerdotem Dei excelsi (ipse et filii ipsius) usque in saecula et expergefactus a somno suo benedixit Deum.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.32.2": {
+   "la": "Et exurgens Jacob diluculo in quartadecima die mensis hujus decimavit universa quaecumque venerunt cum eo, ab homine usque ad (omnem) animam ab auro usque ad omne vas et vestimentum decimavit universa.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «auro»: MS. adds et.",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.32.3": {
+   "la": "Et in illo tempore Rachel in utero habente Beniamin filium suum, enumeravit Jacob ab ipso filios suos et ascendit, et cecidit Leuui in sortem Dei, et induit eum pater suus vestimenta sacerdotalia et implevit manus ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «habente»: MS. habentem. s MS. trans, after hujus.",
+   "scan": "Charles 1895, с. 119 (archive.org EthiopicBookOfJubilees, n144)"
+  },
+  "Jub.32.4": {
+   "la": "Et in die quintodecima mensis hujus obtulit [in ipso] ad altare vitulos de bubus quattuordecim, et arietis viginti et octo, et oves quadraginta et novem, et hedos septem (et) hircos caprarum viginti et unum, haec olocaustomata in altarium fructuum, acceptabile in odorem suavitatis in conspectu Dei.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 119–121 (archive.org EthiopicBookOfJubilees, n144–n146)"
+  },
+  "Jub.32.5": {
+   "la": "Hoc erat munus ejus a voto, quo voverat decimare, cum sacrificiis et cum vino ipsorum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.6": {
+   "la": "Et quando consumpsit ignis (ea incendebat) libanum super ignem desuper, et (in) sacrificium salutare vitulos duos, arietes quattuor, (oves quattuor, hircos quattuor,) agnos anniculos duos, hircos caprarum duos: [et] secundum haec faciebat cottidie in septem diebus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «secundum»: Emended with Eth. from semel.",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.7": {
+   "la": "(Et manducavit ipse et omnes filii sui et homines sui in laetitia ibi septem diebus), et benedicebat et hymnum dicebat Deo, qui liberavit eum de omnibus tribulationibus ejus et quoniam reddidit votum suum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.8": {
+   "la": "Et decimavit univer …",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.18": {
+   "la": "… ubicunque *fecerint vestigium pedum suorum adversus filios hominum.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «hominum»: Eth. = calcaverit vestigium filiorum hominis. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.19": {
+   "la": "Et dabo semini tuo universas benedictiones quaecunque sunt sub caelo, [et dominabuntur] et potestatem exercebunt in omnibus gentibus secundum volumtatem suam et post haec optinebunt universam terram et hereditabunt eam in saecula.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «benedictiones»: Eth. = terram. | к «exercebunt»: MS. exercent.",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.20": {
+   "la": "Et ut consummavit loquens cum eo, ascendit ab eo, et erat Jacob considerans usquequo ascendit [ab eo] in caelo.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 121 (archive.org EthiopicBookOfJubilees, n146)"
+  },
+  "Jub.32.21": {
+   "la": "Et vidit in visione noctis, et ecce angelus [Dei] descendebat de caelo, et septem tabulae [buxeae] in manu ejus, et dedit illas Jacob, et legit et cognovit quae scripta sunt in eis [et] quae erunt super ipsum et filios ejus in omnia saecula.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 121–123 (archive.org EthiopicBookOfJubilees, n146–n148)"
+  },
+  "Jub.32.22": {
+   "la": "Et monstravit illi quaecumque erant scripta in tabulis et dixit illi: ‘Non aedificabis hunc locum et non facias eum in sanctificationem aeternam, et *noli habitare in hunc locum, quia (non) erit locus iste. [Sed] vade in *locum barin Abraham patris tui et inhabita ad Isac patrem tuum usque ad diem mortis patris tui.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «tabulis»: MS. adds bulis buxeis. | к «quia»: MS. adds hic. | к «barin»: Eth.= domum. | к «habitare»: MS. nolo habitari. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.23": {
+   "la": "Quoniam in Aegyptum morieris in pace et in terra hac sepellieris in gloria [et] in monumento patrum tuorum [poneris] cum Abraham et Isac.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.24": {
+   "la": "Noli timere: quoniam quemadmodum vidisti et legisti, sic erunt universa *quae scripta sunt omnia.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «omnia»: Lat. corrupt and defective; Eth. = et tu quidem scribe omnia, quemadmodum vidisti et legisti.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.25": {
+   "la": "Et dixit Jacob: ‘Domine, quomodo memor ero universa quae legi et vidi?’ Et dixit illi: k Ego commemorabo te universa.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.26": {
+   "la": "Et ascendit ab eo et expergefactus a somno suo memor fuit omnium quaecumque legit et vidit, et celavit universos sermones quoscumque legit et vidit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «celavit»: Corrupt; Eth. right=scripsit; see note 16 on Eth. text.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.27": {
+   "la": "Et fecit ibi (adhuc) diem unam et sacrificavit in ea, quanta erat sacrificans in diebus prioribus, et vocavit nomen ejus retentatio, quoniam retentus est [ibi] una die, et priores dies vocavit dies festos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «retentatio»: Eth. = adjectamentum; see note 21 on Eth. text. | к «retentus»: See note 22 on Eth. text.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.28": {
+   "la": "Et sic manifestum erat ut fieret, et erat scriptum in tabulis caeli, propter quod revelatum est illi facere *ipsam diem et adicere super septem dies festos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «fieret»: MS. fierent. | к «diem»: Eth. = eam.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.29": {
+   "la": "Et vocatum est nomen ejus retentatio, propter quod addita est in dies dierum festorum secundum numerum dierum anni.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «retentatio»: Eth. = adjectamentum; see note 21 on Eth. text.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.30": {
+   "la": "Et vigensimo (tertio) die mensis hujus in nocte tertia mortua est Deborra nutrix Rebeccae; et sepellierunt eam inferius civitate sub glande in torrentem, et vocaverunt nomen loci illius ‘Torrens Debborrae’ (et quercum ‘Quercum luctus Deborrae’).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «loci»: So D and Vulg. Gen. xxxv. 8.",
+   "scan": "Charles 1895, с. 123 (archive.org EthiopicBookOfJubilees, n148)"
+  },
+  "Jub.32.31": {
+   "la": "Et abiit *Rebecca et reversa est in barin ad patrem suum Isac, et misit Jacob in manu ejus arietes et oves et hircos, facere patri suo cibos secundum volumtatem ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «reversa»: MS. Jacob et reversus.",
+   "scan": "Charles 1895, с. 123–125 (archive.org EthiopicBookOfJubilees, n148–n150)"
+  },
+  "Jub.32.32": {
+   "la": "Et abiit post matrem suam, quousque advenit in Cabrata et remansit ibi.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Cabrata»: MS. dabrata.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.32.33": {
+   "la": "Et peperit Rachel in nocte [illa] puerum et vocavit (nomen ejus filium doloris mei, quia doloribus laboravit quum eum pareret, pater autem ejus vocavit) nomen ejus Beniamin in (un)decimo die mensis octavi primo anno *septimanae sextae *jubelei hujus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sextae»: MS. septimanarum sexti. | к «hujus»: MS. et jubeleo hujus, which it trans, before in decimo.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.32.34": {
+   "la": "Tunc mortua est illic Rachel et sepulta est in terra Eufrata, haec est Bethlem, et aedificavit Jacob super sepulcrum Rachel titulum secus (viam) sepulcri ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «secus»: MS. ejus.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.1": {
+   "la": "Et abiit Jacob et requievit ad austrum *Magdale (der) Efratam, et abiit ad patrem suum Isac ipse et uxor sua Lia in prima die mensis decimi.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «Efratam»: See note 14 on Eth. text. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.2": {
+   "la": "Et vidit Ruben Ballam ancillam Rachel, concubinam patris sui, lavantem se in aqua in loco occulto et dilexit eam.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «lavantem»: MS. labantem.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.3": {
+   "la": "Et introivit nocte occulte ad (domum) Ballan et invenit eam dormientem in lectulum suum solam in tabernaculo suo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «occulte»: MS. occultae.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.4": {
+   "la": "Et dormivit cum ea, et expergefacta est, et ecce erat Ruben cum ipsa super lectum, et levans sagum tenuit illum et vociferata est et cognovit quoniam Ruben est.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.5": {
+   "la": "Et *confusa est ab eo et dimisit illa manus sua(s) ab illo, et fugit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eo»: MS. confusus est ab ea.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.6": {
+   "la": "Et lugebat pro hoc valde et omni homini (non) indicavit [quemadmodum veniret].",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.7": {
+   "la": "Et cum venit Jacob, *indicavit illi et dixit ad Jacob: ‘Non sum tibi munda, quoniam polluta sum abs te, quoniam polluit me Ruben et dormivit mecum nocte, et ego eram obdormiens et nescivi, quousque decooperuit coopertorium meum et dormivit mecum.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Jacob»: Eth.=et quaesivit eam dixit ei.",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.8": {
+   "la": "Et iratus est Jacob adversus Ruben valde, quoniam dormivit cum Balla (quoniam revelavit tegumentum patris sui).",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 125 (archive.org EthiopicBookOfJubilees, n150)"
+  },
+  "Jub.33.9": {
+   "la": "Et non cognovit …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 125–127 (archive.org EthiopicBookOfJubilees, n150–n152)"
+  },
+  "Jub.33.18": {
+   "la": "… (perso)nam accipere et munera.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 127 (archive.org EthiopicBookOfJubilees, n152)"
+  },
+  "Jub.33.19": {
+   "la": "Et indica illis sermones testamenti hujus, ut audiant et adtendant ab ipsis ut non pereant, et non eradicabuntur de terra, propter quod immunditia et abominatio et odium et pollutio omnes qui faciunt ea super terra in conspectu Dei nostri.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «odium»: Eth. = labes; cf. xxiii. 17. | к «omnes»: MS. omni. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 127 (archive.org EthiopicBookOfJubilees, n152)"
+  },
+  "Jub.33.20": {
+   "la": "Et (non) est peccatum majus (quam fornicatio quam fornicantur) super terram, quoniam populus sanctus est Istrahel Domino Deo suo et plebs sortis est et populus sacerdotalis est et regalis et sanctificationis, et non est (quod videatur talis) immunditia in medio populi sancti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «majus»: MS. magnum. | к «sanctificationis»: See note 45 on Eth. text.",
+   "scan": "Charles 1895, с. 127 (archive.org EthiopicBookOfJubilees, n152)"
+  },
+  "Jub.33.21": {
+   "la": "Et in anno tertio *septimanae hujus sextae erat iens Jacob et omnes filii sui, et inhabitaverunt in barin Abraham juxta Isac patrem suum et Rebeccam matrem suam.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sextae»: MS. septimanarum hujus sexti.",
+   "scan": "Charles 1895, с. 127 (archive.org EthiopicBookOfJubilees, n152)"
+  },
+  "Jub.33.22": {
+   "la": "Haec sunt autem nomina filiorum Jacob: primogenitus Ruben, Symeon, Leuui, Judas, Isachar, Zabylon, filii Liae. Et filii Rachel Joseph et Beniamin. Et filii Ballae Dan et Neptalim. Et filii Zelfae Gad et Aser: et Dina filia Liae, singularis filia Jacob.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 127 (archive.org EthiopicBookOfJubilees, n152)"
+  },
+  "Jub.33.23": {
+   "la": "Et advenientes hii adoraverunt Isac et Rebeccam. Et videntes eos benedixerunt Jacob et omnes filios ejus. Et gavisus est Isac valde, quoniam vidit filios Jacob filii sui junioris, et benedixit eos.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 127–129 (archive.org EthiopicBookOfJubilees, n152–n154)"
+  },
+  "Jub.34.1": {
+   "la": "Et quadragensimo quarto jubeleo in anno sexto septimanae hujus misit Jacob filios suos ut pascerent oves suas, et pueros suos cum ipsis (in) campum Sycimae.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «septimanae»: MS. septimanarum. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 129 (archive.org EthiopicBookOfJubilees, n154)"
+  },
+  "Jub.34.2": {
+   "la": "Et convenerunt *in eos’ septem reges Amorreorum et sederunt in lucum, ut interficerent eos et ut praedarentur oves ipsorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eos»: MS. eos. | к «sederunt»: Eth. = occulti; sec note 7 on Eth. text.",
+   "scan": "Charles 1895, с. 129 (archive.org EthiopicBookOfJubilees, n154)"
+  },
+  "Jub.34.3": {
+   "la": "Jacob autem et Leuui et Judas et Joseph erant in bari secus Isac patrem suum, quoniam pusillanimis erat spiritus ejus, et non poterant eum derelinquere: et Beniamin erat junior, (et) propter hoc remanserat cum patre suo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «pusillanimis»: MS. pusillianimis. Eth. = contristatus erat; see note 10 on Eth. text. 1 MS. saffo.",
+   "scan": "Charles 1895, с. 129 (archive.org EthiopicBookOfJubilees, n154)"
+  },
+  "Jub.34.4": {
+   "la": "Et advenerunt reges Taffo et rex Arco et rex Saragan et rex Silo et rex Gaas et rex Betoron et rex Manesacer et universi qui inhabitant montana [et] qui inhabitant in lucis in terra Canaan.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «lucis»: MS. locis.",
+   "scan": "Charles 1895, с. 129 (archive.org EthiopicBookOfJubilees, n154)"
+  },
+  "Jub.34.5": {
+   "la": "Et indicatum est Jacob quoniam ecce reges Amor …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 129–131 (archive.org EthiopicBookOfJubilees, n154–n156)"
+  },
+  "Jub.35.3": {
+   "la": "… usque in diem hunc [et] universa opera mea et omnia quae sunt in corde meo, quoniam omnibus diebus ego … bona facio omnibus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «facio»: MS. facere. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 131 (archive.org EthiopicBookOfJubilees, n156)"
+  },
+  "Jub.35.4": {
+   "la": "Et quomodo non faciam sermonem hunc, quem tu mandas mihi ut faciam patri meo et fratri meo?",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quem»: MS. quae. | к «faciam»: Eth. = honorem. | к «meo»: Emended with Eth. from fratribus meis.",
+   "scan": "Charles 1895, с. 131 (archive.org EthiopicBookOfJubilees, n156)"
+  },
+  "Jub.35.5": {
+   "la": "[Sed rogo], indica mihi mater, quod vidisti in me perversum ut avertar ab eo et sit super me misericordia [Domini]?’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 131 (archive.org EthiopicBookOfJubilees, n156)"
+  },
+  "Jub.35.6": {
+   "la": "Et dixit illi [Rebecca]: ‘Nate, omnibus (diebus) meis non vidi in te omne opus sed rectum. Et tamen [omnem] veritatem indicabo tibi, nate, ego in anno isto moriar et non transeam annum istum [adhuc] in vita mea, (nam vidi in somnio diem) *mortis meae et non vivam amplius (quam centum et) quinquaginta annos: (et ecce ego) sum conplens (omnes dies) in vita mea (quos mihi vivendum erat).’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «moriar»: MS. morior. | к «annos»: MS. annorum. | к «meae»: Emended with Eth. from ego moriar.",
+   "scan": "Charles 1895, с. 131 (archive.org EthiopicBookOfJubilees, n156)"
+  },
+  "Jub.35.7": {
+   "la": "Et risit Jacob de sermonibus matris suae, qu(ia dixit illi se mo)ri(tu)ram: et ipsa sedebat in conspectu ejus et erat valida et non infirmis viribus suis, erat enim exiens et intrans et dentes sui fortes, et infirmitas non contrectavit eam omnibus diebus suis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «contrectavit»: Emended with Eth. from contristavit.",
+   "scan": "Charles 1895, с. 131 (archive.org EthiopicBookOfJubilees, n156)"
+  },
+  "Jub.35.8": {
+   "la": "Et dixit ad eam Jacob: ‘Beatus sum, si adproximaverint dies mei in diebus vitae tuae, (mater, et fuerint sic) in me (vires mea) simil(iter tuis, et non morieris, nam frustra nugas) locuta es mecum de morte tua.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 131–133 (archive.org EthiopicBookOfJubilees, n156–n158)"
+  },
+  "Jub.35.9": {
+   "la": "Et introivit ad Isac et dixit illi: ‘Petitionem unam peto a te ut adjures Esau ut non adfligat Jacob [fratrem suum] et non persequatur eum et non inimicitias exerceat adversus eum: tu enim noscis sensum Esau quia malignus est a pueritia sua et non est cum eo quicquam rectum, *namque ille (vult post morte)m tua(m occidere) fratrem suum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ille»: Emcndcd with Eth. from nequa et. | к «tua(m»: MS. meo.",
+   "scan": "Charles 1895, с. 133 (archive.org EthiopicBookOfJubilees, n158)"
+  },
+  "Jub.35.10": {
+   "la": "(Et tu scis) omnia quaecumque fecit (a) die (illo quo abivit Jacob frater ejus in Charran) u(sque) in diem hunc, quo(niam in toto corde suo dereliquit nos et fecit malum nobiscum: oves tuas ad se collegit et omnem substantiam tuam) rapuit(e conspectu tuo.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 133 (archive.org EthiopicBookOfJubilees, n158)"
+  },
+  "Jub.35.11": {
+   "la": "Et precantes et) petentes eramus (ab) eo (quod) de nostris, (et ille) quasi misericordiam faciebat nobiscum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 133 (archive.org EthiopicBookOfJubilees, n158)"
+  },
+  "Jub.35.12": {
+   "la": "Et amaricabatur tibi, propter quod benedixeras Jacob filium tuum perfectum et veracem, quia non est cum illo malignitas …’",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 133–137 (archive.org EthiopicBookOfJubilees, n158–n162)"
+  },
+  "Jub.36.20": {
+   "la": "… et servivit Deo in toto corde suo [et in tota anima sua] et secundum praecepta visibilia *secundum divisionem temporum generationum ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «divisionem»: See note 19 on Eth. text. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.36.21": {
+   "la": "Et quadragesimo quinto jubeleo in anno quarto *septimanae secundae mortua est Lia uxor Jacob et sepellierunt eam in spelunca duplici secus Rebeccam matrem ejus (in sinistra sepulcri Sarae matris patris sui).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «secundae»: MS. septimanarum secundi. | к «Jacob»: Eth. = ejus.",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.36.22": {
+   "la": "Et adfuerunt omnes filii ejus et pueri ejus, ut flerent cum eo Liam mulierem ejus et ut consolarentur eum de illa, quia erat lugens eam.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.36.23": {
+   "la": "Quoniam diligebat eam valde ex die, qua mortua est Rachel soror ejus, quia perfecta et recta erat in omnibus viis suis et honorificans Jacob, (et) omnibus diebus, quibus vixit cum eo non audivit omnem sermonem nequam ex ore ejus, quoniam quieta et pacifica erat et (recta et) hono(rifica erat).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eo»: MS. ea et.",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.36.24": {
+   "la": "Et erat memor omnium operum ejus quae fecit in vita sua, et [ideo] (lugebat eam, quia) diligebat eam valde in toto corde suo et in anima sua.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.37.1": {
+   "la": "Et in die qua mortuus est Isac pater Jacob et Esau, audierunt filii Esau quoniam dedit Isac *majorem … honorif … portionem Jacob filio suo juniori, et indignati sunt valde.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «portionem»: Eth. = senioris portionem. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.37.2": {
+   "la": "Et litigabant cum Esau dicentes: ‘Quare *praepositus est tibi Jacob, cum sit junior, et dedit illi pater tuus majorem portionem et te inferiorem fecit?’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Esau»: Eth. = patre suo. | к «junior»: Eth. = cum sis tu senior et Jacob sit junior, is superior to Lat.",
+   "scan": "Charles 1895, с. 137 (archive.org EthiopicBookOfJubilees, n162)"
+  },
+  "Jub.37.3": {
+   "la": "Et dixit ad illos Esau: ‘Quia ego dederam Jacob primitiva propter modicam cocturam lentis, et in die in qua misit me pater meus venare illi venationem ut manducans benediceret me, veniens ille cum dolo intulit patri meo escam et potum, et benedixit eum pater meus et me dedit sub manu ejus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 137–139 (archive.org EthiopicBookOfJubilees, n162–n164)"
+  },
+  "Jub.37.4": {
+   "la": "Et nunc adjuravit nos pater noster me et illum, ut non exquiramus nobis mala singuli fratri suo et ut simus in dilectione et in pace, homo cum fratre suo, ut non *malitiam exerceamus ad invicem.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dilectione»: MS. dilectionem. | к «invicem»: Eth. = perdamus vias nostras, is superior to Lat. * MS. perdimus.",
+   "scan": "Charles 1895, с. 139 (archive.org EthiopicBookOfJubilees, n164)"
+  },
+  "Jub.37.5": {
+   "la": "Et dixerunt ad eum: ‘Non audiemus te ut faciamus cum illo pacem, quoniam virtus nostra potens super virtutem ejus et nos viri fortes super illum: ibimus adversus eum et occidemus eum et perdemus illum et filios",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 139–141 (archive.org EthiopicBookOfJubilees, n164–n166)"
+  },
+  "Jub.38.1": {
+   "la": "‘ut demus illi gloriam.’",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.2": {
+   "la": "Tunc Jacob extendit arcum suum et transmisit sagittam et percussit Esau fratrem suum (contra mammillam dextram ipsius) et dejecit illum.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.3": {
+   "la": "Et emisit sagittam secundam et percussit *Adoram Arameum juxta mamillam sinistram ipsius et dejecit illum et occidit eum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «et»: MS. et per et. | к «Arameum»: MS. adoramarommenon.",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.4": {
+   "la": "Et post haec exierunt filii Jacob ipsi et pueri ipsorum divisi in quattuor spiritus bareos.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.5": {
+   "la": "Et exivit Judas primus et Neptalim et Gad cum eo et quinquaginta pueri cum ipso secundum. meridianum bari et interfecerunt quodquod invenerunt in conspectu suo, et non effugiit ex illis neque unus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «bari»: MS. barin.",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.6": {
+   "la": "Et Leuui et Dan et Aser exierunt secundum orientem bari et quinquaginta cum ipsis et interfecerunt bellatores Moab et Ammon.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.7": {
+   "la": "Exierunt Ruben et Issacar et Zabulon (secundum septentrionem bari) et quinquaginta [ipsorum] cum ipsis, et interfecerunt et ipsi bellatores Filistin.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.8": {
+   "la": "Et exivit Symeon et Beniamin et Enoch filius Ruben secundum occasum bari et quinquaginta [ipsorum] cum ipsis, et interfecerunt ex Edom et ex Correo quadringentos viros bellatores, et sescenti (fugerunt) et quattuor filii Esau fugerunt cum ipsis et dereliquerunt corpus patris sui projectum in excelso quod (est) in Adurin.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «bari»: MS. barin.",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.9": {
+   "la": "Et persecuti sunt filii Jacob post eos usque ad montem Seir. Et Jacob seppellivit [Esau] fratrem suum in excelso quod est (in) Adurin, et conversus est in barin.",
+   "conf": "вероятно",
+   "note": "место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 141 (archive.org EthiopicBookOfJubilees, n166)"
+  },
+  "Jub.38.10": {
+   "la": "Et (cir)cumsederunt filii Jacob filios Esau in monte Seir et subjugaverunt illos, ut sint servientes filiis Jacob.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «cir)cumsederunt»: See note 58 on Eth. text. _",
+   "scan": "Charles 1895, с. 141–143 (archive.org EthiopicBookOfJubilees, n166–n168)"
+  },
+  "Jub.38.11": {
+   "la": "Et miserunt ad Jacob patrem suum, si faciant pacem cum ipsis (an interficiant eos.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «faciant»: MS. facient. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 143 (archive.org EthiopicBookOfJubilees, n168)"
+  },
+  "Jub.38.12": {
+   "la": "Et misit Jacob ad filios suos ut facerent pacem, et fecerunt pacem cum ipsis) et posuerunt jugum timoris super ipsis, ut *dent honorem Jacob et filiis ejus in omnibus diebus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «timoris»: See note 4 on Eth. text. | к «honorem»: Eth.= pendentes tributum, is better than Lat.; cf. Test. Jud. 9.",
+   "scan": "Charles 1895, с. 143 (archive.org EthiopicBookOfJubilees, n168)"
+  },
+  "Jub.38.13": {
+   "la": "Et erant dantes honorem Jacob usque in diem descensionis ejus in Aegyptum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «descensionis»: MS. defensionis.",
+   "scan": "Charles 1895, с. 143 (archive.org EthiopicBookOfJubilees, n168)"
+  },
+  "Jub.38.14": {
+   "la": "Et non cessaverunt filii Edom de jugo timoris, quem imposuerunt illis filii Jacob. usque in diem istum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «timoris»: See note 4 on Eth. text.",
+   "scan": "Charles 1895, с. 143 (archive.org EthiopicBookOfJubilees, n168)"
+  },
+  "Jub.38.15": {
+   "la": "Et hi reges qui regnaverunt in Edom, priusquam regnaret rex in filiis Istrahel, usque in diem hunc in terra Edom.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «hi»: MS. hii. | к «rex»: MS. regnum.",
+   "scan": "Charles 1895, с. 143 (archive.org EthiopicBookOfJubilees, n168)"
+  },
+  "Jub.38.16": {
+   "la": "(Et regnavit) Balac filius Beor, et nomen civitatis ejus …",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «regnavit»: Lat. may be right in omitting this clause; Gen. xxxvi. 32 also omits. | к «Balac»: MS. barad. _ // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 143–145 (archive.org EthiopicBookOfJubilees, n168–n170)"
+  },
+  "Jub.39.9": {
+   "la": "Et adgressa est eum et tenuit eum intra domum ut faceret ei vim, ut dormiret cum ea, et elusit ostia domus et detinuit eum: et dimisit [Joseph] vestimenta sua (in manibus ejus) et frangens ostium fugit foris a facie ejus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «ut»: MS. et. | к «dimisit»: MS. demisit. | к «frangens»: Emended with Eth. from aperiens; cf. ver. 11 ostium fractum. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.10": {
+   "la": "Et vidit mulier quoniam contemsit eam, (et) mentita est adversus eum in conspectum domini ejus dicens: ‘Servus tuus Hebreus iste vim mihi molitus est facere, quem diligebas, ut dormiret mecum, et factum est cum exaltassem vocem meam, fugiens foras dereliquit vestimenta sua in manibus meis, qui(bus tenue)ram [ex imo ei vestimenta sua], (et fregit ostium).’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «est»: MS. adds viro suo. b MS. dereliquid.",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.11": {
+   "la": "Et vidit Aegyptius vestimenta Joseph et ostium fractum et audivit sermonem mulieris, suae et posuit Joseph in domum vinculatorum in locum, in quo divincti regis detinebantur.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.12": {
+   "la": "Et erat illic in vincula, et dedit illi Dominus gratiam in conspectu principis carceris et misericordiam in conspectu ejus, quia vidit quod Dominus erat cum eo et omnia quae faciebat [Joseph], Deus dirigebat.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.13": {
+   "la": "Et [ideo] dedit universa in manus ejus, et non erat sciens princeps carceris quidquam [eorum quae fiebant in carcere]; quia universa ea faciens erat Joseph, et Dominus dirigebat ea. Et erat illic annis duobus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «carcere»: Observe that Lat. in agreement with Eth.Vers. of Gen. xxxix. 23 differs from all other versions of Gen. xxxix. 23, as well as from Eth. text of Jubilees. For fiebant MS. reads fieban.",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.14": {
+   "la": "Et in tempore illo iratus est Farao rex Aegypti super duos eunuchos suos, id est, super (principem) vinifusorum et super principem pistorum, et posuit eos in carcerem in domum principis cocorum in vinculatorio, in quo et Joseph tenebatur.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vinifusorum»: MS. vinifusores. ‘ J An inappropriate rendering; see note 31 on Eth. text.",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.15": {
+   "la": "Et posuit princeps vinculatorum Joseph ut ministraret eis, et ministrabat in conspectu eorum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vinculatorum»: MS. vinculorum.",
+   "scan": "Charles 1895, с. 145 (archive.org EthiopicBookOfJubilees, n170)"
+  },
+  "Jub.39.16": {
+   "la": "Et somniaverunt viri somnia, princeps vinifusorum et princeps pistorum, et indicaverunt ea Joseph.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «viri»: See note 36 on Eth. text.",
+   "scan": "Charles 1895, с. 145–147 (archive.org EthiopicBookOfJubilees, n170–n172)"
+  },
+  "Jub.39.17": {
+   "la": "Et quemadmodum interpraetatus est illis [Joseph], sic est eis et factum: principem vinifusorum Farao restituit in locum suum et *principem pistorum suspendit, sicut ei dixit Joseph. Et non fuit memor princeps vinifusorum Joseph in vinculatorio, cum indicasset illi quaecumque venissent ei, et non fuit memor, ut *internuntiaret Farao ut solvisset Joseph, quoniam oblitus est.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «pistorum»: Eih. = pistorem. | к «solvisset»: Emended with Eth. from interveniret rex Farao et solveret.",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.1": {
+   "la": "Et in illo tempore somniavit Farao somnia duo in nocte una propter famem quae futura erat super (omnem) terram. Et expergefactus de somno vocavit universos interpraetes somniorum, qui erant in *regno suo, et praecantatores et indicavit illis (duo) somnia sua, et non potuerunt illi interpraetare somnia ejus.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «suo»: Eth.=Aegypto. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.2": {
+   "la": "Tunc memoratus est princeps vinifusorum Joseph et indicavit de illo regi [Faraoni], et ejecit eum de vinculatorio et narravit in conspectu ejus duo somnia (sua.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.3": {
+   "la": "Et) interpraetatus est (coram Faraone quod) duo somnia unum sunt (et dixit ei): ‘Septem [autem] anni [continui] erunt in omnem terram Aegypti ubertatis et (postea) septem anni famis, *qualis (non) fuit in omnem terram.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «fuit»: Emended with Eth. from sic erit.",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.4": {
+   "la": "Et nunc ordinet Farao speculatores in omnem terram Aegypti, qui congregent escas per singulas civitates (et reponant eas) annis septem ubertatis in escam quae futura est septem annis famis, et non periet terra a facie famis, quoniam vehemens erit valde [super omnem terram].’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «speculatores»: See note 26 on Eth. text.",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.5": {
+   "la": "Et dedit Deus gratiam Joseph et misericordiam in conspectu Faraonis, et dixit Farao pueris suis: ‘Numquid poterimus invenire hominem prudentiorem et sapientiorem quam hic est quoniam spiritus Dei cum ipso est.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.6": {
+   "la": "Et posuit eum secundum se in omni regno suo et potestatem habentem in omni [terra] Aegypti, et imposuit eum super currum secundum qui erat Faraonis.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 147 (archive.org EthiopicBookOfJubilees, n172)"
+  },
+  "Jub.40.7": {
+   "la": "Et induit eum veste bissina et posuit torquem aurem in colle ejus, et praeconaverunt in conspectu ejus ‘Elel’ et ‘Habirel,’ et posuit anulum in manu ejus et praeposuit eum super omnem domum suam et magnificavit eum et dixit: ‘Non te praecedam ego nisi throno [meo] tantummodo.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 147–149 (archive.org EthiopicBookOfJubilees, n172–n174)"
+  },
+  "Jub.40.8": {
+   "la": "Et accepit potestatem Joseph in totam terram Aegypti, et dilexerunt eum omnes principes Faraonis et servi ejus et omnes facientes opera regis, quoniam in veritate ambulabat et non erat in illum superbia et extol …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 149 (archive.org EthiopicBookOfJubilees, n174)"
+  },
+  "Jub.41.6": {
+   "la": "(Ta)mar nurrum suam: * Sede in domo patris tui vidua, quousque crescat Selon filius meus, et dabo te illi in uxorem.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 149 (archive.org EthiopicBookOfJubilees, n174)"
+  },
+  "Jub.41.7": {
+   "la": "Et crevit et non permisit Batsuae uxor Juda Selon filium suum accipere illam. Et mortua *est Bethsua uxor Juda in anno quinto septimanae hujus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Bethsua»: MS. cs bethsuae. | к «septimanae»: MS. septimanarum.",
+   "scan": "Charles 1895, с. 149 (archive.org EthiopicBookOfJubilees, n174)"
+  },
+  "Jub.41.8": {
+   "la": "Et in annos sexto hujus ascendit Judas, ut tonderet oves suas, in Tamnatam, et indicatum est Tamar quia: ‘Ecce socer tuus ascendit, ut tondeat oves suas, in Tamnata.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Tamnatam»: MS. tamnasar.",
+   "scan": "Charles 1895, с. 149 (archive.org EthiopicBookOfJubilees, n174)"
+  },
+  "Jub.41.9": {
+   "la": "Et abstulit a se vestimenta viduitatis suae et induit se *vestes optimas et ornavit se et sedit secus portam juxta viam Tamnatae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «optimas»: Elh. = velum. 4 MS. advenissent.",
+   "scan": "Charles 1895, с. 149 (archive.org EthiopicBookOfJubilees, n174)"
+  },
+  "Jub.41.10": {
+   "la": "Et cum advenisset Judas, invenit eam et aestimavit eam fornicariam et dixit ad illam: ‘Introibo ad te.’ (Et) illa dixit: ‘Intra:’ et introivit ad eam.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 149–151 (archive.org EthiopicBookOfJubilees, n174–n176)"
+  },
+  "Jub.41.11": {
+   "la": "Et dixit illi: ‘Da mihi mercedem meam.’ Et dixit ille: ‘Non est in manu mea nisi anulus quem habeo in digito meo, et munile et baculus qui est in manu mea.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «baculus»: MS. baculum. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.12": {
+   "la": "Et dixit ad illum: ‘Da mihi ea quousque transmittas mercedam meam.’ Et dixit Judas: ‘Transmitto tibi edum.’ Et dedit ea illi (et coiit cum ea), et concepit ex eo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «coiit»: Emended from fuit; see note 8 on Eth. text.",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.13": {
+   "la": "Et abiit Judas ad oves (ipsa autem abiit in domum patris sui).",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.14": {
+   "la": "Et transmisit (Judas) illi hedum de manu pastoris sui Adollam, et non invenit eam. Et interrogavit viros loci (illius) dicens: ‘Ubi est fornicaria illa quae erat hic?’ Et dixerunt illi: ‘Non est hic fornicaria nobiscum.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «»: See note 12 on Eth. text.",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.15": {
+   "la": "Et ille revertens indicavit Judae dicens: ‘Non inveni illam, sed et interrogavi viros loci (illius) et dixerunt non esse in illo loco fornicariam.’ Et dixit (Judas): ‘Habeat illa, sed ne forte derideat nos.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Judae»: Eth.=ei. | к «derideat»: MS. deridat.",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.16": {
+   "la": "Et cum facti fuissent illi menses tres, apparuit quod haberet in utero, et indicaverunt Judae dicentes: ‘Ecce Tamar nurus tua in utero habet (fornicatione).’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.17": {
+   "la": "Et advenit Judas in domum patris ejus et dixit patri suo et fratribus ejus: ‘Producite illam foras, et conburatur igne, quoniam fecit inmunditiam in Istrahel.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.18": {
+   "la": "Et factum est cum produceretur ut arderet, transmisit socero suo anulum et munilem et virgam et dixit: ‘Cognosce cujus sunt haec, ex ipso ego in utero habeo.’",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 151 (archive.org EthiopicBookOfJubilees, n176)"
+  },
+  "Jub.41.19": {
+   "la": "Et …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 151–153 (archive.org EthiopicBookOfJubilees, n176–n178)"
+  },
+  "Jub.42.2": {
+   "la": "… in terra autem Aegypti erant panes, quoniam congregaverat Joseph frumentum terrae septem annorum ubertatis et erat custodiens illud.",
+   "conf": "вероятно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.3": {
+   "la": "Et advenerunt Aegypti ad Joseph, ut daret illis escas, et aperiens horrea, in quibus erant frumenta *primi anni, vendebat illis (auro).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «frumenta»: MS. adds dedit illis ut manducarent, but corruptly; Gen. | к «anni»: Emended with Eth. from in primo anno; after anno MS. adds quia. | к «illis»: Eth. = gentibus terrae; but this suspiciously resembles Eth. Vers. of Gen. xli. 56 Mtfc;",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.4": {
+   "la": "(Convaluit autem famis in terra Canaam valde), et audivit Jacob quod esset frumentum in Aegyptum, et misit decem filios suos, ut acciperent sibi escam, et Beniamin non transmisit (cum eis). Et advenerunt (in Aegypto decem filii Jacob) (cum eo qui profiscebatur).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «decem»: Gen. xlii.",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.5": {
+   "la": "Et cognovit eos Joseph, et ipsi non cognoverunt eum, et appellavit eos dure et dixit eis: ‘Explorare terram venistis,’ et inclusit eos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eos»: omits. 5 MS. adds joseph. | к «terram»: Eth. = vestigia terrae; see note 27 on Eth. text.",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.6": {
+   "la": "Et mittens arcessivit illos et accipiens Symeonem ab ipsis ligavit eum, et novem fratres suos dimisit.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «dimisit»: IMS. demisit.",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.7": {
+   "la": "Et implevit vasa eorum (frumento) et pecuniam ipsorum reddidit illis (in saccis eorum et nescierunt).",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.8": {
+   "la": "Et mandavit illis de fratre suo juniore ut adducerent illum, (nam indicaverant ei quod pater eorum vivus erat et frater eorum junior.)",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.9": {
+   "la": "Et ascenderunt (filii Jacob) de terra Aegypti et venerunt in terram Canaam et enarraverunt patri suo quaecumque evenerant eis, et quomodo dure locutus est cum eis princeps terrae et detinuit Symeonem, quousque exhibeamus [illi fratrem nostrum] Beniamin.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «detinuit»: MS. detenuit.",
+   "scan": "Charles 1895, с. 153 (archive.org EthiopicBookOfJubilees, n178)"
+  },
+  "Jub.42.10": {
+   "la": "Et dixit Jacob: ‘Sine filiis me fecistis: Joseph non est et Symeon non est: Beniamin si acceperitis. *in me et impletis *malitiam vestram.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «impletis»: A unique and secondary reading; nearest parallel in Syr. Gen. xlii. 36 uaNa.",
+   "scan": "Charles 1895, с. 153–155 (archive.org EthiopicBookOfJubilees, n178–n180)"
+  },
+  "Jub.42.11": {
+   "la": "Et dixit: ‘Non ibit filius meus vobiscum, ne quando infirmetur in via: quoniam hos duos peperit mater ipsorum: unus periit, et hunc si acceperitis et fuerit illi infirmitas aliqua in via, deducetis canos meos cum tristitia in infernum.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «canos»: See note 9 on Eth. text. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 155 (archive.org EthiopicBookOfJubilees, n180)"
+  },
+  "Jub.42.12": {
+   "la": "Dixerunt enim ei quod et pecunia ipsorum reddita esset illis cum vasis ipsorum, et timuit (cum eis) transmittere eum [Jacob].",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «Dixerunt»: Eth. = vidit.",
+   "scan": "Charles 1895, с. 155 (archive.org EthiopicBookOfJubilees, n180)"
+  },
+  "Jub.42.13": {
+   "la": "Famis autem ibat et convalescebat in terra (Canaam et in omni terra praeter terram Aegypti), quoniam multi de filiis Aegyptiorum custodierunt semina sua in custodia, ex quo [tamen] viderunt Joseph congregare frumenta et reponere in horrea, ut custodirentur in annis famis.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «custodia»: Eth. = cibum. _",
+   "scan": "Charles 1895, с. 155 (archive.org EthiopicBookOfJubilees, n180)"
+  },
+  "Jub.42.14": {
+   "la": "Et manducaverunt ea Aegypt …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 155–161 (archive.org EthiopicBookOfJubilees, n180–n186)"
+  },
+  "Jub.45.8": {
+   "la": "(Et labora)vit terra Aegypti a facie famis. Et possedit Joseph totam terram Aegypti Faraoni in esca, nam homines et jumenta et universa adquisivit Pharaoni.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «possedit»: Possedit in late Lat. = acquisivit. // номер стиха на поле скана исправлен вручную прошлым агентом; место начала стиха внутри строки выбрано вручную по смыслу",
+   "scan": "Charles 1895, с. 161 (archive.org EthiopicBookOfJubilees, n186)"
+  },
+  "Jub.45.9": {
+   "la": "Et consummati sunt [septem] anni famis, et dedit Joseph populo terrae semina et escas, ut seminarent (terram) anno octavo, propter quod fluvius ascenderat in omnem terram Aegypti.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 161 (archive.org EthiopicBookOfJubilees, n186)"
+  },
+  "Jub.45.10": {
+   "la": "In septem enim annis famis (non) ascenderat et non adaquaverant nisi modica loca secus litus fluminis, (nunc autem ascendit) et seminaverunt [in anno octavo] Aegyptii terram suam et collegerunt fructus bonos in anno illo.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 161 (archive.org EthiopicBookOfJubilees, n186)"
+  },
+  "Jub.45.11": {
+   "la": "Hic annus primus *septimanae quartae quinto et quadragensimo jubeleo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quartae»: ",
+   "scan": "Charles 1895, с. 161–163 (archive.org EthiopicBookOfJubilees, n186–n188)"
+  },
+  "Jub.45.12": {
+   "la": "Et accepit Joseph quintam partem de omnibus quidquid natum est [in terra Aegypti], portionem regalem et quattuor partes dedit illis in esca et in semine, et proposuit Joseph’ hoc in praecepto in [tota] terra Aegypti usque in diem hunc.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «hoc»: So Eth. and Mass. Gen. xlvii. 26; LXX and Vulg. omit. | к «»: So Vulg., but Eth. and all versions, as well as Mass. Gen. xlvii. 26, omit.",
+   "scan": "Charles 1895, с. 163 (archive.org EthiopicBookOfJubilees, n188)"
+  },
+  "Jub.45.13": {
+   "la": "Et vixit Istrahel in terra Aegypti annis decem et septem, et facti sunt omnes anni vitae ejus, quos vixit, *in tres jubeleos centum quadraginta septem anni, et [deficiens] mortuus est quadragensimo quinto jubeleo in anno quarto *septimanae quintae.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «jubeleos»: MS. in tertio jubeleo. | к «anni»: MS. annis. | к «quintae»: MS. septimanarum quinti. | к «est»: MS. adds et.",
+   "scan": "Charles 1895, с. 163 (archive.org EthiopicBookOfJubilees, n188)"
+  },
+  "Jub.45.14": {
+   "la": "(Et) benedixit Istrahel filios suos, priusquam moreretur, et indicavit quaecumque ventura essent eis in terra Aegypti (et) in novissimis diebus (quemadmodum ventura essent super eos nuntiavit) et benedixit eos et Joseph benedixit dupliciter in terra.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quaecumque»: MS. quaecumquae- cumque.",
+   "scan": "Charles 1895, с. 163 (archive.org EthiopicBookOfJubilees, n188)"
+  },
+  "Jub.45.15": {
+   "la": "Et dormivit cum patribus suis et sepultus est in spelunca duplici in terra Canaan secus Abraham patrem suum in sepulcro quem fodit sibi in Chebron.",
+   "conf": "вероятно",
+   "note": "номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 163 (archive.org EthiopicBookOfJubilees, n188)"
+  },
+  "Jub.45.16": {
+   "la": "Et dedit universos libros suos et libros *patris sui Leuui filio suo, ut custodiret eos et ut renovaret eos filiis suis usque in hunc diem.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «sui»: Eth. = patrum suorum. | к «renovaret»: MS. renovet.",
+   "scan": "Charles 1895, с. 163 (archive.org EthiopicBookOfJubilees, n188)"
+  },
+  "Jub.46.1": {
+   "la": "Et factum est post mortem Jacob multiplicati sunt filii Istrahel in terra Aegypti et facti sunt in gentem magnam, et facti sunt unianimes cordibus suis, ut diligerent singuli fratres suos, et adjungebat se frater cum proximo suo …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 163–165 (archive.org EthiopicBookOfJubilees, n188–n190)"
+  },
+  "Jub.46.12": {
+   "la": "Et cogitavit cogitationem pessimam (contra filios Israel) ut adfligeret eos. Et [in illo tempore] * dixit Aegyptiis:",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «cogitavit»: MS. adds rex chanaam. * Emended with Eth. from dixerunt Aegyptii. From ver. 14 it is ciear that it is the king that is speaking. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.46.13": {
+   "la": "‘Ecce populus filiorum Istrahel multiplicatus est [valde] et plurimi facti sunt quam nos. Venite ergo, adfligamus eos priusquam multiplicentur, et humiliemus eos *in operibus ipsorum, ne forte occurrat nobis bellum, et tunc belligerabunt et ipsi nos (et conjungentur) super inimicos (nostros), exeuntes de terra nostra propter quod cor ipsorum et vultus eorum in terra Canaan est.’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «adfligamus»: Seems due to Vulg. sapienter opprimamus, whereas Eth. = dolose agamus; and LXX Exod. i. 10 k ara- crofpio-wfitda ; so Mass. | к «humiliemus»: Eth. = adfligamus ; see note 19 on Eth. text. | к «ipsorum»: Eth.= servitute; see note 20 on Eth. text. | к «terra»: MS. tera. // граница с предыдущим стихом сдвинута по английской колонке VanderKam",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.46.14": {
+   "la": "Et imposuit super eos rex executores operum, ut adfligant eos *in operibus ipsorum. Et aedificaverunt civitates munitas Faraoni Phytom et Rammasse [et Oon], et aedificaverunt omnem murum qui erat dirutus in civitatibus Aegypti.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ipsorum»: Eth.= servitute; see note 20 on Eth. text. | к «Phytom»: MS. phytoni. | к «Oon»: Seems due to LXX Exod. i. 11.",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.46.15": {
+   "la": "Et redigerunt eos in servitutem cum vi, et quantum eos humiliabant, multo plus multiplicabantur.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «humiliabant»: So LXX irantivovv ; Eth.=malefaciebant.",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.46.16": {
+   "la": "Et abominabantur Aegyptii filios Istrahel.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.47.1": {
+   "la": "Et quadragensimo septimo jubeleo in *septimana septima anno septimo ejus advenit pater tuus de terra Canaan, et * genitus es in *septimana quarta in anno sexto ipsius quadragensimo octavo jubeleo; hoc est tempus tribulationis super filios Istrahel.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «anno»: MS. septimanarum septimi anni. | к «tuus»: MS. suus. | к «es»: MS. genuit. | к «quarta»: MS. septimanarum quarto. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.47.2": {
+   "la": "Et decrevit Farao rex Aegypti decretum super eos ut proicerent filios ipsorum omnes masculos, qui nascebantur (illis), in flumine.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «illis»: Mass., Syr., and Vulg. Exod. i. 22 omit, but Sam., followed by LXX and Onk., reads D'\"Dy^ and Arab.=eis.",
+   "scan": "Charles 1895, с. 165 (archive.org EthiopicBookOfJubilees, n190)"
+  },
+  "Jub.47.3": {
+   "la": "Et erant proicientes mensibus septem usque in tempus quo tu natus es. Et celavit te mater tua mensibus tribus, et indicaverunt de ea.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «proicientes»: MS. prospicientes.",
+   "scan": "Charles 1895, с. 165–167 (archive.org EthiopicBookOfJubilees, n190–n192)"
+  },
+  "Jub.47.4": {
+   "la": "Et illa [timens] fecit tibin et linivit eam bitumine et pice et posuit eam (in gramine) secus litus fluminis et posuit te in eam septem dies, et mater tua veniebat per noctem et porrigebat tibi lactem, per diem soror tua Maria custodiebat te ab avibus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «tibin»: Mass. Exod. ii. 3 adds 803 , while the LXX seems to have found 108 , tj p^p uvtoO. | к «bitumine»: MS. vitumine.",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.5": {
+   "la": "Et in tempore illo exivit Termot filia Faraonis, lavari in flumine, et audivit vocem tuam flentis et dixit puellae suae ut adferret sibi [infantem], et adtulerunt te.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.6": {
+   "la": "Et tollens te de tibin pepercit super te.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.7": {
+   "la": "Et dixit illi soror tua: ‘Ibo et vocabo tibi [si vis] mulierem Hebream quae nutriat illum tibi.’ Et dixit ei: ‘Vade.’",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vocabo»: MS. vocavo. | к «vis»: As Eth. and Mass. omit si vis, it seems due to LXX Exod. ii. 7 6 e\\ur *nXf<rw, or rather to Vulg. vis ut vadam et vocem.",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.8": {
+   "la": "Et illa (abiit et) vocavit matrem [suam et] tuam Jocabet, et dedit illi mulieri mercedem (educ)ar(e te.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «suam»: So Vulg. Exod. ii. 8, Mass. and LXX DS ) T f)v prjTtpa toC ncu&inv. 0 Emended from domum; see note 27 on Eth. text.",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.9": {
+   "la": "Et postquam adolevisti abduxerunt te in filiam Faraonis, et factus es filius ejus), et docuit (te Ebran pater tuus litteras): et quando comple(visti tres) septimana(s, introdux)erunt te in atrium regale.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.10": {
+   "la": "Et eras ex … trium septimanarum annorum usque in tempus quo existi de atrio regali et vidisti Aegyptium ferientem fratrem tuum (qui est e filiis Istrahel), et percussisti eum et fodisti in terram et cooperuisti eum in harenam.",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.11": {
+   "la": "Et secunda die invenisti duos litigantes ex filiis Istrahel et dixisti ad eum qui *percutiebat proximum suum: ‘Quare percutis fratrem tuum?’",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «suum»: Corrupt. Eth.=faciebat injuriam; so Exod. ii. 13. // номер стиха на поле скана не прочитан (OCR), стих определён по порядку и английской колонке",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.47.12": {
+   "la": "Et iratus est in indignatione … dixit: ‘Quis te constituit principem aut judicem super nos? numquid occidere me vis, quemadmodum occidisti hesterna die Aegyptium?’ (Et timuisti et fugisti propter sermonem hunc).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «hunc»: MS.u.. tia propter... o ... huiu. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 167 (archive.org EthiopicBookOfJubilees, n192)"
+  },
+  "Jub.48.1": {
+   "la": "Et quadragensimo nono jubeleo in anno sexto *septimanae tertiae abisti et inhabitasti in terram Mad(iam) septimanas quinque et annum unum. Et quinquagensimo jubeleo in *septimana secunda in anno secundo ipsius conversus es in Aegyptum.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «tertiae»: MS. septimanarum tertii. | к «septimanas»: MS. septimanarum. | к «secunda»: MS. septimanarum secundo. 5 MS. qui. // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 167–169 (archive.org EthiopicBookOfJubilees, n192–n194)"
+  },
+  "Jub.48.2": {
+   "la": "Et tu scis ipse quid locutus est tecum sub monte Sina et quid voluit facere tecum princeps Mastima, cum revertereris in Aegyptum, in via in qua praeteristi eum in refectione.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 169 (archive.org EthiopicBookOfJubilees, n194)"
+  },
+  "Jub.48.3": {
+   "la": "Nonne in omni virtute sua quaesivit interficere te, ut erueret Aegyptios de manu tua, quia vidit quoniam missus es facere judicium et vindicare vindictam in Aegyptis?",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «erueret»: MS. eruerent.",
+   "scan": "Charles 1895, с. 169 (archive.org EthiopicBookOfJubilees, n194)"
+  },
+  "Jub.48.4": {
+   "la": "Et erui te de manu ejus et fecisti signa et prodigia quaecumque missus es facere in Aegyptum et in Faraonem et in omnem domum ejus (et in servos ejus) et in omni populo ejus.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 169 (archive.org EthiopicBookOfJubilees, n194)"
+  },
+  "Jub.48.5": {
+   "la": "Et fecit Deus in eos defensionem magnam super Istrahel et percus(sit) eos in sanguine et in ranis et scynifis et *muscis caninis et in vulnere pessimo quod erant *(vesicae efflorescentes) et in morte animalium ipsorum, et lapidibus grandinis perdidit universa nascentia eorum, et lucusta comedit quae derelicta erant de grandine, et in tenebris (et in morte) primitivorum ipsorum hominum et animalium, et in omnibus diis Aegyptiorum fecit Dominus vindictam …",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eos»: MS. pa... ft MS. sanguinem. 9 MS. muscas caninas. | к «efflorescentes»: MS. . . . a . . . fe . . . vento. | к «morte»: Context seems to require this addition; see note 27 on Eth. text. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 169–171 (archive.org EthiopicBookOfJubilees, n194–n196)"
+  },
+  "Jub.49.7": {
+   "la": "… diebus vitae tuae, ut facias per singulos annos semel in anno in diebus suis secundum (omnem) legem ipsius, et non *erit ut praetereat *illud a diebus suis et de mense in mensem.",
+   "conf": "вероятно",
+   "note": "Сноски Charles (сырой OCR): к «praetereat»: MS. praeteribit et erit; Eth. = commutabis. | к «suis»: Eth. = diem cum die. // «…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles // номер стиха на поле скана исправлен вручную прошлым агентом",
+   "scan": "Charles 1895, с. 171 (archive.org EthiopicBookOfJubilees, n196)"
+  },
+  "Jub.49.8": {
+   "la": "Quoniam praeceptum aeternum est et scriptum in tabulis caeli super omnes filios Istrahel, ut faciant ea per singulos annos in die ejus semel in anno in generationibus ipsorum, et non est illi finis temporum, quoniam in saecula est decretum.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 171–173 (archive.org EthiopicBookOfJubilees, n196–n198)"
+  },
+  "Jub.49.9": {
+   "la": "Et homo qui fuerit mundus et non ierit facere illud in die temporis ejus ut adferat oblationem acceptabilem in conspectu Domini, ut manducet et ut bibat in conspectu Domini in die festo ejus, *exterminabitur ille homo (qui) mundus et et qui proximus est: quoniam oblationem Domino non optulit in tempore ipsius, peccatum suum sumet homo ille.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «ierit»: Emendcd with Eth. from sciet. | к «ille»: MS. exterminavitur et. | к «Domino»: Eth. = Domini, and so Num. ix. 13. Text due to Vulg., and likewise suum in next line. | к «mundus»: MS. inmundus.",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.10": {
+   "la": "Et erunt venientes filii Istrahel et facientes pascha in tempore suo, in quartadecima die mensis primi ad vesperas, a tertia autem ejus usque in tertiam noctis, quoniam duae partes diei (datae sunt) in lumine et *tertia pars in vespere.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «vesperas»: Emended with Eth. from vesperam. | к «pars»: MS. tiam partem. 3 MS. manducet. 0 MS. coquitur. | к «duae»: MS. duas.",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.11": {
+   "la": "Hoc est quod mandavit Dominus tibi ut facias illud in vespertino.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.12": {
+   "la": "Et non est ut quis sacrificet in omni hora luminis nisi in vespertina, et ut manducent illud horis vespertinis tertia noctis, et quod derelictum fuerit ex omnibus carnibus a tertia noctis, hoc in igne comburetur.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.13": {
+   "la": "Et non coquetur in aqua aut manducabitur crudum, sed in igne assum: comedetis illud diligenter: caput ipsius cum interaneis et cum pedibus ipsius assabitis igne, et non erit quod frangatur ex omnibus ossibus ejus: et non erit tribulatio in filiis Istrahel in die hac.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «manducabitur»: MS. manducavitur. | к «pedibus»: See note 27 on Eth. text. | к «assabitis»: MS. assavitis.",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.14": {
+   "la": "Propter quod mandavit Dominus filiis Istrahel facere pascha in die temporis ejus, et non erit confringere in eo omne os illius, quoniam dies festus est et dies praecepti: non est ut praetereatur de die in diem, de mense et mense, sed in tempore suo (perficiatur).",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «eo»: MS. ea.",
+   "scan": "Charles 1895, с. 173 (archive.org EthiopicBookOfJubilees, n198)"
+  },
+  "Jub.49.15": {
+   "la": "Et tu manda filiis Istrahel ut faciant pascha in generationibus suis per singulos annos semel in anno in die temporis sui, et erit in testimonium in conspectu Dei acceptabile, et non *eveniet ab illo plaga ut perdat et ut exterminet [eos] in anno illo, in quo facient pascha in tempore suo *secundum universa praecepta ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «illo»: Eth. = super- veniet illis. _ | к «universa»: Eth.=in omnibus secundum.",
+   "scan": "Charles 1895, с. 173–175 (archive.org EthiopicBookOfJubilees, n198–n200)"
+  },
+  "Jub.49.16": {
+   "la": "Et non manducabitur foris a sanctificatione Domini sed secus tabernaculum Domini, et omnis multitudo filiorum Istrahel facient illud in tempore suo.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «manducabitur»: MS. manducavitur. | к «filiorum»: Eth. = congrega¬ tionis.",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.17": {
+   "la": "Et omnis homo quicumque *praetermiserit in visitatione manducare illud in sanctificatione Dei nostri in conspectu Domini a vicensimo anno et supra, quoniam sic praeceptum est et scribtum ut manducetur in sanctificatione ejus.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «manducare»: Corrupt; Eth.=venerit in die ejus manducet.",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.18": {
+   "la": "Et quando venient filii Istrahel in terra possessionis ipsorum, in terra Chanaam, et * inhabitabunt in tabernaculo Dei in medio terrae in una tribu ipsorum usque in diem qua aedificabitur sanctificatio Dei in terra erunt venientes et facientes pascha in conspectu tabernaculi Dei (et mactantes illud coram Domino) per singulos annos.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «quando»: MS. quemadmodum. | к «tabernaculo»: Corrupt; see note 22 on Eth. text. | к «terra»: MS. adds et. | к «conspectu»: Eth. = medio.",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.19": {
+   "la": "Et in tempore quo aedificabitur domus in nomine Domini in terra possessionis ipsorum, illic offerent et mactabunt pascha ad vespera circa occasum solis in tertia diei.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «offerent»: MS. offerentes; Eth.=ibunt. Is offerent due to confusion of dviatn and avolaovail | к «diei»: MS. die.",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.20": {
+   "la": "Et offerent sanguinem ejus super basem altaris, et adipem offerent super ignem altaris, et carnes manducabunt assas igne in atrium domus sanctificatae in nomine Domini.",
+   "conf": "точно",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.21": {
+   "la": "Et non poterunt facere pascha in civitatibus ipsorum in omni loco nisi in conspectum tabernaculi Domini et in conspectu domus, ubi habitabit nomen ejus super ipsam, et non exerrabunt de post Dominum.",
+   "conf": "точно",
+   "note": "Сноски Charles (сырой OCR): к «habitabit»: MS. habitavit.",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  },
+  "Jub.49.22": {
+   "la": "Et tu Monse manda filiis Istrahel ut custodiant praeceptum paschae, [et] quemadmodum mandatum est tibi indica illis, per singulos [enim] annos in tempore dierum suorum et per diem festum azymorum, ut manducent azyma septem dies [et] ut faciant diem festum ejus et ut offerant oblationem per singulos dies in septem diebus laetitiae in cons …",
+   "conf": "точно",
+   "note": "«…» — пропуск или обрыв в латинской рукописи, как напечатано у Charles",
+   "scan": "Charles 1895, с. 175 (archive.org EthiopicBookOfJubilees, n200)"
+  }
+ },
+ "stats": {
+  "verses": 438,
+  "by_conf": {
+   "точно": 376,
+   "вероятно": 62
+  },
+  "chapters": {
+   "13": {
+    "covered": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "total": 29
+   },
+   "15": {
+    "covered": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "total": 34
+   },
+   "16": {
+    "covered": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "total": 31
+   },
+   "17": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "total": 18
+   },
+   "18": {
+    "covered": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "total": 19
+   },
+   "19": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "total": 31
+   },
+   "20": {
+    "covered": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "total": 13
+   },
+   "21": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "total": 26
+   },
+   "22": {
+    "covered": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "total": 30
+   },
+   "23": {
+    "covered": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "total": 32
+   },
+   "24": {
+    "covered": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "total": 33
+   },
+   "25": {
+    "covered": [
+     1
+    ],
+    "total": 23
+   },
+   "26": {
+    "covered": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "total": 35
+   },
+   "27": {
+    "covered": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "total": 27
+   },
+   "28": {
+    "covered": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "total": 30
+   },
+   "29": {
+    "covered": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "total": 20
+   },
+   "30": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "total": 26
+   },
+   "31": {
+    "covered": [
+     1,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     29,
+     30,
+     31,
+     32
+    ],
+    "total": 32
+   },
+   "32": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "total": 34
+   },
+   "33": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "total": 23
+   },
+   "34": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "total": 21
+   },
+   "35": {
+    "covered": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "total": 27
+   },
+   "36": {
+    "covered": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "total": 24
+   },
+   "37": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "total": 25
+   },
+   "38": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "total": 24
+   },
+   "39": {
+    "covered": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "total": 18
+   },
+   "40": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "total": 13
+   },
+   "41": {
+    "covered": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "total": 28
+   },
+   "42": {
+    "covered": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "total": 25
+   },
+   "45": {
+    "covered": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "total": 16
+   },
+   "46": {
+    "covered": [
+     1,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "total": 16
+   },
+   "47": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "total": 12
+   },
+   "48": {
+    "covered": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "total": 19
+   },
+   "49": {
+    "covered": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "total": 23
+   }
+  },
+  "base_verses_total": 1307
+ }
+}

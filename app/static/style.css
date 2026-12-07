@@ -8,6 +8,8 @@
   --lat: #6b3f8f;
   --sel: #f3e2b6;
   --user: #2f6f4f;
+  --src-orig: #2b7a68;
+  --src-older: #4f74a3;
   --serif: Georgia, Cambria, "Times New Roman", serif;
   --sans: "Segoe UI", system-ui, sans-serif;
   --hebrew: "SBL Hebrew", "Ezra SIL", "Taamey Frank CLM", "Times New Roman", serif;
@@ -24,6 +26,8 @@
     --lat: #c7a2e6;
     --sel: #5a4a22;
     --user: #8fd0ad;
+    --src-orig: #6cc7b0;
+    --src-older: #8fb2e0;
     color-scheme: dark;
   }
 }
@@ -48,7 +52,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .nav:hover { border-color: var(--accent); }
 .back { border: 1px solid var(--accent); color: var(--accent); background: var(--paper); border-radius: 6px; padding: 3px 10px; cursor: pointer; font: inherit; font-size: 14px; white-space: nowrap; }
 .back:hover { background: var(--bg); }
-.toggles { display: flex; gap: 14px; color: var(--muted); font-size: 14px; }
+.toggles { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 14px; }
 .toggles label { cursor: pointer; user-select: none; }
 
 .layout { display: flex; align-items: flex-start; }
@@ -192,6 +196,7 @@ body.on-desk .desk-head p { text-shadow: 0 1px 10px rgba(0, 0, 0, .45); }
 .book.has, .ch.has { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
 .chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 6px; }
 .ch { text-align: center; padding: 8px 0; }
+.ch.prologue { grid-column: span 3; }
 .ch.read::after { content: " ✓"; color: var(--accent); }
 .hint { color: var(--muted); font-size: 14px; }
 .data-actions { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -214,6 +219,15 @@ body.on-desk .desk-head p { text-shadow: 0 1px 10px rgba(0, 0, 0, .45); }
 .vn:hover { color: var(--accent); }
 .vt { flex: 1; min-width: 0; }
 .vt p { margin: 0 0 6px; }
+.verse.src-orig, .verse.src-older { border-radius: 4px; padding: 4px 6px 2px 0; }
+.verse.src-orig { box-shadow: inset 3px 0 0 var(--src-orig); background: color-mix(in srgb, var(--src-orig) 9%, transparent); }
+.verse.src-older { box-shadow: inset 3px 0 0 var(--src-older); background: color-mix(in srgb, var(--src-older) 7%, transparent); }
+.qumran [dir="rtl"] { font-family: var(--hebrew); font-size: 18px; }
+.qumran .rec { color: var(--muted); }
+.srcsum { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.srcmark { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.srcmark.src-orig { background: var(--src-orig); }
+.srcmark.src-older { background: var(--src-older); }
 .verse.flash .vt { animation: flash 2s ease-out; }
 @keyframes flash { from { background: var(--sel); } to { background: transparent; } }
 

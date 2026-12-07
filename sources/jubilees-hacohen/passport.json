@@ -1,0 +1,320 @@
+{
+  "id": "jubilees-hacohen",
+  "title": "Ran HaCohen — эфиопская Книга Юбилеев по изданию VanderKam 1989 (сайт tau.ac.il/~hacohen)",
+  "role": "Базовый текст Книги Юбилеев — решение пользователя 06.12.2026 (основа — VanderKam 1989)",
+  "language": "gez, en",
+  "witness": "James C. VanderKam, The Book of Jubilees (CSCO 510–511), Leuven 1989: эфиопский критический текст без аппарата и английский перевод, набор Ran HaCohen, по главе на страницу",
+  "license": "InformationVdK.html: «The digital version (without the extensive apparatus and notes) was posted by The Open Siddur Project … under Fair Use Right …, and it is placed here with Prof. VanderKam's blessing.» (подпись Ran HaCohen, October 2022). Отдельной открытой лицензии на сайте нет.",
+  "attribution": "Набор: Ran HaCohen (Tel Aviv University); издание: James C. VanderKam, The Book of Jubilees (CSCO 510–511), Leuven 1989.",
+  "origin": "https://www.tau.ac.il/~hacohen/Biblia.html",
+  "version": "страницы скачаны 2026-12-06; сверка — по sha256 в паспорте",
+  "note": "Заменяет Beta maṣāḥǝft LIT1697Jubilees (редакция Ran): там с 1:20 от многих стихов осталась только первая строка, ~5800 слов из 25 600 потеряны (найдено Gemini 138, проверено Opus 06.12).",
+  "files": [
+    {
+      "name": "InformationVdK.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/InformationVdK.html",
+      "bytes": 4057,
+      "sha256": "20723d82fac6a47984aa72902e34cf81ca04ef676388a9a1f8dc642261d77450"
+    },
+    {
+      "name": "jubil-01.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%201.html",
+      "bytes": 54527,
+      "sha256": "26c66b4dd09ed0a886faa49852ef6699f35e289096b70c5fd8a233927b06bc35"
+    },
+    {
+      "name": "jubil-02.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%202.html",
+      "bytes": 58949,
+      "sha256": "1bccd3dda96c2b1f705030c0187c4d876dffd881f19bc5248ed932864194535e"
+    },
+    {
+      "name": "jubil-03.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%203.html",
+      "bytes": 54491,
+      "sha256": "c707cefcf24c123cd6d2e50c251526cec63ec2e1a1e3560594b7603a07599cfd"
+    },
+    {
+      "name": "jubil-04.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%204.html",
+      "bytes": 58967,
+      "sha256": "69d13b0273534d739d94451b8c06300abd7b92bd197bc6b0c48eeb77b9a4cffc"
+    },
+    {
+      "name": "jubil-05.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%205.html",
+      "bytes": 50163,
+      "sha256": "5ab32697632866dce5e4a24263a7842fa30a859c65c5f4b7a6fb59dac0e7e961"
+    },
+    {
+      "name": "jubil-06.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%206.html",
+      "bytes": 64632,
+      "sha256": "b3836df8cb9dda25bfb7574b641bf9ca2df26c4ac857f0e91158e3559f3b3bd6"
+    },
+    {
+      "name": "jubil-07.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%207.html",
+      "bytes": 59819,
+      "sha256": "0b10937b59d566798e2326f581c0e8f8ef3dc29aec9e9bd743e3f4b4bf43f216"
+    },
+    {
+      "name": "jubil-08.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%208.html",
+      "bytes": 55888,
+      "sha256": "4241c6b0fb5b9854667faf1d1428489a8a7d636aad19162e9fd6d8447647ceb8"
+    },
+    {
+      "name": "jubil-09.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%209.html",
+      "bytes": 24450,
+      "sha256": "18e4042d98fe387e910b3173a67bd44eb5bfe4414a27b8c70f27bbe63841e99e"
+    },
+    {
+      "name": "jubil-10.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2010.html",
+      "bytes": 56011,
+      "sha256": "022a529ec9f6aff6b7d8f85f44ecdd45221747ff0b35a3f9ed0b23cd0585b5f2"
+    },
+    {
+      "name": "jubil-11.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2011.html",
+      "bytes": 42843,
+      "sha256": "beafca852b7c7ecfea604b9527475a3e706c06a75a1ee028787b64bb1677fcf0"
+    },
+    {
+      "name": "jubil-12.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2012.html",
+      "bytes": 47230,
+      "sha256": "6d6f42f53025d3f0383396cd6af81194df658fc9b181f69dbd762674513f492f"
+    },
+    {
+      "name": "jubil-13.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2013.html",
+      "bytes": 44935,
+      "sha256": "c2f25406b84a4ae4bb3d57b591fa7a4958da2c66385f5b7a8e69ef904ea744ff"
+    },
+    {
+      "name": "jubil-14.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2014.html",
+      "bytes": 33015,
+      "sha256": "7453f46e9ddda43f9f1bc17ea17302ba1e234095270a5c3daed5a5e75576e4e6"
+    },
+    {
+      "name": "jubil-15.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2015.html",
+      "bytes": 51516,
+      "sha256": "2459ab2f2d144c3ee6ae8f396fa4f9bd249b80cbd583a456acbb2f978f533e0e"
+    },
+    {
+      "name": "jubil-16.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2016.html",
+      "bytes": 46615,
+      "sha256": "6f62b5acf308ef005a15667361edbfd33374afffda467199e26d8993f9248554"
+    },
+    {
+      "name": "jubil-17.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2017.html",
+      "bytes": 30208,
+      "sha256": "622de51c5ec4bad83cc475d3e6c15fc313eda01e19f2fc978f64a29632740c35"
+    },
+    {
+      "name": "jubil-18.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2018.html",
+      "bytes": 28296,
+      "sha256": "d8eb29b969643e9a0b13ae50ed30ae260cc5cca71f56d52329533c20cbebfc4c"
+    },
+    {
+      "name": "jubil-19.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2019.html",
+      "bytes": 44024,
+      "sha256": "84bf9fa795dad491c6b6c1fa2db7ea82ef6bf9a45a969aded3f92395123232e4"
+    },
+    {
+      "name": "jubil-20.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2020.html",
+      "bytes": 23234,
+      "sha256": "e8728ca12a505959f95b13b518e42b93325f194291c26b964eb4b839ec2b0509"
+    },
+    {
+      "name": "jubil-21.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2021.html",
+      "bytes": 41483,
+      "sha256": "0710a0b9621bbce5f5443cea85dede7e6a9f89275ac9727e1858e67c0920d447"
+    },
+    {
+      "name": "jubil-22.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2022.html",
+      "bytes": 50155,
+      "sha256": "bd8a006418e076e66bee8943e1a5b6171f9117029c5eafc12c73b6ca8e62a8eb"
+    },
+    {
+      "name": "jubil-23.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2023.html",
+      "bytes": 56009,
+      "sha256": "81c6994a37312f8de3e2a3ce85792639cb4f99dc747864977c31afdd676678ab"
+    },
+    {
+      "name": "jubil-24.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2024.html",
+      "bytes": 51195,
+      "sha256": "856a5b247bf1ff06fbbfa49af94d9f682dd6fe8a5ff5648c96831c27da6164f4"
+    },
+    {
+      "name": "jubil-25.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2025.html",
+      "bytes": 35438,
+      "sha256": "028cdfd703dd4243d3bf3b624c9c34aed7d2455c459df9509abf64e632399713"
+    },
+    {
+      "name": "jubil-26.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2026.html",
+      "bytes": 50543,
+      "sha256": "e6f6c8f17ec52cab754ee5221c03686d502f0ef82870867940ddb0251d39ea9e"
+    },
+    {
+      "name": "jubil-27.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2027.html",
+      "bytes": 41586,
+      "sha256": "f92f001219e93b773c4920f804cb6f1a58e80cd0f6270023df2e4ce346f9b5de"
+    },
+    {
+      "name": "jubil-28.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2028.html",
+      "bytes": 49835,
+      "sha256": "53c2e4b93b8e5f9dcfa002f6f9e53aaaf9df9dce149bdc7124bacaeba9e493ba"
+    },
+    {
+      "name": "jubil-29.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2029.html",
+      "bytes": 32097,
+      "sha256": "407a704ce3a8c4388b6006ffa9e8e627e2c2b704980f2af97e23b9cb732a596a"
+    },
+    {
+      "name": "jubil-30.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2030.html",
+      "bytes": 44272,
+      "sha256": "1f13dbcfab3a615f547d38dce5ea717d426c7ddccd3b6182fa3ae4e1189ca4fc"
+    },
+    {
+      "name": "jubil-31.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2031.html",
+      "bytes": 54355,
+      "sha256": "819d0804e7a77dc7f33a5a9130edbc810de229afbada4ddc7cc2880c5f913e03"
+    },
+    {
+      "name": "jubil-32.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2032.html",
+      "bytes": 52700,
+      "sha256": "61bbdd5cadb914e0a113cf96683a7e94ea857521e77fae55bd0f94d4375fbfc0"
+    },
+    {
+      "name": "jubil-33.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2033.html",
+      "bytes": 38243,
+      "sha256": "fe2fcaaab405f09c3509c3f3f5fee41f9fa01c37f14e192644f5d3ab8f6e4d34"
+    },
+    {
+      "name": "jubil-34.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2034.html",
+      "bytes": 36870,
+      "sha256": "7926b51683fe60d53d614e3eff5024202ee5106c1654a54d5a83c05ec338739a"
+    },
+    {
+      "name": "jubil-35.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2035.html",
+      "bytes": 47292,
+      "sha256": "fd49e62c7090814770525e48756c9cf29c26f16aba8a58367721cec5feebbeaf"
+    },
+    {
+      "name": "jubil-36.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2036.html",
+      "bytes": 39470,
+      "sha256": "6ebad577eccc37dcd3bff6e3f5d2c25e4e2df175f08eb6a04c64306e8d9c1056"
+    },
+    {
+      "name": "jubil-37.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2037.html",
+      "bytes": 42428,
+      "sha256": "5337b52603c8f0f8bc7d78075b60359b958a15f820fa23a250e804dc9b01da2e"
+    },
+    {
+      "name": "jubil-38.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2038.html",
+      "bytes": 29492,
+      "sha256": "8c3141170a242e7d165058e7a150dbf9570b74dfb5993eeca5db13acc9ff34dc"
+    },
+    {
+      "name": "jubil-39.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2039.html",
+      "bytes": 27612,
+      "sha256": "2aea9a3cf22065756230b856cd4b816a143d9bc5e90fdf411ccf063e4ccb1d22"
+    },
+    {
+      "name": "jubil-40.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2040.html",
+      "bytes": 22870,
+      "sha256": "ff28c1448f4bb4eeca4c53733097d4a043aa79aaab3f9b265a71a2d51753db17"
+    },
+    {
+      "name": "jubil-41.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2041.html",
+      "bytes": 41526,
+      "sha256": "b03b4b171fc91c89471efa7ad99a9ea6339921129a14305ee55e9117b6332ba6"
+    },
+    {
+      "name": "jubil-42.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2042.html",
+      "bytes": 35552,
+      "sha256": "7f04803169c0c7627648e1c0f9c47ab27105855bf3504799bc1be6118f0ffd74"
+    },
+    {
+      "name": "jubil-43.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2043.html",
+      "bytes": 34979,
+      "sha256": "98c3dbb5d14e1116b3c9c072b92994a6c89b0c15260702f8389918db0ea22e8b"
+    },
+    {
+      "name": "jubil-44.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2044.html",
+      "bytes": 46221,
+      "sha256": "c7232328fb970cb53bb2b433775833344928462ca4c3c2afb69484162a0ab1d4"
+    },
+    {
+      "name": "jubil-45.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2045.html",
+      "bytes": 26485,
+      "sha256": "042dd5643d6a4ffc52eee639d4483e73b6e8718f2a43f7e724f4a2bcbd3372fa"
+    },
+    {
+      "name": "jubil-46.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2046.html",
+      "bytes": 25599,
+      "sha256": "7a61db9d08bda35e489c950bf6defb7186f66290ff5a670a5b427fcf1fa77ea7"
+    },
+    {
+      "name": "jubil-47.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2047.html",
+      "bytes": 17947,
+      "sha256": "17ae6668a6ca55532d3533cf885d1787f2a4f4123e43fd174d28ef27b8fcc295"
+    },
+    {
+      "name": "jubil-48.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2048.html",
+      "bytes": 31279,
+      "sha256": "c15775c71580c503e5c049dedcc1ebe2fe2ca81847ef695a23f3148fef4e8c11"
+    },
+    {
+      "name": "jubil-49.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2049.html",
+      "bytes": 43406,
+      "sha256": "c751b47095a7dd4e97ee528f84d70fd1bc0086cb94c1a26867a2472d916d988a"
+    },
+    {
+      "name": "jubil-50.html",
+      "url": "https://www.tau.ac.il/~hacohen/Jubil/Jubil%2050.html",
+      "bytes": 26671,
+      "sha256": "6b08621aaa3a77399b92d0a2d7bcec9559894759ad7ceb1b1a094054f47f637c"
+    }
+  ]
+}

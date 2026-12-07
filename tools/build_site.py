@@ -47,19 +47,20 @@ def main():
     (SITE / "sw.js").write_text(sw, "utf-8")
 
     dump(SITE / "data" / "books.json",
-         {"books": d.books, "enoch": d.enoch_books, "prepared": server.prepared_chapters()})
+         {"books": d.books, "enoch": d.enoch_books, "jubilees": d.jubilees_books,
+          "prepared": server.prepared_chapters()})
 
     chapters = 0
     geez_keys = set()
-    catalogs = list(d.books) + list(d.enoch_books)
+    catalogs = list(d.books) + list(d.enoch_books) + list(d.jubilees_books)
     for b in catalogs:
-        for n in range(1, b["chapters"] + 1):
+        for n in range(0 if b.get("prologue") else 1, b["chapters"] + 1):  # 0 — вступление (Юбилеи)
             ch = d.chapter(b["id"], n)
             if ch is None:
                 continue
             for k in ("userDecisions", "notes"):
                 ch.pop(k)
-            if b["id"] == "1En":
+            if b["id"] in server.GEEZ_BOOKS:
                 for verse in ch["verses"]:
                     for word in verse.get("words", []):
                         for seg in word.get("segs") or []:

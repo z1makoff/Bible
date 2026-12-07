@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/build_corpus.py
+      - run: python tools/build_enoch.py
+      - run: python tools/build_jubilees.py
       - run: python tools/build_site.py
       - uses: actions/upload-pages-artifact@v3
         with:

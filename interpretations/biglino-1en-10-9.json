@@ -26,10 +26,10 @@
   },
   {
    "claim": "Это возможное чтение союзов, о которых он говорит в статье о Nefilim.",
-   "grade": "plausible",
+   "grade": "compatible",
    "for": [],
    "against": [],
-   "note": "«Un’ulteriore possibile interpretazione potrebbe indicare» — его модальность, строка 1266. К 1 Енох 15:11 он эту фразу не относит."
+   "note": "«Un’ulteriore possibile interpretazione potrebbe indicare» — его модальность, строка 1266. К 1 Енох 15:11 он эту фразу не относит. Оценка относится к модальности автора, а не к тексту 10:9: стих этому не мешает и на это не указывает."
   }
  ],
  "history": [
@@ -52,6 +52,11 @@
    "date": "2026-12-04",
    "by": "claude",
    "change": "Opus: уточнено по статье Дильмана 1382 — reprobatus заглавное значение п.1, Hen. 10,9 приведён при adulterinus"
+  },
+  {
+   "date": "2026-12-06",
+   "by": "claude",
+   "change": "«Это возможное чтение союзов…»: оценка plausible → compatible — пункт — оговорка автора, а не тезис о тексте 10:9; текст ей не мешает и не указывает на неё (замечание Gemini 136)"
   }
  ]
 }

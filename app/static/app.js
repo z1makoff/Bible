@@ -12,6 +12,13 @@ const KIND = { word: "слово", name: "имя собственное", divine
 const NO_SPACE_BEFORE = new Set([".", ",", ";", ":", "!", "?", "»", "“", "›", ")", "…"]);
 const NO_SPACE_AFTER = new Set(["«", "„", "‹", "("]);
 
+// Книги, целиком дошедшие только на геэзе: свой трактат на столе, свой адрес, слой геэза вместо еврейского.
+const GEEZ_BOOKS = {
+  "1En": { route: "enoch", tract: "enoch", title: "Книга Еноха", build: "build_enoch.py" },
+  Jub: { route: "jubilees", tract: "jub", title: "Книга Юбилеев", build: "build_jubilees.py",
+    base: "текст на геэзе по критическому изданию VanderKam 1989 (набор Ran HaCohen, Beta maṣāḥǝft)" },
+};
+
 const state = { books: [], byId: {}, prepared: {}, progress: {}, settings: {}, chapter: null, selected: null, returnTo: null };
 const $ = (sel) => document.querySelector(sel);
 
@@ -40,11 +47,21 @@ function times(n) {
 function refLabel(ref) {
   const [b, c, v] = ref.split(".");
   const name = state.byId[b]?.name || b;
+  if (c === "0" && state.byId[b]?.prologue) return v ? `${name}, вступление ${v}` : `${name}, вступление`;
   return v ? `${name} ${c}:${v}` : `${name} ${c}`;
 }
 
 function hashBook(book) {
-  return book === "1En" ? "enoch" : book;
+  return GEEZ_BOOKS[book]?.route || book;
+}
+
+// Номер первой главы: 0, если у книги есть вступление (Юбилеи).
+function firstChapter(book) {
+  return state.byId[book]?.prologue ? 0 : 1;
+}
+
+function chapterLabel(book, c) {
+  return c === 0 && state.byId[book]?.prologue ? "Вступление" : String(c);
 }
 
 function refLink(ref) {
@@ -76,7 +93,7 @@ function preparedSpan(book) {
 // Трактаты на столе. Открытый трактат помнится в state.tract: возвращаясь на стол,
 // он анимацией закрывается.
 function deskTracts() {
-  const done = Object.entries(state.prepared).reduce((n, [id, chs]) => n + (id === "1En" ? 0 : Object.keys(chs).length), 0);
+  const done = Object.entries(state.prepared).reduce((n, [id, chs]) => n + (GEEZ_BOOKS[id] ? 0 : Object.keys(chs).length), 0);
   const read = Object.keys(state.progress).length;
   const last = state.settings.last;
   let cont = null;
@@ -85,12 +102,14 @@ function deskTracts() {
     cont = { label: `Продолжить: ${refLabel(last)}`, href: `#/${hashBook(b)}/${c}${v ? "/" + v : ""}` };
   }
   const enochSpan = preparedSpan("1En");
+  const jubSpan = preparedSpan("Jub");
   return [
     { id: "ot", title: "Танах", sub: "Ветхий Завет", kind: "codex", href: "#/ot",
       info: [`подготовлено глав: ${done}`, read ? `прочитано: ${read}` : ""].filter(Boolean).join(" · "), cont },
     { id: "enoch", title: "Книга Еноха", sub: "1 Енох", kind: "scroll", href: "#/enoch",
       info: enochSpan ? `главы ${enochSpan}` : "перевод не начат" },
-    { id: "jub", title: "Юбилеи", sub: "позже", kind: "codex", later: true, info: "позже" },
+    { id: "jub", title: "Юбилеи", sub: "Книга Юбилеев", kind: "codex", href: "#/jubilees",
+      info: jubSpan ? `главы ${jubSpan}` : "перевод не начат" },
   ];
 }
 
@@ -131,13 +150,9 @@ function enterTract(tract, showLink) {
   }
   state.tract = tract;
   const link = $("#tractLink");
-  if (tract === "enoch") {
-    link.href = "#/enoch";
-    link.textContent = "Книга Еноха";
-  } else {
-    link.href = "#/ot";
-    link.textContent = "Ветхий Завет";
-  }
+  const geez = Object.values(GEEZ_BOOKS).find((g) => g.tract === tract);
+  link.href = geez ? `#/${geez.route}` : "#/ot";
+  link.textContent = geez ? geez.title : "Ветхий Завет";
   link.hidden = !showLink;
   return fromDesk;
 }
@@ -147,22 +162,24 @@ function layerLabel(id, visible) {
   if (label) label.hidden = !visible;
 }
 
-function showLayers(enoch, hasGreek) {
-  layerLabel("showHebrew", !enoch);
-  layerLabel("showSynodal", !enoch);
-  layerLabel("showGeez", enoch);
-  layerLabel("showSmirnov", enoch);
-  layerLabel("showGreek", enoch && hasGreek);
+function showLayers(geez, hasSmirnov, hasGreek) {
+  layerLabel("showHebrew", !geez);
+  layerLabel("showSynodal", !geez);
+  layerLabel("showGeez", geez);
+  layerLabel("showSmirnov", geez && hasSmirnov);
+  layerLabel("showGreek", geez && hasGreek);
+  layerLabel("showSources", geez);
 }
 
-function renderEnochMissing() {
-  enterTract("enoch", false);
+function renderGeezMissing(book) {
+  const g = GEEZ_BOOKS[book];
+  enterTract(g.tract, false);
   $("#where").hidden = true;
   $("#toggles").hidden = true;
   closeCard();
-  $("#main").innerHTML = `<section class="library"><h1>Книга Еноха</h1>
-    <p class="hint">Корпус ещё не собран. Сначала python tools/build_enoch.py.</p></section>`;
-  document.title = "Книга Еноха";
+  $("#main").innerHTML = `<section class="library"><h1>${esc(g.title)}</h1>
+    <p class="hint">Корпус ещё не собран. Сначала python tools/${esc(g.build)}.</p></section>`;
+  document.title = g.title;
 }
 
 // ---------- библиотека ----------
@@ -238,20 +255,20 @@ async function importData(f) {
 
 function renderBook(id) {
   const b = state.byId[id];
-  const enoch = id === "1En";
-  const fromDesk = enterTract(enoch ? "enoch" : "ot", !enoch);
+  const geez = GEEZ_BOOKS[id];
+  const fromDesk = enterTract(geez ? geez.tract : "ot", !geez);
   $("#where").hidden = true;
   $("#toggles").hidden = true;
   closeCard();
   if (!fromDesk) animateMain("view-fade");
-  const title = enoch ? "Книга Еноха" : b.name;
-  const route = enoch ? "enoch" : id;
+  const title = geez ? geez.title : b.name;
+  const route = hashBook(id);
   let html = `<section class="library"><h1>${esc(title)}</h1><div class="chapters">`;
-  for (let c = 1; c <= b.chapters; c++) {
+  for (let c = firstChapter(id); c <= b.chapters; c++) {
     const st = (state.prepared[id] || {})[c];
     const rd = state.progress[`${id}.${c}`];
     const hint = [st ? STATUS[st] : "не подготовлена", rd ? `прочитана ${dateRu(rd.date)}` : ""].filter(Boolean).join(", ");
-    html += `<a class="ch${st ? " has" : ""}${rd ? " read" : ""}" href="#/${route}/${c}" title="${hint}">${c}</a>`;
+    html += `<a class="ch${c === 0 ? " prologue" : ""}${st ? " has" : ""}${rd ? " read" : ""}" href="#/${route}/${c}" title="${hint}">${esc(chapterLabel(id, c))}</a>`;
   }
   $("#main").innerHTML = html + `</div><p class="hint">Выделены подготовленные главы; ✓ — прочитанные вами.</p></section>`;
   document.title = title;
@@ -261,12 +278,12 @@ function renderBook(id) {
 
 async function openChapter(book, chapter, verse, lookup = false) {
   const b = state.byId[book];
-  const enoch = book === "1En";
-  if (!b || chapter < 1 || chapter > b.chapters) return enoch ? renderBook("1En") : renderLibrary();
+  const geez = GEEZ_BOOKS[book];
+  if (!b || chapter < firstChapter(book) || chapter > b.chapters) return geez ? renderBook(book) : renderLibrary();
   const prevCh = state.chapter;
   const data = await api(`/api/chapter/${book}/${chapter}`);
   state.chapter = data;
-  const fromDesk = enterTract(enoch ? "enoch" : "ot", true);
+  const fromDesk = enterTract(geez ? geez.tract : "ot", true);
   if (!fromDesk) {
     const dir = state.navDir || (prevCh && prevCh.book === book && prevCh.chapter !== chapter ? (chapter > prevCh.chapter ? "turn-next" : "turn-prev") : "view-fade");
     animateMain(dir);
@@ -274,12 +291,12 @@ async function openChapter(book, chapter, verse, lookup = false) {
   state.navDir = null;
   $("#where").hidden = false;
   $("#toggles").hidden = false;
-  const back = enoch ? "enoch" : book;
-  $("#bookName").innerHTML = `<a href="#/${back}">${esc(b.name)}</a>`;
+  $("#bookName").innerHTML = `<a href="#/${hashBook(book)}">${esc(b.name)}</a>`;
   const sel = $("#chapterSelect");
-  sel.innerHTML = Array.from({ length: b.chapters }, (_, i) =>
-    `<option value="${i + 1}"${i + 1 === chapter ? " selected" : ""}>${i + 1}</option>`).join("");
-  document.title = `${b.name} ${chapter}`;
+  const first = firstChapter(book);
+  sel.innerHTML = Array.from({ length: b.chapters - first + 1 }, (_, i) => i + first).map((c) =>
+    `<option value="${c}"${c === chapter ? " selected" : ""}>${esc(chapterLabel(book, c))}</option>`).join("");
+  document.title = chapter === 0 ? refLabel(`${book}.0`) : `${b.name} ${chapter}`;
   renderChapter();
   if (verse) {
     const el = document.getElementById(`v${verse}`);
@@ -365,6 +382,61 @@ function renderGreek(v) {
   }).join("");
 }
 
+// ---------- первоисточник (решение пользователя 06.12.2026) ----------
+// Текст Еноха и Юбилеев целиком дошёл только на геэзе (перевод с перевода). Кнопка «Первоисточник»
+// выделяет стихи, для которых сохранился более древний текст: orig — на языке подлинника
+// (кумранский арамейский или еврейский), older — перевод старше эфиопского (греческий, латинский).
+// Поля стиха: grc, arc (1 Енох), heb / lat (Юбилеи; build_jubilees.py, 06.12.2026).
+const SRC_LEVEL = { orig: "текст на языке подлинника", older: "перевод старше эфиопского" };
+
+function verseWitnesses(v) {
+  const out = [];
+  if ((v.arc || []).length) out.push({ level: "orig", name: "арамейский подлинник (Кумран)" });
+  if ((v.heb || []).length) out.push({ level: "orig", name: "еврейский подлинник (Кумран)" });
+  if ((v.grc || []).some((r) => /[Ͱ-Ͽἀ-῿]/.test(r.text))) out.push({ level: "older", name: "греческий перевод" });
+  if ((v.lat || []).length) out.push({ level: "older", name: "латинский перевод" });
+  return out;
+}
+
+// Строки Кумрана: arc — арамейский (1 Енох), heb — еврейский (Юбилеи); [ ] — восстановлено издателем, серым.
+function renderQumran(v) {
+  return [["arc", "arc"], ["heb", "he"]].flatMap(([field, lang]) => (v[field] || []).map((a) => {
+    const text = esc(a.text).replace(/^[^\[\]]*\]|\[[^\[\]]*\]?/g, (m) => `<span class="rec" title="Восстановлено издателем, на коже этого нет">${m}</span>`);
+    return `<p class="syn qumran"><span class="synref">${esc(`${a.scroll} ${String(a.fragment).replace(/^f/, "")} ${a.line}`)} · привязка ${esc(a.confidence)}</span> <span lang="${lang}" dir="rtl">${text}</span></p>`;
+  })).join("");
+}
+
+// Латинский перевод стиха (Юбилеи): строка или {text}. Текст — как у Charles 1895, знаки издателя (* [ ] …) не сверены.
+function renderLatin(v) {
+  return (v.lat || []).map((r) => `<p class="syn lat"><span class="synref">Латинский перевод (Charles 1895); знаки издателя не сверены</span> <span lang="la">${esc(typeof r === "string" ? r : r.text)}</span></p>`).join("");
+}
+
+function verseRanges(ns) {
+  const out = [];
+  for (const n of ns) {
+    const last = out[out.length - 1];
+    if (last && n === last[1] + 1) last[1] = n; else out.push([n, n]);
+  }
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
+}
+
+function sourcesSummary(ch) {
+  const by = new Map();
+  for (const v of ch.verses) {
+    for (const w of verseWitnesses(v)) {
+      if (!by.has(w.name)) by.set(w.name, { level: w.level, ns: [] });
+      by.get(w.name).ns.push(v.n);
+    }
+  }
+  const pending = GEEZ_BOOKS[ch.book]?.sourcesPending;
+  if (!by.size) return `<p class="srcsum">${esc(pending || "Древнее эфиопского у этой главы ничего не сохранилось.")}</p>`;
+  const parts = [...by].sort((a, b) => (a[1].level === b[1].level ? 0 : a[1].level === "orig" ? -1 : 1))
+    .map(([name, x]) => `<span class="srcmark src-${x.level}"></span>${esc(name)} — ${x.ns.length === ch.verses.length ? "вся глава" : "стихи " + verseRanges(x.ns)}`);
+  const covered = new Set([...by.values()].flatMap((x) => x.ns)).size;
+  const rest = covered < ch.verses.length ? " Остальные стихи — только эфиопский текст." : "";
+  return `<p class="srcsum">Сохранилось древнее эфиопского: ${parts.join("; ")}.${rest}</p>`;
+}
+
 function synText(text) {
   return esc(text).replace(/\[[^\[\]]*\]/g, (m) =>
     `<span class="synadd" title="Добавлено к еврейскому тексту, обычно из греческого перевода">${m}</span>`);
@@ -391,45 +463,57 @@ function renderSynOnly(v) {
 function renderChapter() {
   const ch = state.chapter;
   const b = state.byId[ch.book];
-  const enoch = ch.book === "1En";
+  const geez = GEEZ_BOOKS[ch.book];
   const tr = ch.translation;
   const tvs = translatedVerses();
-  const hasGreek = enoch && ch.verses.some((v) => (v.grc || []).length);
-  const showHe = !enoch && (state.settings.showHebrew || !tr);
-  const showSyn = !enoch && (state.settings.showSynodal || !tr);
-  const showGe = enoch && (state.settings.showGeez || !tr);
-  const showSm = enoch && (state.settings.showSmirnov || !tr);
-  const showGr = enoch && hasGreek && (state.settings.showGreek || !tr);
-  showLayers(enoch, hasGreek);
-  if (enoch) {
+  const hasSmirnov = !!geez && ch.verses.some((v) => (v.smirnov || []).length);
+  const hasGreek = !!geez && ch.verses.some((v) => (v.grc || []).length);
+  const showHe = !geez && (state.settings.showHebrew || !tr);
+  const showSyn = !geez && (state.settings.showSynodal || !tr);
+  const showGe = geez && (state.settings.showGeez || !tr);
+  const showSm = hasSmirnov && (state.settings.showSmirnov || !tr);
+  const showGr = hasGreek && (state.settings.showGreek || !tr);
+  const showSrc = geez && !!state.settings.showSources;
+  showLayers(!!geez, hasSmirnov, hasGreek);
+  if (geez) {
     $("#showGeez").checked = !!state.settings.showGeez;
     $("#showSmirnov").checked = !!state.settings.showSmirnov;
     $("#showGreek").checked = !!state.settings.showGreek;
+    $("#showSources").checked = !!state.settings.showSources;
   } else {
     $("#showHebrew").checked = !!state.settings.showHebrew;
     $("#showSynodal").checked = !!state.settings.showSynodal;
   }
-  const route = enoch ? "enoch" : ch.book;
-  let html = `<article class="chapter"><h1>${esc(b.name)} ${ch.chapter}</h1>`;
-  if (!tr) {
-    html += enoch
-      ? `<p class="status">Глава ещё не подготовлена. Показаны геэз и Смирнов${hasGreek ? " и греческий" : ""}; слова геэза можно нажимать.</p>`
+  const route = hashBook(ch.book);
+  const heading = ch.chapter === 0 ? refLabel(`${ch.book}.0`) : `${b.name} ${ch.chapter}`;
+  let html = `<article class="chapter"><h1>${esc(heading)}</h1>`;
+  if (!tr && geez?.base && !preparedSpan(ch.book)) {
+    html += `<p class="status">Русского перевода этой книги ещё нет. Показан ${esc(geez.base)}; слова геэза можно нажимать.</p>`;
+  } else if (!tr) {
+    const shown = ["геэз", hasSmirnov && "Смирнов", hasGreek && "греческий"].filter(Boolean);
+    html += geez
+      ? `<p class="status">Глава ещё не подготовлена. Показан${shown.length > 1 ? "ы" : ""} ${shown.join(" и ")}; слова геэза можно нажимать.</p>`
       : `<p class="status">Глава ещё не подготовлена. Показаны еврейский текст и Синодальный; слова в еврейском можно нажимать.</p>`;
   } else {
     html += `<p class="status">${esc(STATUS[tr.status] || tr.status)} · правила ${esc(tr.rules)}</p>`;
   }
+  if (showSrc) html += sourcesSummary(ch);
   html += readButton(ch);
   for (const v of ch.verses) {
     const tv = tvs[v.n];
-    html += `<section class="verse${v.break ? " brk-" + v.break : ""}" id="v${v.n}">`;
+    const wit = showSrc ? verseWitnesses(v) : [];
+    const srcCls = wit.length ? ` src-${wit.some((w) => w.level === "orig") ? "orig" : "older"}` : "";
+    const srcTitle = wit.length ? ` title="${esc("Сохранилось: " + wit.map((w) => `${w.name} — ${SRC_LEVEL[w.level]}`).join("; "))}"` : "";
+    html += `<section class="verse${v.break ? " brk-" + v.break : ""}${srcCls}" id="v${v.n}"${srcTitle}>`;
     html += `<a class="vn" href="#/${route}/${ch.chapter}/${v.n}" title="Запомнить место">${v.n}</a>`;
     html += `<div class="vt">`;
     if (tv) html += renderRussian(v, tv);
     else if (tr) html += `<p class="ru pending">Стих ещё не подготовлен.</p>`;
-    if (enoch) {
+    if (geez) {
       if (showGe || (tr && !tv)) html += renderGeez(v);
-      if (showSm || (tr && !tv)) html += renderSmirnov(v);
+      if (showSm || (hasSmirnov && tr && !tv)) html += renderSmirnov(v);
       if (showGr || (hasGreek && tr && !tv)) html += renderGreek(v);
+      if (showSrc) html += renderQumran(v) + renderLatin(v);
     } else {
       if (showHe || (tr && !tv)) html += renderHebrew(v);
       if (showSyn || (tr && !tv)) html += renderSynodal(v);
@@ -438,9 +522,10 @@ function renderChapter() {
     html += `</div></section>`;
   }
   const n = ch.chapter;
+  const navLabel = (c) => (chapterLabel(ch.book, c) === String(c) ? `Глава ${c}` : chapterLabel(ch.book, c));
   html += `<div class="read-end">${readButton(ch)}</div>`;
-  html += `<nav class="bottom">${n > 1 ? `<a href="#/${route}/${n - 1}">‹ Глава ${n - 1}</a>` : "<span></span>"}`;
-  html += n < b.chapters ? `<a href="#/${route}/${n + 1}">Глава ${n + 1} ›</a>` : "<span></span>";
+  html += `<nav class="bottom">${n > firstChapter(ch.book) ? `<a href="#/${route}/${n - 1}">‹ ${navLabel(n - 1)}</a>` : "<span></span>"}`;
+  html += n < b.chapters ? `<a href="#/${route}/${n + 1}">${navLabel(n + 1)} ›</a>` : "<span></span>";
   $("#main").innerHTML = html + `</nav></article>`;
   if (state.selected) highlight(state.selected.wid);
 }
@@ -482,7 +567,7 @@ function findWord(wid) {
 }
 
 function contentLemmas(w) {
-  return w.segs.filter((s) => s.lemma).map((s) => s.lemma);
+  return (w.segs || []).filter((s) => s.lemma).map((s) => s.lemma);
 }
 
 function highlight(wid) {
@@ -635,19 +720,19 @@ async function openCard(wid) {
   if (sel && matchMedia("(max-width: 600px)").matches) {  // на телефоне карточка снизу: слово — над ней
     window.scrollBy(0, sel.getBoundingClientRect().top - $(".bar").offsetHeight - 16);
   }
-  const enoch = state.chapter.book === "1En";
-  const grammar = enoch
+  const geez = !!GEEZ_BOOKS[state.chapter.book];  // 1 Енох, Юбилеи
+  const grammar = geez
     ? `<li>${esc(w.gram || "разбор не записан")}</li>`
     : w.segs.map((s) => `<li><span class="he-inline" lang="he">${esc(s.t.replace(/[֑-֯]/g, ""))}</span> — ${esc(MORPH.segment(s.morph, w.lang))}</li>`).join("");
   const keys = contentLemmas(w);
   const lexes = await Promise.all(keys.map((k) => api(`/api/lexeme/${k}?ref=${encodeURIComponent(v.ref)}`).catch(() => null)));
-  const alts = enoch && w.alts?.length
+  const alts = geez && w.alts?.length
     ? await Promise.all(w.alts.map((k) => api(`/api/lexeme/${k}?ref=${encodeURIComponent(v.ref)}`).catch(() => null)))
     : [];
   let html = `<button class="close" title="Закрыть (Esc)" aria-label="Закрыть">×</button>
-    <p class="word${enoch ? " gez" : ""}" ${enoch ? 'lang="gez"' : 'lang="he" dir="rtl"'}>${esc(w.text)}</p><p class="tr">${esc(w.tr)}</p>
+    <p class="word${geez ? " gez" : ""}" ${geez ? 'lang="gez"' : 'lang="he" dir="rtl"'}>${esc(w.text)}</p><p class="tr">${esc(w.tr)}</p>
     <p class="ref">${esc(refLabel(v.ref))}${w.lang === "A" ? " · арамейский" : ""}</p>`;
-  if (enoch && w.status && w.status !== "checked") {
+  if (geez && w.status && w.status !== "checked") {
     html += `<p class="note">Разметка этого слова: ${esc(w.status)}. Пока разбор не checked, перевод по нему — черновик.</p>`;
   }
   if (w.ketiv) {
@@ -656,7 +741,7 @@ async function openCard(wid) {
   }
   if (ketiv) html += `<p class="note">Это <b>чтение</b> (кере) к написанному <span lang="he">${esc(ketiv.text)}</span>.</p>`;
   html += `<h3>Грамматика</h3><ul class="grammar">${grammar}</ul>`;
-  if (enoch && w.note) html += `<details><summary>Заметка к разметке</summary><p>${esc(w.note)}</p></details>`;
+  if (geez && w.note) html += `<details><summary>Заметка к разметке</summary><p>${esc(w.note)}</p></details>`;
   if (alts.length) {
     const items = w.alts.map((k, i) => {
       const head = alts[i]?.info?.lemma || k;
@@ -756,8 +841,8 @@ function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (!parts.length) return renderDesk();
   if (parts[0] === "ot") return renderLibrary();
-  const book = parts[0] === "enoch" ? "1En" : parts[0];
-  if ((parts[0] === "enoch" || parts[0] === "1En") && !state.byId["1En"]) return renderEnochMissing();
+  const book = Object.keys(GEEZ_BOOKS).find((id) => GEEZ_BOOKS[id].route === parts[0]) || parts[0];
+  if (GEEZ_BOOKS[book] && !state.byId[book]) return renderGeezMissing(book);
   const ch = parts[1], v = parts[2];
   if (!state.byId[book]) return renderDesk();
   if (!ch) return renderBook(book);
@@ -776,7 +861,7 @@ function step(delta) {
   const ch = state.chapter;
   if (!ch || $("#where").hidden) return;
   const n = ch.chapter + delta;
-  if (n >= 1 && n <= state.byId[ch.book].chapters) {
+  if (n >= firstChapter(ch.book) && n <= state.byId[ch.book].chapters) {
     state.navDir = delta > 0 ? "turn-next" : "turn-prev";
     location.hash = `#/${hashBook(ch.book)}/${n}`;
   }
@@ -817,12 +902,13 @@ $("#showSynodal").onchange = (e) => { saveState({ showSynodal: e.target.checked 
 $("#showGeez").onchange = (e) => { saveState({ showGeez: e.target.checked }); renderChapter(); };
 $("#showSmirnov").onchange = (e) => { saveState({ showSmirnov: e.target.checked }); renderChapter(); };
 $("#showGreek").onchange = (e) => { saveState({ showGreek: e.target.checked }); renderChapter(); };
+$("#showSources").onchange = (e) => { saveState({ showSources: e.target.checked }); renderChapter(); };
 window.addEventListener("hashchange", route);
 
 (async function start() {
   const data = await api("/api/books");
   state.books = data.books;
-  state.byId = Object.fromEntries([...data.books, ...(data.enoch || [])].map((b) => [b.id, b]));
+  state.byId = Object.fromEntries([...data.books, ...(data.enoch || []), ...(data.jubilees || [])].map((b) => [b.id, b]));
   state.prepared = data.prepared;
   state.settings = data.state || {};
   state.progress = data.progress || {};

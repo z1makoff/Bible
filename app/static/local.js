@@ -97,7 +97,7 @@ const LocalApi = (() => {
     if (path === "/api/state") {
       const st = load("state", {});
       if (/^[1-3]?[A-Za-z]+\.\d+(\.\d+)?$/.test(String(body.last ?? ""))) st.last = body.last;
-      for (const k of ["showHebrew", "showSynodal", "showGeez", "showSmirnov", "showGreek"]) {
+      for (const k of ["showHebrew", "showSynodal", "showGeez", "showSmirnov", "showGreek", "showSources"]) {
         if (typeof body[k] === "boolean") st[k] = body[k];
       }
       if ("returnTo" in body) {

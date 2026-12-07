@@ -1,0 +1,5506 @@
+{
+  "chapter": 39,
+  "words": {
+    "j21032": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀደረ",
+          "lemma": "L489c335dc9224268b966aaef6e81ad2f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": ""
+    },
+    "j21033": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ያዕቆብ",
+          "lemma": "L835660aa3fea44e884677a0c18515ab0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя собственное",
+      "alts": [],
+      "note": ""
+    },
+    "j21034": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ምድረ",
+          "lemma": "L8b93b042451e4bbd8bb7de567f7a32da",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21035": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ፍልሰተ",
+          "lemma": "Lb5e1c979ce1848e1a6317ccaaea76d16",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21036": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አቡ",
+          "lemma": "L5a145d47e7774fdb9f6fb2b33c3942e1",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 4 из 4 проверенных мест, e17140"
+    },
+    "j21037": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ምድረ",
+          "lemma": "L8b93b042451e4bbd8bb7de567f7a32da",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e04105; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21038": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከናአን",
+          "lemma": "L10e03bd5d4204ab4a85620f47089a310",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя собственное",
+      "alts": [],
+      "note": ""
+    },
+    "j21039": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እለ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение, множественное",
+      "alts": [
+        "L7f88f9d1fb5c42e7ad39ba621daafec1"
+      ],
+      "note": "по Еноху: так 188 из 190 проверенных мест, e00008; в Енохе разные леммы: እለ[ዘ n=7441] ×188 (e00008); እለ[ዘ n=7442] ×2 (e02089)"
+    },
+    "j21040": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ትዝምደ",
+          "lemma": "L8bc7956e8dc94a1f981eeba076c6cd34",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ትዝምድ n=7533"
+    },
+    "j21041": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ያዕቆብ",
+          "lemma": "L835660aa3fea44e884677a0c18515ab0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя собственное",
+      "alts": [],
+      "note": ""
+    },
+    "j21042": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሰ",
+          "lemma": "L80eb340ac9f94840b3e7b858005dbf9a",
+          "prefix": null,
+          "morph": "Enc-ssa"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lbd209bef5a0e4ae0be32b9a8ec79c0cc"
+      ],
+      "note": "окончание двусмысленно; ሰ — частица n=2428, но может быть и частью основы, поэтому не auto; кандидаты: ዮሴፍ n=11076"
+    },
+    "j21043": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወልደ",
+          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, сопряжённая форма",
+      "alts": [],
+      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+    },
+    "j21044": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዐሠርቱ",
+          "lemma": "L92c9d53c44fe43a7b71a354f5a0060f0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21045": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሰብዐቱ",
+          "lemma": "L8f37a495d4b144cf81775ed07e8a53ff",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "числительное",
+      "alts": [],
+      "note": ""
+    },
+    "j21046": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዓመት",
+          "lemma": "L8424fc8ff4f3488fb28fbff3980f7e2f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 13 из 13 проверенных мест, e09348"
+    },
+    "j21047": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አውረድዎ",
+          "lemma": "Lde7750cfefad467d8f96bc06d9ca83ff",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21048": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21049": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብጽ",
+          "lemma": "L1b4c0dc5c79c4f1e8cd0476313f13ec6",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21050": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ተሣየጦ",
+          "lemma": "L07b4f3cd6de34ab8bd64ee73c13700eb",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21051": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ፋጢፋራን",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21052": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኅፅዉ",
+          "lemma": "L53d72b34147e4f808d60fcd00894efb5",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኅጽው n=4717; Дильман цитирует Kuf. 39 у статьи ኅጽው n=4717"
+    },
+    "j21053": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ፈርዖን",
+          "lemma": "L4eb26da01d0c47ed93f805d4603693a7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21054": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21055": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መብስላን",
+          "lemma": "L93ffbd80d4ff4420b4236eaaaeb9f915",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи መበስል n=3931"
+    },
+    "j21056": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሤሞ",
+          "lemma": "L91fc80e263f5447e9cabde58cdc56310",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሤመ n=1951"
+    },
+    "j21057": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21058": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዲበ",
+          "lemma": "L03c70b7d960f4653b5f5848c5fcf8bcd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 140 из 140 проверенных мест, e00060"
+    },
+    "j21059": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኵሉ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e11107; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21060": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ቤ",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ቱ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e03067; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21061": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኮነት",
+          "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21062": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በረከተ",
+          "lemma": "L4b9b4dfc2fbf4553b23412c6d8f455e9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, сопряжённая форма",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e01071; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21063": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21064": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21065": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቤተ",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e02282"
+    },
+    "j21066": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብጻዊ",
+          "lemma": "L628cc5fa1fb6417498910411c2f3bb7f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21067": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በእንተ",
+          "lemma": "L28238a9be00149149a590a1213abc558",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 52 из 52 проверенных мест, e00046"
+    },
+    "j21068": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21069": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "Ручное: ኵሉ n=5982 «весь» (Acc. ኵሎ; ኵል n=5981 только отсылка). Проверено: Jub.3.1 («and all the cattle»); остальные места этой формы по книге не читались. Источник: Gemini 145 §3 №37; сверено со статьёй словаря Дильмана и английской колонкой VanderKam (Claude Sonnet 5.5, 06.12.2026)"
+    },
+    "j21070": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ገብረ",
+          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e00714; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21071": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21072": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ይሴርሖ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lf0f627901fab4e5b905c4457d600b68a",
+        "Lf2d51dab17304490b0d31c1dfa7962a0"
+      ],
+      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሰርሐ n=2567, ሠርሐ n=1744; Дильман цитирует Kuf. 39 у статьи ሠርሐ n=1744"
+    },
+    "j21073": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀደገ",
+          "lemma": "Lfaee102e4ad04c2e803d7b37ebd1658b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ኀደገ n=4667"
+    },
+    "j21074": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብጻዊ",
+          "lemma": "L628cc5fa1fb6417498910411c2f3bb7f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21075": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение, винительный",
+      "alts": [],
+      "note": "по Еноху через омофон: ኲሎ (e00035) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+    },
+    "j21076": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቅድሜሁ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 11 из 15 проверенных мест, e01698; в Енохе нарезка различалась при тех же леммах: ቅድሜሁ[ቅድመ n=3615] ×11 (e01698); ቅድሜ[ቅድመ n=3615] + ሁ<S3ms> ×4 (e00260)"
+    },
+    "j21077": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21078": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እስመ",
+          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз, местоимение",
+      "alts": [],
+      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+    },
+    "j21079": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ርእየ",
+          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e03868; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21080": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21081": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21082": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 15 из 17 проверенных мест, e04741; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሁ<S3ms> ×15 (e04741); ምስሌሁ[ምስለ n=1270] ×2 (e00736)"
+    },
+    "j21083": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "Ручное: ኵሉ n=5982 «весь» (Acc. ኵሎ; ኵል n=5981 только отсылка). Проверено: Jub.3.1 («and all the cattle»); остальные места этой формы по книге не читались. Источник: Gemini 145 §3 №37; сверено со статьёй словаря Дильмана и английской колонкой VanderKam (Claude Sonnet 5.5, 06.12.2026)"
+    },
+    "j21084": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ገብረ",
+          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e00714; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21085": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21086": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ይሴርሖ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lf0f627901fab4e5b905c4457d600b68a",
+        "Lf2d51dab17304490b0d31c1dfa7962a0"
+      ],
+      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሰርሐ n=2567, ሠርሐ n=1744; Дильман цитирует Kuf. 39 у статьи ሠርሐ n=1744"
+    },
+    "j21087": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሰ",
+          "lemma": "L80eb340ac9f94840b3e7b858005dbf9a",
+          "prefix": null,
+          "morph": "Enc-ssa"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lbd209bef5a0e4ae0be32b9a8ec79c0cc"
+      ],
+      "note": "окончание двусмысленно; ሰ — частица n=2428, но может быть и частью основы, поэтому не auto; кандидаты: ዮሴፍ n=11076"
+    },
+    "j21088": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሠናይ",
+          "lemma": "Ld7de51788710459b9ff043f16a50121e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 15 из 15 проверенных мест, e02947; Дильман цитирует Kuf. 39 у статьи ሠናይ n=1876"
+    },
+    "j21089": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ራእ",
+          "lemma": "L67fab6372bfa43f2b8b464e607af6677",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ዩ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L67fab6372bfa43f2b8b464e607af6677",
+        "L6edb389608b24d24b4a9f2c4132fd177"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e12584; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ራእይ n=2245"
+    },
+    "j21090": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ላሕይ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Ldaaeac18df784013b8ec96b726eb8fb7",
+        "Le5d53418d4ba497999be02bd8c1671d9"
+      ],
+      "note": "несколько статей; кандидаты: ላሕይ n=215, ላሕይ n=212; Дильман цитирует Kuf. 39 у статьи ላሕይ n=212"
+    },
+    "j21091": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ጥቀ",
+          "lemma": "L8dbf282663bb4782b6084226568c8246",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "наречие",
+      "alts": [],
+      "note": "по Еноху: так 5 из 5 проверенных мест, e02591"
+    },
+    "j21092": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ራእ",
+          "lemma": "L67fab6372bfa43f2b8b464e607af6677",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ዩ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L67fab6372bfa43f2b8b464e607af6677",
+        "L6edb389608b24d24b4a9f2c4132fd177"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e12584; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ራእይ n=2245"
+    },
+    "j21093": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አንሥአት",
+          "lemma": "L41b690c5f3f84b48a2eabd9939f88795",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21094": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "አዕይንቲሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21095": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ብእሲተ",
+          "lemma": "L0ed5f408cf4c4653b49476392f8967d9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e11419; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21096": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚኡ",
+          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21097": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ርእየቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L67f533df34a14aad8c0f9474e4edc30c",
+        "Lde7636db2cb740d2a6511765eb9b200d"
+      ],
+      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ረዐይት n=2324, ርእየት n=2246"
+    },
+    "j21098": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21099": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አፍቀረቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21100": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አስተብቍዐቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "приставка основы IV: такой статьи нет"
+    },
+    "j21101": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21102": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይስክብ",
+          "lemma": "Laa6d2da9a00e4b62b1dcf55d47109247",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21103": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e07391; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21104": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኢ",
+          "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "መጠወ",
+          "lemma": "Led7a6835852942f48c09983246eb41bd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи መጠወ n=1641"
+    },
+    "j21105": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ነፍ",
+          "lemma": "L005cd5a0e79f453396ace85e2ea20af8",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e14981; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21106": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ተዘከሮ",
+          "lemma": "L52710c01a5c24a6a92cc9c755d4bf427",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21107": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e02202; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21108": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ቃላተ",
+          "lemma": "L968149f7fc1748479a9f8482bc3f49c0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ቃል n=3542"
+    },
+    "j21109": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ያነብብ",
+          "lemma": "Lb60363b57976479d91625fe4cf0e0474",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "приставка ያ: статья II основы"
+    },
+    "j21110": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ያዕቆብ",
+          "lemma": "L835660aa3fea44e884677a0c18515ab0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя собственное",
+      "alts": [],
+      "note": ""
+    },
+    "j21111": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አቡ",
+          "lemma": "L5a145d47e7774fdb9f6fb2b33c3942e1",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 4 из 4 проверенных мест, e17140"
+    },
+    "j21112": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "እምውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": ""
+    },
+    "j21113": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ቃላተ",
+          "lemma": "L968149f7fc1748479a9f8482bc3f49c0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, множественное, сопряжённая форма",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e00292; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ቃል n=3542"
+    },
+    "j21114": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አብርሃም",
+          "lemma": "Lc676a04eeda340369aebd922b7036288",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21115": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21116": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አልቦ",
+          "lemma": "L54b8b8537676435b8388f3bc365148d2",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "отрицание",
+      "alts": [],
+      "note": "по Еноху: так 16 из 16 проверенных мест, e01599"
+    },
+    "j21117": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መነ",
+          "lemma": "L099ad808658341719a353e69ffb9e048",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሂ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "Enc-hi"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21118": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሰብእ",
+          "lemma": "L5ddf72830e2c4c86884379045eb1271e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 69 из 69 проверенных мест, e00390"
+    },
+    "j21119": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ይዜሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21120": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በብእሲት",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L0ed5f408cf4c4653b49476392f8967d9",
+        "L81df26c1b4114c1087076699b3cdaed5"
+      ],
+      "note": "несколько нарезок; несколько статей; нарезки: በ+ብእሲት | በ+ብእሲት; кандидаты: ብእሲት n=4019, ብእሲ n=4018"
+    },
+    "j21121": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እንተ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [
+        "L7f88f9d1fb5c42e7ad39ba621daafec1",
+        "Lcddc0aae60324baa9922c63b7c27b716"
+      ],
+      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741"
+    },
+    "j21122": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ባቲ",
+          "lemma": "L79528bf91b00402f9cb3505bd6ea3010",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L79528bf91b00402f9cb3505bd6ea3010"
+      ],
+      "note": "по Еноху: так 6 из 6 проверенных мест, e07694"
+    },
+    "j21123": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምተ",
+          "lemma": "Ld4437aee9ef545abba89ca80cc8828e6",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21124": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": null,
+          "prefix": "k",
+          "morph": null
+        },
+        {
+          "t": "ቦ",
+          "lemma": "Lf7ef7e9010bb4e6598292167c61ebfe7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "ቦ — «есть» n=3741; n=3740 тоже пишет ቦ как «в нём», не выбран"
+    },
+    "j21125": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኵነኔ",
+          "lemma": "L05942e42840441d08c41372f136a2983",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [
+        "L33c68ef3caa64957a3b188b0acdce604"
+      ],
+      "note": "по Еноху через омофон: ኲነኔ (e00876) — ኵነኔ n=6250; тегер по Дильману даёт ту же статью; эта же форма напечатана в статье глагола ኰነነ n=6244; не auto"
+    },
+    "j21126": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሞት",
+          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 4 из 4 проверенных мест, e08077"
+    },
+    "j21127": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ተሠርዐ",
+          "lemma": "L2b487fed2eca4268a569e7a515ec390b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": ""
+    },
+    "j21128": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሎቱ",
+          "lemma": "Le4d650c370464996939e7bfb43dd6444",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог с «нему»",
+      "alts": [],
+      "note": "по Еноху: так 14 из 14 проверенных мест, e00266"
+    },
+    "j21129": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ሰማያት",
+          "lemma": "La9bb24a0fe584281803afce3dc50409e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 4 из 4 проверенных мест, e00727"
+    },
+    "j21130": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቅድመ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 17 из 17 проверенных мест, e03766"
+    },
+    "j21131": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21132": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ልዑል",
+          "lemma": "L69fe14ebfb0b48d398b9885329be90c9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "по Еноху: так 19 из 19 проверенных мест, e00670"
+    },
+    "j21133": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀጢአት",
+          "lemma": "L4002a457b5f34b96affaa1b22401bad8",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 6 из 6 проверенных мест, e01293"
+    },
+    "j21134": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ተዐርግ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "La53f15a80cdc443b873b6ccfa062b3f5",
+        "Lff178e0ade32491da12d6f1a34181de9"
+      ],
+      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ዐርገ n=7042, አረገ n=5538; Дильман цитирует Kuf. 39 у статьи ዐርገ n=7042"
+    },
+    "j21135": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በእንቲአ",
+          "lemma": "L28238a9be00149149a590a1213abc558",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e02700; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21136": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21137": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "መጻሕፍት",
+          "lemma": "L91f3eb94dec4403e9b9b530cdcff277f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e13985; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21138": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዓለም",
+          "lemma": "Ld51df0545aa047a4ae12b379c92f0265",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 25 из 25 проверенных мест, e00312"
+    },
+    "j21139": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ኵሉ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "по Еноху через омофон: በኲሉ (e00967) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+    },
+    "j21140": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዋዕል",
+          "lemma": "Ld6b825418be3449294c090c4c475a0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, множественное",
+      "alts": [],
+      "note": "по Еноху: так 79 из 79 проверенных мест, e00316"
+    },
+    "j21141": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቅድመ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 17 из 17 проверенных мест, e03766"
+    },
+    "j21142": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21143": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ተዘከረ",
+          "lemma": "L52710c01a5c24a6a92cc9c755d4bf427",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": ""
+    },
+    "j21144": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21145": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘንተ",
+          "lemma": "L80b7fa0ba6dd45edb84a799141e0ff11",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e00789; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21146": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ንባበ",
+          "lemma": "L804ea141c81e4293918a5e43e077c131",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21147": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኢ",
+          "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "ፈቀደ",
+          "lemma": "L8c9c89c063874d298e8ae50ddcdf5394",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": ""
+    },
+    "j21148": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይስክብ",
+          "lemma": "Laa6d2da9a00e4b62b1dcf55d47109247",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21149": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e07391; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21150": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አስተብቍዐቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "приставка основы IV: такой статьи нет"
+    },
+    "j21151": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዓመተ",
+          "lemma": "L8424fc8ff4f3488fb28fbff3980f7e2f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e08832; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21152": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "አሐተ",
+          "lemma": "L661547738f7f43a6b87311769315cae2",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "числительное",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e00511; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21153": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ካልአ",
+          "lemma": "L129e367ac7db407e9c0faddd0284f402",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 4 из 4 проверенных мест, e07319"
+    },
+    "j21154": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አበያ",
+          "lemma": "Lfce5a5d017fc47f4bc21389e3c8ea388",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21155": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሰሚዐ",
+          "lemma": "Lb42c0eb5dfd84352b0b9ce08627d65fe",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L11781d17e3194263a95d9f3b7c3df557",
+        "L1c2983967c724df18e657508231b0478",
+        "L6d02245db794496fb752b24251d3f189",
+        "L726e1b3c74df4ef1af9e2ee2c9120d62",
+        "L8cfa86ac102d41408d22e20710f3155f",
+        "Lb42c0eb5dfd84352b0b9ce08627d65fe",
+        "Le6ee60c0cde84c478e762032f09e0311"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e14958; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሰምዐ n=2545"
+    },
+    "j21156": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ጠቀቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L4d3cc98619ee4aeba2bc057d1e5a49a0"
+      ],
+      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ጥቀት n=8856"
+    },
+    "j21157": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አኀዘቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lba1d9a8f6e2f4b848eb6d6871c36157f"
+      ],
+      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: እኅዘት n=5702"
+    },
+    "j21158": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ቤት",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L1958129ecdbe409ca3348356b8e10d0b",
+        "L1e32e08f156f4486bc3949b3fca5eeb8",
+        "L4a1b77aa33b444f28f1f47fae9eebb40"
+      ],
+      "note": "несколько статей; кандидаты: ቤት n=3987, ቤት n=4114, ቤት n=3986"
+    },
+    "j21159": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21160": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ትትባአሶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L1561c07e55734bfdbe62973b8282ef67",
+        "Lbb57e19b04014d6db8ee5dc5d58fa0ad"
+      ],
+      "note": "приставка ትት: несколько статей III основы"
+    },
+    "j21161": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይስክብ",
+          "lemma": "Laa6d2da9a00e4b62b1dcf55d47109247",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21162": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e07391; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21163": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ዐፀወት",
+          "lemma": "Lfcf0e71a21644e9d9191e7b2da218128",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ዐጸወ n=7400"
+    },
+    "j21164": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኆኅተ",
+          "lemma": "L5f5eca381f4941fbb8537c6d245dd24f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e09214; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21165": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቤት",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 26 из 26 проверенных мест, e01554"
+    },
+    "j21166": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አኀዘቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lba1d9a8f6e2f4b848eb6d6871c36157f"
+      ],
+      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: እኅዘት n=5702"
+    },
+    "j21167": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀደገ",
+          "lemma": "Lfaee102e4ad04c2e803d7b37ebd1658b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ኀደገ n=4667"
+    },
+    "j21168": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ልብሶ",
+          "lemma": "L31dea38fa0be4551b03a5165b2b8744f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21169": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21170": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እዴ",
+          "lemma": "Le027c5f99be3466fb7470ebc87d90734",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L15fb245ba05148cabf30693667b0afe6",
+        "L256497eaaa3c481bba27d84cafe05892",
+        "L2cefcab9c288493a9947e8b37f14c5de",
+        "L30864ad021594009b466f1e38f639316",
+        "L31aca9ac22e74eb3b14a758e6284b002",
+        "L31d94606a1ca4b6dbfc6f22825b6490e",
+        "L4c21477f4a9147678ae5e3770651b8bf",
+        "L8982676dd0e647d89b411484c7a8a401"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e17277; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21171": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሰበረ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lddd56749986242778442702bd4b0a48c",
+        "Lea02fae0ee7241cb9b0b14bf649d0211"
+      ],
+      "note": "несколько статей; кандидаты: ሰበረ n=2698, ሰበረ n=2699; Дильман цитирует Kuf. 39 у статьи ሰበረ n=2698"
+    },
+    "j21172": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ማዕፆ",
+          "lemma": "Lb61f13c1a63341389725b34a40acd317",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ማዕጾ n=7406; Дильман цитирует Kuf. 39 у статьи ማዕጾ n=7406"
+    },
+    "j21173": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ጐየ",
+          "lemma": "Lc7b4c86a635d4311897c71cdb510d702",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e17142; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21174": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አፍአ",
+          "lemma": "L99f29763d0b1470683dc63f8125f8527",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21175": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እምቅድመ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L758167f4415344c9bd45d15b61d8392a"
+      ],
+      "note": "по Еноху: так 13 из 21 проверенных мест, e02301; в Енохе разные леммы: እምቅድመ[ቅድመ n=3615] ×13 (e02301); እም<m> + ቅድመ[ቅድመ n=3615] ×7 (e00776); እም<m> + ቅድመ[ቅድም n=3614] ×1 (e04370)"
+    },
+    "j21176": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ገጻ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Le23f119b061b4deb83e87e5c2b4c31e7"
+      ],
+      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ገጽ n=8728"
+    },
+    "j21177": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ርእየት",
+          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L264252cd3dd8422bbc2ba0526217d3c7"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e08603; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21178": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይእቲ",
+          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "по Еноху: так 10 из 10 проверенных мест, e01359"
+    },
+    "j21179": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ብእሲት",
+          "lemma": "L0ed5f408cf4c4653b49476392f8967d9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L0ed5f408cf4c4653b49476392f8967d9"
+      ],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e06949; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21180": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21181": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኢ",
+          "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "ይሰክብ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Laa6d2da9a00e4b62b1dcf55d47109247"
+      ],
+      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሰከበ n=2896"
+    },
+    "j21182": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3fs"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e07391; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21183": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ጠቀለቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21184": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቅድመ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 17 из 17 проверенных мест, e03766"
+    },
+    "j21185": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚኡ",
+          "lemma": "Le9f92384b9f140fd96e8db2de778f150",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21186": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እንዘ",
+          "lemma": "L3960568be0164b6d81d5e9e7edefca41",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 70 из 70 проверенных мест, e00024"
+    },
+    "j21187": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ትብል",
+          "lemma": "L3b4d830677ef46c0beaf9f1c172d2d24",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ብህለ n=3743"
+    },
+    "j21188": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኪያ",
+          "lemma": "L86969135974947b98d6a86922a925109",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "የ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение с «меня»",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e01129; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21189": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ፈቀደ",
+          "lemma": "L8c9c89c063874d298e8ae50ddcdf5394",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e03788; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21190": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ገብር",
+          "lemma": "La1dde44e977e4102ad0073db0a0588c4",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ከ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S2ms"
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "La1dde44e977e4102ad0073db0a0588c4",
+        "L0eb8ac47c3fe4e9db66fdff97a061550"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e11754; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21191": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዕብራዊ",
+          "lemma": "Lf1c9b84528794335b81a03b5c3940e31",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21192": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ታፈቅር",
+          "lemma": "L2fcabe425dbd42ad92c7199371ab5550",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "приставка ታ: статья II основы; Дильман цитирует Kuf. 39 у статьи አፍቀረ n=9936"
+    },
+    "j21193": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ይትዐገለ",
+          "lemma": "Le3b1d90c3a1a4d489fb51915e7fb5f07",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L44754ec812f24c949a8a81c3cd6b2a21",
+          "prefix": null,
+          "morph": "S1cs"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "приставка ይት: статья III основы; Дильман цитирует Kuf. 39 у статьи ተዐገለ n=7346"
+    },
+    "j21194": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21195": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይስክብ",
+          "lemma": "Laa6d2da9a00e4b62b1dcf55d47109247",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21196": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "የ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S1cs"
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 10 из 16 проверенных мест, e02857; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + የ<S1cs> ×10 (e02857); ምስሌየ[ምስለ n=1270] ×6 (e02606)"
+    },
+    "j21197": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኮነ",
+          "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 20 из 20 проверенных мест, e00386"
+    },
+    "j21198": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሶበ",
+          "lemma": "L6939b83b2a114192afbbd9fdb6fdfaea",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "по Еноху: так 36 из 36 проверенных мест, e00970"
+    },
+    "j21199": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አልዐልኩ",
+          "lemma": "L00cd75bfe27c415383c67dcd15525938",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21200": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ቃልየ",
+          "lemma": "L968149f7fc1748479a9f8482bc3f49c0",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя с «моё»",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e01759; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ቃል n=3542"
+    },
+    "j21201": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ጐየ",
+          "lemma": "Lc7b4c86a635d4311897c71cdb510d702",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": ""
+    },
+    "j21202": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀደገ",
+          "lemma": "Lfaee102e4ad04c2e803d7b37ebd1658b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ኀደገ n=4667"
+    },
+    "j21203": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ልብሶ",
+          "lemma": "L31dea38fa0be4551b03a5165b2b8744f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21204": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21205": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እዴ",
+          "lemma": "Le027c5f99be3466fb7470ebc87d90734",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "የ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S1cs"
+        }
+      ],
+      "gram": "имя",
+      "alts": [
+        "Le027c5f99be3466fb7470ebc87d90734"
+      ],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e07633; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21206": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በጊዜ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Ld787a876f50143728636eea58613b684"
+      ],
+      "note": "несколько нарезок; нарезки: በ+ጊዜ | በጊዜ; кандидаты: ጊዜ n=8647"
+    },
+    "j21207": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እንተ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [
+        "L7f88f9d1fb5c42e7ad39ba621daafec1",
+        "Lcddc0aae60324baa9922c63b7c27b716"
+      ],
+      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741"
+    },
+    "j21208": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አኀዝክዎ",
+          "lemma": "L226a6c322b8f4c1a9f4f4dde48109657",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21209": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሰበረ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lddd56749986242778442702bd4b0a48c",
+        "Lea02fae0ee7241cb9b0b14bf649d0211"
+      ],
+      "note": "несколько статей; кандидаты: ሰበረ n=2698, ሰበረ n=2699; Дильман цитирует Kuf. 39 у статьи ሰበረ n=2698"
+    },
+    "j21210": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ማዕፆ",
+          "lemma": "Lb61f13c1a63341389725b34a40acd317",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ማዕጾ n=7406; Дильман цитирует Kuf. 39 у статьи ማዕጾ n=7406"
+    },
+    "j21211": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ርእየ",
+          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [
+        "L67fab6372bfa43f2b8b464e607af6677"
+      ],
+      "note": "по Еноху: так 2 из 3 проверенных мест, e12970; в Енохе разные леммы: ወ<c> + ርእየ[ርእየ n=2239] ×2 (e12970); ወ<c> + ርእየ[ራእይ n=2245] ×1 (e09579); Дильман цитирует Kuf. 39 у статьи ራእይ n=2245"
+    },
+    "j21212": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብጻዊ",
+          "lemma": "L628cc5fa1fb6417498910411c2f3bb7f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21213": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ልብሰ",
+          "lemma": "L8c2808dce21e475f8671a518de83e2a3",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L8c2808dce21e475f8671a518de83e2a3"
+      ],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e07112; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21214": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21215": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ማዕፆ",
+          "lemma": "Lb61f13c1a63341389725b34a40acd317",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ማዕጾ n=7406; Дильман цитирует Kuf. 39 у статьи ማዕጾ n=7406"
+    },
+    "j21216": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ስቡረ",
+          "lemma": "L9b93191ee2eb4633b2869bb6b28c15fa",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ስቡር n=2702"
+    },
+    "j21217": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሰምዐ",
+          "lemma": "Lb42c0eb5dfd84352b0b9ce08627d65fe",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ሰምዐ n=2545"
+    },
+    "j21218": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ነገረ",
+          "lemma": "L2f96c25794c6485eb46c3ae163c2676c",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e03762"
+    },
+    "j21219": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ብእሲቱ",
+          "lemma": "L0ed5f408cf4c4653b49476392f8967d9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21220": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ወደ",
+          "lemma": "L390347c3e6aa4981924d06514af60db0",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ዮ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e12092; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ወደየ n=6767"
+    },
+    "j21221": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21222": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቤተ",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e02282"
+    },
+    "j21223": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21224": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21225": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መካን",
+          "lemma": "L7936096aa0fc48b09392a135351dd0d6",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 20 из 20 проверенных мест, e02021"
+    },
+    "j21226": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኀበ",
+          "lemma": "L4dd11e7976f1410d860dbfa338a18c49",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [
+        "Ld3e3f075d9694e398e9277f76cc7b723"
+      ],
+      "note": "по Еноху: так 32 из 47 проверенных мест, e00669; в Енохе разные леммы: ኀበ[ኀበ n=4532] ×32 (e00669); ኀበ[ኀበ n=4534] ×15 (e01947)"
+    },
+    "j21227": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይነብሩ",
+          "lemma": "L75a52981a6b6422b8065c9f441af3323",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол, непрошедшее, они",
+      "alts": [],
+      "note": "по Еноху: так 8 из 8 проверенных мест, e01386"
+    },
+    "j21228": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሙቁሓን",
+          "lemma": "Le3e32c3d6c14491fa4230989c84925ed",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21229": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "እለ",
+          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение, множественное",
+      "alts": [
+        "L7f88f9d1fb5c42e7ad39ba621daafec1"
+      ],
+      "note": "по Еноху: так 188 из 190 проверенных мест, e00008; в Енохе разные леммы: እለ[ዘ n=7441] ×188 (e00008); እለ[ዘ n=7442] ×2 (e02089)"
+    },
+    "j21230": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሐ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Ld1548c0aebbb43939584bebdefa109f0",
+        "Lff065861878b4572a3cfb30372a4ffae"
+      ],
+      "note": "несколько нарезок; несколько статей; нарезки: ሞቅሐ | ሞቅሐ; кандидаты: ሞቅሐ n=6605, ሞቅሕ n=6604; Дильман цитирует Kuf. 39 у статьи ሞቅሐ n=6605, ሞቅሕ n=6604"
+    },
+    "j21231": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ንጉሥ",
+          "lemma": "Lfe9b7dc9f9a34d47a42d268bba6127e9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 5 из 5 проверенных мест, e03024"
+    },
+    "j21232": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሀሎ",
+          "lemma": "L5de5861916074716a3aeac07398d35fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e02926; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21233": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ህየ",
+          "lemma": "Ld9c2ec598c0241bb990a569a1a6d1010",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "наречие",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e00857"
+    },
+    "j21234": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21235": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21236": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ወሀቦ",
+          "lemma": "Ld613e240882246cb8a7229c4cb2d1001",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21237": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21238": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞገሰ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L541bcf12c67b4b5491e5d6932d277e20",
+        "Lcdb5fdac168b408381b21a1e61410161"
+      ],
+      "note": "несколько нарезок; несколько статей; нарезки: ሞገሰ | ሞገሰ; кандидаты: ሞገሰ n=6802, ሞገስ n=6800"
+    },
+    "j21239": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21240": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ቅድሜሁ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 16 из 18 проверенных мест, e04912; в Енохе нарезка различалась при тех же леммах: በ<b> + ቅድሜሁ[ቅድመ n=3615] ×16 (e04912); በ<b> + ቅድሜ[ቅድመ n=3615] + ሁ<S3ms> ×2 (e04008)"
+    },
+    "j21241": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21242": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዐቀብተ",
+          "lemma": "L0a8ba81e62d443d2b680c53965997e1f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ዐቃቢ n=7113"
+    },
+    "j21243": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21244": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ምሕረተ",
+          "lemma": "L065281c1c4c746679a61a1a56b71febc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21245": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ቅድሜሁ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 16 из 18 проверенных мест, e04912; в Енохе нарезка различалась при тех же леммах: በ<b> + ቅድሜሁ[ቅድመ n=3615] ×16 (e04912); በ<b> + ቅድሜ[ቅድመ n=3615] + ሁ<S3ms> ×2 (e04008)"
+    },
+    "j21246": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እስመ",
+          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз, местоимение",
+      "alts": [],
+      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+    },
+    "j21247": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ርእየ",
+          "lemma": "L264252cd3dd8422bbc2ba0526217d3c7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e03868; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21248": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21249": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21250": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 15 из 17 проверенных мест, e04741; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሁ<S3ms> ×15 (e04741); ምስሌሁ[ምስለ n=1270] ×2 (e00736)"
+    },
+    "j21251": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение",
+      "alts": [],
+      "note": "Ручное: ኵሉ n=5982 «весь» (Acc. ኵሎ; ኵል n=5981 только отсылка). Проверено: Jub.3.1 («and all the cattle»); остальные места этой формы по книге не читались. Источник: Gemini 145 §3 №37; сверено со статьёй словаря Дильмана и английской колонкой VanderKam (Claude Sonnet 5.5, 06.12.2026)"
+    },
+    "j21252": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ገብረ",
+          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e00714; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21253": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00023"
+    },
+    "j21254": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ይሴርሖ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lf0f627901fab4e5b905c4457d600b68a",
+        "Lf2d51dab17304490b0d31c1dfa7962a0"
+      ],
+      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ሰርሐ n=2567, ሠርሐ n=1744; Дильман цитирует Kuf. 39 у статьи ሠርሐ n=1744"
+    },
+    "j21255": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀደገ",
+          "lemma": "Lfaee102e4ad04c2e803d7b37ebd1658b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ኀደገ n=4667"
+    },
+    "j21256": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение, винительный",
+      "alts": [],
+      "note": "по Еноху через омофон: ኲሎ (e00035) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+    },
+    "j21257": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ቅድሜሁ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 11 из 15 проверенных мест, e01698; в Енохе нарезка различалась при тех же леммах: ቅድሜሁ[ቅድመ n=3615] ×11 (e01698); ቅድሜ[ቅድመ n=3615] + ሁ<S3ms> ×4 (e00260)"
+    },
+    "j21258": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "አልቦ",
+          "lemma": "L54b8b8537676435b8388f3bc365148d2",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "отрицание",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00709"
+    },
+    "j21259": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21260": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዐቀብተ",
+          "lemma": "L0a8ba81e62d443d2b680c53965997e1f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ዐቃቢ n=7113"
+    },
+    "j21261": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21262": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ያአምር",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "L4f69af474ff54e2b8a0fb114cf2a756e",
+        "La082613962f448179113e1cebfeae215",
+        "Lb48f959563ef45b88aea07c522a2e10c"
+      ],
+      "note": "приставка ያ: несколько статей II основы"
+    },
+    "j21263": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምስሌ",
+          "lemma": "Ld520264a013b43b99cdba4d6f567060d",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 15 из 17 проверенных мест, e04741; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሁ<S3ms> ×15 (e04741); ምስሌሁ[ምስለ n=1270] ×2 (e00736)"
+    },
+    "j21264": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ምንተ",
+          "lemma": "L660a659b475f4812ac9d03170290e99a",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ኒ",
+          "lemma": "L10203922dece4615bc001a6aa0e3f53a",
+          "prefix": null,
+          "morph": "Enc-ni"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21265": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እስመ",
+          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз, местоимение",
+      "alts": [],
+      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+    },
+    "j21266": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21267": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ኵሎ",
+          "lemma": "L34d5574842584f8f81d2803036df50fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "местоимение, винительный",
+      "alts": [],
+      "note": "по Еноху через омофон: ኲሎ (e00035) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+    },
+    "j21268": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይገብር",
+          "lemma": "L0eb8ac47c3fe4e9db66fdff97a061550",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол, непрошедшее, он",
+      "alts": [],
+      "note": "по Еноху: так 8 из 8 проверенных мест, e00106"
+    },
+    "j21269": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "እግዚአብሔር",
+          "lemma": "Lb8107622a51c47e99c03c5b1a05b5fde",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": ""
+    },
+    "j21270": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ይፌጽም",
+          "lemma": "Laf2163b2ef01461cbdf0e6ead0b92a51",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 5 из 5 проверенных мест, e04419"
+    },
+    "j21271": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ነበረ",
+          "lemma": "L75a52981a6b6422b8065c9f441af3323",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 5 из 5 проверенных мест, e06900"
+    },
+    "j21272": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ህየ",
+          "lemma": "Ld9c2ec598c0241bb990a569a1a6d1010",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "наречие",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e00857"
+    },
+    "j21273": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ክልኤተ",
+          "lemma": "L66d5bab3ca3345ce8279b4196f270a72",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e11414; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21274": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዓመተ",
+          "lemma": "L8424fc8ff4f3488fb28fbff3980f7e2f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e08832; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21275": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ውእቱ",
+          "lemma": "Ldde04abbe6b44807814dc0a0b42ad84c",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 14 из 14 проверенных мест, e00992"
+    },
+    "j21276": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዋዕል",
+          "lemma": "Ld6b825418be3449294c090c4c475a0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, множественное",
+      "alts": [],
+      "note": "по Еноху: так 79 из 79 проверенных мест, e00316"
+    },
+    "j21277": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ተምዕዐ",
+          "lemma": "Lb606fcbee09742e59a0973fa05394064",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21278": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ፈርዖን",
+          "lemma": "L4eb26da01d0c47ed93f805d4603693a7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21279": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ንጉሠ",
+          "lemma": "Lfe9b7dc9f9a34d47a42d268bba6127e9",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e11644; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21280": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብጽ",
+          "lemma": "L1b4c0dc5c79c4f1e8cd0476313f13ec6",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21281": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ላዕለ",
+          "lemma": "L45f28ef0825d41548a97d227905caf43",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00099"
+    },
+    "j21282": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ክልኤቱ",
+          "lemma": "L66d5bab3ca3345ce8279b4196f270a72",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21283": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኅጽዋኒሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21284": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ላዕለ",
+          "lemma": "L45f28ef0825d41548a97d227905caf43",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 12 из 12 проверенных мест, e00099"
+    },
+    "j21285": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21286": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዘርት",
+          "lemma": "L632fffed300c494987a96ef05c207525",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи መዛሪ n=1542"
+    },
+    "j21287": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ላዕለ",
+          "lemma": "L45f28ef0825d41548a97d227905caf43",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e00101; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21288": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21289": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ኀበዝት",
+          "lemma": "L549a60d300af4626add570c6dc45cacd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ኀባዚ n=4575"
+    },
+    "j21290": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ወደዮ",
+          "lemma": "L390347c3e6aa4981924d06514af60db0",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e12141; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ወደየ n=6767"
+    },
+    "j21291": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21292": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21293": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21294": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ቤ",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ቱ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 3 из 3 проверенных мест, e03067; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21295": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21296": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መበስላን",
+          "lemma": "L93ffbd80d4ff4420b4236eaaaeb9f915",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи መበስል n=3931"
+    },
+    "j21297": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21298": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21299": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኀበ",
+          "lemma": "L4dd11e7976f1410d860dbfa338a18c49",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [
+        "Ld3e3f075d9694e398e9277f76cc7b723"
+      ],
+      "note": "по Еноху: так 32 из 47 проверенных мест, e00669; в Енохе разные леммы: ኀበ[ኀበ n=4532] ×32 (e00669); ኀበ[ኀበ n=4534] ×15 (e01947)"
+    },
+    "j21300": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሀሎ",
+          "lemma": "L5de5861916074716a3aeac07398d35fd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол, прошедшее, он",
+      "alts": [],
+      "note": "по Еноху: так 8 из 8 проверенных мест, e00825"
+    },
+    "j21301": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21302": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እኁዝ",
+          "lemma": "L9693486a6c7547328f87a18802ff7f96",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "причастие",
+      "alts": [],
+      "note": ""
+    },
+    "j21303": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ህየ",
+          "lemma": "Ld9c2ec598c0241bb990a569a1a6d1010",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "наречие",
+      "alts": [],
+      "note": "по Еноху: так 11 из 11 проверенных мест, e00857"
+    },
+    "j21304": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሠርዖ",
+          "lemma": "L89332c7b4bd54bbcaa35ce5b1d287a4b",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21305": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21306": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21307": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዐቀብተ",
+          "lemma": "L0a8ba81e62d443d2b680c53965997e1f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ዐቃቢ n=7113"
+    },
+    "j21308": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21309": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21310": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ይትለአኮ",
+          "lemma": "L647de0359f294c27b23d4ac9473109b6",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "приставка ይት: статья III основы"
+    },
+    "j21311": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ይትለአክ",
+          "lemma": "L647de0359f294c27b23d4ac9473109b6",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "приставка ይት: статья III основы"
+    },
+    "j21312": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ቅድሜሁ",
+          "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 16 из 18 проверенных мест, e04912; в Енохе нарезка различалась при тех же леммах: በ<b> + ቅድሜሁ[ቅድመ n=3615] ×16 (e04912); በ<b> + ቅድሜ[ቅድመ n=3615] + ሁ<S3ms> ×2 (e04008)"
+    },
+    "j21313": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሐለሙ",
+          "lemma": "Lbb921ab487ee44f289b0359acea8478a",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሐለመ n=499"
+    },
+    "j21314": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ክልኤ",
+          "lemma": "L864058eb7bdd4571996801755e48749f",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e06393; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21315": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሕልመ",
+          "lemma": "Lf6113afa16e144d7969ab1453cfa1a78",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [
+        "Lbb921ab487ee44f289b0359acea8478a"
+      ],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e11758; тегер по Дильману уверенно даёт другое: ሐለመ n=499; Дильман цитирует Kuf. 39 у статьи ሐለመ n=499"
+    },
+    "j21316": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21317": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዘርት",
+          "lemma": "L632fffed300c494987a96ef05c207525",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи መዛሪ n=1542"
+    },
+    "j21318": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21319": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሐበዝት",
+          "lemma": "L549a60d300af4626add570c6dc45cacd",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኀባዚ n=4575; Дильман цитирует Kuf. 39 у статьи ኀባዚ n=4575"
+    },
+    "j21320": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወነገርዎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "Lb90c63bb7e184fd6a5ad11db1e94a1f5",
+        "L2f96c25794c6485eb46c3ae163c2676c"
+      ],
+      "note": "несколько нарезок; несколько статей; нарезки: ወ+ነገርዎ | ወ+ነገር; кандидаты: ነገረ n=5195, ነገር n=5200"
+    },
+    "j21321": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21322": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e06432; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21323": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ፈከረ",
+          "lemma": "Lfa05ce806104449e9e828b10702ccf02",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ፈከረ n=10039"
+    },
+    "j21324": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሎሙ",
+          "lemma": "Le4d650c370464996939e7bfb43dd6444",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог с «них»",
+      "alts": [],
+      "note": "по Еноху: так 41 из 41 проверенных мест, e00107"
+    },
+    "j21325": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከማሁ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог с «него»",
+      "alts": [],
+      "note": "по Еноху: так 4 из 5 проверенных мест, e01835; в Енохе нарезка различалась при тех же леммах: ከማሁ[ከመ n=6045] ×4 (e01835); ከማ[ከመ n=6045] + ሁ<S3ms> ×1 (e02728)"
+    },
+    "j21326": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ኮኖሙ",
+          "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e02284; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21327": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21328": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዘርት",
+          "lemma": "L632fffed300c494987a96ef05c207525",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи መዛሪ n=1542"
+    },
+    "j21329": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "አግብኦ",
+          "lemma": "L8b4f017c9ff5406b965e7308d086c121",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи አግብአ n=8456"
+    },
+    "j21330": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ፈርዖን",
+          "lemma": "L4eb26da01d0c47ed93f805d4603693a7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21331": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ውስተ",
+          "lemma": "L0085d4db9ff047f19e2506f048330c4e",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог",
+      "alts": [],
+      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+    },
+    "j21332": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ግብሩ",
+          "lemma": "L9f89a626df3640bea98e416571edcf62",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя с «его»",
+      "alts": [],
+      "note": "по Еноху: так 3 из 4 проверенных мест, e00175; в Енохе нарезка различалась при тех же леммах: ግብሩ[ግብር n=8427] ×3 (e00175); ግብ[ግብር n=8427] + ሩ<S3ms> ×1 (e03709); Дильман цитирует Kuf. 39 у статьи ግብር n=8427"
+    },
+    "j21333": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ሐባዚ",
+          "lemma": "L549a60d300af4626add570c6dc45cacd",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሰ",
+          "lemma": "L80eb340ac9f94840b3e7b858005dbf9a",
+          "prefix": null,
+          "morph": "Enc-ssa"
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "совпадение через омофон или известную основу с окончанием, не по точному написанию; не auto; кандидаты: ኀባዚ n=4575; Дильман цитирует Kuf. 39 у статьи ኀባዚ n=4575"
+    },
+    "j21334": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሰቀሎ",
+          "lemma": "L4e4d201c413d4abf9ac66b042cb6dd34",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "форма построена от заголовка статьи"
+    },
+    "j21335": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 25 из 32 проверенных мест, e00252; в Енохе нарезка различалась при тех же леммах: በ<b> + ከመ[ከመ n=6045] ×25 (e00252); በከመ[ከመ n=6045] ×7 (e01418)"
+    },
+    "j21336": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ፈከረ",
+          "lemma": "Lfa05ce806104449e9e828b10702ccf02",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Дильман цитирует Kuf. 39 у статьи ፈከረ n=10039"
+    },
+    "j21337": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሎቱ",
+          "lemma": "Le4d650c370464996939e7bfb43dd6444",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "предлог с «нему»",
+      "alts": [],
+      "note": "по Еноху: так 14 из 14 проверенных мест, e00266"
+    },
+    "j21338": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21339": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ረስዖ",
+          "lemma": "L6f716a5cc75341b48f5b90ab95445b78",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [
+        "L90f4ab95454a4833a34181d5e2cccba4"
+      ],
+      "note": "форма построена от заголовка статьи; в словаре Дильмана есть омофонная статья: ረሥአ n=2093; не auto"
+    },
+    "j21340": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ሊቀ",
+          "lemma": "Lef4ed3d79c8d44339fd73c7283d0123f",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи ሊቅ n=159"
+    },
+    "j21341": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "መዘርት",
+          "lemma": "L632fffed300c494987a96ef05c207525",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 39 у статьи መዛሪ n=1542"
+    },
+    "j21342": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21343": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "በ",
+          "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ቤተ",
+          "lemma": "L1e32e08f156f4486bc3949b3fca5eeb8",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [
+        "La2c171da85364133b3b2df8aa1915ac8",
+        "L1958129ecdbe409ca3348356b8e10d0b",
+        "L1e32e08f156f4486bc3949b3fca5eeb8"
+      ],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e11441; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21344": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ሞቅሕ",
+          "lemma": "Lff065861878b4572a3cfb30372a4ffae",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя",
+      "alts": [],
+      "note": "по Еноху: так 2 из 2 проверенных мест, e01000; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 39 у статьи ሞቅሕ n=6604"
+    },
+    "j21345": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እስመ",
+          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз, местоимение",
+      "alts": [],
+      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+    },
+    "j21346": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "አይድ",
+          "lemma": "L840c5fdcb40a4f0e8bd52cc5006c187c",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ዖ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "по Еноху: так 1 из 1 проверенных мест, e17473; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+    },
+    "j21347": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ይከውኖ",
+          "lemma": null,
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": "нет в словаре Дильмана"
+    },
+    "j21348": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኢ",
+          "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "ተዘከረ",
+          "lemma": "L52710c01a5c24a6a92cc9c755d4bf427",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": ""
+    },
+    "j21349": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+    },
+    "j21350": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ያይድዕ",
+          "lemma": "L840c5fdcb40a4f0e8bd52cc5006c187c",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "приставка ያ: статья II основы"
+    },
+    "j21351": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ለ",
+          "lemma": null,
+          "prefix": "l",
+          "morph": null
+        },
+        {
+          "t": "ፈርዖን",
+          "lemma": "L4eb26da01d0c47ed93f805d4603693a7",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21352": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዘ",
+          "lemma": null,
+          "prefix": "s",
+          "morph": null
+        },
+        {
+          "t": "ከመ",
+          "lemma": "L22c2e71ac6c0443e8f05d480b3ac9e85",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз",
+      "alts": [],
+      "note": "по Еноху: так 6 из 6 проверенных мест, e00004"
+    },
+    "j21353": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ነገ",
+          "lemma": "Lb90c63bb7e184fd6a5ad11db1e94a1f5",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሮ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "глагол",
+      "alts": [],
+      "note": "Ручное: глагол ነገረ n=5195 («сказать, рассказать») + объектный суффикс 3 м. ед., не сущ. ነገር n=5200 «слово». Проверено: Jub.1.4, 27.1, 36.3, 39.18, 40.12 — везде «сказал/рассказал (ему)». Источник: Gemini 145 §2.1; сверено со статьёй словаря Дильмана и английской колонкой VanderKam (Claude Sonnet 5.5, 06.12.2026)"
+    },
+    "j21354": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "ዮሴፍ",
+          "lemma": "Lbd209bef5a0e4ae0be32b9a8ec79c0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": null,
+      "alts": [],
+      "note": ""
+    },
+    "j21355": {
+      "status": "auto",
+      "segs": [
+        {
+          "t": "እስመ",
+          "lemma": "Ldc99d416e229465784340c3f1d3b3771",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "союз, местоимение",
+      "alts": [],
+      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+    },
+    "j21356": {
+      "status": "unsure",
+      "segs": [
+        {
+          "t": "ረስዐ",
+          "lemma": "L6f716a5cc75341b48f5b90ab95445b78",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол",
+      "alts": [
+        "L90f4ab95454a4833a34181d5e2cccba4"
+      ],
+      "note": "в словаре Дильмана есть омофонная статья: ረሥአ n=2093; не auto"
+    }
+  }
+}
