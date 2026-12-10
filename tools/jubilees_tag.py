@@ -20,8 +20,11 @@ morph/jubilees/<ггг>.json того же вида, что morph/enoch:
 Ссылка Дильмана «Kuf. N» (глава Юбилеев) на выбранную или возможную статью
 пишется в note как подсказка; лемму она не выбирает.
 
-checked этот сценарий не ставит никогда. Повторный прогон не трогает слово
-со статусом checked (сверка человеком или второй моделью).
+Правила разбора checked не ставят никогда. Статус checked (и unsure после проверки)
+приходит только из corpus-input/jubilees-morph-checked.json — итога проверки
+разметки по id слова (пишет подготовка/юбилеи/scripts/merge_checked_0712.py); этот
+файл накладывается последним. Слово со статусом checked, которого в файле нет,
+повторный прогон не трогает.
 
 Правила после разбора (аудит Gemini 145, 06.12.2026; см. refine):
  R1 перенос из Еноха при 1–3 проверенных местах — unsure, даже если тегер по Дильману
@@ -66,6 +69,7 @@ ENOCH_MORPH = ROOT / "morph" / "enoch"
 CHAPTERS = range(0, 51)
 KUF_RE = re.compile(r"^(\d+)")
 OVERRIDES = ROOT / "corpus-input" / "jubilees-morph-overrides.json"
+CHECKED = ROOT / "corpus-input" / "jubilees-morph-checked.json"
 QV_RE = re.compile(r"q\.\s*v\.")
 PLACES_RE = re.compile(r"так (\d+) из (\d+) проверенных")
 PEEL = {"በ": "b", "ለ": "l"}
@@ -150,7 +154,8 @@ def _from_precedent(text, sigs, tag, lex):
     best_sig, best_items = ranked[0]
     total = sum(len(items) for _sig, items in ranked)
     example = best_items[0][1]
-    lemma_seqs = {_lemma_seq(sig) for sig, _items in ranked}
+    # словарь, а не множество: порядок перебора (и alts) не должен зависеть от PYTHONHASHSEED
+    lemma_seqs = dict.fromkeys(_lemma_seq(sig) for sig, _items in ranked)
     note = [f"по Еноху: так {len(best_items)} из {total} проверенных мест, {best_items[0][0]}"]
     alts = []
     for eid in example.get("alts") or []:
@@ -263,7 +268,7 @@ def _from_fold(text, mates, prec, tag, lex):
     return rec
 
 
-def _mark_names(chapter, words):
+def _mark_names(chapter, words, verified=()):
     """Как enoch_tag._mark_names, без ручного списка Еноха."""
     for verse in chapter["verses"]:
         group = []
@@ -274,7 +279,7 @@ def _mark_names(chapter, words):
         if len(group) < 2:
             continue
         for wid in group:
-            if not et._has_lemma(words[wid]):
+            if wid not in verified and not et._has_lemma(words[wid]):
                 text = nfc(next(w["text"] for w in verse["words"] if w["id"] == wid))
                 words[wid] = et._unlisted_name(text)
 
@@ -375,12 +380,40 @@ class Overrides:
         return None
 
 
+class Checked:
+    """Проверенный разбор по id слова. Файл corpus-input/jubilees-morph-checked.json."""
+
+    def __init__(self, lex, path=CHECKED):
+        self.words = {}
+        self.stale = []
+        self.applied = Counter()
+        if not path.exists():
+            return
+        self.words = json.loads(path.read_text(encoding="utf-8"))["words"]
+        for wid, entry in self.words.items():
+            for seg in entry["segs"]:
+                if seg.get("lemma") and seg["lemma"] not in lex.items:
+                    raise SystemExit(f"checked: {wid}: статьи {seg['lemma']} нет в словаре")
+
+    def apply(self, wid, text):
+        entry = self.words.get(wid)
+        if not entry:
+            return None
+        text = nfc(text)
+        if nfc(entry["text"]) != text or "".join(nfc(seg["t"]) for seg in entry["segs"]) != text:
+            self.stale.append((wid, "checked", "текст слова изменился"))
+            return None
+        self.applied[entry["status"]] += 1
+        return {key: json.loads(json.dumps(entry[key])) for key in ("status", "segs", "gram", "alts", "note")}
+
+
 class Tagger:
     def __init__(self):
         self.lex = et.LexIndex.load(et.LEXICON)
         self.prec = EnochPrecedents()
         self.kuf = kuf_index(self.lex)
         self.overrides = Overrides(self.lex)
+        self.checked = Checked(self.lex)
         self.cache = {}
         self.source = Counter()
         self.rules = Counter()  # слов, у которых сработало правило
@@ -596,9 +629,12 @@ class Tagger:
                 else:
                     for rule in rules:
                         self.rules[rule] += 1
+                verified = self.checked.apply(word["id"], word["text"])
+                if verified:
+                    rec, how = verified, "проверка"
                 words[word["id"]] = rec
                 self.source[(how, rec["status"])] += 1
-        _mark_names(chapter, words)
+        _mark_names(chapter, words, self.checked.words)
         return {"chapter": number, "words": {key: words[key] for key in sorted(words)}}
 
 
@@ -652,6 +688,8 @@ def source_of(word):
     note = str(word.get("note") or "")
     if word.get("status") == "checked":
         return "checked"
+    if "Читали:" in note:
+        return "проверка"
     if note.startswith("Ручное:"):
         return "ручное"
     if "по Еноху через омофон" in note:
@@ -678,22 +716,24 @@ def print_sources(directory, title):
     print(title)
     print("источник	auto	unsure	chchecked	всего".replace("chchecked", "checked"))
     total = Counter()
-    for src in ("ENOCH", "FOLD", "TAGGER", "цифры", "ручное", "checked"):
+    for src in ("ENOCH", "FOLD", "TAGGER", "цифры", "ручное", "проверка", "checked"):
         auto, unsure, checked = table[(src, "auto")], table[(src, "unsure")], table[(src, "checked")]
         total.update({"auto": auto, "unsure": unsure, "checked": checked})
         print(f"{src}	{auto}	{unsure}	{checked}	{auto + unsure + checked}")
     print(f"всего	{total['auto']}	{total['unsure']}	{total['checked']}	{sum(total.values())}")
 
 
-def _keep_checked(path, data):
-    """Слова со статусом checked переживают повторный запуск, если их написание не изменилось."""
+def _keep_checked(path, data, verified=()):
+    """Слова со статусом checked переживают повторный запуск, если их написание не изменилось.
+
+    Слова из файла проверки (verified) не берутся из старой разметки: файл главнее."""
     if not path.exists():
         return data, 0
     old = json.loads(path.read_text(encoding="utf-8"))
     kept = 0
     for wid, word in data.get("words", {}).items():
         prev = (old.get("words") or {}).get(wid)
-        if not prev or prev.get("status") != "checked":
+        if wid in verified or not prev or prev.get("status") != "checked":
             continue
         if _seg_surface(prev) != _seg_surface(word):
             continue
@@ -759,7 +799,7 @@ def main():
     for number in numbers:
         path = MORPH / f"{number:03d}.json"
         data = tagger.chapter(load_chapter(number))
-        data, kept = _keep_checked(path, data)
+        data, kept = _keep_checked(path, data, tagger.checked.words)
         if kept:
             print(f"глава {number}: сохранено checked-слов {kept}")
         et.write_morph(data, path)
@@ -769,6 +809,9 @@ def main():
     print("ручные решения применены:", dict(tagger.overrides.applied))
     for item in tagger.overrides.stale:
         print("ручное решение не применено:", item)
+    print("проверенный разбор (jubilees-morph-checked.json) применён:", dict(tagger.checked.applied))
+    for item in tagger.checked.stale:
+        print("проверенный разбор не применён:", item)
     print_report(numbers)
 
 

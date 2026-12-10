@@ -2,7 +2,7 @@
   "chapter": 38,
   "words": {
     "j20706": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -17,28 +17,32 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L5dded822e50849de809787567415f4a9"
-      ],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e05770"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20707": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ተናገሮ",
+          "t": "ተናገ",
           "lemma": "L6d06ce468a604530b8b04d8123032450",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሮ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (глагол)"
     },
     "j20708": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ይሁዳ",
@@ -49,10 +53,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20709": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -69,10 +73,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20710": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አቡ",
@@ -87,12 +91,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 4 из 4 проверенных мест, e17140"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20711": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -115,26 +119,24 @@
       ],
       "gram": "глагол, прошедшее, он, с «ему»",
       "alts": [],
-      "note": "по Еноху: так 4 из 8 проверенных мест, e00808; в Енохе нарезка различалась при тех же леммах: ወ<c> + ይቤ[ብህለ n=3743] + ሎ[ለ n=144] ×4 (e00808); ወ<c> + ይቤ[ብህለ n=3743] + [ለ n=144] + ሎ<S3ms> ×4 (e13309)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20712": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስክ",
-          "lemma": "L5ca20e9b54c74985ad4c59952bbf0f7b",
+          "lemma": "L4e2d7ebcea304927b153d24d1fe6a3a1",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя",
-      "alts": [
-        "L4e2d7ebcea304927b153d24d1fe6a3a1"
-      ],
-      "note": "эта же форма напечатана в статье глагола መሰከ n=1303; не auto"
+      "gram": "глагол, повелительное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: (повторно, см. выше)"
     },
     "j20713": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አባ",
@@ -145,14 +147,14 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20714": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ቀሥተ",
-          "lemma": "L8e6ba8d49a0045a8a9937ca5cca0d629",
+          "lemma": "La85bf5918f7949349532057b2a207e91",
           "prefix": null,
           "morph": null
         },
@@ -165,10 +167,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; второй проход Grok, сверка Sonnet (М3); Довод: «натяни лук твой» (38:1), рядом ሐጽ «стрела»; n3396 ቀስት arcus (омофон ሰ/ሥ); прежняя n6615 ቅሥት — тяжба, спор"
     },
     "j20715": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -178,20 +180,17 @@
         },
         {
           "t": "ፈኑ",
-          "lemma": null,
+          "lemma": "Lcd24f42771574f808ac0a0e49b7a7689",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L2bc801b58a8b4068975a9176be24eba0",
-        "L7a0f4e428acc4df1b393279eb13d12c1"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ፍና n=10015, ፍና n=10028"
+      "gram": "глагол, повелительное, ты",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и пошли (стрелу)» (38:1 «shoot your arrow»): ፈነወ n10022"
     },
     "j20716": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሐጸ",
@@ -208,10 +207,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሐጽ n=995"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20717": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -228,10 +227,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነደፈ n=5170"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20718": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ጸላኤ",
@@ -242,10 +241,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20719": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -255,17 +254,17 @@
         },
         {
           "t": "ቅትል",
-          "lemma": "L577c340ad7824642aed7b0db39f18e91",
+          "lemma": "L3b669c8bceca491f975aad37e547473c",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя",
+      "gram": "глагол",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; второй проход Grok, сверка Sonnet (М3); Довод: повелительное «убей» (38:1, рядом повелительные ምስክ, ፈኑ, ንድፍ); n3450 ቀተለ; n3456 ቅትል — существительное «убийство»"
     },
     "j20720": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ፀራዌ",
@@ -274,12 +273,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ፀራዊ n=9689"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20721": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -294,12 +293,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20722": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለከ",
@@ -308,12 +307,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 11 из 11 проверенных мест, e05404"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20723": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኀይል",
@@ -324,10 +323,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e06201"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20724": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስመ",
@@ -338,10 +337,10 @@
       ],
       "gram": "союз, местоимение",
       "alts": [],
-      "note": "по Еноху: так 205 из 205 проверенных мест, e00470"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20725": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኢ",
@@ -351,19 +350,17 @@
         },
         {
           "t": "ንቀትል",
-          "lemma": null,
+          "lemma": "L3b669c8bceca491f975aad37e547473c",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L3b669c8bceca491f975aad37e547473c"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ቀተለ n=3450"
+      "gram": "глагол, непрошедшее, мы",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «да не убьём»: ቀተለ n3450"
     },
     "j20726": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እኅዋ",
@@ -378,29 +375,38 @@
           "morph": "S2ms"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20727": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወኀቤከ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኀቤ",
+          "lemma": "L4dd11e7976f1410d860dbfa338a18c49",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ከ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S2ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L4dd11e7976f1410d860dbfa338a18c49",
-        "Ld3e3f075d9694e398e9277f76cc7b723"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ወ+ኀቤከ | ወ+ኀቤ+ከ; кандидаты: ኀበ n=4532, ኀበ n=4534"
+      "gram": "союз, предлог, «тебе»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и к тебе»: ኀበ n4532 (+ከ)"
     },
     "j20728": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውእቱ",
@@ -409,12 +415,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 114 из 114 проверенных мест, e01560"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20729": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -437,10 +443,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи መምስል n=1273"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20730": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውእቱ",
@@ -449,29 +455,38 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 114 из 114 проверенных мест, e01560"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20731": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "በኀቤነ",
+          "t": "በ",
           "lemma": null,
+          "prefix": "b",
+          "morph": null
+        },
+        {
+          "t": "ኀቤ",
+          "lemma": "L4dd11e7976f1410d860dbfa338a18c49",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ነ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S1cp"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L4dd11e7976f1410d860dbfa338a18c49",
-        "Ld3e3f075d9694e398e9277f76cc7b723"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: በ+ኀቤነ | በ+ኀቤ+ነ; кандидаты: ኀበ n=4532, ኀበ n=4534"
+      "gram": "предлог, «нам»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «у нас»: በ + ኀቤ n4532 + ነ"
     },
     "j20732": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -488,10 +503,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20733": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይእተ",
@@ -502,10 +517,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e02657; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20734": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሶቤ",
@@ -514,12 +529,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "союз",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20735": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወሰቀ",
@@ -530,10 +545,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ወሰቀ n=6566"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20736": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -544,28 +559,30 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20737": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ቀሥቶ",
-          "lemma": null,
+          "t": "ቀሥ",
+          "lemma": "La85bf5918f7949349532057b2a207e91",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ቶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L8e6ba8d49a0045a8a9937ca5cca0d629",
-        "La85bf5918f7949349532057b2a207e91",
-        "Lb7a391328caf465e8f00a13a4b0bb22d"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ቅሥት n=6615, ቀስት n=3396, ቀሡት n=3281"
+      "gram": "имя, «его»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet, Gemini, Grok (2 из 3); Довод: в 38:2 «ወሰቀ ያዕቆብ ቀሥቶ» («Jacob then stretched his bow») — «лук» ቀስት n3396 («arcus», омофон ሰ/ሠ), а не ቅሥት n6615 («contradictio, litigatio» — спор, тяжба)"
     },
     "j20738": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -580,12 +597,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e06182; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 38 у статьи ፈነወ n=10022"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20739": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሐጸ",
@@ -596,10 +613,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሐጽ n=995"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20740": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -608,18 +625,24 @@
           "morph": null
         },
         {
-          "t": "ነደፎ",
+          "t": "ነደ",
           "lemma": "Ld593248949444501ae54db62bf89cbc4",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ፎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ነደፈ n=5170"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (глагол)"
     },
     "j20741": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -634,12 +657,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20742": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እኁ",
@@ -656,10 +679,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e02683; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20743": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -668,21 +691,24 @@
           "morph": null
         },
         {
-          "t": "ገደሎ",
-          "lemma": null,
+          "t": "ገደ",
+          "lemma": "L89d3a9c0371d447e8329f0f9035d4444",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L37c6c970d7434125b4432e3f8e156dae",
-        "L89d3a9c0371d447e8329f0f9035d4444"
-      ],
-      "note": "несколько статей; кандидаты: ገደለ n=8668, ገደለ n=8674"
+      "gram": "глагол, прошедшее, он, «его»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и поверг его» (38:2 «struck him down»): ገደለ n8674 «occidere, dejicere» (форма ገደሎ там)"
     },
     "j20744": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -699,10 +725,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20745": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ፈነወ",
@@ -711,12 +737,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e13169; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 38 у статьи ፈነወ n=10022"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20746": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሐጸ",
@@ -727,10 +753,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሐጽ n=995"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20747": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -739,32 +765,44 @@
           "morph": null
         },
         {
-          "t": "ሄጶ",
+          "t": "ሄ",
           "lemma": "L2ae88b5314ba4954b1d0b488c7ed0a91",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ጶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሄጰ n=97"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (глагол)"
     },
     "j20748": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "አዱራንሃ",
+          "t": "አዱራን",
           "lemma": null,
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": "L61d43dbf1000442f8828e18ddc32cbbf",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет; Довод: «ሃ» — показатель винительного падежа несклоняемого имени: Дильман n7 «nota Accusativi, nominibus propriis (indeclinabilibus) suffixa» (§143), не «её» (n6); в стихе имя — прямое дополнение; имя Aduran, статьи у Дильмана нет"
     },
     "j20749": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አራማዌ",
@@ -773,47 +811,46 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lea757568dd3541cf88cb35d521918648"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አረማዊ n=5497"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20750": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ጥቦ",
-          "lemma": null,
+          "t": "ጥ",
+          "lemma": "Leddaba0188574806bb88e648926e4c59",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ቦ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "Leddaba0188574806bb88e648926e4c59",
-        "L77745d7f6c924a59be756b47ce8c823e"
-      ],
-      "note": "одноимённые статьи, не выбираю молча: ጥብ n=8909, ጠበወ n=8907"
+      "gram": "имя, «его»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «грудь его» (38:3 «on his left breast»): ጥብ n8909 «mamma»; n8907 — «сосать»"
     },
     "j20751": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ፀጋማዌ",
-          "lemma": null,
+          "lemma": "L11ae5d683bea4be8a035c5c5b138cbd5",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L11ae5d683bea4be8a035c5c5b138cbd5"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ፀጋማዊ n=9774; Дильман цитирует Kuf. 38 у статьи ፀጋማዊ n=9774"
+      "gram": "прилагательное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «левый» (38:3 «left breast»): ፀጋማዊ n9774 «laevus» (Дильман цитирует Kuf. 38)"
     },
-    "j20752": {
-      "status": "auto",
+    "j20751a": {
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -822,18 +859,50 @@
           "morph": null
         },
         {
-          "t": "ቀተሎ",
+          "t": "ሰደ",
+          "lemma": "L7d29989f2b2a432892304c6a47602736",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ዶ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
+        }
+      ],
+      "gram": "союз, глагол, прошедшее, он, «его»",
+      "alts": [],
+      "note": "разбор обновлён после поправки c114 (Sonnet, 08.12); Довод: «и отогнал его», 38:3 «drove him back»; ሰደደ n3044"
+    },
+    "j20752": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ቀተ",
           "lemma": "L3b669c8bceca491f975aad37e547473c",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሎ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (глагол)"
     },
     "j20753": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -848,14 +917,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L5dded822e50849de809787567415f4a9"
-      ],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e05770"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20754": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወፅኡ",
@@ -866,10 +933,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e01878"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20755": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉደ",
@@ -880,10 +947,10 @@
       ],
       "gram": "имя, множественное, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 25 из 25 проверенных мест, e00389"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20756": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -894,10 +961,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20757": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እሙንቱ",
@@ -908,10 +975,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 27 из 27 проверенных мест, e00499"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20758": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -920,32 +987,44 @@
           "morph": null
         },
         {
-          "t": "አግብርቲሆሙ",
+          "t": "አግብርቲ",
           "lemma": "La1dde44e977e4102ad0073db0a0588c4",
           "prefix": null,
           "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [],
-      "note": "форма построена от заголовка статьи"
-    },
-    "j20759": {
-      "status": "unsure",
-      "segs": [
+        },
         {
-          "t": "ተናፊቆሙ",
+          "t": "ሆሙ",
           "lemma": null,
           "prefix": null,
-          "morph": null
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
+    },
+    "j20759": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "ተናፊ",
+          "lemma": "L139623961701492791ad28dab39a0682",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ቆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
+        }
+      ],
+      "gram": "глагол, деепричастие, с «они»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: 38:4 «dividing themselves»: статья n5336 цитирует это место (ተናፊቆሙ ውስተ መርብዕተ ማኅፈድ, Kuf. p.136)"
     },
     "j20760": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -956,10 +1035,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20761": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "መርብዕተ",
@@ -970,10 +1049,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи መርብዕት n=2194"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20762": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ማኅፈድ",
@@ -984,10 +1063,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 7 из 7 проверенных мест, e13100"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20763": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1004,10 +1083,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e08483; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20764": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ይሁዳ",
@@ -1018,27 +1097,24 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20765": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ፍጽመ",
-          "lemma": null,
+          "lemma": "L88bd2654742d430f901c9253d8c3d1a4",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L41598374948e45a59cb5d62de36f8753",
-        "L88bd2654742d430f901c9253d8c3d1a4"
-      ],
-      "note": "несколько статей; кандидаты: ፍጽም n=10124, ፍጽም n=10133; Дильман цитирует Kuf. 38 у статьи ፍጽም n=10133"
+      "gram": "имя, винительный",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «перед (с лицевой стороны)» (38:5 «in front»): ፍጽም n10133 «лоб», форма ፍጽመ в статье; n10124 «окончание»"
     },
     "j20766": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1053,12 +1129,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20767": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1073,12 +1149,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20768": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -1093,12 +1169,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 15 из 17 проверенных мест, e04741; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሁ<S3ms> ×15 (e04741); ምስሌሁ[ምስለ n=1270] ×2 (e00736)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20769": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1115,10 +1191,10 @@
       ],
       "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20770": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ደቅ",
@@ -1129,10 +1205,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20771": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -1147,29 +1223,26 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 15 из 17 проверенных мест, e04741; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሁ<S3ms> ×15 (e04741); ምስሌሁ[ምስለ n=1270] ×2 (e00736)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20772": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lcddc0aae60324baa9922c63b7c27b716",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "местоимение",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1",
-        "Lcddc0aae60324baa9922c63b7c27b716"
-      ],
-      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741; Дильман цитирует Kuf. 38 у статьи እንተ n=5741"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet, Gemini, Grok (2 из 3); Довод: в 38:5 «እንተ ገጸ ደቡብ ለማኅፈድ» («on the south side of the tower») — пространственный предлог እንተ n5741 («в, на, со стороны», Дильман: «de loco et spatio»), а не относительное местоимение ж. р. ዘ n7441"
     },
     "j20773": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ገጸ",
@@ -1180,10 +1253,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 13 из 13 проверенных мест, e00777"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20774": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ደቡብ",
@@ -1194,10 +1267,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20775": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -1214,10 +1287,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20776": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1234,10 +1307,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20777": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኵሎ",
@@ -1248,10 +1321,10 @@
       ],
       "gram": "местоимение, винительный",
       "alts": [],
-      "note": "по Еноху через омофон: ኲሎ (e00035) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20778": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -1268,10 +1341,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20779": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -1280,18 +1353,24 @@
           "morph": null
         },
         {
-          "t": "ቅድሜሆሙ",
+          "t": "ቅድሜ",
           "lemma": "L1f55e8fbfcbd4b85ba6009202a855086",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 2 из 3 проверенных мест, e01398; в Енохе нарезка различалась при тех же леммах: በ<b> + ቅድሜሆሙ[ቅድመ n=3615] ×2 (e01398); በ<b> + ቅድሜ[ቅድመ n=3615] + ሆሙ<S3mp> ×1 (e03970); перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Правило Opus 07.12: суффикс отделён (предлог/местоимение)"
     },
     "j20780": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1308,10 +1387,10 @@
       ],
       "gram": "отрицание",
       "alts": [],
-      "note": "по Еноху: так 12 из 12 проверенных мест, e00709"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20781": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -1326,12 +1405,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20782": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እምኔ",
@@ -1348,26 +1427,36 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 27 из 27 проверенных мест, e00950"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20783": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወኢአሐዱ",
+          "t": "ወ",
           "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ኢ",
+          "lemma": null,
+          "prefix": "i",
+          "morph": null
+        },
+        {
+          "t": "አሐዱ",
+          "lemma": "L661547738f7f43a6b87311769315cae2",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L661547738f7f43a6b87311769315cae2"
-      ],
-      "note": "несколько нарезок; нарезки: ወ+ኢ+አሐዱ | ወኢአሐዱ; кандидаты: አሐዱ n=5433"
+      "gram": "союз, отрицание, числительное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и ни один»"
     },
     "j20784": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1382,12 +1471,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20785": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1402,12 +1491,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20786": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1422,12 +1511,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20787": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወፅኡ",
@@ -1438,27 +1527,24 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e01878"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20788": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lcddc0aae60324baa9922c63b7c27b716",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "местоимение",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1",
-        "Lcddc0aae60324baa9922c63b7c27b716"
-      ],
-      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741; Дильман цитирует Kuf. 38 у статьи እንተ n=5741"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet, Gemini, Grok (2 из 3); Довод: в 38:6 «እንተ ገጸ ጽባሑ ለማኅፈድ» («on the east side of the tower») — пространственный предлог እንተ n5741, не относительное ዘ n7441"
     },
     "j20789": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ገጸ",
@@ -1469,10 +1555,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 13 из 13 проверенных мест, e00777"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20790": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ጽባ",
@@ -1489,10 +1575,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e03134; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 38 у статьи ጽባሕ n=9293"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20791": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -1509,10 +1595,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20792": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1529,10 +1615,10 @@
       ],
       "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20793": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -1548,13 +1634,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20794": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1571,24 +1655,30 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20795": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "መስተቃትላኒሆሙ",
-          "lemma": null,
+          "t": "መስተቃትላኒ",
+          "lemma": "L13b6ed3ac6ef4d139fe14831488b111f",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "причастие, множественное, «их»",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «воины их»: መስተቃትል n3463"
     },
     "j20796": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -1603,12 +1693,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20797": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1624,20 +1714,17 @@
         },
         {
           "t": "አሞን",
-          "lemma": null,
+          "lemma": "Lee2f31357c404827b8393d5ba3b290a0",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L1fe94cf919dc47dfbd5f2a915f5e9c2c",
-        "Lee2f31357c404827b8393d5ba3b290a0"
-      ],
-      "note": "несколько статей; кандидаты: አሞን n=10704, አሞን n=10705"
+      "gram": "имя собственное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и к Аммону»: n10705"
     },
     "j20798": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1654,10 +1741,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e08656; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20799": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሮቤል",
@@ -1666,12 +1753,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20800": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1680,18 +1767,18 @@
           "morph": null
         },
         {
-          "t": "ርሳኮር",
-          "lemma": null,
+          "t": "ይሳኮር",
+          "lemma": "L47a840cb0a074ac1878a560b8cabc1d1",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "разбор обновлён после поправки c115 (Sonnet, 08.12); Довод: «и Иссахар», 38:7; ይሳኮር n11069"
     },
     "j20801": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1701,36 +1788,31 @@
         },
         {
           "t": "ዛብሎን",
-          "lemma": null,
+          "lemma": "Lf8e305f691df440ab1790f80847e7bc5",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lf8e305f691df440ab1790f80847e7bc5"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ዛቡሎን n=11040"
+      "gram": "имя собственное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: Завулон: n11040"
     },
     "j20802": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lcddc0aae60324baa9922c63b7c27b716",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "местоимение",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1",
-        "Lcddc0aae60324baa9922c63b7c27b716"
-      ],
-      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741; Дильман цитирует Kuf. 38 у статьи እንተ n=5741"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet, Gemini, Grok (2 из 3); Довод: в 38:7 «እንተ ገጸ ሰሜኑ ለማኅፈድ» («on the north side of the tower») — пространственный предлог እንተ n5741, не относительное ዘ n7441"
     },
     "j20803": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ገጸ",
@@ -1741,24 +1823,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 13 из 13 проверенных мест, e00777"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20804": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ሰሜኑ",
+          "t": "ሰሜ",
           "lemma": "Ld0c44e0912a847318ae7f82558b23920",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ኑ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j20805": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -1775,10 +1863,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20806": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1795,10 +1883,10 @@
       ],
       "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20807": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -1814,13 +1902,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20808": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1837,24 +1923,30 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20809": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "መስተባእሳኒሆሙ",
-          "lemma": null,
+          "t": "መስተባእሳኒ",
+          "lemma": "L1b2f9f7da0fe416189a7218ce4195642",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "причастие, множественное, «их»",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «воины их»: መስተባእስ n4021"
     },
     "j20810": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -1871,10 +1963,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20811": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1891,10 +1983,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e08656; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20812": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ስምዖን",
@@ -1903,12 +1995,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20813": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1918,17 +2010,17 @@
         },
         {
           "t": "ብንያም",
-          "lemma": null,
+          "lemma": "L0535dd1f1da04c878372396b7f3e0343",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "союз, собственное имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: Вениамин"
     },
     "j20814": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -1938,19 +2030,17 @@
         },
         {
           "t": "ኤኖክ",
-          "lemma": null,
+          "lemma": "L5b89e3309b1243f2bf1cb983887e53d6",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L2118514c14e746e6835df6aa246a8a07"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: እንከ n=5753"
+      "gram": "союз, собственное имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: Ханох"
     },
     "j20815": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -1961,10 +2051,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20816": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሮቤል",
@@ -1973,29 +2063,26 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20817": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እንተ",
-          "lemma": "L6d2f800ae7f04a77815a6dacb546cb54",
+          "lemma": "Lcddc0aae60324baa9922c63b7c27b716",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "местоимение",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1",
-        "Lcddc0aae60324baa9922c63b7c27b716"
-      ],
-      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741; Дильман цитирует Kuf. 38 у статьи እንተ n=5741"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet, Gemini, Grok (2 из 3); Довод: в 38:8 «እንተ ገጸ ዐረቢሁ ለማኅፈድ» («on the west side of the tower») — пространственный предлог እንተ n5741, не относительное ዘ n7441"
     },
     "j20818": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ገጸ",
@@ -2006,27 +2093,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 13 из 13 проверенных мест, e00777"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20819": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ዐረቢሁ",
-          "lemma": null,
+          "t": "ዐረቢ",
+          "lemma": "Lc308b778b31448d6b56a231f985b0f71",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሁ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L678b96439c884a5993c52c7ac7a24b69",
-        "Lc308b778b31448d6b56a231f985b0f71"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ዐረቢ+ሁ | ዐረቢሁ; кандидаты: ዐረቢ n=7011, ዐረብ n=7008"
+      "gram": "имя, «его»",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «западная (сторона) её» (38:8 «on the west side of the tower»): ዐረብ n7008 «occidens» (формы ዐረቢሆሙ в статье)"
     },
     "j20820": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -2043,10 +2133,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20821": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2063,10 +2153,10 @@
       ],
       "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20822": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -2082,13 +2172,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20823": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2105,10 +2193,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20824": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እምነ",
@@ -2119,10 +2207,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 24 из 24 проверенных мест, e02193"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20825": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኤዶም",
@@ -2131,12 +2219,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20826": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2151,14 +2239,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L5dded822e50849de809787567415f4a9"
-      ],
-      "note": "по Еноху: так 6 из 6 проверенных мест, e08098"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20827": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኮሬዎን",
@@ -2167,12 +2253,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20828": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አርባዕተ",
@@ -2181,12 +2267,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "числительное",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20829": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምእተ",
@@ -2197,65 +2283,52 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20830": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዕደ",
-          "lemma": null,
+          "lemma": "L4c21477f4a9147678ae5e3770651b8bf",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L15fb245ba05148cabf30693667b0afe6",
-        "L4c21477f4a9147678ae5e3770651b8bf",
-        "Le027c5f99be3466fb7470ebc87d90734"
-      ],
-      "note": "несколько статей; кандидаты: ዕዳ n=7324, ዕድ n=7322; в Енохе проверен омофон: እደ (e03887) — እድ n=5872"
+      "gram": "имя, множественное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «мужи»: ዕድ n7322 (ср. ዕደው)"
     },
     "j20831": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ጽኑዓነ",
-          "lemma": null,
+          "lemma": "Lb1372e6307854597a28c1ded23cfe551",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L0df8af4a4a00452586550dea6b9a22f5",
-        "L44337165c4f54858a5d9ef10e3856e03",
-        "L62334f148c444814a545fadd936418d7",
-        "L6fb063c4248b4d78aabdfa34bd7ddf5d",
-        "Lb1372e6307854597a28c1ded23cfe551",
-        "Lf091009aa2e94fca9bb862e37547313a"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ጽንዕ n=9399, ጽናዔ n=9402, ጸንዐ n=9392, ጸንዐ n=9391, ጽኑዕ n=9398, ጸናዒ n=9401"
+      "gram": "прилагательное, множественное, винительный",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «крепких (воинов)» (38:8 «400 strong warriors»): ጽኑዕ n9398"
     },
     "j20832": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "መስተቃትላነ",
-          "lemma": null,
+          "lemma": "L13b6ed3ac6ef4d139fe14831488b111f",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L13b6ed3ac6ef4d139fe14831488b111f"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: መስተቃትል n=3463"
+      "gram": "причастие, множественное, винительный",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «воинов»: መስተቃትል n3463"
     },
     "j20833": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2270,12 +2343,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20834": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምእት",
@@ -2286,10 +2359,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20835": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ጐዩ",
@@ -2298,12 +2371,12 @@
           "morph": null
         }
       ],
-      "gram": "предлог",
+      "gram": "глагол, прошедшее, они",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «бежали» (38:8): глагол ጐየ n8648"
     },
     "j20836": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2312,18 +2385,24 @@
           "morph": null
         },
         {
-          "t": "አርባዕቲሆሙ",
+          "t": "አርባዕቲ",
           "lemma": "Lbe67db6009b54f56960772aceaa506ec",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "числительное",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j20837": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ደቂቀ",
@@ -2332,14 +2411,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lb973e4b8ac54481db8890639c28be5cd"
-      ],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e08045"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20838": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዔሳው",
@@ -2348,12 +2425,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20839": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ጐዩ",
@@ -2362,12 +2439,12 @@
           "morph": null
         }
       ],
-      "gram": "предлог",
+      "gram": "глагол, прошедшее, они",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «бежали» (38:8): глагол ጐየ n8648"
     },
     "j20840": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -2383,13 +2460,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20841": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2406,24 +2481,30 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 3 из 3 проверенных мест, e07108; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 38 у статьи ኀደገ n=4667"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20842": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "አባሆሙ",
+          "t": "አባ",
           "lemma": "L5a145d47e7774fdb9f6fb2b33c3942e1",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j20843": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ቅቱለ",
@@ -2434,10 +2515,10 @@
       ],
       "gram": "причастие",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20844": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -2454,10 +2535,10 @@
       ],
       "gram": "союз",
       "alts": [],
-      "note": "по Еноху: так 25 из 32 проверенных мест, e00252; в Енохе нарезка различалась при тех же леммах: በ<b> + ከመ[ከመ n=6045] ×25 (e00252); በከመ[ከመ n=6045] ×7 (e01418)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20845": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወድቀ",
@@ -2468,10 +2549,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e11480; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20846": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2482,10 +2563,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20847": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወግር",
@@ -2496,10 +2577,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ወግር n=6793"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20848": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -2514,14 +2595,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "La12d6e8475de4702a2be3efbe7e4b21b"
-      ],
-      "note": "отсылка Дильмана «vid. sub»: заголовок отсылки не беру леммой; кандидат по отсылке: ውእቱ n=6672"
+      "gram": "местоимение",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20849": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2532,10 +2611,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20850": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አዱራም",
@@ -2544,15 +2623,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L7d230d58b97042b4b15f0575aeb70a9a",
-        "Lcf3b6585025e4e43a0041d418ad92285"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አድራም n=11929, አድራሚ n=11930"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20851": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2561,18 +2637,24 @@
           "morph": null
         },
         {
-          "t": "ሰደድዎሙ",
+          "t": "ሰደድ",
           "lemma": "L7d29989f2b2a432892304c6a47602736",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (глагол)"
     },
     "j20852": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉደ",
@@ -2583,10 +2665,10 @@
       ],
       "gram": "имя, множественное, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 25 из 25 проверенных мест, e00389"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20853": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -2597,10 +2679,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20854": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ድኅሬ",
@@ -2615,15 +2697,12 @@
           "morph": "S3mp"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L42d96d0518834126988ce37d21ff899d",
-        "L6af2166719b14a71973f3e88e6c8fe78"
-      ],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e11258; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20855": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስከ",
@@ -2634,10 +2713,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 128 из 128 проверенных мест, e00077"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20856": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ደብረ",
@@ -2646,12 +2725,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 9 из 9 проверенных мест, e02579"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20857": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሲኢር",
@@ -2660,21 +2739,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L077de139e2a644758912df9cd1dfb8c5",
-        "L10853b68b93141cfa94207e47205367e",
-        "L23518ea0851645e5a58bee66584a3937",
-        "L2b833d17983e43168eef9b89f5378481",
-        "L41d8b4c0e8a24bdc81ed4b57b10de3c2",
-        "L5cfcbfd79a6e40689ce3c0e584ee97ad",
-        "L6dcc0363774d4b1a943eea0a5aeed74c",
-        "L9a1d5a8b98474854885b0a34a1bb7e3b"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 13, показаны 8; кандидаты: ስዑር n=2990, ሣዕር n=1942, ሰዐረ n=2987, ስዕረ n=2993, ሰዓሪ n=2992, ሳዕር n=2994, ሰአረ n=2869, ሥዕረ n=1936"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20858": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2684,7 +2754,7 @@
         },
         {
           "t": "ያዕቆብ",
-          "lemma": null,
+          "lemma": "L835660aa3fea44e884677a0c18515ab0",
           "prefix": null,
           "morph": null
         },
@@ -2695,31 +2765,26 @@
           "morph": "Enc-ssa"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L835660aa3fea44e884677a0c18515ab0"
-      ],
-      "note": "окончание двусмысленно; ሰ — частица n=2428, но может быть и частью основы, поэтому не auto; кандидаты: ያዕቆብ n=11086"
+      "gram": "союз, имя, энклитика",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «Иаков же»: ሰ — энклитика n2428"
     },
     "j20859": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቀበረ",
-          "lemma": null,
+          "lemma": "L1b4800dbaa8347d08f1b637ead09da0e",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L1b4800dbaa8347d08f1b637ead09da0e",
-        "L36da00cf9bf14a3988aa79f163720eb1"
-      ],
-      "note": "несколько нарезок; несколько статей; нарезки: ቀበረ | ቀበረ; кандидаты: ቀበረ n=3420, ቀበር n=3424"
+      "gram": "глагол, прошедшее, он",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «похоронил»: ቀበረ n3420"
     },
     "j20860": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እኅዋ",
@@ -2734,12 +2799,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20861": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2750,10 +2815,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20862": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወግር",
@@ -2764,10 +2829,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ወግር n=6793"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20863": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እንተ",
@@ -2777,14 +2842,11 @@
         }
       ],
       "gram": "местоимение",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1",
-        "Lcddc0aae60324baa9922c63b7c27b716"
-      ],
-      "note": "по Еноху: так 50 из 67 проверенных мест, e00853; в Енохе разные леммы: እንተ[ዘ n=7441] ×50 (e00853); እንተ[እንተ n=5741] ×9 (e03431); እንተ[ዘ n=7442] ×8 (e00875); тегер по Дильману уверенно даёт другое: እንተ n=5741; Дильман цитирует Kuf. 38 у статьи እንተ n=5741"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20864": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ይእቲ",
@@ -2795,10 +2857,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 10 из 10 проверенных мест, e01359"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20865": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2809,10 +2871,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20866": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አዱራም",
@@ -2821,15 +2883,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L7d230d58b97042b4b15f0575aeb70a9a",
-        "Lcf3b6585025e4e43a0041d418ad92285"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አድራም n=11929, አድራሚ n=11930"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20867": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2844,12 +2903,12 @@
           "morph": null
         }
       ],
-      "gram": "предлог",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 3 из 3 проверенных мест, e09291; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и возвратился»: глагол ገብአ n8455 (не предлог)"
     },
     "j20868": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -2860,10 +2919,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20869": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቤ",
@@ -2880,10 +2939,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 3 из 3 проверенных мест, e03067; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20870": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -2892,18 +2951,24 @@
           "morph": null
         },
         {
-          "t": "አመንደብዎሙ",
-          "lemma": null,
+          "t": "አመንደብ",
+          "lemma": "Lb6b89dd8021949fa8f19915800b10606",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "глагол, прошедшее, они, с «их»",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: 38:10 «pressed hard on»: አመንደበ n5143 «теснить»"
     },
     "j20871": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉደ",
@@ -2914,10 +2979,10 @@
       ],
       "gram": "имя, множественное, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 25 из 25 проверенных мест, e00389"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20872": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -2928,10 +2993,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20873": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -2946,14 +3011,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lb973e4b8ac54481db8890639c28be5cd"
-      ],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e08061; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20874": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዔሳው",
@@ -2962,12 +3025,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20875": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -2982,12 +3045,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20876": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰኢር",
@@ -2996,21 +3059,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L077de139e2a644758912df9cd1dfb8c5",
-        "L10853b68b93141cfa94207e47205367e",
-        "L23518ea0851645e5a58bee66584a3937",
-        "L2b833d17983e43168eef9b89f5378481",
-        "L41d8b4c0e8a24bdc81ed4b57b10de3c2",
-        "L5cfcbfd79a6e40689ce3c0e584ee97ad",
-        "L6dcc0363774d4b1a943eea0a5aeed74c",
-        "L9a1d5a8b98474854885b0a34a1bb7e3b"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 13, показаны 8; кандидаты: ስዑር n=2990, ሣዕር n=1942, ሰዐረ n=2987, ስዕረ n=2993, ሰዓሪ n=2992, ሳዕር n=2994, ሰአረ n=2869, ሥዕረ n=1936"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20877": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3027,24 +3081,30 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи አትሐተ n=4237"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20878": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ክሳዶሙ",
+          "t": "ክሳ",
           "lemma": "La53ba01a96644e98aa598d945a89b12c",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዶሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ክሳድ n=6169"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя); Правило Opus 08.12: слог o-ряда перед ሙ/ን ушёл в суффикс"
     },
     "j20879": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ከመ",
@@ -3055,24 +3115,24 @@
       ],
       "gram": "союз",
       "alts": [],
-      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20880": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ይከኩኑ",
-          "lemma": null,
+          "t": "ይኩኑ",
+          "lemma": "Lceb06f9b6a874cda8fa7066cc3148a07",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол, сослагательное, они",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "разбор обновлён после поправки c116 (Sonnet, 08.12); Довод: «чтобы они стали», 38:10 «to become servants»; ኮነ n6290"
     },
     "j20881": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አግብርተ",
@@ -3081,12 +3141,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20882": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -3101,14 +3161,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lb973e4b8ac54481db8890639c28be5cd"
-      ],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e08061; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20883": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -3119,10 +3177,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20884": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3139,10 +3197,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20885": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኀበ",
@@ -3152,13 +3210,11 @@
         }
       ],
       "gram": "предлог",
-      "alts": [
-        "Ld3e3f075d9694e398e9277f76cc7b723"
-      ],
-      "note": "по Еноху: так 32 из 47 проверенных мест, e00669; в Енохе разные леммы: ኀበ[ኀበ n=4532] ×32 (e00669); ኀበ[ኀበ n=4534] ×15 (e01947)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20886": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አቡ",
@@ -3173,12 +3229,12 @@
           "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20887": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እመ",
@@ -3187,14 +3243,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L2c08b6c148c540fbbdd89e58f2574bb4"
-      ],
-      "note": "по Еноху: так 3 из 3 проверенных мест, e06896; перенос из Еноха при 3 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "союз",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20888": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ይገብሩ",
@@ -3205,10 +3259,10 @@
       ],
       "gram": "глагол, непрошедшее, они",
       "alts": [],
-      "note": "по Еноху: так 15 из 15 проверенных мест, e01236"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20889": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰላም",
@@ -3219,10 +3273,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 22 из 22 проверенных мест, e00302"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20890": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -3238,13 +3292,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20891": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3265,28 +3317,32 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L2c08b6c148c540fbbdd89e58f2574bb4"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e06114; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "союз",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20892": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ይቀትልዎሙ",
-          "lemma": null,
+          "t": "ይቀትል",
+          "lemma": "L3b669c8bceca491f975aad37e547473c",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዎሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "глагол, непрошедшее, они, «их»",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Правило Opus 08.12: слог o-ряда перед ሙ/ን ушёл в суффикс; Довод (до правила): «убьют их»: ቀተለ n3450"
     },
     "j20893": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3303,10 +3359,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20894": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -3317,10 +3373,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20895": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ኀበ",
@@ -3330,13 +3386,11 @@
         }
       ],
       "gram": "предлог",
-      "alts": [
-        "Ld3e3f075d9694e398e9277f76cc7b723"
-      ],
-      "note": "по Еноху: так 32 из 47 проверенных мест, e00669; в Енохе разные леммы: ኀበ[ኀበ n=4532] ×32 (e00669); ኀበ[ኀበ n=4534] ×15 (e01947)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20896": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉ",
@@ -3352,13 +3406,11 @@
         }
       ],
       "gram": "причастие",
-      "alts": [
-        "L5de49ada412d4d12ba5044087a800c95"
-      ],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e14422; тегер по Дильману уверенно даёт другое: ውሉድ n=6435"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20897": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ከመ",
@@ -3369,10 +3421,10 @@
       ],
       "gram": "союз",
       "alts": [],
-      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20898": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይግበሩ",
@@ -3381,12 +3433,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e07346; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20899": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰላመ",
@@ -3397,10 +3449,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 4 из 4 проверенных мест, e00105"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20900": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3415,12 +3467,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01234; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20901": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ምስሌ",
@@ -3436,13 +3488,11 @@
         }
       ],
       "gram": "предлог / имя (два чтения)",
-      "alts": [
-        "L0321376e4d164939b7ab6caec845d574"
-      ],
-      "note": "по Еноху: так 12 из 14 проверенных мест, e04593; в Енохе нарезка различалась при тех же леммах: ምስሌ[ምስለ n=1270] + ሆሙ<S3mp> ×12 (e04593); ምስሌሆሙ[ምስለ n=1270] ×2 (e00504)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20902": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰላመ",
@@ -3453,10 +3503,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 4 из 4 проверенных мест, e00105"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20903": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3473,10 +3523,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20904": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አርዑተ",
@@ -3487,41 +3537,44 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e16773; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto; Дильман цитирует Kuf. 38 у статьи አርዑት n=2312"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20905": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቅኔ",
-          "lemma": null,
+          "lemma": "Ld0b618365d854d66a520ba121afd986e",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L310248f721734c1cad801ee4e1427090",
-        "Ld0b618365d854d66a520ba121afd986e"
-      ],
-      "note": "несколько статей; кандидаты: ቅኔ n=3516, ቅኔ n=3522"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «рабство» (38:12 «yoke of servitude»): ቅኔ n3522 «servitus»; n3516 — «песнопение»"
     },
     "j20906": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ላዕሌሆሙ",
+          "t": "ላዕሌ",
           "lemma": "L45f28ef0825d41548a97d227905caf43",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 8 из 12 проверенных мест, e00545; в Енохе нарезка различалась при тех же леммах: ላዕሌሆሙ[ላዕለ n=416] ×8 (e00545); ላዕሌ[ላዕለ n=416] + ሆሙ<S3mp> ×4 (e00112)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (предлог/местоимение)"
     },
     "j20907": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ከመ",
@@ -3532,24 +3585,24 @@
       ],
       "gram": "союз",
       "alts": [],
-      "note": "по Еноху: так 272 из 272 проверенных мест, e00087"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20908": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይጸብሑ",
-          "lemma": "L1924e1cfa93e400a8368597129e8fa1e",
+          "lemma": "L2188745a710f4e249ce2addeee09ad36",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол, непрошедшее, они",
       "alts": [],
-      "note": "форма из парадигмы статьи Дильмана, не заглавное написание; не auto; кандидаты: ጸብሐ n=9290"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «чтобы платили дань» (38:12 «pay tribute»): ጸብሐ I,2 n9295 «tributum pendere»"
     },
     "j20909": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -3566,10 +3619,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20910": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3584,18 +3637,24 @@
           "morph": null
         },
         {
-          "t": "ውሉዱ",
-          "lemma": "L5de49ada412d4d12ba5044087a800c95",
+          "t": "ውሉ",
+          "lemma": "Lc6d9143b27b64210abbcb33a1ebae48b",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ዱ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
-      "gram": "причастие",
+      "gram": "имя, «его»",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и сыновьям его» (38:12): ወልድ n6436"
     },
     "j20911": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኵሎ",
@@ -3606,10 +3665,24 @@
       ],
       "gram": "местоимение, винительный",
       "alts": [],
-      "note": "по Еноху через омофон: ኲሎ (e00035) — ኵሉ n=5982; тегер по Дильману даёт ту же статью"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
+    },
+    "j20911a": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "መዋዕለ",
+          "lemma": "Ld6b825418be3449294c090c4c475a0cc",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "имя, множественное, винительный",
+      "alts": [],
+      "note": "разбор обновлён после поправки c117 (Sonnet, 08.12); Довод: «(все) дни», 38:12 «for all time»: ኵሎ መዋዕለ; ሞዐልት n6716"
     },
     "j20912": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3624,12 +3697,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20913": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እንዘ",
@@ -3640,28 +3713,24 @@
       ],
       "gram": "союз",
       "alts": [],
-      "note": "по Еноху: так 70 из 70 проверенных мест, e00024"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20914": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ይጼብሑ",
-          "lemma": null,
+          "lemma": "L2188745a710f4e249ce2addeee09ad36",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L1924e1cfa93e400a8368597129e8fa1e",
-        "L2188745a710f4e249ce2addeee09ad36",
-        "Lc2f556e5128645f5a6cbf5993e346142"
-      ],
-      "note": "согласные без глагольной приставки лица, после омофонов, не по написанию; кандидаты: ጸብሐ n=9290, ጸብሐ n=9295, ጸብኀ n=9329"
+      "gram": "глагол, непрошедшее, они",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «платили дань» (38:13): ጸብሐ n9295"
     },
     "j20915": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -3678,10 +3747,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20916": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስከ",
@@ -3692,10 +3761,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 128 из 128 проверенных мест, e00077"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20917": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "አመ",
@@ -3704,12 +3773,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 10 из 10 проверенных мест, e01940"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20918": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዕለተ",
@@ -3720,10 +3789,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 14 из 14 проверенных мест, e00984"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20919": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወረደ",
@@ -3734,10 +3803,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e12476; перенос из Еноха при 2 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20920": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -3748,10 +3817,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20921": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውስተ",
@@ -3762,10 +3831,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 112 из 112 проверенных мест, e00382"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20922": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ግብጽ",
@@ -3774,12 +3843,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20923": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3802,10 +3871,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20924": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉ",
@@ -3821,13 +3890,11 @@
         }
       ],
       "gram": "причастие",
-      "alts": [
-        "L5de49ada412d4d12ba5044087a800c95"
-      ],
-      "note": "по Еноху: так 2 из 2 проверенных мест, e14422; тегер по Дильману уверенно даёт другое: ውሉድ n=6435"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20925": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኤዶም",
@@ -3836,12 +3903,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20926": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እም",
@@ -3858,27 +3925,24 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи አርዑት n=2312"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20927": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቅኔ",
-          "lemma": null,
+          "lemma": "Ld0b618365d854d66a520ba121afd986e",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L310248f721734c1cad801ee4e1427090",
-        "Ld0b618365d854d66a520ba121afd986e"
-      ],
-      "note": "несколько статей; кандидаты: ቅኔ n=3516, ቅኔ n=3522"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «рабство» (38:12 «yoke of servitude»): ቅኔ n3522 «servitus»; n3516 — «песнопение»"
     },
     "j20928": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -3893,12 +3957,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20929": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -3913,12 +3977,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "числительное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20930": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ውሉደ",
@@ -3929,10 +3993,10 @@
       ],
       "gram": "имя, множественное, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 25 из 25 проверенных мест, e00389"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20931": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ያዕቆብ",
@@ -3943,24 +4007,30 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20932": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ላዕሌሆሙ",
+          "t": "ላዕሌ",
           "lemma": "L45f28ef0825d41548a97d227905caf43",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሆሙ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3mp"
         }
       ],
-      "gram": null,
+      "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 8 из 12 проверенных мест, e00545; в Енохе нарезка различалась при тех же леммах: ላዕሌሆሙ[ላዕለ n=416] ×8 (e00545); ላዕሌ[ላዕለ n=416] + ሆሙ<S3mp> ×4 (e00112)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (предлог/местоимение)"
     },
     "j20933": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስከ",
@@ -3971,10 +4041,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 128 из 128 проверенных мест, e00077"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20934": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዛቲ",
@@ -3985,10 +4055,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e02744"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20935": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዕለት",
@@ -3999,10 +4069,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 58 из 58 проверенных мест, e02750"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20936": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4019,10 +4089,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 16 из 16 проверенных мест, e02295"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20937": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ነገሥት",
@@ -4031,14 +4101,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lfe9b7dc9f9a34d47a42d268bba6127e9"
-      ],
-      "note": "по Еноху: так 10 из 10 проверенных мест, e05793"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20938": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እለ",
@@ -4048,13 +4116,11 @@
         }
       ],
       "gram": "местоимение, множественное",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1"
-      ],
-      "note": "по Еноху: так 188 из 190 проверенных мест, e00008; в Енохе разные леммы: እለ[ዘ n=7441] ×188 (e00008); እለ[ዘ n=7442] ×2 (e02089)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20939": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ነግሡ",
@@ -4065,10 +4131,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20940": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -4083,12 +4149,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20941": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘእንበለ",
@@ -4099,10 +4165,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 12 из 13 проверенных мест, e00785; в Енохе нарезка различалась при тех же леммах: ዘእንበለ[እንበለ n=5735] ×12 (e00785); ዘ<s> + እንበለ[እንበለ n=5735] ×1 (e00204)"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20942": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ይንግሥ",
@@ -4113,10 +4179,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20943": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ንጉሥ",
@@ -4125,12 +4191,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e03024"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20944": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ለ",
@@ -4147,10 +4213,10 @@
       ],
       "gram": "имя, множественное, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 13 из 13 проверенных мест, e00923"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20945": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስራኤል",
@@ -4161,10 +4227,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20946": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እስከ",
@@ -4175,10 +4241,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 128 из 128 проверенных мест, e00077"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20947": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዛቲ",
@@ -4189,10 +4255,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 5 из 5 проверенных мест, e02744"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20948": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዕለት",
@@ -4203,10 +4269,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 58 из 58 проверенных мест, e02750"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20949": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -4223,10 +4289,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20950": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኤዶም",
@@ -4235,12 +4301,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20951": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4257,10 +4323,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20952": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -4275,26 +4341,26 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20953": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባላቅ",
-          "lemma": "Lc2d751380e3f454bb9d319fc757f3339",
+          "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "имя, в словаре нет; Кто проверил: Sonnet (весь диапазон); выборка — Gemini; второй проход Grok, сверка Sonnet (М3) — нарезка верна, статьи нет; Довод: царь Едома (38:16); n3777 በለቅ — мрамор; статьи имени нет"
     },
     "j20954": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -4305,10 +4371,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20955": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቦኤር",
@@ -4317,14 +4383,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lf4a204626ef244cbb9859ede127ad93d"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: በዐረ n=4081"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20956": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4341,24 +4405,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20957": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ሀገሩ",
+          "t": "ሀገ",
           "lemma": "L46836496ad7b4239855ba274c5a77199",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሩ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሀገር n=127"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j20958": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ደናባ",
@@ -4367,40 +4437,46 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20959": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя, сопряжённая форма",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
     },
     "j20960": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ባላቅ",
-          "lemma": "Lc2d751380e3f454bb9d319fc757f3339",
+          "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "имя, в словаре нет; Кто проверил: Sonnet (весь диапазон); выборка — Gemini; второй проход Grok, сверка Sonnet (М3) — нарезка верна, статьи нет; Довод: тот же царь (38:17); n3777 — мрамор; статьи имени нет"
     },
     "j20961": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4417,10 +4493,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20962": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -4435,15 +4511,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20963": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዮባብ",
@@ -4452,15 +4525,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L822b56e908fa482da27476741d9935a6",
-        "La1726be48c0a4408b5a5081b603cce64"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: የበበ n=7762, ይባቤ n=7763"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20964": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -4471,10 +4541,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20965": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዛራ",
@@ -4485,10 +4555,10 @@
       ],
       "gram": "имя собственное",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20966": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -4505,10 +4575,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e03555; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20967": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ቦሲር",
@@ -4517,31 +4587,32 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L7bd297c6983a4c809ef8f0b77f622294",
-        "L9ef3aa432e4d40dfa940c9ef4314e5fe",
-        "Laff02bd6e6d843e292b94f268161a2ba",
-        "Lefd1fdf24a8d48db8c39b5948cfc6fa1"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ባሶር n=3943, በሰረ n=3936, ቢሶራ n=10541, በሶር n=11858"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20968": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя, сопряжённая форма",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
     },
     "j20969": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዮባብ",
@@ -4550,15 +4621,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L822b56e908fa482da27476741d9935a6",
-        "La1726be48c0a4408b5a5081b603cce64"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: የበበ n=7762, ይባቤ n=7763"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20970": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4575,10 +4643,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20971": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -4593,15 +4661,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20972": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አሳም",
@@ -4610,15 +4675,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Ldb43e9c25b12490e8e352d567988836c",
-        "Ldc99d416e229465784340c3f1d3b3771"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አሰም n=12861, እስመ n=5548"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20973": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -4635,10 +4697,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e03555; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20974": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ደብረ",
@@ -4647,12 +4709,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "по Еноху: так 9 из 9 проверенных мест, e02579"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20975": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ቴማን",
@@ -4663,24 +4725,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20976": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя, сопряжённая форма",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
     },
     "j20977": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አሳም",
@@ -4689,15 +4757,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Ldb43e9c25b12490e8e352d567988836c",
-        "Ldc99d416e229465784340c3f1d3b3771"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አሰም n=12861, እስመ n=5548"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20978": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4714,10 +4779,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20979": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -4732,15 +4797,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20980": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አዳት",
@@ -4750,13 +4812,11 @@
         }
       ],
       "gram": "имя",
-      "alts": [
-        "L31aca9ac22e74eb3b14a758e6284b002"
-      ],
-      "note": "форма построена от заголовка статьи; статья አድ n=12706 без текста Дильмана (добавка TraCES), не auto"
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20981": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -4767,10 +4827,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20982": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ባርድ",
@@ -4779,15 +4839,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L816615b709544a02a7d6cd25817695de",
-        "Le762dfe0dad14a48aa31572c35ed4eb6"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: በረድ n=3918, ባሪድ n=12108"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20983": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -4804,24 +4861,30 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20984": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "መዕድያምሃ",
-          "lemma": null,
+          "t": "መዕድያም",
+          "lemma": "L2cd54db1091942babe76b563369146de",
+          "prefix": null,
+          "morph": null
+        },
+        {
+          "t": "ሃ",
+          "lemma": "L61d43dbf1000442f8828e18ddc32cbbf",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя собственное",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «ሃ» — показатель винительного падежа несклоняемого имени: Дильман n7 «nota Accusativi, nominibus propriis (indeclinabilibus) suffixa» (§143), не «её» (n6); в стихе имя — прямое дополнение; Мадиан (38:19 «slaughtered Midian»): написание рукописное, ср. Дильман 1859 с.137 сн.16 (A: ማዕድያምሃ), в тексте ምድያም"
     },
     "j20985": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -4836,12 +4899,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20986": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ሞአብ",
@@ -4850,12 +4913,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20987": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4872,24 +4935,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20988": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ሀገሩ",
+          "t": "ሀገ",
           "lemma": "L46836496ad7b4239855ba274c5a77199",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ሩ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ሀገር n=127"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j20989": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አውኡቱ",
@@ -4898,26 +4967,32 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20990": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя, сопряжённая форма",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
     },
     "j20991": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አዳት",
@@ -4927,13 +5002,11 @@
         }
       ],
       "gram": "имя",
-      "alts": [
-        "L31aca9ac22e74eb3b14a758e6284b002"
-      ],
-      "note": "форма построена от заголовка статьи; статья አድ n=12706 без текста Дильмана (добавка TraCES), не auto"
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20992": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -4950,10 +5023,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j20993": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -4968,15 +5041,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20994": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሰሎማን",
@@ -4985,14 +5055,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lf381b98d8ee4478db9466709865180de"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ሰሎሞን n=10356"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j20995": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -5009,10 +5077,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e03555; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j20996": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እማሴቃ",
@@ -5021,42 +5089,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet, Gemini, Grok (2 из 3) — нарезка верна, статьи нет; Довод: в 38:20 «ሰሎማን ዘእምነ እማሴቃ» («Saloman who was from Emaseqa») предлог «из» уже выражен словом ዘእምነ перед именем; እማሴቃ — цельное название города (без статьи у Дильмана), отрезать እማ=pre:m неверно"
     },
     "j20997": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя, сопряжённая форма",
-      "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
-    },
-    "j20998": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "ሰሎማን",
-          "lemma": null,
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": null,
-      "alts": [
-        "Lf381b98d8ee4478db9466709865180de"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ሰሎሞን n=10356"
-    },
-    "j20999": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -5065,23 +5103,52 @@
           "morph": null
         },
         {
-          "t": "ነገሠ",
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол, прошедшее, он",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
+    },
+    "j20998": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "ሰሎማን",
           "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L3e10ed7431fd49089984bb8566030b61",
-        "Ld1a0c5877c924b75aed6398cec42758d",
-        "Leb7d7277ba144f70b5037313fbb9d2f8",
-        "Lfe9b7dc9f9a34d47a42d268bba6127e9"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
+    },
+    "j20999": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ነግሠ",
+          "lemma": "Leb7d7277ba144f70b5037313fbb9d2f8",
+          "prefix": null,
+          "morph": null
+        }
       ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: ነጋሢ n=5192, ንግሥ n=5191, ነግሠ n=5187, ንጉሥ n=5189; Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "gram": "союз, глагол",
+      "alts": [],
+      "note": "разбор обновлён после поправки c142 (Sonnet, 08.12); Довод: «и воцарился», 38:21; ነግሠ n5187"
     },
     "j21000": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -5096,38 +5163,26 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j21001": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሳኡል",
-          "lemma": null,
+          "lemma": "Lcca4d017e79c49ad8262212141b5b46f",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L05f12eb532f94e8ba04878980f8a2582",
-        "L0720cdc78e32477289a351a12fd1dc86",
-        "L2be01b7152b54bb893ded4415cb5da89",
-        "L415f54c1f8894107a31c4fb307a8cecb",
-        "L6014a5c9445f4d769c51d443b9a97775",
-        "L74a7bfe7969741868d26c0ba06f0c8de",
-        "L80fe0b5c919045a8bc11caa19d4861e2",
-        "L8992da30e2554c83988884e7707f6ae5"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 16, показаны 8; кандидаты: ሰአለ n=2858, ሰዐለ n=2979, ሰዐለ n=2982, ሠዐለ n=1928, ሰዓል n=2980, ሠዐለ n=1926, ሠዓሊ n=1933, ሰአለ n=2856"
+      "gram": "имя собственное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: Саул (38:? царь Эдома): ሳኦል n10421"
     },
     "j21002": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ዘ",
@@ -5144,10 +5199,10 @@
       ],
       "gram": "предлог",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e03555; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j21003": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ራአቦት",
@@ -5156,12 +5211,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21004": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ፈለግ",
@@ -5172,47 +5227,44 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21005": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
+          "t": "ወ",
+          "lemma": null,
+          "prefix": "c",
+          "morph": null
+        },
+        {
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": "имя, сопряжённая форма",
+      "gram": "глагол, прошедшее, он",
       "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
     },
     "j21006": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሳኡል",
-          "lemma": null,
+          "lemma": "Lcca4d017e79c49ad8262212141b5b46f",
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L05f12eb532f94e8ba04878980f8a2582",
-        "L0720cdc78e32477289a351a12fd1dc86",
-        "L2be01b7152b54bb893ded4415cb5da89",
-        "L415f54c1f8894107a31c4fb307a8cecb",
-        "L6014a5c9445f4d769c51d443b9a97775",
-        "L74a7bfe7969741868d26c0ba06f0c8de",
-        "L80fe0b5c919045a8bc11caa19d4861e2",
-        "L8992da30e2554c83988884e7707f6ae5"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; статей по скелету 16, показаны 8; кандидаты: ሰአለ n=2858, ሰዐለ n=2979, ሰዐለ n=2982, ሠዐለ n=1928, ሰዓል n=2980, ሠዐለ n=1926, ሠዓሊ n=1933, ሰአለ n=2856"
+      "gram": "имя собственное",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: Саул (38:? царь Эдома): ሳኦል n10421"
     },
     "j21007": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -5229,10 +5281,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21008": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -5247,35 +5299,26 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j21009": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ብ",
-          "lemma": null,
-          "prefix": "b",
-          "morph": null
-        },
-        {
-          "t": "ኤሉናን",
+          "t": "ብኤሉናን",
           "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet, Gemini, Grok (2 из 3) — нарезка верна, статьи нет; Довод: в 38:22 «ወነግሠ ህየንቴሁ ብኤሉናን ወልደ አክቡር» («Beelunan son of Akbur became king») — имя собственное (Баал-Ханан) в роли подлежащего; ብ- — часть имени, а не предлог pre:b"
     },
     "j21010": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -5286,10 +5329,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21011": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አክቡር",
@@ -5298,49 +5341,46 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L1b247077e756413a8b1b002245cdd378",
-        "Ldf54efe0b72640059176b77fb651e4cb"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አክበረ n=6172, አክባሪ n=6177"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21012": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
-          "t": "ወሞተ",
-          "lemma": "L935f2aafbbc543b6b7bf8c703dd73a79",
-          "prefix": null,
-          "morph": null
-        }
-      ],
-      "gram": "имя, сопряжённая форма",
-      "alts": [],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e01944; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
-    },
-    "j21013": {
-      "status": "unsure",
-      "segs": [
-        {
-          "t": "በ",
+          "t": "ወ",
           "lemma": null,
-          "prefix": "b",
+          "prefix": "c",
           "morph": null
         },
         {
-          "t": "ኤሉናን",
+          "t": "ሞተ",
+          "lemma": "L2d417be91261494990015aae6b9b5d81",
+          "prefix": null,
+          "morph": null
+        }
+      ],
+      "gram": "глагол, прошедшее, он",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini; Довод: «и умер» (36:18 «died», 38:17–23 «After Balak died»): глагол ሞተ n1472; n1475 «смерть» не подходит (13 мест, читал 36:18, 38:17–19)"
+    },
+    "j21013": {
+      "status": "checked",
+      "segs": [
+        {
+          "t": "በኤሉናን",
           "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet, Gemini, Grok (2 из 3) — нарезка верна, статьи нет; Довод: в 38:23 «ወሞተ በኤሉናን ወልደ አክቡር» («After Baelunan son of Akbur died») — имя собственное (Баал-Ханан) в роли подлежащего; በ- — часть имени, а не предлог pre:b"
     },
     "j21014": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወልደ",
@@ -5351,10 +5391,10 @@
       ],
       "gram": "имя, сопряжённая форма",
       "alts": [],
-      "note": "по Еноху: так 26 из 26 проверенных мест, e00806"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21015": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አክቡር",
@@ -5363,15 +5403,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "L1b247077e756413a8b1b002245cdd378",
-        "Ldf54efe0b72640059176b77fb651e4cb"
-      ],
-      "note": "совпадение по согласным после омофонов, не по гласным; кандидаты: አክበረ n=6172, አክባሪ n=6177"
+      "gram": "имя",
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21016": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -5388,10 +5425,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21017": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ህየንቴ",
@@ -5406,15 +5443,12 @@
           "morph": "S3ms"
         }
       ],
-      "gram": null,
-      "alts": [
-        "L94ff060ad2f7474bbb72d8290300462a",
-        "La7b71b0cc2a644889ce4c01861add864"
-      ],
-      "note": "по Еноху: так 1 из 1 проверенных мест, e13057; перенос из Еноха при 1 проверенных местах ненадёжен (Gemini 145 §4: все 6 ошибок леммы «по Еноху» в гл. 1–3 — при 1–3 местах), не auto"
+      "gram": "предлог",
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j21018": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "አዳት",
@@ -5424,13 +5458,11 @@
         }
       ],
       "gram": "имя",
-      "alts": [
-        "L31aca9ac22e74eb3b14a758e6284b002"
-      ],
-      "note": "форма построена от заголовка статьи; статья አድ n=12706 без текста Дильмана (добавка TraCES), не auto"
+      "alts": [],
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21019": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወ",
@@ -5447,24 +5479,30 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21020": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
-          "t": "ብእሲቱ",
+          "t": "ብእሲ",
           "lemma": "L0ed5f408cf4c4653b49476392f8967d9",
           "prefix": null,
           "morph": null
+        },
+        {
+          "t": "ቱ",
+          "lemma": null,
+          "prefix": null,
+          "morph": "S3ms"
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini; Правило Opus 07.12: суффикс отделён (имя)"
     },
     "j21021": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "መይጠቢት",
@@ -5473,12 +5511,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21022": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወለተ",
@@ -5489,24 +5527,24 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21023": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "መጥሪት",
-          "lemma": "L5a52e9372d3d4006b6e0b5c699e1857c",
+          "lemma": null,
           "prefix": null,
           "morph": null
         }
       ],
       "gram": "имя",
       "alts": [],
-      "note": ""
+      "note": "имя, в словаре нет; Кто проверил: Sonnet (весь диапазон); выборка — Gemini; второй проход Grok, сверка Sonnet (М3) — нарезка верна, статьи нет; Довод: «дочь Матрит» (38:23); n8830 መጥሪት — нажитое имущество; статьи имени нет"
     },
     "j21024": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ወለተ",
@@ -5517,10 +5555,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21025": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "ሜተቤድዛአብ",
@@ -5529,12 +5567,12 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "имя",
       "alts": [],
-      "note": "нет в словаре Дильмана"
+      "note": "имя, в словаре нет; Кто проверил: Sonnet + Gemini — нарезка верна, статьи нет"
     },
     "j21026": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "እሉ",
@@ -5545,10 +5583,10 @@
       ],
       "gram": "местоимение",
       "alts": [],
-      "note": "по Еноху: так 33 из 33 проверенных мест, e00498"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21027": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ነገሥት",
@@ -5557,14 +5595,12 @@
           "morph": null
         }
       ],
-      "gram": null,
-      "alts": [
-        "Lfe9b7dc9f9a34d47a42d268bba6127e9"
-      ],
-      "note": "по Еноху: так 10 из 10 проверенных мест, e05793"
+      "gram": "имя",
+      "alts": [],
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21028": {
-      "status": "unsure",
+      "status": "checked",
       "segs": [
         {
           "t": "እለ",
@@ -5574,13 +5610,11 @@
         }
       ],
       "gram": "местоимение, множественное",
-      "alts": [
-        "L7f88f9d1fb5c42e7ad39ba621daafec1"
-      ],
-      "note": "по Еноху: так 188 из 190 проверенных мест, e00008; в Енохе разные леммы: እለ[ዘ n=7441] ×188 (e00008); እለ[ዘ n=7442] ×2 (e02089)"
+      "alts": [],
+      "note": "Кто проверил: Sonnet + Gemini"
     },
     "j21029": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ነግሡ",
@@ -5591,10 +5625,10 @@
       ],
       "gram": "глагол",
       "alts": [],
-      "note": "форма построена от заголовка статьи; Дильман цитирует Kuf. 38 у статьи ነግሠ n=5187"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21030": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "በ",
@@ -5611,10 +5645,10 @@
       ],
       "gram": "имя",
       "alts": [],
-      "note": "форма построена от заголовка статьи"
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     },
     "j21031": {
-      "status": "auto",
+      "status": "checked",
       "segs": [
         {
           "t": "ኤዶም",
@@ -5623,9 +5657,9 @@
           "morph": null
         }
       ],
-      "gram": null,
+      "gram": "собственное имя",
       "alts": [],
-      "note": ""
+      "note": "Кто проверил: Sonnet (весь диапазон); выборка — Gemini"
     }
   }
 }
